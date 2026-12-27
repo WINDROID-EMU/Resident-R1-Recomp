@@ -41,10 +41,15 @@ jobs:
           sdkmanager --licenses <<< "$(yes | head -n 100)" || true
           sdkmanager "platforms;android-35" "build-tools;35.0.0" "ndk;27.2.12479018" "cmake;3.22.1"
 
-      - name: Set up Gradle 8.12
-        uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.12'
+      - name: Fetch external native sources
+        run: |
+          mkdir -p android/external
+          [ -d android/external/SDL ] || git clone --depth 1 https://github.com/libsdl-org/SDL.git android/external/SDL
+          [ -d android/external/freetype ] || git clone --depth 1 --branch VER-2-13-3 https://gitlab.freedesktop.org/freetype/freetype.git android/external/freetype
+          [ -d android/external/harfbuzz ] || git clone --depth 1 --branch 10.1.0 https://github.com/harfbuzz/harfbuzz.git android/external/harfbuzz
+          [ -d android/external/volk ] || git clone --depth 1 https://github.com/zeux/volk.git android/external/volk
+          [ -d android/external/vulkan-headers ] || git clone --depth 1 https://github.com/KhronosGroup/Vulkan-Headers.git android/external/vulkan-headers
+          [ -d android/external/libadrenotools ] || git clone --depth 1 --recursive https://github.com/bylaws/libadrenotools.git android/external/libadrenotools
 
       - name: Cache native dependencies (SDL3, FreeType, HarfBuzz)
         uses: actions/cache@v4
@@ -57,7 +62,7 @@ jobs:
           ANDROID_HOME: ${{ env.ANDROID_SDK_ROOT }}
           ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/27.2.12479018
         run: |
-          chmod +x android/build_deps.sh android/build_apk.sh
+          chmod +x android/build_deps.sh android/build_apk.sh android/gradlew
           bash android/build_deps.sh
 
       - name: Build Release & Debug APKs
@@ -66,7 +71,7 @@ jobs:
           ANDROID_HOME: ${{ env.ANDROID_SDK_ROOT }}
           ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/27.2.12479018
         run: |
-          gradle --no-daemon --console=plain assembleRelease assembleDebug
+          ./gradlew --no-daemon --console=plain assembleRelease assembleDebug
           ls -lh app/build/outputs/apk/release/ app/build/outputs/apk/debug/
 
       - name: Upload APK artifacts
