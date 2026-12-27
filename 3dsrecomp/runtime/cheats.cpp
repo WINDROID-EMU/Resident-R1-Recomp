@@ -214,9 +214,31 @@ void apply_global_cheats(CPU *c) {
 
 extern "C" void cheats_on_perspective(CPU *c) {
     if (!c || g_settings.fov <= 0) return;
+    // Apply FOV only when a player exists in-game (not title screen / menus).
+    if (!get_player()) return;
+
+    // Verified gameplay camera LRs from live device logcat:
+    // - 0x0078c590, 0x007df258: normal third-person / aiming gameplay camera (tail-calls)
+    // - 0x0021fb84, 0x0066ef8c: door / attack / event camera
+    const u32 lr = c->r[14];
+    if (lr != 0x0078c590u && lr != 0x007df258u && lr != 0x0021fb84u && lr != 0x0066ef8cu) return;
+
     constexpr float kDegToRad = 3.14159265358979323846f / 180.0f;
+    constexpr float kDefaultRad = 40.0f * kDegToRad;
     constexpr float kMaxRad = 178.0f * kDegToRad;
-    float fovy = c->s[2] * (float(g_settings.fov) / 40.0f);
+
+    const float in_rad = c->s[2];
+    if (!std::isfinite(in_rad) || in_rad <= 0.0f) return;
+
+    const float target_rad = float(g_settings.fov) * kDegToRad;
+    float fovy;
+    if (in_rad <= kDefaultRad) {
+        // Scale proportionally when aiming/zooming in
+        fovy = in_rad * (float(g_settings.fov) / 40.0f);
+    } else {
+        // During hit reactions/stagger, add the delta instead of multiplying it
+        fovy = target_rad + (in_rad - kDefaultRad);
+    }
     c->s[2] = std::clamp(fovy, 0.01f, kMaxRad);
 }
 
