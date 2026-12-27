@@ -139,11 +139,13 @@ void draw2d_hook(CPU *c) {
         u32 map_obj = 0;
         std::vector<u32> menu_objs;
         bool draw_menu = false;
+        bool run_cheats = false;
         {
             std::lock_guard<std::mutex> lk(g_mu);
             if (cmd_ptr < g_last_top_cmd_ptr) {
                 g_drawn_this_top_pass = false;
                 g_drawn_menu_this_top_pass = false;
+                run_cheats = true;
             }
             g_last_top_cmd_ptr = cmd_ptr;
             if (!g_drawn_menu_this_top_pass && !g_bot_menu_objs.empty()) {
@@ -156,8 +158,8 @@ void draw2d_hook(CPU *c) {
                 g_drawn_this_top_pass = true;
             }
         }
+        if (run_cheats) cheats::on_frame(c);
         if (draw_menu) {
-            cheats::on_frame(c);
             const u32 scr_cfg = RD32(kGlobalScreenCfg);
             if (valid_guest_ptr(scr_cfg)) {
                 const u32 saved_x1 = RD32(ctx + 0x134u);
@@ -190,7 +192,6 @@ void draw2d_hook(CPU *c) {
             }
         }
         if (!map_obj) return;
-        if (!draw_menu) cheats::on_frame(c);
 
         if (!valid_guest_ptr(map_obj) || !is_map_vtbl(RD32(map_obj))) return;
         const u32 flags = RD32(map_obj + 0x158u);
@@ -218,10 +219,15 @@ void draw2d_hook(CPU *c) {
         const s32 scaled_w = std::max(vw, (int)std::lround((float)vw / scale));
         const s32 scaled_h = std::max(vh, (int)std::lround((float)vh / scale));
 
-        // Top-right corner in logical 400x240 space.
+        // Logical 400x240 space (default top-right corner, or custom dragged position).
         const float map_w_top = 320.0f * scale;
-        const float top_x = 400.0f - map_w_top - 6.0f;
-        const float top_y = 6.0f;
+        const float map_h_top = 240.0f * scale;
+        const float top_x = g_settings.map_x >= 0
+            ? std::clamp((float)g_settings.map_x, 0.0f, std::max(0.0f, 400.0f - map_w_top))
+            : (400.0f - map_w_top - 6.0f);
+        const float top_y = g_settings.map_y >= 0
+            ? std::clamp((float)g_settings.map_y, 0.0f, std::max(0.0f, 240.0f - map_h_top))
+            : 6.0f;
         const s32 off_x = (s32)std::lround(top_x / scale);
         const s32 off_y = (s32)std::lround(top_y / scale);
 

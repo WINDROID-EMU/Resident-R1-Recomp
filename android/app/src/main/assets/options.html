@@ -1207,43 +1207,12 @@
           <div class="live-edit-info">
             <div class="live-edit-title">Editor do HUD</div>
             <div class="live-edit-desc">
-              Ajuste o mapa que aparece sobre a tela do jogo: tamanho e opacidade.
-              A pré-visualização abaixo mostra o resultado.
+              Edite o mapa diretamente sobre a tela do jogo: arraste para qualquer posição, ajuste o tamanho e a opacidade.
             </div>
           </div>
           <div class="live-edit-actions">
+            <button id="btn-open-live-hud-editor" type="button" class="pc-btn pc-btn-accent">Editar HUD na Tela</button>
             <button id="btn-reset-hud-editor" type="button" class="pc-btn">Restaurar Mapa</button>
-          </div>
-        </div>
-
-        <div class="hud-preview-box" aria-label="Pré-visualização do HUD">
-          <div id="hud-preview-map" class="hud-preview-map"></div>
-        </div>
-
-        <div class="option-list hud-editor-sliders">
-          <div class="option-row">
-            <div class="option-meta">
-              <span class="option-name">Tamanho do mapa</span>
-              <span class="option-desc">Largura do mapa no canto superior direito, em porcentagem do tamanho padrão.</span>
-            </div>
-            <div class="option-control">
-              <div class="slider-wrap">
-                <input id="hud-map-size" type="range" min="40" max="250" step="5" value="100" />
-                <span id="hud-map-size-val" class="slider-val">100%</span>
-              </div>
-            </div>
-          </div>
-          <div class="option-row">
-            <div class="option-meta">
-              <span class="option-name">Opacidade do mapa</span>
-              <span class="option-desc">Transparência do mapa sobre a tela do jogo.</span>
-            </div>
-            <div class="option-control">
-              <div class="slider-wrap">
-                <input id="hud-map-opacity" type="range" min="10" max="100" step="5" value="100" />
-                <span id="hud-map-opacity-val" class="slider-val">100%</span>
-              </div>
-            </div>
           </div>
         </div>
 
@@ -1952,21 +1921,18 @@
     }
 
     function initHudEditor() {
-      document.getElementById("hud-map-size")?.addEventListener("input", (e) => {
-        appState.hud.map_size = Number(e.target.value);
-        renderHudEditor();
-        persistState();
-      });
-      document.getElementById("hud-map-opacity")?.addEventListener("input", (e) => {
-        appState.hud.map_opacity = Number(e.target.value);
-        renderHudEditor();
-        persistState();
+      document.getElementById("btn-open-live-hud-editor")?.addEventListener("click", () => {
+        if (window.AndroidBridge && typeof window.AndroidBridge.openLiveHudEditor === "function") {
+          window.AndroidBridge.openLiveHudEditor();
+        } else {
+          showToast("Editor do HUD aberto no jogo");
+        }
       });
       document.getElementById("btn-reset-hud-editor")?.addEventListener("click", () => {
-        appState.hud.map_size = HUD_MAP_DEFAULTS.size;
-        appState.hud.map_opacity = HUD_MAP_DEFAULTS.opacity;
+        appState.hud.map_size = 55;
+        appState.hud.map_opacity = 30;
         renderHudEditor();
-        persistState();
+        persistAndApply();
         showToast("Mapa restaurado!");
       });
     }

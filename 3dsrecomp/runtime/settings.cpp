@@ -61,6 +61,8 @@ void settings_load() {
     num("hud", s.hud);
     num("map_size", s.map_size);
     num("map_opacity", s.map_opacity);
+    num("map_x", s.map_x);
+    num("map_y", s.map_y);
     num("tex_filter", s.tex_filter);
     num("item_stacks", s.stack_items);  // (a new key: on by default, whatever "stack_items" said)
     num("free_camera", s.free_camera);
@@ -106,6 +108,7 @@ void settings_save() {
       << "\npip=" << s.pip << "\npip_corner=" << s.pip_corner << "\npip_x=" << s.pip_x << "\npip_y=" << s.pip_y
       << "\npip_size=" << s.pip_size << "\nauto_focus=" << s.auto_focus << "\nhud=" << s.hud
       << "\nmap_size=" << s.map_size << "\nmap_opacity=" << s.map_opacity
+      << "\nmap_x=" << s.map_x << "\nmap_y=" << s.map_y
       << "\ntex_filter=" << s.tex_filter << "\nitem_stacks=" << s.stack_items << "\naim_speed=" << s.aim_speed
       << "\nfree_camera=" << s.free_camera << "\ncamera_invert_y=" << s.camera_invert_y
       << "\ncheat_inf_ammo=" << s.cheat_inf_ammo << "\ncheat_no_reload=" << s.cheat_no_reload

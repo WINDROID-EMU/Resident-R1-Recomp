@@ -14,6 +14,7 @@
 #include <vector>
 
 #include "frontend.h"
+#include "settings.h"
 #include "text.h"
 
 namespace touch {
@@ -80,11 +81,14 @@ struct EditBackup {
     float scale = 1.0f, opacity = 0.78f;
     float x[G_COUNT] = {}, y[G_COUNT] = {};
 } edit_backup;
-bool edit_active = false, edit_has_finger = false;
-int edit_drag = 0;  // 1 group, 2 opacity, 3 scale, 4 cancel, 5 save, 6 reset
+bool edit_active = false, hud_edit_active = false, edit_has_finger = false;
+int edit_drag = 0;  // 1 group/map, 2 opacity, 3 scale/size, 4 cancel, 5 save, 6 reset
 int edit_group = -1;
 float edit_off_x = 0, edit_off_y = 0;
 SDL_FingerID edit_finger = 0;
+struct HudBackup {
+    int size = 55, opacity = 30, x = -1, y = -1;
+} hud_backup;
 
 struct Finger {
     Kind kind = NONE;
@@ -243,10 +247,126 @@ void compute_edit_ui() {
 
 void edit_finish() {
     edit_active = false;
+    hud_edit_active = false;
     edit_drag = 0;
     edit_group = -1;
     edit_has_finger = false;
     fingers.clear();
+}
+
+SDL_FRect hud_map_box() {
+    const float scale = 0.42f * (std::clamp(g_settings.map_size, 40, 250) / 100.0f);
+    const float mw = 320.0f * scale, mh = 240.0f * scale;
+    const float mx = g_settings.map_x >= 0
+        ? std::clamp((float)g_settings.map_x, 0.0f, std::max(0.0f, 400.0f - mw))
+        : (400.0f - mw - 6.0f);
+    const float my = g_settings.map_y >= 0
+        ? std::clamp((float)g_settings.map_y, 0.0f, std::max(0.0f, 240.0f - mh))
+        : 6.0f;
+    const float aw = std::max(1.0f, area.w), ah = std::max(1.0f, area.h);
+    return {area.x + (mx / 400.0f) * aw, area.y + (my / 240.0f) * ah,
+            (mw / 400.0f) * aw, (mh / 240.0f) * ah};
+}
+
+void hud_apply_slider(int which, float x) {
+    if (which == 2) {
+        const float t = std::clamp((x - edit_ui.sl_op.x) / std::max(1.0f, edit_ui.sl_op.w), 0.0f, 1.0f);
+        g_settings.map_opacity = std::clamp((int)std::lround(10.0f + t * 90.0f), 10, 100);
+    } else {
+        const float t = std::clamp((x - edit_ui.sl_sc.x) / std::max(1.0f, edit_ui.sl_sc.w), 0.0f, 1.0f);
+        g_settings.map_size = std::clamp((int)std::lround(40.0f + t * 210.0f), 40, 250);
+    }
+}
+
+void hud_drag_map(float x, float y) {
+    const float scale = 0.42f * (std::clamp(g_settings.map_size, 40, 250) / 100.0f);
+    const float mw = 320.0f * scale, mh = 240.0f * scale;
+    const float aw = std::max(1.0f, area.w), ah = std::max(1.0f, area.h);
+    const float nx = ((x - edit_off_x - area.x) / aw) * 400.0f;
+    const float ny = ((y - edit_off_y - area.y) / ah) * 240.0f;
+    g_settings.map_x = (int)std::lround(std::clamp(nx, 0.0f, std::max(0.0f, 400.0f - mw)));
+    g_settings.map_y = (int)std::lround(std::clamp(ny, 0.0f, std::max(0.0f, 240.0f - mh)));
+}
+
+void hud_do_save() {
+    settings_save();
+    edit_finish();
+}
+
+void hud_do_cancel() {
+    g_settings.map_size = hud_backup.size;
+    g_settings.map_opacity = hud_backup.opacity;
+    g_settings.map_x = hud_backup.x;
+    g_settings.map_y = hud_backup.y;
+    edit_finish();
+}
+
+void hud_do_reset() {
+    g_settings.map_size = 55;
+    g_settings.map_opacity = 30;
+    g_settings.map_x = -1;
+    g_settings.map_y = -1;
+}
+
+bool handle_hud_edit_event(const SDL_Event &ev) {
+    compute_edit_ui();
+    const float x = ev.tfinger.x * laid_w, y = ev.tfinger.y * laid_h;
+    const SDL_FingerID id = ev.tfinger.fingerID;
+    const SDL_FRect mbox = hud_map_box();
+    if (ev.type == SDL_EVENT_FINGER_DOWN) {
+        if (edit_has_finger) return true;
+        edit_has_finger = true;
+        edit_finger = id;
+        edit_drag = 0;
+        const float spad = 10 * edit_ui.us;
+        if (in_rect(edit_ui.sl_op, x, y, spad)) {
+            edit_drag = 2;
+            hud_apply_slider(2, x);
+        } else if (in_rect(edit_ui.sl_sc, x, y, spad)) {
+            edit_drag = 3;
+            hud_apply_slider(3, x);
+        } else if (in_rect(edit_ui.btn_cancel, x, y)) {
+            edit_drag = 4;
+        } else if (in_rect(edit_ui.btn_save, x, y)) {
+            edit_drag = 5;
+        } else if (in_rect(edit_ui.btn_reset, x, y)) {
+            edit_drag = 6;
+        } else if (!in_rect(edit_ui.panel, x, y)) {
+            if (in_rect(mbox, x, y, 16 * edit_ui.us)) {
+                edit_drag = 1;
+                edit_off_x = x - mbox.x;
+                edit_off_y = y - mbox.y;
+            }
+        }
+        return true;
+    }
+    if (!edit_has_finger || id != edit_finger) return true;
+    if (ev.type == SDL_EVENT_FINGER_MOTION) {
+        if (edit_drag == 1) hud_drag_map(x, y);
+        else if (edit_drag == 2) hud_apply_slider(2, x);
+        else if (edit_drag == 3) hud_apply_slider(3, x);
+        return true;
+    }
+    if (ev.type == SDL_EVENT_FINGER_UP) {
+        const int drag = edit_drag;
+        edit_drag = 0;
+        edit_has_finger = false;
+        if (drag == 4 && in_rect(edit_ui.btn_cancel, x, y)) {
+            hud_do_cancel();
+            return true;
+        }
+        if (drag == 5 && in_rect(edit_ui.btn_save, x, y)) {
+            hud_do_save();
+            return true;
+        }
+        if (drag == 6 && in_rect(edit_ui.btn_reset, x, y)) {
+            hud_do_reset();
+            return true;
+        }
+    }
+    edit_drag = 0;
+    edit_has_finger = false;
+    return true;
 }
 
 void edit_apply_slider(int which, float x) {
@@ -567,6 +687,7 @@ void reset() {
 void set_edit_mode(bool on) {
     if (on) {
         if (edit_active) return;
+        hud_edit_active = false;
         edit_backup.scale = layout_cfg.scale;
         edit_backup.opacity = layout_cfg.opacity;
         for (int i = 0; i < G_COUNT; i++) {
@@ -583,6 +704,22 @@ void set_edit_mode(bool on) {
         edit_finish();
     }
     layout_cfg.version++;
+}
+
+void set_hud_edit_mode(bool on) {
+    if (on) {
+        if (hud_edit_active) return;
+        edit_active = false;
+        hud_backup = {g_settings.map_size, g_settings.map_opacity, g_settings.map_x, g_settings.map_y};
+        hud_edit_active = true;
+        edit_drag = 0;
+        edit_group = -1;
+        edit_has_finger = false;
+        fingers.clear();
+    } else {
+        if (!hud_edit_active) return;
+        edit_finish();
+    }
 }
 
 void set_custom_layout(bool enabled, float scale, float opacity, const float *xs, const float *ys) {
@@ -621,6 +758,7 @@ bool handle_event(const SDL_Event &ev) {
         ev.type != SDL_EVENT_FINGER_CANCELED)
         return false;
     lay_out();
+    if (hud_edit_active) return handle_hud_edit_event(ev);
     if (edit_active) return handle_edit_event(ev);
     const float x = ev.tfinger.x * laid_w, y = ev.tfinger.y * laid_h;
     const SDL_FingerID id = ev.tfinger.fingerID;
@@ -937,6 +1075,50 @@ void draw() {
         const std::string sc_val = std::to_string((int)std::lround(layout_cfg.scale * 100)) + "%";
         slider(edit_ui.sl_sc, (layout_cfg.scale - 0.65f) / 0.75f, "Escala", sc_val.c_str());
         draw_label_left(p.x + 130 * us, p.y + 98 * us, "Arraste os controles para reposicionar", 9.5f * us,
+                        SDL_Color{161, 161, 170, 255}, 1.0f);
+    }
+    if (hud_edit_active) {
+        compute_edit_ui();
+        const float us = edit_ui.us * d;
+        const SDL_FRect b = expand(to_px(hud_map_box(), d), 6 * us);
+        const bool hot = edit_drag == 1;
+        if (hot) fill(b, 10 * us, SDL_FColor{0.22f, 0.74f, 0.97f, 0.14f});
+        dashed_box(b, 10 * us, 6 * us, 1.8f * us,
+                   hot ? SDL_FColor{0.22f, 0.74f, 0.97f, 1.0f} : SDL_FColor{0.22f, 0.74f, 0.97f, 0.85f});
+
+        const SDL_FRect p = to_px(edit_ui.panel, d);
+        fill({p.x, p.y + 8 * us, p.w, p.h}, 14 * us, SDL_FColor{0, 0, 0, 0.45f});
+        fill(p, 14 * us, SDL_FColor{0.035f, 0.035f, 0.043f, 0.94f});
+        stroke(p, 14 * us, 1.5f * us, SDL_FColor{1, 1, 1, 0.15f});
+        draw_label_left(p.x + 14 * us, p.y + 18 * us, "Editar HUD (Mapa)", 12 * us, SDL_Color{244, 244, 245, 255}, 1.0f);
+
+        const SDL_Color dark_txt{9, 9, 11, 255}, light_txt{228, 228, 231, 255};
+        SDL_FRect bc = to_px(edit_ui.btn_cancel, d), bs = to_px(edit_ui.btn_save, d), br = to_px(edit_ui.btn_reset, d);
+        fill(bc, 7 * us, SDL_FColor{63 / 255.0f, 63 / 255.0f, 70 / 255.0f, 1});
+        draw_label(bc.x + bc.w / 2, bc.y + bc.h / 2, "Cancelar", 9.5f * us, light_txt, 1.0f);
+        fill(bs, 7 * us, SDL_FColor{0.055f, 0.647f, 0.914f, 1});
+        draw_label(bs.x + bs.w / 2, bs.y + bs.h / 2, "Salvar", 10 * us, dark_txt, 1.0f);
+        fill(br, 7 * us, SDL_FColor{39 / 255.0f, 39 / 255.0f, 42 / 255.0f, 1});
+        draw_label(br.x + br.w / 2, br.y + br.h / 2, "Restaurar Padrão", 9.5f * us, light_txt, 1.0f);
+
+        const SDL_FColor track_col{63 / 255.0f, 63 / 255.0f, 70 / 255.0f, 1}, fill_col{0.22f, 0.74f, 0.97f, 1},
+                          knob_col{244 / 255.0f, 244 / 255.0f, 245 / 255.0f, 1};
+        const SDL_Color label_col{212, 212, 216, 255}, val_col{244, 244, 245, 255};
+        auto slider = [&](const SDL_FRect &sr, float t, const char *name, const char *val) {
+            const SDL_FRect tr = to_px(sr, d);
+            draw_label_left(p.x + 14 * us, tr.y + tr.h / 2, name, 10.5f * us, label_col, 1.0f);
+            fill(tr, 3 * us, track_col);
+            fill({tr.x, tr.y, tr.w * t, tr.h}, 3 * us, fill_col);
+            const float kx = tr.x + tr.w * t, ky = tr.y + tr.h / 2, kr = 7 * us;
+            fill({kx - kr, ky - kr + 1.5f * us, 2 * kr, 2 * kr}, kr, SDL_FColor{1, 1, 1, 0.25f});
+            fill({kx - kr, ky - kr, 2 * kr, 2 * kr}, kr, knob_col);
+            draw_label(p.x + 348 * us, tr.y + tr.h / 2, val, 10.5f * us, val_col, 1.0f);
+        };
+        const std::string op_val = std::to_string(g_settings.map_opacity) + "%";
+        slider(edit_ui.sl_op, (g_settings.map_opacity - 10) / 90.0f, "Opacidade", op_val.c_str());
+        const std::string sz_val = std::to_string(g_settings.map_size) + "%";
+        slider(edit_ui.sl_sc, (g_settings.map_size - 40) / 210.0f, "Tamanho", sz_val.c_str());
+        draw_label_left(p.x + 130 * us, p.y + 98 * us, "Arraste o mapa para qualquer local", 9.5f * us,
                         SDL_Color{161, 161, 170, 255}, 1.0f);
     }
     SDL_SetRenderLogicalPresentation(ren, lw, lh, mode);

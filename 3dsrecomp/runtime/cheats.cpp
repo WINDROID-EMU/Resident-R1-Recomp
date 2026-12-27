@@ -85,6 +85,16 @@ void apply_weapon_cheats(u8 *M, u32 wpn) {
 void apply_itembox_cheats(u8 *M) {
     const u32 box = RD32(kDtiItemBox + 0x1cu);
     if (!valid_ptr(box)) return;
+
+    // All Keys (verified from f_006d53d8: box+0x28 = bitset array, box+0x2c = word count)
+    if (g_settings.cheat_all_keys) {
+        const u32 key_arr = RD32(box + 0x28u);
+        const u32 key_cnt = RD32(box + 0x2cu);
+        if (valid_ptr(key_arr) && key_cnt > 0 && key_cnt <= 32) {
+            for (u32 i = 0; i < key_cnt; i++) WR32(key_arr + i * 4, 0xffffffffu);
+        }
+    }
+
     const u32 count = RD32(box + 0x5cu);
     const u32 arr = RD32(box + 0x68u);
     if (!valid_ptr(arr) || count == 0 || count > 512) return;
@@ -93,7 +103,7 @@ void apply_itembox_cheats(u8 *M) {
         if (!valid_ptr(item)) continue;
         const u32 id = RD32(item + 0x10u);
         const u32 qty = RD32(item + 0x14u);
-        // Ammo / Grenades / Herbs / Keys / Weapons in sItemBox
+        // Ammo / Grenades / Herbs in sItemBox
         if (g_settings.cheat_inf_ammo && id >= 0x100u && id < 0x300u && qty < 999) {
             WR32(item + 0x14u, 999u);
         }

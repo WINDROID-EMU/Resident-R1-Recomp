@@ -2061,6 +2061,10 @@ JNIEXPORT void JNICALL Java_org_recomp3ds_rev_RevActivity_nativeSetTouchEdit(JNI
     touch::set_edit_mode(on == JNI_TRUE);
 }
 
+JNIEXPORT void JNICALL Java_org_recomp3ds_rev_RevActivity_nativeSetHudEdit(JNIEnv *, jobject, jboolean on) {
+    touch::set_hud_edit_mode(on == JNI_TRUE);
+}
+
 JNIEXPORT jstring JNICALL Java_org_recomp3ds_rev_RevActivity_nativeGetSettingsJson(JNIEnv *env, jobject) {
     std::ostringstream ss;
     ss << "{\"resolutions\":[";

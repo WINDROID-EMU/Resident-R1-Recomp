@@ -58,6 +58,7 @@ public class RevActivity extends SDLActivity {
 
     private static native void nativeSetPaused(boolean paused);
     private static native void nativeSetTouchEdit(boolean on);
+    private static native void nativeSetHudEdit(boolean on);
     private static native String nativeGetSettingsJson();
     private static native void nativeApplySettings(
             int scale, int texFilter, boolean showFps, int pip, int pipSize, int hud,
@@ -416,6 +417,27 @@ public class RevActivity extends SDLActivity {
                     }
                     try {
                         nativeSetTouchEdit(true);
+                    } catch (Throwable ignored) {
+                    }
+                }
+            });
+        }
+
+        @JavascriptInterface
+        public void openLiveHudEditor() {
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    if (optionsOpen) {
+                        optionsOpen = false;
+                        if (optionsWebView != null) optionsWebView.setVisibility(View.GONE);
+                    }
+                    try {
+                        nativeSetPaused(false);
+                    } catch (Throwable ignored) {
+                    }
+                    try {
+                        nativeSetHudEdit(true);
                     } catch (Throwable ignored) {
                     }
                 }

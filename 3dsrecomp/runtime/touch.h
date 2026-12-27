@@ -30,6 +30,7 @@ bool take_swap();                        // the swap button was tapped (once)
 void set_custom_layout(bool enabled, float scale, float opacity, const float *xs, const float *ys);
 // live editor over the running game: drag the groups, change opacity/size and save (the save goes to Android)
 void set_edit_mode(bool on);
+void set_hud_edit_mode(bool on);
 // adds what the fingers hold: 3DS button bits (frontend.cpp's), the circle pad, the bottom screen's touch
 void poll(uint32_t &buttons, int16_t &cx, int16_t &cy, bool &touched, uint16_t &tx, uint16_t &ty);
 void right_stick(float &rx, float &ry);  // virtual C-Stick (-1..1) for free camera / Circle Pad Pro
