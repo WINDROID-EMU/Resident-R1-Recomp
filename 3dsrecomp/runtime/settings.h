@@ -52,6 +52,19 @@ struct Settings {
     bool stack_items = true;   // stacks in the pockets, for games whose profile has them (runtime/stacks.cpp)
     bool free_camera = true;       // the right stick turns the camera, for games whose profile has it (freecam.cpp)
     bool camera_invert_y = false;  // ...pushed up, it looks down
+    // cheats (Resident Evil: Revelations)
+    bool cheat_inf_ammo = false;
+    bool cheat_no_reload = false;
+    bool cheat_inf_health = false;
+    bool cheat_god_mode = false;
+    bool cheat_all_weapons = false;
+    bool cheat_all_keys = false;
+    bool cheat_inf_herbs = false;
+    bool cheat_inf_grenades = false;
+    bool cheat_inf_bp = false;
+    bool cheat_inf_scanner = false;
+    bool cheat_inf_oxygen = false;
+    bool cheat_one_hit_kill = false;
 };
 
 extern Settings g_settings;

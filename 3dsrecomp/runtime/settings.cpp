@@ -65,6 +65,18 @@ void settings_load() {
     num("item_stacks", s.stack_items);  // (a new key: on by default, whatever "stack_items" said)
     num("free_camera", s.free_camera);
     num("camera_invert_y", s.camera_invert_y);
+    num("cheat_inf_ammo", s.cheat_inf_ammo);
+    num("cheat_no_reload", s.cheat_no_reload);
+    num("cheat_inf_health", s.cheat_inf_health);
+    num("cheat_god_mode", s.cheat_god_mode);
+    num("cheat_all_weapons", s.cheat_all_weapons);
+    num("cheat_all_keys", s.cheat_all_keys);
+    num("cheat_inf_herbs", s.cheat_inf_herbs);
+    num("cheat_inf_grenades", s.cheat_inf_grenades);
+    num("cheat_inf_bp", s.cheat_inf_bp);
+    num("cheat_inf_scanner", s.cheat_inf_scanner);
+    num("cheat_inf_oxygen", s.cheat_inf_oxygen);
+    num("cheat_one_hit_kill", s.cheat_one_hit_kill);
     s.scale = std::clamp(s.scale, 0, 4);
     s.layout = std::max(s.layout, 0);  // (the frontend clamps it to its layouts)
     s.speed = std::clamp(s.speed, 25, 400);
@@ -95,7 +107,13 @@ void settings_save() {
       << "\npip_size=" << s.pip_size << "\nauto_focus=" << s.auto_focus << "\nhud=" << s.hud
       << "\nmap_size=" << s.map_size << "\nmap_opacity=" << s.map_opacity
       << "\ntex_filter=" << s.tex_filter << "\nitem_stacks=" << s.stack_items << "\naim_speed=" << s.aim_speed
-      << "\nfree_camera=" << s.free_camera << "\ncamera_invert_y=" << s.camera_invert_y << "\n";
+      << "\nfree_camera=" << s.free_camera << "\ncamera_invert_y=" << s.camera_invert_y
+      << "\ncheat_inf_ammo=" << s.cheat_inf_ammo << "\ncheat_no_reload=" << s.cheat_no_reload
+      << "\ncheat_inf_health=" << s.cheat_inf_health << "\ncheat_god_mode=" << s.cheat_god_mode
+      << "\ncheat_all_weapons=" << s.cheat_all_weapons << "\ncheat_all_keys=" << s.cheat_all_keys
+      << "\ncheat_inf_herbs=" << s.cheat_inf_herbs << "\ncheat_inf_grenades=" << s.cheat_inf_grenades
+      << "\ncheat_inf_bp=" << s.cheat_inf_bp << "\ncheat_inf_scanner=" << s.cheat_inf_scanner
+      << "\ncheat_inf_oxygen=" << s.cheat_inf_oxygen << "\ncheat_one_hit_kill=" << s.cheat_one_hit_kill << "\n";
 }
 
 // ---- saves

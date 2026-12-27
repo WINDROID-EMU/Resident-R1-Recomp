@@ -115,6 +115,7 @@ std::string device_name() {
 }
 
 void set_thread_interactive() { SDL_SetCurrentThreadPriority(SDL_THREAD_PRIORITY_HIGH); }
+void set_thread_background() { SDL_SetCurrentThreadPriority(SDL_THREAD_PRIORITY_LOW); }
 
 void set_thread_name(const char *name) {
     char n[16];

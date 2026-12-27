@@ -49,6 +49,7 @@
 #include "gpu/vk_texfilter.h"
 #include "gpu/vsblob.h"
 #include "loader.h"
+#include "platform.h"
 
 extern std::string g_save_base;
 
@@ -240,18 +241,20 @@ void reap(u64 done) {
 }
 void reap() { reap(completed_value()); }
 
+double st_wait_ms = 0, st_flush_ms = 0;
 // waits for timeline value v (GX thread: reaps what completed)
 void wait_value(u64 v, const char *why = nullptr, u32 addr = 0) {
     if (!v) return;
-    const double t0 = g_stats ? now_ms() : 0;
+    const double t0 = (g_stats || log_timing) ? now_ms() : 0;
     VkSemaphoreWaitInfo wi{VK_STRUCTURE_TYPE_SEMAPHORE_WAIT_INFO};
     wi.semaphoreCount = 1;
     wi.pSemaphores = &timeline;
     wi.pValues = &v;
     VK_CHECK(vkWaitSemaphores(dev, &wi, UINT64_MAX));
-    if (g_stats && why) {
+    if (t0) {
         const double t = now_ms() - t0;
-        if (t > 0.05) LOG("gpu vulkan: waited %.2f ms for the GPU (%s %08x)\n", t, why, addr);
+        st_wait_ms += t;
+        if (g_stats && why && t > 0.05) LOG("gpu vulkan: waited %.2f ms for the GPU (%s %08x)\n", t, why, addr);
     }
 }
 
@@ -298,17 +301,19 @@ VkCommandBuffer rec() {
 }
 
 // submits the command buffer being recorded; its timeline value (the last one if nothing was recorded)
-u64 submit() {
+u64 submit(bool host_read = false) {
     if (!cur) return tl_submitted;
-    VkMemoryBarrier2 mb{VK_STRUCTURE_TYPE_MEMORY_BARRIER_2};  // results the CPU reads once it completes
-    mb.srcStageMask = VK_PIPELINE_STAGE_2_ALL_COMMANDS_BIT;
-    mb.srcAccessMask = VK_ACCESS_2_MEMORY_WRITE_BIT;
-    mb.dstStageMask = VK_PIPELINE_STAGE_2_HOST_BIT;
-    mb.dstAccessMask = VK_ACCESS_2_HOST_READ_BIT;
-    VkDependencyInfo di{VK_STRUCTURE_TYPE_DEPENDENCY_INFO};
-    di.memoryBarrierCount = 1;
-    di.pMemoryBarriers = &mb;
-    vkCmdPipelineBarrier2(cur->cb, &di);
+    if (host_read) {
+        VkMemoryBarrier2 mb{VK_STRUCTURE_TYPE_MEMORY_BARRIER_2};  // results the CPU reads once it completes
+        mb.srcStageMask = VK_PIPELINE_STAGE_2_ALL_COMMANDS_BIT;
+        mb.srcAccessMask = VK_ACCESS_2_MEMORY_WRITE_BIT;
+        mb.dstStageMask = VK_PIPELINE_STAGE_2_HOST_BIT;
+        mb.dstAccessMask = VK_ACCESS_2_HOST_READ_BIT;
+        VkDependencyInfo di{VK_STRUCTURE_TYPE_DEPENDENCY_INFO};
+        di.memoryBarrierCount = 1;
+        di.pMemoryBarriers = &mb;
+        vkCmdPipelineBarrier2(cur->cb, &di);
+    }
     if (ts_ok) vkCmdWriteTimestamp2(cur->cb, VK_PIPELINE_STAGE_2_BOTTOM_OF_PIPE_BIT, qpool, cur->qslot * 2 + 1);
     VK_CHECK(vkEndCommandBuffer(cur->cb));
     const u64 v = tl_submitted.load() + 1;
@@ -893,12 +898,47 @@ void write_back_color(GRT &r) {
     VkCommandBuffer cb = new_cb();
     barrier(cb);
     encode_guest_color(cb, r, *stage_color);
-    wait_value(submit(), "colour write-back", r.addr);
+    wait_value(submit(true), "colour write-back", r.addr);
     stage_color->invalidate();
     r.hash = copy_hash(pptr(r.addr), stage_color->p, rt_bytes(r));
     r.checked = g_frame.load(std::memory_order_relaxed);
     r.synced = true;
     r.gpu_newer = false;
+}
+
+// batch write-back of multiple colour targets in a single command buffer + GPU wait
+void write_back_colors(const std::vector<GRT *> &list) {
+    if (list.empty()) return;
+    if (list.size() == 1) {
+        write_back_color(*list[0]);
+        return;
+    }
+    struct Item { GRT *r; size_t off, bytes; };
+    std::vector<Item> items;
+    items.reserve(list.size());
+    size_t total = 0;
+    for (GRT *r : list) {
+        const size_t bytes = rt_bytes(*r);
+        drain_touching(r->addr, (u32)bytes, nullptr, nullptr);
+        if (!guest_kept(*r, "vulkan")) continue;
+        const size_t off = (total + 255) & ~(size_t)255;
+        items.push_back({r, off, bytes});
+        total = off + bytes;
+    }
+    if (items.empty()) return;
+    ensure_buffer(stage_color, total);
+    VkCommandBuffer cb = new_cb();
+    barrier(cb);
+    for (const Item &it : items) encode_guest_color(cb, *it.r, *stage_color, it.off);
+    wait_value(submit(true), "colour write-back batch", items[0].r->addr);
+    stage_color->invalidate();
+    const u64 f = g_frame.load(std::memory_order_relaxed);
+    for (const Item &it : items) {
+        it.r->hash = copy_hash(pptr(it.r->addr), stage_color->p + it.off, it.bytes);
+        it.r->checked = f;
+        it.r->synced = true;
+        it.r->gpu_newer = false;
+    }
 }
 
 // write a depth target's GPU contents back to guest memory (top-left sample of each pixel)
@@ -922,7 +962,7 @@ void write_back_depth(GRT &r) {
     barrier(cb);
     const u32 prm[4] = {r.w, r.h, S, r.fmt};
     dispatch(cb, K_ENC_DEPTH, {kb(0, *stage_depth), kb(1, *stage_stencil), kb(2, *stage_dbytes)}, prm, nullptr, r.w, r.h);
-    wait_value(submit(), "depth write-back", r.addr);
+    wait_value(submit(true), "depth write-back", r.addr);
     stage_dbytes->invalidate();
     r.gpu_newer = false;
     r.hash = copy_hash(p, stage_dbytes->p, rt_bytes(r));
@@ -1079,7 +1119,7 @@ void verify_partial(const TexEntry *e, const VTex &m, u32 f, u32 u, u32 wraps) {
         vkCmdCopyImageToBuffer(cb, t->img, VK_IMAGE_LAYOUT_GENERAL, b->b, 1, &bc);
         off += (size_t)lw * lh * 4;
     }
-    wait_value(submit());
+    wait_value(submit(true));
     a->invalidate();
     b->invalidate();
     off = 0;
@@ -1350,6 +1390,7 @@ void name_thread(const char *n) {
 }
 void pipe_worker() {
     name_thread("vk-pipelines");
+    platform::set_thread_background();
     std::unique_lock<std::mutex> lk(pipe_mtx);
     for (;;) {
         pipe_cv.wait(lk, [] { return !pipe_queue.empty(); });
@@ -1377,7 +1418,11 @@ void pipe_worker() {
 }
 void start_workers() {  // (pipe_mtx held)
     if (pipe_workers) return;
+#ifdef __ANDROID__
+    pipe_workers = 2;
+#else
     pipe_workers = (int)std::clamp(std::thread::hardware_concurrency() / 2, 2u, 6u);
+#endif
     for (int i = 0; i < pipe_workers; i++) std::thread(pipe_worker).detach();
 }
 void record_key(const std::string &key) {  // (pipe_mtx held)
@@ -1425,6 +1470,7 @@ std::condition_variable &vs_queue_cv = *new std::condition_variable;
 std::deque<std::pair<VsKern *, std::string>> &vs_queue = *new std::deque<std::pair<VsKern *, std::string>>;
 void vs_worker() {
     name_thread("vk-vertex-progs");
+    platform::set_thread_background();
     std::unique_lock<std::mutex> lk(vs_queue_mtx);
     for (;;) {
         vs_queue_cv.wait(lk, [] { return !vs_queue.empty(); });
@@ -1444,7 +1490,11 @@ void vs_compile_async(VsKern *k, std::string blob) {
     static bool started = false;
     if (!started) {
         started = true;
+#ifdef __ANDROID__
+        std::thread(vs_worker).detach();
+#else
         for (int i = 0; i < 2; i++) std::thread(vs_worker).detach();
+#endif
     }
     vs_queue.emplace_back(k, std::move(blob));
     vs_queue_cv.notify_one();
@@ -2288,7 +2338,7 @@ bool vk_init() {
         dummy_buf = make_buf(64 * 1024, Mem::Device);
         black = make_img(1, 1, VK_FORMAT_R8G8B8A8_UNORM, 1, kTexUsage);
         clear_image(*black, false, 0, 0, 0);
-        wait_value(submit());
+        wait_value(submit(true));
         reap();
     }
     active = true;
@@ -2393,7 +2443,7 @@ void vk_flush(const RTConfig &rt, const MBatch &mb) {
         warned_shadow = true;
         return;
     }
-    const double t0 = g_stats ? now_ms() : 0;
+    const double t0 = (g_stats || log_timing) ? now_ms() : 0;
     flushes++;
     if (const u32 ws = want_scale.load(); ws && ws != S) apply_scale(ws);
     if (const int wf = want_filter.load(); wf != tf_mode) {
@@ -2418,6 +2468,7 @@ void vk_flush(const RTConfig &rt, const MBatch &mb) {
     drain_touching(col.addr, rt_bytes(col), &col, dsrc);
     if (dep) drain_touching(dep->addr, rt_bytes(*dep), dep, nullptr);
     if (dsrc) dsrc = depth_source(col);  // (gone if the depth target's own drain landed it)
+    std::vector<GRT *> wb_colors;
     for (auto &o : rts) {
         if (o.get() == &col || o.get() == dep) continue;
         const bool ov_c = overlaps(o->addr, rt_bytes(*o), col.addr, rt_bytes(col));
@@ -2429,10 +2480,11 @@ void vk_flush(const RTConfig &rt, const MBatch &mb) {
                 guest_kept(*o, "vulkan"))
                 dsrc = defer_depth_writeback(*o);
             else if (o->depth) write_back_depth(*o);
-            else write_back_color(*o);
+            else wb_colors.push_back(o.get());
         }
         o->synced = false;
     }
+    write_back_colors(wb_colors);
     std::unordered_map<u64, const TexEntry *> surf_decoded;
     auto surf_key = [](const TexUnitState &t) { return (u64)t.surf_addr << 32 ^ (u64)t.w << 20 ^ (u64)t.h << 4 ^ t.surf_fmt; };
     for (const MSeg &seg : mb.segs)
@@ -2898,6 +2950,7 @@ void vk_flush(const RTConfig &rt, const MBatch &mb) {
         if (col.gpu_newer) write_back_color(col);
         if (dep && dep->gpu_newer) write_back_depth(*dep);
     }
+    if (log_timing) st_flush_ms += now_ms() - t0;
     if (g_stats)
         LOG("gpu vulkan: flush %zu tris: prepare+encode %.2f ms%s%s%s\n", mb.idx.size() / 3, now_ms() - t0,
             eager_writeback ? " (eager write-back)" : "", restore_c ? ", colour restored" : "", restore_d ? ", depth restored" : "");
@@ -2914,10 +2967,12 @@ void vk_poll() {
         busy_frac = (float)(b * 1000 / (t - last));
         if (log_timing) {
             LOG("[gpu] GPU busy %.1f ms/s (scale %u, MSAA %ux), %llu command buffers, %llu passes, %u draws blending in "
-                "the shader\n",
+                "the shader; flush %.1f ms/s, wait %.1f ms/s\n",
                 b * 1000 / ((t - last) / 1000), S, MS, (unsigned long long)cbs_made.exchange(0),
-                (unsigned long long)flushes.exchange(0), st_fetch);
+                (unsigned long long)flushes.exchange(0), st_fetch,
+                st_flush_ms * 1000 / (t - last), st_wait_ms * 1000 / (t - last));
             st_fetch = 0;
+            st_flush_ms = st_wait_ms = 0;
             LOG("[gpu] textures: %u decoded in %.2f ms, %u uploaded in %.2f ms; filter %s: %u upscaled + %u updated "
                 "(%u tiles) in %.2f ms, %zu MiB\n",
                 g_tex_decodes, g_tex_decode_ms, st_uploads, st_upload_ms, vk_texture_filter_name(tf_mode), st_upscaled,
@@ -3053,7 +3108,7 @@ bool vk_defer_transfer(u32 in_paddr, u32 out_paddr, u32 in_dims, u32 out_dims, u
     const u32 out_w = (out_dims & 0xffff) >> (scaling ? 1 : 0), out_h = (out_dims >> 16) >> (scaling == 2 ? 1 : 0);
     const u32 tp[4] = {in_dims & 0xffff, out_w, out_h, flags}, tq[4] = {in_paddr - src->addr, 0, 0, 0};
     dispatch(cb, K_TCONV, {kb(0, *op->gbytes), kb(1, *op->obytes)}, tp, tq, out_w, out_h);
-    op->tl = submit();
+    op->tl = submit(true);
     src->gpu_newer = false;
     src->own = false;
     if (clear_after_top) clear_overlapping(rts, *src);

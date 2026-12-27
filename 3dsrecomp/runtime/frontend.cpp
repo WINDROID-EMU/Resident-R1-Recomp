@@ -1684,6 +1684,25 @@ void watch_init();
 void watch_report();
 void watch_poll();
 
+#ifdef __ANDROID__
+static void vblank_thread() {
+    platform::set_thread_name("vblank");
+    platform::set_thread_interactive();
+    auto next = steady_clock::now();
+    for (;;) {
+        const auto step = nanoseconds(16715000ll * 100 / std::max(1, g_settings.speed));
+        next += step;
+        std::this_thread::sleep_until(next);
+        if (paused || in_background) {
+            next = steady_clock::now();
+            continue;
+        }
+        kernel::gsp_vblank();
+        if (steady_clock::now() > next + step * 4) next = steady_clock::now();
+    }
+}
+#endif
+
 void frontend_run() {
     parse_script();
     watch_init();
@@ -1691,6 +1710,9 @@ void frontend_run() {
     if (!det) {
         std::thread(audio_thread).detach();
         std::thread(hid_thread).detach();
+#ifdef __ANDROID__
+        std::thread(vblank_thread).detach();
+#endif
     }
     std::thread(gpu_thread).detach();
     auto frame = nanoseconds(16715000);  // 59.83 Hz (at 100% game speed)
@@ -1928,7 +1950,11 @@ void frontend_run() {
                 std::lock_guard<std::mutex> lk(input_m);
                 input_now = {b, cx, cy, touch, tx, ty, sx, sy};
             }
+#ifndef __ANDROID__
             if (!paused) kernel::gsp_vblank();  // the game waits for VBlank, so it stops while the menu is open
+#else
+            if (det && !paused) kernel::gsp_vblank();
+#endif
             profile::update();
             uiview::keep_filling(renderer);
             update_touch_layout();
@@ -2058,7 +2084,21 @@ JNIEXPORT jstring JNICALL Java_org_recomp3ds_rev_RevActivity_nativeGetSettingsJs
        << ",\"speed\":" << g_settings.speed << ",\"aim_speed\":" << g_settings.aim_speed
        << ",\"free_camera\":" << (g_settings.free_camera ? "true" : "false")
        << ",\"camera_invert_y\":" << (g_settings.camera_invert_y ? "true" : "false")
-       << ",\"auto_backup\":" << (g_settings.auto_backup ? "true" : "false") << "}}";
+       << ",\"auto_backup\":" << (g_settings.auto_backup ? "true" : "false")
+       << "},\"cheats\":{"
+       << "\"inf_ammo\":" << (g_settings.cheat_inf_ammo ? "true" : "false")
+       << ",\"no_reload\":" << (g_settings.cheat_no_reload ? "true" : "false")
+       << ",\"inf_health\":" << (g_settings.cheat_inf_health ? "true" : "false")
+       << ",\"god_mode\":" << (g_settings.cheat_god_mode ? "true" : "false")
+       << ",\"all_weapons\":" << (g_settings.cheat_all_weapons ? "true" : "false")
+       << ",\"all_keys\":" << (g_settings.cheat_all_keys ? "true" : "false")
+       << ",\"inf_herbs\":" << (g_settings.cheat_inf_herbs ? "true" : "false")
+       << ",\"inf_grenades\":" << (g_settings.cheat_inf_grenades ? "true" : "false")
+       << ",\"inf_bp\":" << (g_settings.cheat_inf_bp ? "true" : "false")
+       << ",\"inf_scanner\":" << (g_settings.cheat_inf_scanner ? "true" : "false")
+       << ",\"inf_oxygen\":" << (g_settings.cheat_inf_oxygen ? "true" : "false")
+       << ",\"one_hit_kill\":" << (g_settings.cheat_one_hit_kill ? "true" : "false")
+       << "}}";
     return env->NewStringUTF(ss.str().c_str());
 }
 
@@ -2090,6 +2130,25 @@ JNIEXPORT void JNICALL Java_org_recomp3ds_rev_RevActivity_nativeApplySettings(
     frontend_set_scale_mode(g_settings.scale);
     gpu::set_texture_filter(g_settings.tex_filter);
     audio::set_volume(g_settings.volume / 100.0f);
+    settings_save();
+}
+
+JNIEXPORT void JNICALL Java_org_recomp3ds_rev_RevActivity_nativeApplyCheats(
+    JNIEnv *, jobject, jboolean inf_ammo, jboolean no_reload, jboolean inf_health, jboolean god_mode,
+    jboolean all_weapons, jboolean all_keys, jboolean inf_herbs, jboolean inf_grenades,
+    jboolean inf_bp, jboolean inf_scanner, jboolean inf_oxygen, jboolean one_hit_kill) {
+    g_settings.cheat_inf_ammo = (inf_ammo == JNI_TRUE);
+    g_settings.cheat_no_reload = (no_reload == JNI_TRUE);
+    g_settings.cheat_inf_health = (inf_health == JNI_TRUE);
+    g_settings.cheat_god_mode = (god_mode == JNI_TRUE);
+    g_settings.cheat_all_weapons = (all_weapons == JNI_TRUE);
+    g_settings.cheat_all_keys = (all_keys == JNI_TRUE);
+    g_settings.cheat_inf_herbs = (inf_herbs == JNI_TRUE);
+    g_settings.cheat_inf_grenades = (inf_grenades == JNI_TRUE);
+    g_settings.cheat_inf_bp = (inf_bp == JNI_TRUE);
+    g_settings.cheat_inf_scanner = (inf_scanner == JNI_TRUE);
+    g_settings.cheat_inf_oxygen = (inf_oxygen == JNI_TRUE);
+    g_settings.cheat_one_hit_kill = (one_hit_kill == JNI_TRUE);
     settings_save();
 }
 

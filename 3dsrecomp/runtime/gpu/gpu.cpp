@@ -7,6 +7,7 @@
 #include <thread>
 
 #include "gpu/pica.h"
+#include "platform.h"
 #define XXH_INLINE_ALL
 #include "xxhash/xxhash.h"
 
@@ -183,12 +184,19 @@ void worker_main(u32 tid) {
 #else
     pthread_setname_np(pthread_self(), "gpu-pool");
 #endif
+#ifdef __ANDROID__
+    platform::set_thread_background();
+#endif
     u32 seen = 0;
     for (;;) {
         u32 gen;
         u32 spins = 0;
         while ((gen = (u32)(pool_work.load(std::memory_order_acquire) >> 48)) == seen) {
+#ifdef __ANDROID__
+            if (++spins < 256) {
+#else
             if (++spins < 20000) {
+#endif
                 cpu_relax();
             } else {
                 std::unique_lock<std::mutex> lk(pool_mtx);
@@ -209,6 +217,9 @@ void pool_init() {
     u32 hw = std::thread::hardware_concurrency();
     u32 n = hw > 2 ? hw - 2 : 0;
     if (n > 8) n = 8;
+#ifdef __ANDROID__
+    if (n > 2) n = 2;
+#endif
     if (const char *e = getenv("GPU_THREADS")) n = (u32)atoi(e) > 0 ? (u32)atoi(e) - 1 : 0;
     for (u32 i = 0; i < n; i++) {
         workers.emplace_back(worker_main, i + 1);

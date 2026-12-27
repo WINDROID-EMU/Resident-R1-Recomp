@@ -45,6 +45,7 @@ void save_controls(float scale, float opacity, const float *xs, const float *ys,
 std::string device_name();
 // the calling thread serves the player directly (GPU commands, input, audio): scheduled ahead of others
 void set_thread_interactive();
+void set_thread_background();
 // names the calling thread for debuggers, profilers and top (at most 15 characters are kept)
 void set_thread_name(const char *name);
 // CPU time each named thread used since the last call, in ms per second of span_s, busiest first ("gx 312,

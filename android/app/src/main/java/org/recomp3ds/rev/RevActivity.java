@@ -65,6 +65,10 @@ public class RevActivity extends SDLActivity {
             int mapSize, int mapOpacity, int msaa, int aniso);
     private static native void nativeApplyTouchConfig(
             boolean custom, float scale, float opacity, float[] xs, float[] ys);
+    private static native void nativeApplyCheats(
+            boolean infAmmo, boolean noReload, boolean infHealth, boolean godMode,
+            boolean allWeapons, boolean allKeys, boolean infHerbs, boolean infGrenades,
+            boolean infBp, boolean infScanner, boolean infOxygen, boolean oneHitKill);
 
     @Override
     protected String[] getLibraries() {
@@ -386,6 +390,18 @@ public class RevActivity extends SDLActivity {
         }
 
         @JavascriptInterface
+        public void closeOptions() {
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    if (optionsOpen) {
+                        toggleOptionsOverlay();
+                    }
+                }
+            });
+        }
+
+        @JavascriptInterface
         public void openLiveEditor() {
             runOnUiThread(new Runnable() {
                 @Override
@@ -446,6 +462,23 @@ public class RevActivity extends SDLActivity {
 
                 nativeApplySettings(scale, texFilter, showFps, pip, pipSize, hudMode,
                         volume, speed, aimSpeed, freeCam, invY, autoBackup, mapSize, mapOpacity, msaa, aniso);
+
+                JSONObject cheats = root.optJSONObject("cheats");
+                if (cheats != null) {
+                    nativeApplyCheats(
+                            cheats.optBoolean("inf_ammo", false),
+                            cheats.optBoolean("no_reload", false),
+                            cheats.optBoolean("inf_health", false),
+                            cheats.optBoolean("god_mode", false),
+                            cheats.optBoolean("all_weapons", false),
+                            cheats.optBoolean("all_keys", false),
+                            cheats.optBoolean("inf_herbs", false),
+                            cheats.optBoolean("inf_grenades", false),
+                            cheats.optBoolean("inf_bp", false),
+                            cheats.optBoolean("inf_scanner", false),
+                            cheats.optBoolean("inf_oxygen", false),
+                            cheats.optBoolean("one_hit_kill", false));
+                }
             } catch (Throwable ignored) {
             }
         }
@@ -460,6 +493,7 @@ public class RevActivity extends SDLActivity {
             getSharedPreferences(PREFS_NAME, MODE_PRIVATE).edit().clear().apply();
             nativeApplyTouchConfig(false, 1.0f, 0.78f, null, null);
             nativeApplySettings(0, 0, false, 0, 38, 1, 100, 100, 100, true, false, true, 100, 100, 1, 4);
+            nativeApplyCheats(false, false, false, false, false, false, false, false, false, false, false, false);
         }
     }
 

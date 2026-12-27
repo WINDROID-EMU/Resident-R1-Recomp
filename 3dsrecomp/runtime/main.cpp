@@ -24,6 +24,7 @@
 
 #include "launcher.h"
 #include "minimap.h"
+#include "cheats.h"
 
 std::string g_save_base = "save";
 char **g_argv;  // for restarting the game from the menu
@@ -99,6 +100,12 @@ int main(int argc, char **argv) {
         if (rev1_ok) {
             fs::create_directories(rev1_dir / "game", ec);
             fs::create_directories(rev1_dir / "shadercache", ec);
+            std::ifstream ef(rev1_dir / "env.txt");
+            for (std::string line; std::getline(ef, line);) {
+                if (line.empty() || line[0] == '#') continue;
+                if (auto eq = line.find('='); eq != std::string::npos)
+                    setenv(line.substr(0, eq).c_str(), line.substr(eq + 1).c_str(), 1);
+            }
         }
 
         std::string chosen;
@@ -176,6 +183,7 @@ int main(int argc, char **argv) {
     std::filesystem::create_directories(kernel::save_root());
     rt_log_open(kernel::save_root() + "/log.txt");
     minimap::init();
+    cheats::init();
     if (bundle) g_fatal_hook = fatal_dialog;
     settings_load();
     cloud_boot();  // (a newer save from another device: runtime/cloud.cpp)

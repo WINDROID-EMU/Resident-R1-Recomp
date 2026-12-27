@@ -1070,6 +1070,13 @@
             </svg>
             HUD
           </button>
+
+          <button class="nav-tab" data-tab="cheats">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z" />
+            </svg>
+            Cheats
+          </button>
         </nav>
       </div>
     </aside>
@@ -1245,11 +1252,23 @@
         </div>
       </section>
 
+      <!-- ================= ABA CHEATS ================= -->
+      <section id="tab-cheats" class="tab-panel">
+        <div class="section-heading">
+          <h2>Cheats</h2>
+          <span>Resident Evil: Revelations</span>
+        </div>
+        <div id="cheats-options-list" class="option-list">
+          <!-- Renderizado dinamicamente -->
+        </div>
+      </section>
+
     </main>
 
     <!-- Rodapé Fixo -->
     <footer class="pc-footer">
       <div class="footer-actions">
+        <button id="btn-back" type="button" class="pc-btn">Voltar</button>
         <button id="btn-restore-defaults" type="button" class="pc-btn">Restaurar</button>
         <button id="btn-save-global" type="button" class="pc-btn pc-btn-accent">
           Aplicar / Salvar Configurações
@@ -1310,6 +1329,10 @@
         renderHudSchema();
         renderHudEditor();
       }
+      if (rt.cheats) {
+        appState.cheats = { ...appState.cheats, ...rt.cheats };
+        renderCheatsOptions();
+      }
     };
 
     window.setRuntimeControls = function (ctrl) {
@@ -1369,7 +1392,21 @@
         customDriverName: ""
       },
       controls: structuredClone(DEFAULT_CONTROLS),
-      hud: {}
+      hud: {},
+      cheats: {
+        inf_ammo: false,
+        no_reload: false,
+        inf_health: false,
+        god_mode: false,
+        all_weapons: false,
+        all_keys: false,
+        inf_herbs: false,
+        inf_grenades: false,
+        inf_bp: false,
+        inf_scanner: false,
+        inf_oxygen: false,
+        one_hit_kill: false
+      }
     };
 
     function loadState() {
@@ -1394,7 +1431,8 @@
         return {
           video: { ...DEFAULT_STATE.video, ...(parsed.video || {}) },
           controls: { scale: cScale, opacity: cOpacity, positions: pos },
-          hud: { ...(parsed.hud || {}) }
+          hud: { ...(parsed.hud || {}) },
+          cheats: { ...DEFAULT_STATE.cheats, ...(parsed.cheats || {}) }
         };
       } catch (e) {
         return structuredClone(DEFAULT_STATE);
@@ -1933,7 +1971,55 @@
       });
     }
 
+    const CHEAT_ITEMS = [
+      { id: "inf_ammo", name: "Munição Infinita", desc: "Mantém a munição reserva sempre cheia ao atirar ou recarregar." },
+      { id: "no_reload", name: "Não Carregar Arma", desc: "Pente sempre cheio — atire continuamente sem precisar recarregar." },
+      { id: "inf_health", name: "Sangue Infinito", desc: "Mantém o HP do jogador no máximo o tempo todo." },
+      { id: "god_mode", name: "Não Tomar Dano", desc: "Imunidade total a ataques e danos de inimigos." },
+      { id: "all_weapons", name: "Todas as Armas", desc: "Desbloqueia todas as armas na caixa de itens / inventário." },
+      { id: "all_keys", name: "Todas as Chaves", desc: "Concede todas as chaves de portas e cartões de acesso do navio." },
+      { id: "inf_herbs", name: "Ervas Infinitas", desc: "Mantém o estoque de ervas verdes sempre no máximo." },
+      { id: "inf_grenades", name: "Granadas Infinitas", desc: "Granadas B.O.W., de mão, pulso e choque nunca acabam." },
+      { id: "inf_bp", name: "BP Infinito (Modo Raid)", desc: "Define BP máximo na loja e no Modo Raid." },
+      { id: "inf_scanner", name: "Scanner Genesis 100%", desc: "Mantém o carregamento de análise do Genesis sempre em 100%." },
+      { id: "inf_oxygen", name: "Oxigênio Infinito", desc: "Evita perda de fôlego em áreas submersas." },
+      { id: "one_hit_kill", name: "Dano Máximo (1-Hit Kill)", desc: "Derrota inimigos comuns com um único disparo." }
+    ];
+
+    function renderCheatsOptions() {
+      const container = document.getElementById("cheats-options-list");
+      if (!container) return;
+      container.innerHTML = "";
+      CHEAT_ITEMS.forEach(item => {
+        const row = document.createElement("div");
+        row.className = "option-row";
+        row.innerHTML = `
+          <div class="option-meta">
+            <span class="option-name">${item.name}</span>
+            <span class="option-desc">${item.desc}</span>
+          </div>
+          <div class="option-control">
+            <label class="switch">
+              <input type="checkbox" ${appState.cheats[item.id] ? "checked" : ""} />
+              <span class="switch-slider"></span>
+            </label>
+          </div>
+        `;
+        row.querySelector("input").addEventListener("change", (e) => {
+          appState.cheats[item.id] = e.target.checked;
+          persistAndApply();
+        });
+        container.appendChild(row);
+      });
+    }
+
     function initGlobalSave() {
+      document.getElementById("btn-back")?.addEventListener("click", () => {
+        if (window.AndroidBridge && typeof window.AndroidBridge.closeOptions === "function") {
+          window.AndroidBridge.closeOptions();
+        }
+      });
+
       document.getElementById("btn-restore-defaults").addEventListener("click", () => {
         appState = structuredClone(DEFAULT_STATE);
         persistState();
@@ -1941,6 +2027,7 @@
         renderControlsStage();
         renderHudEditor();
         renderHudSchema();
+        renderCheatsOptions();
         if (window.AndroidBridge && typeof window.AndroidBridge.restoreDefaults === "function") {
           window.AndroidBridge.restoreDefaults();
         }
@@ -1970,6 +2057,7 @@
       renderHudSchema();
       initHudEditor();
       renderHudEditor();
+      renderCheatsOptions();
       initLiveControls();
       initGlobalSave();
       if (typeof ResizeObserver !== "undefined") {
