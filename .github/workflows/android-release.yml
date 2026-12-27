@@ -31,15 +31,16 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Install NDK, CMake, and build tools
         run: |
           sudo apt-get update
           sudo apt-get install -y ninja-build pkg-config
-          sdkmanager --licenses <<< "$(yes | head -n 100)" || true
-          sdkmanager "platforms;android-35" "build-tools;35.0.0" "ndk;27.2.12479018" "cmake;3.22.1"
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$SDKMANAGER" ]; then
+            SDKMANAGER="$(command -v sdkmanager)"
+          fi
+          yes | "$SDKMANAGER" --licenses >/dev/null || true
+          "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0" "ndk;27.2.12479018" "cmake;3.22.1"
 
       - name: Fetch external native sources
         run: |
@@ -51,16 +52,38 @@ jobs:
           [ -d android/external/vulkan-headers ] || git clone --depth 1 https://github.com/KhronosGroup/Vulkan-Headers.git android/external/vulkan-headers
           [ -d android/external/libadrenotools ] || git clone --depth 1 --recursive https://github.com/bylaws/libadrenotools.git android/external/libadrenotools
 
-      - name: Cache native dependencies (SDL3, FreeType, HarfBuzz)
+      - name: Cache native dependencies (SDL3, FreeType, HarfBuzz, shaderc)
         uses: actions/cache@v4
         with:
-          path: android/build/deps
+          path: |
+            android/build/deps
+            android/external/shaderc-prebuilt
           key: deps-${{ runner.os }}-${{ hashFiles('android/build_deps.sh') }}
+
+      - name: Build shaderc-prebuilt from NDK
+        env:
+          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/27.2.12479018
+        run: |
+          if [ ! -f android/external/shaderc-prebuilt/lib/arm64-v8a/libshaderc.a ]; then
+            mkdir -p /tmp/shaderc_build/jni
+            cat > /tmp/shaderc_build/jni/Application.mk << 'EOF'
+          APP_ABI := arm64-v8a
+          APP_PLATFORM := android-28
+          APP_STL := c++_static
+          EOF
+            "$ANDROID_NDK_HOME/ndk-build" -j"$(nproc)" \
+              NDK_PROJECT_PATH=/tmp/shaderc_build \
+              APP_BUILD_SCRIPT="$ANDROID_NDK_HOME/sources/third_party/shaderc/Android.mk" \
+              NDK_APPLICATION_MK=/tmp/shaderc_build/jni/Application.mk \
+              libshaderc_combined
+            mkdir -p android/external/shaderc-prebuilt/lib/arm64-v8a android/external/shaderc-prebuilt/include
+            cp -f /tmp/shaderc_build/libs/arm64-v8a/libshaderc.a android/external/shaderc-prebuilt/lib/arm64-v8a/libshaderc.a
+            cp -rf "$ANDROID_NDK_HOME/sources/third_party/shaderc/libshaderc/include/shaderc" android/external/shaderc-prebuilt/include/
+          fi
 
       - name: Build native dependencies
         env:
-          ANDROID_HOME: ${{ env.ANDROID_SDK_ROOT }}
-          ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/27.2.12479018
+          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/27.2.12479018
         run: |
           chmod +x android/build_deps.sh android/build_apk.sh android/gradlew
           bash android/build_deps.sh
@@ -68,8 +91,7 @@ jobs:
       - name: Build Release & Debug APKs
         working-directory: android
         env:
-          ANDROID_HOME: ${{ env.ANDROID_SDK_ROOT }}
-          ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/27.2.12479018
+          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/27.2.12479018
         run: |
           ./gradlew --no-daemon --console=plain assembleRelease assembleDebug
           ls -lh app/build/outputs/apk/release/ app/build/outputs/apk/debug/
