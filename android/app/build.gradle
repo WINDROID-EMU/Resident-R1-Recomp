@@ -1,0 +1,70 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'org.recomp3ds.rev'
+    compileSdk 35
+    ndkVersion '27.2.12479018'
+
+    defaultConfig {
+        applicationId 'org.recomp3ds.rev'
+        minSdk 28
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
+        externalNativeBuild {
+            cmake {
+                abiFilters 'arm64-v8a'
+            }
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            // runtime + statically recompiled game + AdrenoTools + Vulkan (volk) + SDL3/FreeType/HarfBuzz
+            path '../native/CMakeLists.txt'
+            version '3.22.1'
+        }
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+            // signed with the local debug key so the APK installs without further setup
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        main {
+            // SDL3's Java classes (org.libsdl.app.SDLActivity) used as-is from android/external/SDL
+            java.srcDirs += ['../external/SDL/android-project/app/src/main/java']
+            // libSDL3.so (and its CMake package) built by build_deps.sh
+            jniLibs.srcDirs = ['src/main/jniLibs', '../build/deps/jniLibs']
+        }
+    }
+
+    packaging {
+        jniLibs {
+            // AdrenoTools needs the .so files extracted into nativeLibraryDir (not loaded straight from the APK)
+            useLegacyPackaging = true
+            pickFirsts += ['**/libc++_shared.so']
+        }
+    }
+
+    lint {
+        abortOnError false
+    }
+}

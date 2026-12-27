@@ -1,0 +1,4 @@
+// Top-level build file: Android Gradle Plugin 8.7.3 (the version cached on the build machine).
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}

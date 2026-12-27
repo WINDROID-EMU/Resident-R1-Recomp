@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/title_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF050A0E"
+    android:clickable="true"
+    android:focusable="true">
+
+    <ImageView
+        android:id="@+id/title_bg_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/app_name"
+        android:scaleType="centerCrop"
+        android:src="@drawable/title_bg" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/title_bottom_gradient" />
+
+    <TextView
+        android:id="@+id/txt_title_hint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="32dp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.16"
+        android:shadowColor="#E6000000"
+        android:shadowDx="0"
+        android:shadowDy="2"
+        android:shadowRadius="6"
+        android:text="@string/title_press_prompt"
+        android:textAllCaps="true"
+        android:textColor="#E6E6F7FF"
+        android:textSize="13sp" />
+
+</FrameLayout>

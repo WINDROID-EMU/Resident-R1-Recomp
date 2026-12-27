@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RE Revelations</string>
+    <string name="title_start_button">Iniciar Jogo</string>
+    <string name="title_press_prompt">Toque na tela ou pressione Start</string>
+</resources>

@@ -1,0 +1,1985 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Opções — Revelations</title>
+  <style>
+    /* =====================================================================
+       DESIGN TOKENS — RESIDENT EVIL: REVELATIONS (BSAA / GENESIS / ZENOBIA)
+       ===================================================================== */
+    :root {
+      --bg-base: #04090c;
+      --bg-surface: #071217;
+      --bg-row: rgba(14, 165, 160, 0.035);
+      --bg-row-hover: rgba(45, 212, 191, 0.085);
+      --bg-input: #03080a;
+      --border-hairline: rgba(45, 212, 191, 0.14);
+      --border-strong: rgba(45, 212, 191, 0.34);
+      --accent: #2dd4bf;            /* Ciano tático do scanner Genesis */
+      --accent-soft: rgba(45, 212, 191, 0.16);
+      --accent-glow: rgba(45, 212, 191, 0.55);
+      --alert: #ef4444;             /* Vermelho biohazard */
+      --alert-soft: rgba(239, 68, 68, 0.12);
+      --text-primary: #e6f4f1;
+      --text-secondary: #8fb3ad;
+      --text-muted: #52736e;
+      --radius: 2px;
+      --transition: 0.16s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    input, select, button, textarea {
+      font-family: inherit;
+      user-select: auto;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background:
+        radial-gradient(ellipse at 80% 10%, rgba(13, 148, 136, 0.14) 0%, transparent 46%),
+        radial-gradient(ellipse at 12% 90%, rgba(127, 29, 29, 0.12) 0%, transparent 45%),
+        linear-gradient(160deg, #04090c 0%, #061318 52%, #030709 100%);
+      color: var(--text-primary);
+      font-family: "Segoe UI", "Inter", system-ui, -apple-system, Roboto, sans-serif;
+      overflow: hidden;
+    }
+
+    /* Overlay sutil de scanlines (efeito visor Genesis) */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 3px,
+        rgba(0, 0, 0, 0.16) 4px
+      );
+      z-index: 999;
+      opacity: 0.45;
+    }
+
+    /* Layout Principal SEM Barra Superior */
+    .pc-shell {
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      grid-template-rows: 1fr 62px;
+      grid-template-areas:
+        "sidebar content"
+        "footer footer";
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Sidebar Lateral Esquerda */
+    .pc-sidebar {
+      grid-area: sidebar;
+      background: rgba(4, 12, 16, 0.86);
+      border-right: 1px solid var(--border-hairline);
+      padding: 36px 0 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      overflow-y: auto;
+    }
+
+    .sidebar-label {
+      padding: 0 26px 14px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--accent);
+      opacity: 0.78;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .nav-tab {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      padding: 15px 26px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: left;
+    }
+
+    .nav-tab svg {
+      width: 17px;
+      height: 17px;
+      opacity: 0.72;
+      flex-shrink: 0;
+    }
+
+    .nav-tab:hover {
+      background: rgba(45, 212, 191, 0.06);
+      color: var(--text-primary);
+    }
+
+    .nav-tab.active {
+      background: linear-gradient(90deg, rgba(45, 212, 191, 0.18) 0%, transparent 95%);
+      color: #ffffff;
+    }
+
+    .nav-tab.active::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--accent);
+      box-shadow: 0 0 14px var(--accent-glow);
+    }
+
+    .nav-tab.active svg {
+      opacity: 1;
+      color: var(--accent);
+    }
+
+    /* Área Principal de Conteúdo */
+    .pc-content {
+      grid-area: content;
+      padding: 36px 46px 32px;
+      overflow-y: auto;
+    }
+
+    .tab-panel {
+      display: none;
+      max-width: 920px;
+      animation: genesisScan 0.18s ease;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes genesisScan {
+      from { opacity: 0; transform: translateX(8px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-strong);
+      padding-bottom: 12px;
+      margin-bottom: 20px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      text-shadow: 0 0 16px rgba(45, 212, 191, 0.25);
+    }
+
+    .section-heading span {
+      font-size: 10.5px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      opacity: 0.8;
+    }
+
+    /* Linhas de Configuração */
+    .option-list {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .option-row {
+      display: grid;
+      grid-template-columns: minmax(220px, 1.1fr) minmax(240px, 1fr);
+      align-items: center;
+      gap: 24px;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border-hairline);
+      background: var(--bg-row);
+      transition: background var(--transition), box-shadow var(--transition);
+    }
+
+    .option-row:hover {
+      background: var(--bg-row-hover);
+      box-shadow: inset 2px 0 0 var(--accent);
+    }
+
+    .option-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .option-name {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .option-desc {
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    .option-control {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+      width: 100%;
+    }
+
+    /* Inputs e Selects */
+    .pc-select, .pc-input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-input);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 500;
+      outline: none;
+      transition: var(--transition);
+    }
+
+    .pc-select:hover, .pc-input:hover {
+      border-color: var(--accent);
+    }
+
+    .pc-select:focus, .pc-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(45, 212, 191, 0.2);
+    }
+
+    /* Botões Táticos */
+    .pc-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-strong);
+      background: rgba(45, 212, 191, 0.06);
+      color: var(--text-primary);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .pc-btn:hover {
+      background: rgba(45, 212, 191, 0.15);
+      border-color: var(--accent);
+    }
+
+    .pc-btn:active {
+      transform: scale(0.98);
+    }
+
+    .pc-btn-accent {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #031514;
+      box-shadow: 0 0 14px rgba(45, 212, 191, 0.25);
+    }
+
+    .pc-btn-accent:hover {
+      background: #5eead4;
+      border-color: #5eead4;
+    }
+
+    .pc-btn-danger {
+      color: #fca5a5;
+      border-color: rgba(239, 68, 68, 0.45);
+      background: var(--alert-soft);
+    }
+
+    .pc-btn-danger:hover {
+      background: rgba(239, 68, 68, 0.24);
+      border-color: var(--alert);
+    }
+
+    .driver-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .driver-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+
+    .driver-tag {
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    /* Sliders */
+    .slider-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+    }
+
+    input[type="range"] {
+      flex: 1;
+      height: 4px;
+      border-radius: 1px;
+      background: #133136;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .slider-val {
+      min-width: 44px;
+      text-align: right;
+      font-size: 12.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+    }
+
+    /* Switch / Toggle */
+    .switch {
+      position: relative;
+      width: 42px;
+      height: 22px;
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .switch-slider {
+      position: absolute;
+      inset: 0;
+      background: #0a1f24;
+      border: 1px solid var(--border-strong);
+      border-radius: 1px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .switch-slider::before {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      left: 3px;
+      top: 3px;
+      background: #52736e;
+      border-radius: 1px;
+      transition: var(--transition);
+    }
+
+    .switch input:checked + .switch-slider {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    .switch input:checked + .switch-slider::before {
+      transform: translateX(20px);
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent-glow);
+    }
+
+    /* =====================================================================
+       ABA CONTROLES VIRTUAIS 3DS (NEW 3DS GLASS / OVERLAY DESIGN)
+       ===================================================================== */
+    .preview-stage {
+      position: relative;
+      width: 100%;
+      height: clamp(175px, calc(100vh - 235px), 560px);
+      background-color: #0b0c10;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 16px;
+      touch-action: none;
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+      color: #f4f4f5;
+    }
+    .preview-stage.bg-dark { background: #0c0d12; }
+    .preview-stage.bg-checker {
+      background-color: #16181f;
+      background-image:
+        linear-gradient(45deg, #22252e 25%, transparent 25%),
+        linear-gradient(-45deg, #22252e 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #22252e 75%),
+        linear-gradient(-45deg, transparent 75%, #22252e 75%);
+      background-size: 28px 28px;
+      background-position: 0 0, 0 14px, 14px -14px, -14px 0;
+    }
+    .preview-stage.bg-sample {
+      background:
+        radial-gradient(ellipse at 50% 42%, rgba(56, 70, 98, 0.42) 0%, rgba(16, 20, 28, 0.92) 62%, #090a0e 100%),
+        linear-gradient(180deg, #11151f 0%, #0b0d13 100%);
+    }
+    .preview-stage.edit-mode {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent), inset 0 0 24px rgba(45, 212, 191, 0.08);
+    }
+
+    .ctrl-preview-hint {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      text-align: center;
+      opacity: 0.45;
+      z-index: 5;
+    }
+    .ctrl-hint-title {
+      font-size: 10px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #a1a1aa;
+      font-weight: 600;
+    }
+    .ctrl-readout {
+      margin-top: 6px;
+      font-size: 11px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: #d4d4d8;
+      background: rgba(0, 0, 0, 0.3);
+      padding: 2px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .ctrl-gear {
+      position: absolute;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 50;
+      width: 36px;
+      height: 36px;
+      padding: 0;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #d4d4d8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease;
+    }
+    .ctrl-gear:hover { background: rgba(0, 0, 0, 0.6); color: #fff; }
+    .ctrl-gear:active { transform: translateX(-50%) scale(0.95); }
+    .ctrl-gear svg { width: 16px; height: 16px; }
+
+    .ctrl-group {
+      position: absolute;
+      opacity: var(--ctrl-opacity, 0.78);
+      transform: scale(var(--ctrl-scale, 1));
+      transform-origin: center center;
+      z-index: 20;
+      transition: opacity 0.15s ease;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: none;
+    }
+    .ctrl-row { display: flex; align-items: center; gap: 10px; }
+    .ctrl-row-sys { gap: 16px; }
+    .preview-stage.edit-mode .ctrl-group {
+      outline: 1.5px dashed rgba(255, 255, 255, 0.6);
+      outline-offset: 8px;
+      border-radius: 18px;
+      cursor: grab;
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .preview-stage.edit-mode .ctrl-group.dragging {
+      cursor: grabbing;
+      outline: 2px solid #38bdf8;
+      background: rgba(56, 189, 248, 0.08);
+      z-index: 40;
+    }
+
+    .n3ds-surface {
+      background: rgba(20, 22, 28, 0.58);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      transition: transform 0.06s ease, background 0.06s ease, border-color 0.06s ease, box-shadow 0.06s ease;
+    }
+    .n3ds-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+      cursor: pointer;
+      color: #f4f4f5;
+      font-family: inherit;
+      line-height: 1;
+    }
+    .n3ds-btn.pressed {
+      transform: scale(0.92);
+      background: rgba(45, 50, 62, 0.85);
+      border-color: rgba(255, 255, 255, 0.48);
+      box-shadow: 0 0 16px rgba(255, 255, 255, 0.18), inset 0 2px 6px rgba(0, 0, 0, 0.35);
+    }
+
+    .trigger-l, .trigger-r {
+      width: 96px;
+      height: 44px;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.04em;
+      color: #f4f4f5;
+    }
+    .trigger-l { border-radius: 14px 6px 14px 6px; transform: skewX(-10deg); }
+    .trigger-r { border-radius: 6px 14px 6px 14px; transform: skewX(10deg); }
+    .trigger-l span { display: inline-block; transform: skewX(10deg); }
+    .trigger-r span { display: inline-block; transform: skewX(-10deg); }
+    .trigger-l.pressed { transform: skewX(-10deg) scale(0.93); }
+    .trigger-r.pressed { transform: skewX(10deg) scale(0.93); }
+    .n3ds-btn.trigger-z { width: 64px; height: 40px; font-weight: 600; font-size: 14px; color: #d4d4d8; }
+
+    .cpad-base {
+      width: 144px;
+      height: 144px;
+      border-radius: 50%;
+      background: rgba(12, 14, 18, 0.48);
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      box-shadow: inset 0 4px 16px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      cursor: pointer;
+    }
+    .cpad-ring {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      pointer-events: none;
+    }
+    .cpad-thumb {
+      position: absolute;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, rgba(110, 116, 128, 0.92) 0%, rgba(56, 60, 70, 0.95) 68%, rgba(34, 37, 44, 0.98) 100%);
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.55), inset 0 1px 2px rgba(255, 255, 255, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      transition: box-shadow 0.08s ease, border-color 0.08s ease;
+    }
+    .cpad-thumb.active {
+      border-color: rgba(255, 255, 255, 0.65);
+      box-shadow: 0 0 18px rgba(255, 255, 255, 0.22), 0 6px 14px rgba(0, 0, 0, 0.6);
+    }
+    .cpad-thumb-inner {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      pointer-events: none;
+    }
+
+    .cstick-base {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: rgba(12, 14, 18, 0.48);
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      cursor: pointer;
+    }
+    .cstick-nub {
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 28%, rgba(168, 174, 184, 0.95) 0%, rgba(108, 114, 124, 0.95) 65%, rgba(68, 72, 80, 0.98) 100%);
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .cstick-nub.active {
+      border-color: rgba(255, 255, 255, 0.8);
+      box-shadow: 0 0 14px rgba(255, 255, 255, 0.32);
+    }
+    .cstick-nub-inner {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.20);
+      pointer-events: none;
+    }
+
+    .dpad-svg {
+      display: block;
+      width: 128px;
+      height: 128px;
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
+    }
+    .dpad-hit { fill: transparent; cursor: pointer; transition: fill 0.06s ease; }
+    .dpad-hit.pressed { fill: rgba(255, 255, 255, 0.24); }
+    .dpad-arrow { pointer-events: none; transition: fill 0.06s ease; }
+    .dpad-hit.pressed + .dpad-arrow { fill: #ffffff; }
+
+    .abxy-container { position: relative; width: 160px; height: 160px; }
+    .abxy-btn { position: absolute; width: 52px; height: 52px; border-radius: 50%; }
+    .abxy-x { left: 54px; top: 0; }
+    .abxy-y { left: 0; top: 54px; }
+    .abxy-a { left: 108px; top: 54px; }
+    .abxy-b { left: 54px; top: 108px; }
+    .abxy-btn span { font-weight: 700; font-size: 20px; line-height: 1; }
+    .n3ds-btn.btn-a span { color: #f87171; }
+    .n3ds-btn.btn-b span { color: #facc15; }
+    .n3ds-btn.btn-x span { color: #60a5fa; }
+    .n3ds-btn.btn-y span { color: #4ade80; }
+    .n3ds-btn.btn-a.pressed { border-color: rgba(248, 113, 113, 0.85); box-shadow: 0 0 18px rgba(239, 68, 68, 0.45); }
+    .n3ds-btn.btn-b.pressed { border-color: rgba(250, 204, 21, 0.85); box-shadow: 0 0 18px rgba(234, 179, 8, 0.45); }
+    .n3ds-btn.btn-x.pressed { border-color: rgba(96, 165, 250, 0.85); box-shadow: 0 0 18px rgba(59, 130, 246, 0.45); }
+    .n3ds-btn.btn-y.pressed { border-color: rgba(74, 222, 128, 0.85); box-shadow: 0 0 18px rgba(34, 197, 94, 0.45); }
+
+    .sys-pill {
+      height: 28px;
+      padding: 0 16px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #e4e4e7;
+      white-space: nowrap;
+    }
+
+    .ctrl-editor-bar {
+      position: absolute;
+      top: 48px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 60;
+      width: 94%;
+      max-width: 460px;
+      max-height: calc(100% - 54px);
+      overflow-y: auto;
+      padding: 10px 14px;
+      border-radius: 16px;
+      background: rgba(9, 9, 11, 0.93);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      color: #f4f4f5;
+      font-size: 12px;
+      touch-action: auto;
+      text-align: left;
+    }
+    .ctrl-editor-bar.hidden { display: none; }
+    .ctrl-editor-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #f4f4f5;
+    }
+    .ctrl-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-right: 6px;
+      border-radius: 50%;
+      background: #38bdf8;
+    }
+    .ctrl-editor-close {
+      padding: 5px 10px;
+      border: none;
+      border-radius: 8px;
+      background: #0ea5e9;
+      color: #09090b;
+      font-weight: 700;
+      font-size: 11px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .ctrl-editor-close:hover { background: #38bdf8; }
+    .ctrl-field { margin-bottom: 6px; }
+    .ctrl-field-label {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+      font-size: 11px;
+      color: #d4d4d8;
+    }
+    .ctrl-field-label .val { font-family: ui-monospace, monospace; color: #f4f4f5; }
+    .ctrl-editor-bar input[type="range"] {
+      width: 100%;
+      margin: 0;
+      accent-color: #38bdf8;
+    }
+    .ctrl-bg-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 11px;
+      color: #a1a1aa;
+    }
+    .ctrl-bg-choices { display: flex; gap: 6px; }
+    .ctrl-bg-btn {
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(0, 0, 0, 0.4);
+      color: #a1a1aa;
+      font-size: 11px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .ctrl-bg-btn.active {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+    }
+    .ctrl-editor-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .ctrl-editor-actions button {
+      padding: 6px;
+      border: none;
+      border-radius: 12px;
+      background: #27272a;
+      color: #e4e4e7;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .ctrl-editor-actions button:hover { background: #3f3f46; }
+    .ctrl-editor-actions button.primary { background: #f4f4f5; color: #09090b; font-weight: 600; }
+    .ctrl-editor-actions button.primary:hover { background: #ffffff; }
+
+    /* =====================================================================
+       ABA HUD DINÂMICO
+       ===================================================================== */
+    .hud-preview-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: 200px;
+      background:
+        radial-gradient(ellipse at 50% 42%, rgba(56, 70, 98, 0.4) 0%, rgba(9, 20, 26, 0.95) 70%),
+        linear-gradient(180deg, #0f2a32 0%, #040c0f 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+
+    .hud-preview-map {
+      position: absolute;
+      top: 5%;
+      right: 2.5%;
+      width: 32%;
+      aspect-ratio: 197 / 158;
+      border-radius: 6px;
+      background:
+        linear-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px) 0 0 / 100% 20%,
+        linear-gradient(90deg, rgba(255, 255, 255, 0.22) 1px, transparent 1px) 0 0 / 16% 100%,
+        radial-gradient(circle at 62% 34%, rgba(45, 212, 191, 0.55) 0 6%, transparent 7%),
+        linear-gradient(135deg, #475569 0%, #29343f 100%);
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28), 0 4px 12px rgba(0, 0, 0, 0.45);
+    }
+
+    .hud-editor-sliders .option-row {
+      grid-template-columns: 1fr auto;
+    }
+
+    .hud-empty-state {
+      padding: 28px 20px;
+      text-align: center;
+      border: 1px dashed var(--border-strong);
+      background: var(--bg-row);
+      border-radius: var(--radius);
+      color: var(--text-secondary);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .hud-empty-state code {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 2px 8px;
+      border-radius: 2px;
+      background: rgba(45, 212, 191, 0.12);
+      color: var(--accent);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+    }
+
+    /* Rodapé Fixo Discreto */
+    .pc-footer {
+      grid-area: footer;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 0 32px;
+      background: rgba(4, 11, 14, 0.94);
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .footer-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 76px;
+      right: 32px;
+      padding: 11px 18px;
+      border-left: 3px solid var(--accent);
+      border-top: 1px solid var(--border-strong);
+      border-right: 1px solid var(--border-strong);
+      border-bottom: 1px solid var(--border-strong);
+      background: #061418;
+      color: var(--text-primary);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsividade */
+    @media (max-width: 820px) {
+      .pc-shell {
+        grid-template-columns: 1fr;
+        grid-template-rows: 50px 1fr 62px;
+        grid-template-areas:
+          "sidebar"
+          "content"
+          "footer";
+      }
+
+      .pc-sidebar {
+        padding: 0 10px;
+        flex-direction: row;
+        align-items: center;
+        border-right: none;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .sidebar-label {
+        display: none;
+      }
+
+      .nav-list {
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-around;
+      }
+
+      .nav-tab {
+        justify-content: center;
+        padding: 14px 12px;
+        font-size: 11.5px;
+      }
+
+      .nav-tab.active::before {
+        top: auto;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: auto;
+        height: 2px;
+      }
+
+      .pc-content {
+        padding: 20px 16px 24px;
+      }
+
+      .option-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .option-control {
+        justify-content: flex-start;
+      }
+
+      .pc-footer {
+        justify-content: center;
+        padding: 0 14px;
+      }
+
+      .footer-actions {
+        width: 100%;
+      }
+
+      .footer-actions .pc-btn {
+        flex: 1;
+      }
+    }
+    /* Editor de controles em jogo (botão nas configurações) */
+    .live-edit-card {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 20px 18px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-row);
+      border-radius: var(--radius);
+    }
+    .live-edit-info { flex: 1 1 320px; min-width: 0; }
+    .live-edit-title {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+    .live-edit-desc {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+    .live-edit-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="pc-shell">
+    <!-- Sidebar Lateral Esquerda -->
+    <aside class="pc-sidebar" aria-label="Menu de Opções">
+      <div>
+        <div class="sidebar-label">Opções</div>
+        <nav class="nav-list">
+          <button class="nav-tab active" data-tab="video">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="2" y="4" width="20" height="14" rx="2" />
+              <path d="M8 20h8M12 18v2" />
+            </svg>
+            Vídeo
+          </button>
+
+          <button class="nav-tab" data-tab="controls">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="2" y="6" width="20" height="12" rx="4" />
+              <path d="M6 12h4M8 10v4M15 11h.01M18 13h.01" stroke-linecap="round" />
+            </svg>
+            Controles
+          </button>
+
+          <button class="nav-tab" data-tab="hud">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M4 5h16v14H4z" />
+              <path d="M8 9h4M8 13h8" stroke-linecap="round" />
+            </svg>
+            HUD
+          </button>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Conteúdo Principal -->
+    <main class="pc-content">
+
+      <!-- ================= ABA VÍDEO ================= -->
+      <section id="tab-video" class="tab-panel active">
+        <div class="section-heading">
+          <h2>Vídeo</h2>
+          <span>Renderização &amp; GPU</span>
+        </div>
+
+        <div class="option-list">
+          <!-- Resolução Interna -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Resolução Interna</span>
+              <span class="option-desc">Preenchido automaticamente com as resoluções do recompilador.</span>
+            </div>
+            <div class="option-control">
+              <select id="select-resolution" class="pc-select">
+                <option value="">Aguardando resoluções do recompilador...</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Filtro de Texturas -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Filtro de Texturas</span>
+              <span class="option-desc">Preenchido automaticamente com os filtros disponíveis no projeto.</span>
+            </div>
+            <div class="option-control">
+              <select id="select-texture-filter" class="pc-select">
+                <option value="">Aguardando filtros do projeto...</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Anti-Aliasing (MSAA) -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Anti-Aliasing (MSAA)</span>
+              <span class="option-desc">Suaviza bordas 3D. Desligado (1x) libera GMEM e aumenta o FPS no Adreno (reinicie para aplicar).</span>
+            </div>
+            <div class="option-control">
+              <select id="select-msaa" class="pc-select">
+                <option value="1">Desligado (1x - Mais FPS)</option>
+                <option value="2">2x MSAA</option>
+                <option value="4">4x MSAA</option>
+                <option value="8">8x MSAA</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Filtro Anisotrópico -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Filtro Anisotrópico</span>
+              <span class="option-desc">Melhora a nitidez de texturas em ângulos inclinados (reinicie para aplicar).</span>
+            </div>
+            <div class="option-control">
+              <select id="select-aniso" class="pc-select">
+                <option value="1">Desligado (1x)</option>
+                <option value="2">2x</option>
+                <option value="4">4x (Recomendado)</option>
+                <option value="8">8x</option>
+                <option value="16">16x</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Driver de GPU -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Driver de GPU</span>
+              <span class="option-desc">Selecione um driver instalado ou carregue um pacote (.zip / .so).</span>
+              <span id="driver-current-label" class="driver-tag">Ativo: Driver Padrão do Sistema</span>
+            </div>
+            <div class="option-control">
+              <div class="driver-bar">
+                <select id="select-driver" class="pc-select">
+                  <option value="system">Driver Padrão do Sistema</option>
+                </select>
+                <div class="driver-actions">
+                  <input id="input-driver-file" type="file" accept=".zip,.so" hidden />
+                  <button id="btn-load-driver" type="button" class="pc-btn pc-btn-accent">Carregar Driver</button>
+                  <button id="btn-reset-driver" type="button" class="pc-btn">Padrão</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABA CONTROLES ================= -->
+      <section id="tab-controls" class="tab-panel">
+        <div class="section-heading">
+          <h2>Controles</h2>
+          <span>Layout Virtual 3DS</span>
+        </div>
+
+        <div class="live-edit-card">
+          <div class="live-edit-info">
+            <div class="live-edit-title">Editar Controles em Jogo</div>
+            <div class="live-edit-desc">
+              Abra o editor direto sobre o jogo em execução. Arraste os grupos de controles,
+              ajuste a opacidade e o tamanho dos botões, e salve o layout.
+            </div>
+          </div>
+          <div class="live-edit-actions">
+            <button id="btn-open-live-editor" type="button" class="pc-btn pc-btn-accent">Editar Controles</button>
+            <button id="btn-reset-controls" type="button" class="pc-btn pc-btn-danger">Restaurar Padrão</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABA HUD ================= -->
+      <section id="tab-hud" class="tab-panel">
+        <div class="section-heading">
+          <h2>HUD</h2>
+          <span>Interface em Tela</span>
+        </div>
+
+        <div class="live-edit-card">
+          <div class="live-edit-info">
+            <div class="live-edit-title">Editor do HUD</div>
+            <div class="live-edit-desc">
+              Ajuste o mapa que aparece sobre a tela do jogo: tamanho e opacidade.
+              A pré-visualização abaixo mostra o resultado.
+            </div>
+          </div>
+          <div class="live-edit-actions">
+            <button id="btn-reset-hud-editor" type="button" class="pc-btn">Restaurar Mapa</button>
+          </div>
+        </div>
+
+        <div class="hud-preview-box" aria-label="Pré-visualização do HUD">
+          <div id="hud-preview-map" class="hud-preview-map"></div>
+        </div>
+
+        <div class="option-list hud-editor-sliders">
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Tamanho do mapa</span>
+              <span class="option-desc">Largura do mapa no canto superior direito, em porcentagem do tamanho padrão.</span>
+            </div>
+            <div class="option-control">
+              <div class="slider-wrap">
+                <input id="hud-map-size" type="range" min="40" max="250" step="5" value="100" />
+                <span id="hud-map-size-val" class="slider-val">100%</span>
+              </div>
+            </div>
+          </div>
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Opacidade do mapa</span>
+              <span class="option-desc">Transparência do mapa sobre a tela do jogo.</span>
+            </div>
+            <div class="option-control">
+              <div class="slider-wrap">
+                <input id="hud-map-opacity" type="range" min="10" max="100" step="5" value="100" />
+                <span id="hud-map-opacity-val" class="slider-val">100%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="hud-dynamic-options" class="option-list">
+          <!-- Renderizado dinamicamente a partir de HUD_EDITABLE_ITEMS -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Rodapé Fixo -->
+    <footer class="pc-footer">
+      <div class="footer-actions">
+        <button id="btn-restore-defaults" type="button" class="pc-btn">Restaurar</button>
+        <button id="btn-save-global" type="button" class="pc-btn pc-btn-accent">
+          Aplicar / Salvar Configurações
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast de Confirmação -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <span id="toast-message">Configurações salvas</span>
+  </div>
+
+  <script>
+    /* =========================================================================
+       === INTEGRAÇÃO DO AGENTE ===
+       ========================================================================= */
+
+    /** @type {Array<{value: string, label: string}>} */
+    const AVAILABLE_RESOLUTIONS = [];
+
+    /** @type {Array<{value: string, label: string}>} */
+    const AVAILABLE_TEXTURE_FILTERS = [];
+
+    /** @type {Array<{value: string, label: string}>} */
+    const INSTALLED_DRIVERS = [];
+
+    /** @type {Array<{id: string, label: string, desc?: string, type: 'toggle'|'slider'|'select'|'color'|'position', default?: any, min?: number, max?: number, unit?: string, options?: Array<{value: string, label: string}>}>} */
+    const HUD_EDITABLE_ITEMS = [];
+
+    window.setResolutions = function (list = []) {
+      AVAILABLE_RESOLUTIONS.splice(0, AVAILABLE_RESOLUTIONS.length, ...list);
+      renderVideoOptions();
+    };
+
+    window.setTextureFilters = function (list = []) {
+      AVAILABLE_TEXTURE_FILTERS.splice(0, AVAILABLE_TEXTURE_FILTERS.length, ...list);
+      renderVideoOptions();
+    };
+
+    window.setDrivers = function (list = []) {
+      INSTALLED_DRIVERS.splice(0, INSTALLED_DRIVERS.length, ...list);
+      renderVideoOptions();
+    };
+
+    window.setHudSchema = function (schema = []) {
+      HUD_EDITABLE_ITEMS.splice(0, HUD_EDITABLE_ITEMS.length, ...schema);
+      renderHudSchema();
+    };
+
+    window.setRuntimeState = function (rt = {}) {
+      if (rt.video) {
+        appState.video = { ...appState.video, ...rt.video };
+        renderVideoOptions();
+      }
+      if (rt.hud) {
+        appState.hud = { ...appState.hud, ...rt.hud };
+        renderHudSchema();
+        renderHudEditor();
+      }
+    };
+
+    window.setRuntimeControls = function (ctrl) {
+      if (!ctrl || typeof ctrl !== "object") return;
+      let cScale = typeof ctrl.scale === "number" ? ctrl.scale : 1.0;
+      let cOpacity = typeof ctrl.opacity === "number" ? ctrl.opacity : 0.78;
+      if (cScale > 2) cScale /= 100;
+      if (cOpacity > 1.5) cOpacity /= 100;
+      const pos = structuredClone(DEFAULT_CONTROLS.positions);
+      if (ctrl.positions && typeof ctrl.positions === "object") {
+        Object.keys(pos).forEach(id => {
+          const p = ctrl.positions[id];
+          if (p && typeof p.x === "number" && typeof p.y === "number") pos[id] = { x: p.x, y: p.y };
+        });
+      }
+      appState.controls = { scale: cScale, opacity: cOpacity, positions: pos };
+      persistState();
+    };
+
+    window.onSaveSettings = function (config) {
+      if (window.AndroidBridge && typeof window.AndroidBridge.saveSettings === "function") {
+        window.AndroidBridge.saveSettings(JSON.stringify(config));
+      } else {
+        console.log("[Opções - RE Revelations] Configurações salvas:", config);
+      }
+    };
+
+    /* =========================================================================
+       FIM DA SEÇÃO DE INTEGRAÇÃO DO AGENTE
+       ========================================================================= */
+
+    const STORAGE_KEY = "recomp_3ds_re_revelations_settings_v1";
+
+    const DEFAULT_CONTROLS = {
+      scale: 1.0,
+      opacity: 0.78,
+      positions: {
+        "shoulders-left":  { x: 0.03, y: 0.04 },
+        "shoulders-right": { x: 0.79, y: 0.04 },
+        "circle-pad":      { x: 0.05, y: 0.30 },
+        "dpad":            { x: 0.06, y: 0.65 },
+        "cstick":          { x: 0.78, y: 0.25 },
+        "abxy":            { x: 0.78, y: 0.50 },
+        "sys":             { x: 0.41, y: 0.90 }
+      }
+    };
+
+    const CTRL_GROUP_IDS = Object.keys(DEFAULT_CONTROLS.positions);
+
+    const DEFAULT_STATE = {
+      video: {
+        resolution: "0",
+        textureFilter: "0",
+        msaa: "1",
+        aniso: "4",
+        driver: "system",
+        customDriverName: ""
+      },
+      controls: structuredClone(DEFAULT_CONTROLS),
+      hud: {}
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(DEFAULT_STATE);
+        const parsed = JSON.parse(raw);
+        const ctrl = parsed.controls || {};
+        let cScale = typeof ctrl.scale === "number" ? ctrl.scale : 1.0;
+        let cOpacity = typeof ctrl.opacity === "number" ? ctrl.opacity : 0.78;
+        if (cScale > 2) cScale /= 100;
+        if (cOpacity > 1.5) cOpacity /= 100;
+        const pos = structuredClone(DEFAULT_CONTROLS.positions);
+        if (ctrl.positions && typeof ctrl.positions === "object") {
+          CTRL_GROUP_IDS.forEach(id => {
+            const p = ctrl.positions[id];
+            if (p && typeof p.x === "number" && typeof p.y === "number") {
+              pos[id] = { x: p.x, y: p.y };
+            }
+          });
+        }
+        return {
+          video: { ...DEFAULT_STATE.video, ...(parsed.video || {}) },
+          controls: { scale: cScale, opacity: cOpacity, positions: pos },
+          hud: { ...(parsed.hud || {}) }
+        };
+      } catch (e) {
+        return structuredClone(DEFAULT_STATE);
+      }
+    }
+
+    let appState = loadState();
+    let controlsEditMode = false;
+    let toastTimer = null;
+
+    function persistState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        console.warn("Erro ao salvar no localStorage:", e);
+      }
+    }
+
+    function persistAndApply() {
+      persistState();
+      if (typeof window.onSaveSettings === "function") {
+        window.onSaveSettings(structuredClone(appState));
+      }
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-message").textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
+    }
+
+    function initTabs() {
+      const tabs = document.querySelectorAll(".nav-tab");
+      const panels = document.querySelectorAll(".tab-panel");
+      tabs.forEach(tab => {
+        tab.addEventListener("click", () => {
+          const target = tab.dataset.tab;
+          tabs.forEach(t => t.classList.toggle("active", t === tab));
+          panels.forEach(p => p.classList.toggle("active", p.id === `tab-${target}`));
+          if (target === "controls") requestAnimationFrame(() => applyControlsLayout());
+        });
+      });
+    }
+
+    function renderVideoOptions() {
+      const selRes = document.getElementById("select-resolution");
+      selRes.innerHTML = "";
+      if (AVAILABLE_RESOLUTIONS.length === 0) {
+        selRes.innerHTML = `<option value="">Aguardando resoluções do recompilador...</option>`;
+      } else {
+        AVAILABLE_RESOLUTIONS.forEach(item => {
+          const opt = document.createElement("option");
+          opt.value = item.value;
+          opt.textContent = item.label;
+          selRes.appendChild(opt);
+        });
+        selRes.value = appState.video.resolution || AVAILABLE_RESOLUTIONS[0].value;
+      }
+
+      const selFilter = document.getElementById("select-texture-filter");
+      selFilter.innerHTML = "";
+      if (AVAILABLE_TEXTURE_FILTERS.length === 0) {
+        selFilter.innerHTML = `<option value="">Aguardando filtros do projeto...</option>`;
+      } else {
+        AVAILABLE_TEXTURE_FILTERS.forEach(item => {
+          const opt = document.createElement("option");
+          opt.value = item.value;
+          opt.textContent = item.label;
+          selFilter.appendChild(opt);
+        });
+        selFilter.value = appState.video.textureFilter || AVAILABLE_TEXTURE_FILTERS[0].value;
+      }
+
+      const selMsaa = document.getElementById("select-msaa");
+      if (selMsaa) selMsaa.value = String(appState.video.msaa || "1");
+      const selAniso = document.getElementById("select-aniso");
+      if (selAniso) selAniso.value = String(appState.video.aniso || "4");
+
+      const selDriver = document.getElementById("select-driver");
+      selDriver.innerHTML = `<option value="system">Driver Padrão do Sistema</option>`;
+      INSTALLED_DRIVERS.forEach(item => {
+        const opt = document.createElement("option");
+        opt.value = item.value;
+        opt.textContent = item.label;
+        selDriver.appendChild(opt);
+      });
+      if (appState.video.customDriverName && appState.video.driver === "custom") {
+        const customOpt = document.createElement("option");
+        customOpt.value = "custom";
+        customOpt.textContent = `Custom: ${appState.video.customDriverName}`;
+        selDriver.appendChild(customOpt);
+      }
+      selDriver.value = appState.video.driver || "system";
+      updateDriverStatusLabel();
+    }
+
+    function updateDriverStatusLabel() {
+      const lbl = document.getElementById("driver-current-label");
+      if (appState.video.driver === "custom" && appState.video.customDriverName) {
+        lbl.textContent = `Ativo: ${appState.video.customDriverName} (Custom)`;
+      } else if (appState.video.driver !== "system") {
+        const found = INSTALLED_DRIVERS.find(d => d.value === appState.video.driver);
+        lbl.textContent = `Ativo: ${found ? found.label : appState.video.driver}`;
+      } else {
+        lbl.textContent = "Ativo: Driver Padrão do Sistema";
+      }
+    }
+
+    function initVideoEvents() {
+      const selRes = document.getElementById("select-resolution");
+      const selFilter = document.getElementById("select-texture-filter");
+      const selDriver = document.getElementById("select-driver");
+      const inputFile = document.getElementById("input-driver-file");
+
+      if (selRes) {
+        selRes.addEventListener("change", (e) => {
+          appState.video.resolution = e.target.value;
+        });
+      }
+
+      if (selFilter) {
+        selFilter.addEventListener("change", (e) => {
+          appState.video.textureFilter = e.target.value;
+        });
+      }
+
+      document.getElementById("select-msaa")?.addEventListener("change", (e) => {
+        appState.video.msaa = e.target.value;
+      });
+      document.getElementById("select-aniso")?.addEventListener("change", (e) => {
+        appState.video.aniso = e.target.value;
+      });
+
+      if (selDriver) {
+        selDriver.addEventListener("change", (e) => {
+          appState.video.driver = e.target.value;
+          updateDriverStatusLabel();
+        });
+      }
+
+      document.getElementById("btn-load-driver")?.addEventListener("click", () => {
+        inputFile?.click();
+      });
+
+      inputFile?.addEventListener("change", (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        appState.video.driver = "custom";
+        appState.video.customDriverName = file.name;
+        renderVideoOptions();
+        showToast(`Driver selecionado: ${file.name}`);
+      });
+
+      document.getElementById("btn-reset-driver")?.addEventListener("click", () => {
+        appState.video.driver = "system";
+        appState.video.customDriverName = "";
+        renderVideoOptions();
+        if (window.AndroidBridge && typeof window.AndroidBridge.resetDriver === "function") {
+          window.AndroidBridge.resetDriver();
+        }
+        showToast("Driver padrão restaurado");
+      });
+    }
+
+    function applyControlsLayout() {
+      const stage = document.getElementById("controls-stage");
+      if (!stage) return;
+      const w = stage.clientWidth, h = stage.clientHeight;
+      if (w <= 0 || h <= 0) return;
+      const pv = h / 450;
+      const sc = Number(appState.controls.scale) || 1;
+      stage.style.setProperty("--ctrl-opacity", appState.controls.opacity);
+      stage.style.setProperty("--ctrl-scale", sc * pv);
+      CTRL_GROUP_IDS.forEach(id => {
+        const el = stage.querySelector(`[data-id="${id}"]`);
+        if (!el) return;
+        const pos = appState.controls.positions[id];
+        const gw = el.offsetWidth, gh = el.offsetHeight;
+        const vw = gw * pv * sc, vh = gh * pv * sc;
+        let vx = pos.x * w + gw * pv * (1 - sc) / 2;
+        let vy = pos.y * h + gh * pv * (1 - sc) / 2;
+        vx = Math.min(Math.max(0, vx), Math.max(0, w - vw));
+        vy = Math.min(Math.max(0, vy), Math.max(0, h - vh));
+        el.style.left = `${vx - gw / 2 + gw * pv * sc / 2}px`;
+        el.style.top = `${vy - gh / 2 + gh * pv * sc / 2}px`;
+      });
+      const so = document.getElementById("slider-opacity");
+      const ss = document.getElementById("slider-scale");
+      const vo = document.getElementById("val-opacity");
+      const vs = document.getElementById("val-scale");
+      if (so) so.value = Math.round(appState.controls.opacity * 100);
+      if (vo) vo.textContent = `${Math.round(appState.controls.opacity * 100)}%`;
+      if (ss) ss.value = Math.round(appState.controls.scale * 100);
+      if (vs) vs.textContent = `${Math.round(appState.controls.scale * 100)}%`;
+    }
+
+    function renderControlsStage() {
+      applyControlsLayout();
+    }
+
+    function initControlsEvents() {
+      const stage = document.getElementById("controls-stage");
+      const editorBar = document.getElementById("editor-bar");
+      const readout = document.getElementById("input-readout");
+      if (!stage || !editorBar) return;
+
+      const emit = (btn, pressed, extra = {}) => {
+        if (!pressed || !readout) return;
+        const coords = extra.x !== undefined ? ` (${extra.x.toFixed(2)}, ${extra.y.toFixed(2)})` : "";
+        readout.textContent = `${btn}${coords}`;
+      };
+
+      const setEdit = (on) => {
+        controlsEditMode = on;
+        stage.classList.toggle("edit-mode", on);
+        editorBar.classList.toggle("hidden", !on);
+      };
+      document.getElementById("btn-open-editor")?.addEventListener("click", () => setEdit(!controlsEditMode));
+      document.getElementById("btn-close-editor")?.addEventListener("click", () => {
+        setEdit(false);
+        persistAndApply();
+        showToast("Layout salvo!");
+      });
+
+      // preview buttons (pressed feedback when not editing)
+      stage.querySelectorAll("[data-btn]").forEach(el => {
+        const code = el.getAttribute("data-btn");
+        const down = (e) => {
+          if (controlsEditMode) return;
+          e.preventDefault();
+          try { el.setPointerCapture(e.pointerId); } catch (err) {}
+          el.classList.add("pressed");
+          if (navigator.vibrate) { try { navigator.vibrate(15); } catch (err) {} }
+          emit(code, true);
+        };
+        const up = (e) => {
+          if (!el.classList.contains("pressed")) return;
+          e.preventDefault();
+          el.classList.remove("pressed");
+        };
+        el.addEventListener("pointerdown", down);
+        el.addEventListener("pointerup", up);
+        el.addEventListener("pointercancel", up);
+        el.addEventListener("lostpointercapture", up);
+      });
+
+      // analog sticks
+      const initStick = (zoneId, thumbId, name, maxRatio) => {
+        const zone = document.getElementById(zoneId);
+        const thumb = document.getElementById(thumbId);
+        if (!zone || !thumb) return;
+        let pid = null;
+        const move = (cx, cy) => {
+          const r = zone.getBoundingClientRect();
+          const pv = (stage.clientHeight || 450) / 450;
+          // local (unscaled) coordinates: the group transform scales the thumb with the base
+          const sc = Number(appState.controls.scale) || 1;
+          const unitScale = Math.max(0.01, pv * sc);
+          const ox = r.left + r.width / 2, oy = r.top + r.height / 2;
+          const maxD = (zone.offsetWidth * maxRatio) * unitScale;
+          let dx = cx - ox, dy = cy - oy;
+          const dist = Math.hypot(dx, dy);
+          if (dist > maxD && dist > 0) {
+            dx = dx / dist * maxD;
+            dy = dy / dist * maxD;
+          }
+          thumb.style.transform = `translate(${dx / unitScale}px, ${dy / unitScale}px)`;
+          emit(name, true, { x: dx / maxD, y: dy / maxD });
+        };
+        const end = () => {
+          if (pid === null) return;
+          pid = null;
+          thumb.style.transform = "translate(0px, 0px)";
+          thumb.classList.remove("active");
+        };
+        zone.addEventListener("pointerdown", (e) => {
+          if (controlsEditMode) return;
+          e.preventDefault();
+          e.stopPropagation();
+          pid = e.pointerId;
+          try { zone.setPointerCapture(pid); } catch (err) {}
+          thumb.classList.add("active");
+          if (navigator.vibrate) { try { navigator.vibrate(10); } catch (err) {} }
+          move(e.clientX, e.clientY);
+        });
+        zone.addEventListener("pointermove", (e) => {
+          if (pid === null || e.pointerId !== pid || controlsEditMode) return;
+          e.preventDefault();
+          move(e.clientX, e.clientY);
+        });
+        const up = (e) => { if (e.pointerId === pid) end(); };
+        zone.addEventListener("pointerup", up);
+        zone.addEventListener("pointercancel", up);
+      };
+      initStick("circle-pad-zone", "circle-pad-thumb", "CIRCLE_PAD", 0.34);
+      initStick("cstick-zone", "cstick-thumb", "C_STICK", 0.30);
+
+      // drag groups in edit mode
+      stage.querySelectorAll(".ctrl-group").forEach(grp => {
+        const id = grp.getAttribute("data-id");
+        let pid = null, offX = 0, offY = 0;
+        grp.addEventListener("pointerdown", (e) => {
+          if (!controlsEditMode) return;
+          e.preventDefault();
+          e.stopPropagation();
+          pid = e.pointerId;
+          try { grp.setPointerCapture(pid); } catch (err) {}
+          grp.classList.add("dragging");
+          const rect = grp.getBoundingClientRect();
+          offX = e.clientX - rect.left;
+          offY = e.clientY - rect.top;
+        });
+        grp.addEventListener("pointermove", (e) => {
+          if (pid === null || e.pointerId !== pid || !controlsEditMode) return;
+          e.preventDefault();
+          const sr = stage.getBoundingClientRect();
+          const pv = (stage.clientHeight || 450) / 450;
+          const sc = Number(appState.controls.scale) || 1;
+          const gw = grp.offsetWidth, gh = grp.offsetHeight;
+          const vw = gw * pv * sc, vh = gh * pv * sc;
+          const vx = Math.min(Math.max(0, e.clientX - sr.left - offX), Math.max(0, sr.width - vw));
+          const vy = Math.min(Math.max(0, e.clientY - sr.top - offY), Math.max(0, sr.height - vh));
+          const fx = (vx - gw * pv * (1 - sc) / 2) / sr.width;
+          const fy = (vy - gh * pv * (1 - sc) / 2) / sr.height;
+          appState.controls.positions[id] = {
+            x: Number(Math.min(1, Math.max(0, fx)).toFixed(4)),
+            y: Number(Math.min(1, Math.max(0, fy)).toFixed(4))
+          };
+          applyControlsLayout();
+        });
+        const stop = (e) => {
+          if (pid === null || e.pointerId !== pid) return;
+          pid = null;
+          grp.classList.remove("dragging");
+          persistState();
+        };
+        grp.addEventListener("pointerup", stop);
+        grp.addEventListener("pointercancel", stop);
+      });
+
+      // sliders
+      document.getElementById("slider-opacity")?.addEventListener("input", (e) => {
+        appState.controls.opacity = Number(e.target.value) / 100;
+        applyControlsLayout();
+        persistState();
+      });
+      document.getElementById("slider-scale")?.addEventListener("input", (e) => {
+        appState.controls.scale = Number(e.target.value) / 100;
+        applyControlsLayout();
+        persistState();
+      });
+
+      // preview backgrounds
+      const bgBtns = stage.querySelectorAll(".ctrl-bg-btn");
+      const setBg = (cls) => {
+        stage.classList.remove("bg-sample", "bg-dark", "bg-checker");
+        stage.classList.add(cls);
+        bgBtns.forEach(b => b.classList.toggle("active", b.getAttribute("data-bg") === cls));
+      };
+      bgBtns.forEach(btn => btn.addEventListener("click", () => setBg(btn.getAttribute("data-bg"))));
+      setBg("bg-sample");
+
+      document.getElementById("btn-reset-controls")?.addEventListener("click", () => {
+        appState.controls = structuredClone(DEFAULT_CONTROLS);
+        applyControlsLayout();
+        persistState();
+        showToast("Posições restauradas!");
+      });
+
+      document.getElementById("btn-export-controls")?.addEventListener("click", () => {
+        const json = JSON.stringify({
+          perfil: "Nintendo 3DS - Emulador",
+          opacidade: appState.controls.opacity,
+          escala: appState.controls.scale,
+          controles: appState.controls.positions
+        }, null, 2);
+        const ta = document.createElement("textarea");
+        ta.value = json;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand("copy"); } catch (err) {}
+        document.body.removeChild(ta);
+        if (!ok && navigator.clipboard) navigator.clipboard.writeText(json).catch(() => {});
+        showToast("JSON copiado!");
+      });
+    }
+
+    function initLiveControls() {
+      document.getElementById("btn-open-live-editor")?.addEventListener("click", () => {
+        persistState();
+        if (window.AndroidBridge && typeof window.AndroidBridge.openLiveEditor === "function") {
+          window.AndroidBridge.openLiveEditor();
+        } else {
+          showToast("Editor disponível apenas no app");
+        }
+      });
+      document.getElementById("btn-reset-controls")?.addEventListener("click", () => {
+        appState.controls = structuredClone(DEFAULT_CONTROLS);
+        persistAndApply();
+        showToast("Controles restaurados");
+      });
+    }
+
+    function renderHudSchema() {
+      const container = document.getElementById("hud-dynamic-options");
+      container.innerHTML = "";
+
+      renderHudEditor();
+
+      if (!HUD_EDITABLE_ITEMS.length) {
+        container.innerHTML = `
+          <div class="hud-empty-state">
+            Nenhum elemento de HUD configurado ainda.<br />
+            O agente do projeto pode adicionar os itens editáveis via <code>HUD_EDITABLE_ITEMS</code> ou <code>window.setHudSchema([...])</code>.
+          </div>
+        `;
+        return;
+      }
+
+      HUD_EDITABLE_ITEMS.forEach(item => {
+        if (appState.hud[item.id] === undefined && item.default !== undefined) {
+          appState.hud[item.id] = item.default;
+        }
+        const currentVal = appState.hud[item.id];
+        const row = document.createElement("div");
+        row.className = "option-row";
+
+        const meta = document.createElement("div");
+        meta.className = "option-meta";
+        meta.innerHTML = `
+          <span class="option-name">${item.label}</span>
+          ${item.desc ? `<span class="option-desc">${item.desc}</span>` : ""}
+        `;
+
+        const ctrl = document.createElement("div");
+        ctrl.className = "option-control";
+
+        if (item.type === "toggle") {
+          ctrl.innerHTML = `
+            <label class="switch">
+              <input type="checkbox" ${currentVal ? "checked" : ""} />
+              <span class="switch-slider"></span>
+            </label>
+          `;
+          ctrl.querySelector("input").addEventListener("change", (e) => {
+            appState.hud[item.id] = e.target.checked;
+          });
+        } else if (item.type === "slider") {
+          const unit = item.unit || "";
+          ctrl.innerHTML = `
+            <div class="slider-wrap">
+              <input type="range" min="${item.min ?? 0}" max="${item.max ?? 100}" value="${currentVal}" />
+              <span class="slider-val">${currentVal}${unit}</span>
+            </div>
+          `;
+          const range = ctrl.querySelector("input");
+          const lbl = ctrl.querySelector(".slider-val");
+          range.addEventListener("input", (e) => {
+            appState.hud[item.id] = Number(e.target.value);
+            lbl.textContent = `${e.target.value}${unit}`;
+          });
+        } else if (item.type === "select" || item.type === "position") {
+          const options = item.type === "position" && !item.options
+            ? [
+                { value: "top-left", label: "Superior Esquerdo" },
+                { value: "top-right", label: "Superior Direito" },
+                { value: "bottom-left", label: "Inferior Esquerdo" },
+                { value: "bottom-right", label: "Inferior Direito" }
+              ]
+            : (item.options || []);
+          ctrl.innerHTML = `
+            <select class="pc-select">
+              ${options.map(o => `<option value="${o.value}" ${o.value === currentVal ? "selected" : ""}>${o.label}</option>`).join("")}
+            </select>
+          `;
+          ctrl.querySelector("select").addEventListener("change", (e) => {
+            appState.hud[item.id] = e.target.value;
+          });
+        } else if (item.type === "color") {
+          ctrl.innerHTML = `
+            <input type="color" class="pc-input" style="height:38px; padding:3px; max-width:90px;" value="${currentVal || "#2dd4bf"}" />
+          `;
+          ctrl.querySelector("input").addEventListener("input", (e) => {
+            appState.hud[item.id] = e.target.value;
+          });
+        }
+
+        row.appendChild(meta);
+        row.appendChild(ctrl);
+        container.appendChild(row);
+      });
+    }
+
+    const HUD_MAP_DEFAULTS = { size: 100, opacity: 100 };
+
+    function renderHudEditor() {
+      const size = Math.min(250, Math.max(40, Number(appState.hud.map_size ?? HUD_MAP_DEFAULTS.size)));
+      const opacity = Math.min(100, Math.max(10, Number(appState.hud.map_opacity ?? HUD_MAP_DEFAULTS.opacity)));
+      const sizeRange = document.getElementById("hud-map-size");
+      const sizeVal = document.getElementById("hud-map-size-val");
+      const opacityRange = document.getElementById("hud-map-opacity");
+      const opacityVal = document.getElementById("hud-map-opacity-val");
+      const preview = document.getElementById("hud-preview-map");
+      if (sizeRange) sizeRange.value = size;
+      if (sizeVal) sizeVal.textContent = `${size}%`;
+      if (opacityRange) opacityRange.value = opacity;
+      if (opacityVal) opacityVal.textContent = `${opacity}%`;
+      if (preview) {
+        preview.style.width = `${32 * size / 100}%`;
+        preview.style.opacity = String(opacity / 100);
+      }
+    }
+
+    function initHudEditor() {
+      document.getElementById("hud-map-size")?.addEventListener("input", (e) => {
+        appState.hud.map_size = Number(e.target.value);
+        renderHudEditor();
+        persistState();
+      });
+      document.getElementById("hud-map-opacity")?.addEventListener("input", (e) => {
+        appState.hud.map_opacity = Number(e.target.value);
+        renderHudEditor();
+        persistState();
+      });
+      document.getElementById("btn-reset-hud-editor")?.addEventListener("click", () => {
+        appState.hud.map_size = HUD_MAP_DEFAULTS.size;
+        appState.hud.map_opacity = HUD_MAP_DEFAULTS.opacity;
+        renderHudEditor();
+        persistState();
+        showToast("Mapa restaurado!");
+      });
+    }
+
+    function initGlobalSave() {
+      document.getElementById("btn-restore-defaults").addEventListener("click", () => {
+        appState = structuredClone(DEFAULT_STATE);
+        persistState();
+        renderVideoOptions();
+        renderControlsStage();
+        renderHudEditor();
+        renderHudSchema();
+        if (window.AndroidBridge && typeof window.AndroidBridge.restoreDefaults === "function") {
+          window.AndroidBridge.restoreDefaults();
+        }
+        showToast("Valores padrão restaurados");
+      });
+
+      document.getElementById("btn-save-global").addEventListener("click", () => {
+        const payload = structuredClone(appState);
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+        } catch (e) {
+          console.warn("Erro ao salvar no localStorage:", e);
+        }
+        if (typeof window.onSaveSettings === "function") {
+          window.onSaveSettings(payload);
+        }
+        showToast("Configurações salvas");
+      });
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      initTabs();
+      renderVideoOptions();
+      initVideoEvents();
+      renderControlsStage();
+      initControlsEvents();
+      renderHudSchema();
+      initHudEditor();
+      renderHudEditor();
+      initLiveControls();
+      initGlobalSave();
+      if (typeof ResizeObserver !== "undefined") {
+        const stage = document.getElementById("controls-stage");
+        if (stage) new ResizeObserver(() => applyControlsLayout()).observe(stage);
+      }
+      if (window.AndroidBridge && typeof window.AndroidBridge.onReady === "function") {
+        window.AndroidBridge.onReady();
+      }
+    });
+  </script>
+</body>
+</html>
