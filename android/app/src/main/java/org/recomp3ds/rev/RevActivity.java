@@ -63,7 +63,8 @@ public class RevActivity extends SDLActivity {
     private static native void nativeApplySettings(
             int scale, int texFilter, boolean showFps, int pip, int pipSize, int hud,
             int volume, int speed, int aimSpeed, boolean freeCamera, boolean cameraInvertY, boolean autoBackup,
-            int mapSize, int mapOpacity, int msaa, int aniso);
+            int mapSize, int mapOpacity, int msaa, int aniso, int fov,
+            boolean gfxFog, int gfxMipBias, int gfxBrightness, boolean gfxVsync);
     private static native void nativeApplyTouchConfig(
             boolean custom, float scale, float opacity, float[] xs, float[] ys);
     private static native void nativeApplyCheats(
@@ -456,6 +457,11 @@ public class RevActivity extends SDLActivity {
                 int texFilter = video != null ? Integer.parseInt(video.optString("textureFilter", "0")) : 0;
                 int msaa = video != null ? Integer.parseInt(video.optString("msaa", "1")) : 1;
                 int aniso = video != null ? Integer.parseInt(video.optString("aniso", "4")) : 4;
+                int fov = video != null ? video.optInt("fov", 0) : 0;
+                boolean gfxFog = video == null || video.optBoolean("gfx_fog", true);
+                int gfxMipBias = video != null ? Integer.parseInt(video.optString("gfx_mip_bias", "0")) : 0;
+                int gfxBrightness = video != null ? video.optInt("gfx_brightness", 100) : 100;
+                boolean gfxVsync = video == null || video.optBoolean("gfx_vsync", true);
                 String driver = video != null ? video.optString("driver", "system") : "system";
                 SharedPreferences.Editor ed = getSharedPreferences(PREFS_NAME, MODE_PRIVATE).edit();
                 if ("system".equals(driver)) {
@@ -483,7 +489,8 @@ public class RevActivity extends SDLActivity {
                 boolean autoBackup = hud == null || hud.optBoolean("auto_backup", true);
 
                 nativeApplySettings(scale, texFilter, showFps, pip, pipSize, hudMode,
-                        volume, speed, aimSpeed, freeCam, invY, autoBackup, mapSize, mapOpacity, msaa, aniso);
+                        volume, speed, aimSpeed, freeCam, invY, autoBackup, mapSize, mapOpacity, msaa, aniso, fov,
+                        gfxFog, gfxMipBias, gfxBrightness, gfxVsync);
 
                 JSONObject cheats = root.optJSONObject("cheats");
                 if (cheats != null) {
@@ -514,7 +521,8 @@ public class RevActivity extends SDLActivity {
         public void restoreDefaults() {
             getSharedPreferences(PREFS_NAME, MODE_PRIVATE).edit().clear().apply();
             nativeApplyTouchConfig(false, 1.0f, 0.78f, null, null);
-            nativeApplySettings(0, 0, false, 0, 38, 1, 100, 100, 100, true, false, true, 100, 100, 1, 4);
+            nativeApplySettings(0, 0, false, 0, 38, 1, 100, 100, 100, true, false, true, 100, 100, 1, 4, 0,
+                    true, 0, 100, true);
             nativeApplyCheats(false, false, false, false, false, false, false, false, false, false, false, false);
         }
     }

@@ -67,6 +67,11 @@ void settings_load() {
     num("item_stacks", s.stack_items);  // (a new key: on by default, whatever "stack_items" said)
     num("free_camera", s.free_camera);
     num("camera_invert_y", s.camera_invert_y);
+    num("fov", s.fov);
+    num("gfx_fog", s.gfx_fog);
+    num("gfx_mip_bias", s.gfx_mip_bias);
+    num("gfx_brightness", s.gfx_brightness);
+    num("gfx_vsync", s.gfx_vsync);
     num("cheat_inf_ammo", s.cheat_inf_ammo);
     num("cheat_no_reload", s.cheat_no_reload);
     num("cheat_inf_health", s.cheat_inf_health);
@@ -90,6 +95,9 @@ void settings_load() {
     s.hud = std::clamp(s.hud, 0, 2);
     s.map_size = std::clamp(s.map_size, 40, 250);
     s.map_opacity = std::clamp(s.map_opacity, 10, 100);
+    s.fov = (s.fov <= 0) ? 0 : std::clamp(s.fov, 30, 200);
+    s.gfx_mip_bias = std::clamp(s.gfx_mip_bias, -2, 2);
+    s.gfx_brightness = std::clamp(s.gfx_brightness, 50, 150);
     // the GPU backend reads these once at startup; an environment variable given at launch wins
     setenv("GPU_MSAA", std::to_string(s.msaa).c_str(), 0);
     setenv("GPU_ANISO", std::to_string(s.aniso).c_str(), 0);
@@ -111,6 +119,11 @@ void settings_save() {
       << "\nmap_x=" << s.map_x << "\nmap_y=" << s.map_y
       << "\ntex_filter=" << s.tex_filter << "\nitem_stacks=" << s.stack_items << "\naim_speed=" << s.aim_speed
       << "\nfree_camera=" << s.free_camera << "\ncamera_invert_y=" << s.camera_invert_y
+      << "\nfov=" << s.fov
+      << "\ngfx_fog=" << s.gfx_fog
+      << "\ngfx_mip_bias=" << s.gfx_mip_bias
+      << "\ngfx_brightness=" << s.gfx_brightness
+      << "\ngfx_vsync=" << s.gfx_vsync
       << "\ncheat_inf_ammo=" << s.cheat_inf_ammo << "\ncheat_no_reload=" << s.cheat_no_reload
       << "\ncheat_inf_health=" << s.cheat_inf_health << "\ncheat_god_mode=" << s.cheat_god_mode
       << "\ncheat_all_weapons=" << s.cheat_all_weapons << "\ncheat_all_keys=" << s.cheat_all_keys

@@ -19,6 +19,7 @@ namespace minimap {
 namespace {
 
 constexpr u32 kFnGuiDraw2D = 0x00704b00u;
+constexpr u32 kFnCGuiDraw = 0x001f0364u;
 constexpr u32 kVtblGuiMap = 0x00a4c1e4u;
 constexpr u32 kVtblGuiMapBase = 0x00a4c1d0u;
 constexpr u32 kGlobalScreenCfg = 0x00adf2f8u;
@@ -40,6 +41,19 @@ u32 g_stat_skip_age = 0;
 u32 g_stat_skip_flags = 0;
 
 thread_local bool t_in_minimap_call = false;
+thread_local bool t_drawing_map = false;
+
+void gui_draw_hook(CPU *c) {
+    if (!t_drawing_map) return;
+    u8 *const M = MEMBASE;
+    const u32 param = c->r[1];
+    if (param >= 0x00100000u && param < 0x20000000u && (param & 3u) == 0) {
+        const float op = std::clamp(g_settings.map_opacity / 100.0f, 0.1f, 1.0f);
+        u32 op_u;
+        memcpy(&op_u, &op, 4);
+        WR32(param + 0x68u, op_u);
+    }
+}
 
 bool valid_guest_ptr(u32 a) {
     return a >= 0x00100000u && a < 0x20000000u && (a & 3u) == 0;
@@ -229,7 +243,7 @@ void draw2d_hook(CPU *c) {
             ? std::clamp((float)g_settings.map_y, 0.0f, std::max(0.0f, 240.0f - map_h_top))
             : 6.0f;
         const s32 off_x = (s32)std::lround(top_x / scale);
-        const s32 off_y = (s32)std::lround(top_y / scale);
+        const s32 off_y = (s32)std::lround((top_y - 84.0f) / scale);
 
         const u32 saved_x1 = RD32(ctx + 0x134u);
         const u32 saved_y1 = RD32(ctx + 0x138u);
@@ -255,7 +269,9 @@ void draw2d_hook(CPU *c) {
         WR32(scr_cfg + 0x84u, (u32)off_y);
 
         t_in_minimap_call = true;
+        t_drawing_map = true;
         rt_guest_call(c, kFnGuiDraw2D, map_obj, param);
+        t_drawing_map = false;
         t_in_minimap_call = false;
 
         WR32(ctx + 0x134u, saved_x1);
@@ -275,6 +291,7 @@ void draw2d_hook(CPU *c) {
 void init() {
     if (g_game.program_id != 0x000400000009ff00ull) return;
     rt_add_dispatch_hook(kFnGuiDraw2D, draw2d_hook);
+    rt_add_dispatch_hook(kFnCGuiDraw, gui_draw_hook);
     LOG("[minimap] hooked uGUI::draw2D (0x%08x) for uGUI_Map (0x%08x)\n", kFnGuiDraw2D, kVtblGuiMap);
 }
 

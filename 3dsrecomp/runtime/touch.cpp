@@ -263,8 +263,12 @@ SDL_FRect hud_map_box() {
     const float my = g_settings.map_y >= 0
         ? std::clamp((float)g_settings.map_y, 0.0f, std::max(0.0f, 240.0f - mh))
         : 6.0f;
-    const float aw = std::max(1.0f, area.w), ah = std::max(1.0f, area.h);
-    return {area.x + (mx / 400.0f) * aw, area.y + (my / 240.0f) * ah,
+#ifdef __ANDROID__
+    const float ax = 0.0f, ay = 0.0f, aw = std::max(1.0f, (float)laid_w), ah = std::max(1.0f, (float)laid_h);
+#else
+    const float ax = area.x, ay = area.y, aw = std::max(1.0f, area.w), ah = std::max(1.0f, area.h);
+#endif
+    return {ax + (mx / 400.0f) * aw, ay + (my / 240.0f) * ah,
             (mw / 400.0f) * aw, (mh / 240.0f) * ah};
 }
 
@@ -281,9 +285,13 @@ void hud_apply_slider(int which, float x) {
 void hud_drag_map(float x, float y) {
     const float scale = 0.42f * (std::clamp(g_settings.map_size, 40, 250) / 100.0f);
     const float mw = 320.0f * scale, mh = 240.0f * scale;
-    const float aw = std::max(1.0f, area.w), ah = std::max(1.0f, area.h);
-    const float nx = ((x - edit_off_x - area.x) / aw) * 400.0f;
-    const float ny = ((y - edit_off_y - area.y) / ah) * 240.0f;
+#ifdef __ANDROID__
+    const float ax = 0.0f, ay = 0.0f, aw = std::max(1.0f, (float)laid_w), ah = std::max(1.0f, (float)laid_h);
+#else
+    const float ax = area.x, ay = area.y, aw = std::max(1.0f, area.w), ah = std::max(1.0f, area.h);
+#endif
+    const float nx = ((x - edit_off_x - ax) / aw) * 400.0f;
+    const float ny = ((y - edit_off_y - ay) / ah) * 240.0f;
     g_settings.map_x = (int)std::lround(std::clamp(nx, 0.0f, std::max(0.0f, 400.0f - mw)));
     g_settings.map_y = (int)std::lround(std::clamp(ny, 0.0f, std::max(0.0f, 240.0f - mh)));
 }

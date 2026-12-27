@@ -14,6 +14,7 @@
 //   chunks (arena()), what the CPU reads back through host-cached buffers.
 #ifdef __ANDROID__
 #include "gpu/vk_android.h"
+#include "settings.h"
 #endif
 #include <volk.h>  // Vulkan through volk's function pointers (VK_NO_PROTOTYPES): AdrenoTools' driver on Android
 
@@ -1300,7 +1301,9 @@ VkSamplerAddressMode addr_mode(u32 wrap) {
 }
 // ul: log2 of the texture's upscale factor (its first ul levels come before the game's level 0)
 VkSampler get_sampler(const TexUnitState &tu, u32 levels, u32 ul = 0) {
-    const u64 key = (u64)ul << 28 | (u64)aniso << 22 | (u64)tu.mag_linear | (u64)tu.min_linear << 1 |
+    const int mip_bias = std::clamp(g_settings.gfx_mip_bias, -2, 2);
+    const u64 key = (u64)ul << 28 | (u64)aniso << 22 | (u64)(mip_bias + 2) << 32 |
+                    (u64)tu.mag_linear | (u64)tu.min_linear << 1 |
                     (u64)tu.mip_linear << 2 | (u64)tu.wrap_s << 3 | (u64)tu.wrap_t << 6 | (u64)levels << 9 |
                     (u64)(tu.min_level & 15) << 14 | (u64)(tu.max_level & 15) << 18;
     auto it = sampler_cache.find(key);
@@ -1331,6 +1334,7 @@ VkSampler get_sampler(const TexUnitState &tu, u32 levels, u32 ul = 0) {
     ci.addressModeU = addr_mode(tu.wrap_s);
     ci.addressModeV = addr_mode(tu.wrap_t);
     ci.addressModeW = VK_SAMPLER_ADDRESS_MODE_CLAMP_TO_EDGE;
+    ci.mipLodBias = (float)mip_bias;
     // anisotropic filtering where the game asked for linear minification of a mipmapped texture
     if (aniso > 1 && tu.min_linear && glevels > 1) {
         ci.anisotropyEnable = VK_TRUE;

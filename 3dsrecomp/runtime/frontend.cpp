@@ -1127,10 +1127,13 @@ static void draw_panel(SDL_Renderer *r, SDL_Texture *t, const SDL_FRect &top, co
     }
     set_filter(t, d.w * f, t->w);
     // (a card is opaque: its pixels' alpha says nothing once it is in, but fades it in and out)
+    const float br = std::clamp(g_settings.gfx_brightness, 50, 150) / 100.0f;
+    SDL_SetTextureColorModFloat(t, br, br, br);
     SDL_SetTextureBlendMode(t, card && a >= 1 ? SDL_BLENDMODE_NONE : SDL_BLENDMODE_BLEND);
     SDL_SetTextureAlphaModFloat(t, a);
     if (card) rounded_rect(r, t, d, 12 * k, {1, 1, 1, 1});
     else SDL_RenderTexture(r, t, nullptr, &d);
+    SDL_SetTextureColorModFloat(t, 1.0f, 1.0f, 1.0f);
     SDL_SetTextureAlphaModFloat(t, 1);
     SDL_SetTextureBlendMode(t, SDL_BLENDMODE_NONE);
 }
@@ -1929,7 +1932,7 @@ void frontend_run() {
         }
         frame = nanoseconds(16715000ll * 100 / g_settings.speed);
         kernel::set_clock_speed((u32)g_settings.speed);
-        if (const int v = g_settings.speed <= 100 && !det && !getenv("RECOMP_NOVSYNC") && !window_hidden &&
+        if (const int v = g_settings.gfx_vsync && g_settings.speed <= 100 && !det && !getenv("RECOMP_NOVSYNC") && !window_hidden &&
                           steady_clock::now() >= vsync_held_until;
             v != vsync) {
             vsync = v;
@@ -2081,7 +2084,12 @@ JNIEXPORT jstring JNICALL Java_org_recomp3ds_rev_RevActivity_nativeGetSettingsJs
     }
     ss << "],\"video\":{\"resolution\":\"" << g_settings.scale << "\",\"textureFilter\":\"" << g_settings.tex_filter
        << "\",\"msaa\":\"" << g_settings.msaa << "\",\"aniso\":\"" << g_settings.aniso
-       << "\"},\"hud\":{\"show_fps\":" << (g_settings.show_fps ? "true" : "false")
+       << "\",\"fov\":" << g_settings.fov
+       << ",\"gfx_fog\":" << (g_settings.gfx_fog ? "true" : "false")
+       << ",\"gfx_mip_bias\":\"" << g_settings.gfx_mip_bias
+       << "\",\"gfx_brightness\":" << g_settings.gfx_brightness
+       << ",\"gfx_vsync\":" << (g_settings.gfx_vsync ? "true" : "false")
+       << "},\"hud\":{\"show_fps\":" << (g_settings.show_fps ? "true" : "false")
        << ",\"pip\":\"" << g_settings.pip << "\",\"pip_size\":" << g_settings.pip_size
        << ",\"hud\":\"" << g_settings.hud << "\",\"map_size\":" << g_settings.map_size
        << ",\"map_opacity\":" << g_settings.map_opacity << ",\"volume\":" << g_settings.volume
@@ -2109,7 +2117,8 @@ JNIEXPORT jstring JNICALL Java_org_recomp3ds_rev_RevActivity_nativeGetSettingsJs
 JNIEXPORT void JNICALL Java_org_recomp3ds_rev_RevActivity_nativeApplySettings(
     JNIEnv *, jobject, jint scale, jint tex_filter, jboolean show_fps, jint pip, jint pip_size, jint hud,
     jint volume, int speed, int aim_speed, jboolean free_camera, jboolean camera_invert_y, jboolean auto_backup,
-    jint map_size, jint map_opacity, jint msaa, jint aniso) {
+    jint map_size, jint map_opacity, jint msaa, jint aniso, jint fov,
+    jboolean gfx_fog, jint gfx_mip_bias, jint gfx_brightness, jboolean gfx_vsync) {
     g_settings.scale = std::clamp((int)scale, 0, 4);
     g_settings.tex_filter = std::clamp((int)tex_filter, 0, std::max(0, gpu::texture_filter_count() - 1));
     {
@@ -2130,6 +2139,11 @@ JNIEXPORT void JNICALL Java_org_recomp3ds_rev_RevActivity_nativeApplySettings(
     g_settings.free_camera = (free_camera == JNI_TRUE);
     g_settings.camera_invert_y = (camera_invert_y == JNI_TRUE);
     g_settings.auto_backup = (auto_backup == JNI_TRUE);
+    g_settings.fov = (fov <= 0) ? 0 : std::clamp((int)fov, 30, 200);
+    g_settings.gfx_fog = (gfx_fog == JNI_TRUE);
+    g_settings.gfx_mip_bias = std::clamp((int)gfx_mip_bias, -2, 2);
+    g_settings.gfx_brightness = std::clamp((int)gfx_brightness, 50, 150);
+    g_settings.gfx_vsync = (gfx_vsync == JNI_TRUE);
 
     frontend_set_scale_mode(g_settings.scale);
     gpu::set_texture_filter(g_settings.tex_filter);

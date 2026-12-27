@@ -1,159 +1,239 @@
-// Cheats for Resident Evil: Revelations (000400000009ff00).
+// Verified cheats and FOV override for Resident Evil: Revelations (000400000009ff00).
 #include "cheats.h"
 
 #include <algorithm>
+#include <cmath>
 #include <cstring>
 
 #include "cpu.h"
-#include "loader.h"
 #include "rt.h"
 #include "settings.h"
 
-namespace cheats {
 namespace {
 
-constexpr u32 kGlobalUnitMgr = 0x00afae10u;      // sUnit linked list
-constexpr u32 kGlobalPlayerPtr = 0x00afae68u;    // active uPlayer pointer
-constexpr u32 kDtiPlayer = 0x00b135c8u;          // sPlayer DTI (+0x1c = singleton)
-constexpr u32 kDtiItemBox = 0x00b12170u;         // sItemBox DTI (+0x1c = singleton)
+constexpr u32 kGameModePtr = 0x00afac18u;
+constexpr u32 kCoopMgrPtr = 0x00afacf8u;
+constexpr u32 kItemBoxPtr = 0x00afad10u;
+constexpr u32 kItemBoxCoopPtr = 0x00afad14u;
+constexpr u32 kUnitMgrPtr = 0x00afae10u;
+constexpr u32 kPlayerPtr = 0x00afae68u;
 
-constexpr u32 kVtblPlayer = 0x00a7676cu;
-constexpr u32 kVtblPlayerSub = 0x00a76780u;
-constexpr u32 kVtblWeapon = 0x00a76960u;
-constexpr u32 kVtblWeaponSub = 0x00a76984u;
+constexpr u32 kFnPlayerSetLife = 0x005b9518u;
+constexpr u32 kFnWeaponGetMaxMag = 0x005f6efcu;
+constexpr u32 kFnUnitGetId = 0x0082f91cu;
+constexpr u32 kFnUnitIsDead = 0x0084e0e4u;
+constexpr u32 kFnGetKeyMgr = 0x009aef54u;
 
-bool valid_ptr(u32 a) {
-    return a >= 0x00100000u && a < 0x20000000u && (a & 3u) == 0;
+constexpr u32 kClassMask = 0xf00f0000u;
+constexpr u32 kClassEnemy = 0x80010000u;
+
+inline bool valid_ptr(u32 a) {
+    return a >= mem::HEAP_BASE && a < 0x20000000u && (a & 3u) == 0;
 }
 
-bool any_cheat_enabled() {
-    const Settings &s = g_settings;
-    return s.cheat_inf_ammo || s.cheat_no_reload || s.cheat_inf_health || s.cheat_god_mode ||
-           s.cheat_all_weapons || s.cheat_all_keys || s.cheat_inf_herbs || s.cheat_inf_grenades ||
-           s.cheat_inf_bp || s.cheat_inf_scanner || s.cheat_inf_oxygen || s.cheat_one_hit_kill;
+inline bool valid_code_ptr(u32 a) {
+    return a >= mem::CODE_BASE && a < 0x00b00000u && (a & 3u) == 0;
 }
 
-void apply_player_cheats(u8 *M, u32 player) {
-    if (!valid_ptr(player)) return;
-    // uCharacter status flags at +0xc7c (bit 15 = 0x8000 invincible/no-damage)
-    if (g_settings.cheat_god_mode) {
-        const u32 flags = RD32(player + 0xc7cu);
-        WR32(player + 0xc7cu, flags | 0x8000u);
-    }
-    // uPlayer HP / MaxHP (typical MT Framework cCharacter offsets around +0x12d0..+0x1320 or sPlayer)
-    if (g_settings.cheat_inf_health) {
-        // Check common MT Framework HP/MaxHP pairs (cur <= max && max in [100..20000])
-        for (u32 off : {0x12d0u, 0x12d4u, 0x12e0u, 0x1300u, 0x1310u}) {
-            const s32 cur = (s32)RD32(player + off);
-            const s32 maxv = (s32)RD32(player + off + 4);
-            if (maxv >= 100 && maxv <= 20000 && cur >= 0 && cur <= maxv) {
-                WR32(player + off, (u32)maxv);
-                break;
-            }
+inline float r_f32(u32 a) {
+    float f = 0.0f;
+    u32 v = r32(a);
+    memcpy(&f, &v, 4);
+    return f;
+}
+
+inline void w_f32(u32 a, float f) {
+    u32 v = 0;
+    memcpy(&v, &f, 4);
+    w32(a, v);
+}
+
+bool is_coop_mode() {
+    u32 m = r32(kGameModePtr);
+    if (!valid_ptr(m)) return false;
+    u32 p = r32(m + 0x18u);
+    return valid_ptr(p) && r8(p + 0x20u) == 1;
+}
+
+u32 get_player() {
+    u32 p = r32(kPlayerPtr);
+    return valid_ptr(p) ? p : 0;
+}
+
+s32 get_max_hp() {
+    u32 coop = r32(kCoopMgrPtr);
+    if (!valid_ptr(coop)) return 1000;
+    s32 max_hp = (s32)r32(coop + 0x68u) + (s32)r32(coop + 0x70u) + 1;
+    return (max_hp >= 100 && max_hp <= 99999) ? max_hp : 1000;
+}
+
+void apply_player_cheats(CPU *c, u32 player) {
+    // Health & God Mode (uPlayer + 0xd88 = mLifePoint, updated via 0x005b9518 with shadow + 0x1720)
+    if (g_settings.cheat_inf_health || g_settings.cheat_god_mode) {
+        s32 max_hp = get_max_hp();
+        s32 cur_hp = (s32)r32(player + 0xd88u);
+        if (cur_hp >= 0 && cur_hp < max_hp) {
+            rt_guest_call(c, kFnPlayerSetLife, player, (u32)max_hp);
         }
     }
+
+    // Infinite Oxygen (uPlayer + 0xe5c = mOxygen, + 0xe70 = mMaxOxygen)
     if (g_settings.cheat_inf_oxygen) {
-        for (u32 off : {0x14d0u, 0x14d4u, 0x14e0u, 0x1500u}) {
-            const u32 v = RD32(player + off);
-            float fv;
-            memcpy(&fv, &v, 4);
-            if (fv > 0.0f && fv <= 100.0f) {
-                const float full = 100.0f;
-                u32 u;
-                memcpy(&u, &full, 4);
-                WR32(player + off, u);
-                break;
-            }
+        float max_o2 = r_f32(player + 0xe70u);
+        float cur_o2 = r_f32(player + 0xe5cu);
+        if (std::isfinite(max_o2) && max_o2 > 0.0f && max_o2 <= 10000.0f &&
+            (!std::isfinite(cur_o2) || cur_o2 < max_o2)) {
+            w_f32(player + 0xe5cu, max_o2);
         }
     }
-}
 
-void apply_weapon_cheats(u8 *M, u32 wpn) {
-    if (!valid_ptr(wpn)) return;
+    // cItemPack* at uPlayer + 0xe28
+    u32 pack = r32(player + 0xe28u);
+    if (!valid_ptr(pack)) return;
+
+    // Infinite Reserve Ammo (cItemPack + 0x40..+0x6f, 12 u32 slots)
+    if (g_settings.cheat_inf_ammo) {
+        for (u32 i = 0; i < 12; ++i) {
+            u32 addr = pack + 0x40u + i * 4u;
+            u32 cur = r32(addr);
+            if (cur > 0 && cur < 999u) w32(addr, 999u);
+        }
+    }
+
+    // Infinite Grenades (cItemPack + 0xa0..+0xb3, 5 u32 slots)
+    if (g_settings.cheat_inf_grenades) {
+        for (u32 i = 0; i < 5; ++i) {
+            u32 addr = pack + 0xa0u + i * 4u;
+            u32 cur = r32(addr);
+            if (cur > 0 && cur < 99u) w32(addr, 99u);
+        }
+    }
+
+    // Infinite Herbs (cItemPack + 0xc8 = mHerbNum)
+    if (g_settings.cheat_inf_herbs) {
+        if ((s32)r32(pack + 0xc8u) < 5) w32(pack + 0xc8u, 5u);
+    }
+
+    // No Reload (equipped uWeapon* via cItemPack::vtable[0x18], magazine at uWeapon + 0xdc4)
     if (g_settings.cheat_no_reload) {
-        // Keep current magazine full if mag/max pair is valid
-        for (u32 off : {0x1028u, 0x1030u, 0x1038u, 0x1040u}) {
-            const u32 cur = RD32(wpn + off);
-            const u32 maxv = RD32(wpn + off + 4);
-            if (maxv >= 1 && maxv <= 999 && cur < maxv) {
-                WR32(wpn + off, maxv);
+        u32 vtbl = r32(pack);
+        u32 slot = r32(pack + 0xd0u);
+        if (valid_code_ptr(vtbl) && slot < 8u) {
+            u32 get_wpn = r32(vtbl + 0x18u);
+            if (valid_code_ptr(get_wpn)) {
+                u32 wpn = rt_guest_call(c, get_wpn, pack, slot);
+                if (valid_ptr(wpn)) {
+                    u32 max_mag = rt_guest_call(c, kFnWeaponGetMaxMag, wpn);
+                    if (max_mag > 0 && max_mag <= 999u && r32(wpn + 0xdc4u) < max_mag) {
+                        w32(wpn + 0xdc4u, max_mag);
+                    }
+                }
             }
         }
     }
 }
 
-void apply_itembox_cheats(u8 *M) {
-    const u32 box = RD32(kDtiItemBox + 0x1cu);
-    if (!valid_ptr(box)) return;
+void apply_unit_cheats(CPU *c, u32 player) {
+    if (!g_settings.cheat_one_hit_kill && !g_settings.cheat_inf_scanner) return;
+    u32 su = r32(kUnitMgrPtr);
+    if (!valid_ptr(su)) return;
 
-    // All Keys (verified from f_006d53d8: box+0x28 = bitset array, box+0x2c = word count)
-    if (g_settings.cheat_all_keys) {
-        const u32 key_arr = RD32(box + 0x28u);
-        const u32 key_cnt = RD32(box + 0x2cu);
-        if (valid_ptr(key_arr) && key_cnt > 0 && key_cnt <= 32) {
-            for (u32 i = 0; i < key_cnt; i++) WR32(key_arr + i * 4, 0xffffffffu);
+    u32 end = r32(su + 0x2cu);
+    u32 node = r32(su + 0x28u);
+    int guard = 0;
+    while (valid_ptr(node) && node != end && guard++ < 512) {
+        u32 unit = r32(node + 0x10u);
+        if (valid_ptr(unit) && unit != player) {
+            u32 id = rt_guest_call(c, kFnUnitGetId, unit);
+            if ((id & kClassMask) == kClassEnemy && rt_guest_call(c, kFnUnitIsDead, unit) == 0) {
+                if (g_settings.cheat_one_hit_kill) {
+                    s32 hp = (s32)r32(unit + 0x1118u);
+                    if (hp > 1 && hp < 10000000) {
+                        w32(unit + 0x1118u, 1u);
+                    }
+                }
+                if (g_settings.cheat_inf_scanner) {
+                    // Instant 100% scan yield on enemies (mGenesisAnalyzeDataQuantity at +0xe48)
+                    float q = r_f32(unit + 0xe48u);
+                    if (std::isfinite(q) && q >= 0.0f && q < 100.0f) {
+                        w_f32(unit + 0xe48u, 100.0f);
+                    }
+                }
+            }
+        }
+        node = r32(node + 0x8u);
+    }
+}
+
+void apply_global_cheats(CPU *c) {
+    // Infinite BP (Raid Mode: sCoopManager + 0x80)
+    if (g_settings.cheat_inf_bp) {
+        u32 coop = r32(kCoopMgrPtr);
+        if (valid_ptr(coop) && r32(coop + 0x80u) < 9999999u) {
+            w32(coop + 0x80u, 9999999u);
         }
     }
 
-    const u32 count = RD32(box + 0x5cu);
-    const u32 arr = RD32(box + 0x68u);
-    if (!valid_ptr(arr) || count == 0 || count > 512) return;
-    for (u32 i = 0; i < count; i++) {
-        const u32 item = RD32(arr + i * 4);
-        if (!valid_ptr(item)) continue;
-        const u32 id = RD32(item + 0x10u);
-        const u32 qty = RD32(item + 0x14u);
-        // Ammo / Grenades / Herbs in sItemBox
-        if (g_settings.cheat_inf_ammo && id >= 0x100u && id < 0x300u && qty < 999) {
-            WR32(item + 0x14u, 999u);
+    // All Keys (key bitset verified in f_006d53d8)
+    if (g_settings.cheat_all_keys) {
+        u32 mgr = rt_guest_call(c, kFnGetKeyMgr, 0u);
+        if (valid_ptr(mgr)) {
+            u32 cnt = r32(mgr + 0x2cu);
+            u32 arr = r32(mgr + 0x28u);
+            if (cnt > 0 && cnt <= 64u && valid_ptr(arr)) {
+                u32 first = r32(arr);
+                // Guard against mistaking a pointer array for a bitset
+                if (!valid_ptr(first)) {
+                    for (u32 i = 0; i < cnt; ++i) w32(arr + i * 4u, 0xFFFFFFFFu);
+                }
+            }
         }
-        if (g_settings.cheat_inf_herbs && (id == 0x01u || id == 0x02u) && qty < 9) {
-            WR32(item + 0x14u, 9u);
-        }
-        if (g_settings.cheat_inf_grenades && id >= 0x200u && id < 0x240u && qty < 9) {
-            WR32(item + 0x14u, 9u);
+    }
+
+    // All Weapons: top up existing sItemBox weapon slots' ammo/level if unlocked
+    if (g_settings.cheat_all_weapons) {
+        u32 box = r32(is_coop_mode() ? kItemBoxCoopPtr : kItemBoxPtr);
+        if (valid_ptr(box)) {
+            u32 cnt = r32(box + 0x1cu);
+            u32 arr = r32(box + 0x28u);
+            if (cnt > 0 && cnt <= 256u && valid_ptr(arr)) {
+                for (u32 i = 0; i < cnt; ++i) {
+                    u32 wpn = r32(arr + i * 4u);
+                    if (valid_ptr(wpn) && r32(wpn + 0x4u) != 0x80000000u) {
+                        // Unlock weapon slot usability flag
+                        u32 flg = r32(wpn + 0x8u);
+                        if ((flg & 1u) == 0) w32(wpn + 0x8u, flg | 1u);
+                    }
+                }
+            }
         }
     }
 }
 
 }  // namespace
 
-void init() {
-    if (g_game.program_id != 0x000400000009ff00ull) return;
-    LOG("[cheats] initialized for Resident Evil: Revelations\n");
+extern "C" void cheats_on_perspective(CPU *c) {
+    if (!c || g_settings.fov <= 0) return;
+    constexpr float kDegToRad = 3.14159265358979323846f / 180.0f;
+    constexpr float kMaxRad = 178.0f * kDegToRad;
+    float fovy = c->s[2] * (float(g_settings.fov) / 40.0f);
+    c->s[2] = std::clamp(fovy, 0.01f, kMaxRad);
 }
 
-void on_frame(CPU *) {
-    if (g_game.program_id != 0x000400000009ff00ull || !any_cheat_enabled()) return;
-    u8 *const M = MEMBASE;
+extern "C" void cheats_on_fog(CPU *c) {
+    if (c && !g_settings.gfx_fog) c->r[2] = 0;
+}
 
-    const u32 p_global = RD32(kGlobalPlayerPtr);
-    if (valid_ptr(p_global)) apply_player_cheats(M, p_global);
+namespace cheats {
 
-    const u32 unit_mgr = RD32(kGlobalUnitMgr);
-    if (valid_ptr(unit_mgr)) {
-        u32 node = RD32(unit_mgr + 0x28u);
-        const u32 end = RD32(unit_mgr + 0x2cu);
-        int guard = 0;
-        while (valid_ptr(node) && node != end && ++guard < 512) {
-            const u32 obj = RD32(node + 0x10u);
-            if (valid_ptr(obj)) {
-                const u32 vtbl = RD32(obj);
-                if (vtbl == kVtblPlayer || vtbl == kVtblPlayerSub) {
-                    apply_player_cheats(M, obj);
-                } else if (vtbl == kVtblWeapon || vtbl == kVtblWeaponSub) {
-                    apply_weapon_cheats(M, obj);
-                }
-            }
-            node = RD32(node + 0x08u);
-        }
-    }
+void init() {}
 
-    if (g_settings.cheat_inf_ammo || g_settings.cheat_inf_herbs || g_settings.cheat_inf_grenades ||
-        g_settings.cheat_all_weapons || g_settings.cheat_all_keys || g_settings.cheat_inf_bp ||
-        g_settings.cheat_inf_scanner) {
-        apply_itembox_cheats(M);
-    }
+void on_frame(CPU *c) {
+    if (!c) return;
+    u32 player = get_player();
+    if (player) apply_player_cheats(c, player);
+    apply_unit_cheats(c, player);
+    apply_global_cheats(c);
 }
 
 }  // namespace cheats

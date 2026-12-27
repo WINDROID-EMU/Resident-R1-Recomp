@@ -1151,6 +1151,79 @@
             </div>
           </div>
 
+          <!-- Campo de Visão (FOV) -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Campo de Visão (FOV)</span>
+              <span class="option-desc">Ajusta o ângulo de visão da câmera (Padrão ou 30° até 200°).</span>
+            </div>
+            <div class="option-control">
+              <div class="slider-wrap">
+                <input id="range-fov" type="range" min="29" max="200" step="1" value="29" />
+                <span id="fov-val" class="slider-val">Padrão</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brilho da Tela -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Brilho</span>
+              <span class="option-desc">Ajusta o brilho da imagem na tela (50% a 150%).</span>
+            </div>
+            <div class="option-control">
+              <div class="slider-wrap">
+                <input id="range-brightness" type="range" min="50" max="150" step="5" value="100" />
+                <span id="brightness-val" class="slider-val">100%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nitidez / Mipmap LOD Bias -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Nitidez de Texturas (LOD Bias)</span>
+              <span class="option-desc">Controla o nível de mipmap das texturas no Vulkan.</span>
+            </div>
+            <div class="option-control">
+              <select id="select-mip-bias" class="pc-select">
+                <option value="-2">Ultra Nítido (-2)</option>
+                <option value="-1">Nítido (-1)</option>
+                <option value="0">Padrão (0)</option>
+                <option value="1">Suave (+1)</option>
+                <option value="2">Desempenho (+2)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Neblina 3D (Fog) -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Neblina 3D (Fog)</span>
+              <span class="option-desc">Ativa ou desativa a neblina atmosférica da engine do jogo.</span>
+            </div>
+            <div class="option-control">
+              <label class="switch">
+                <input id="toggle-fog" type="checkbox" checked />
+                <span class="switch-slider"></span>
+              </label>
+            </div>
+          </div>
+
+          <!-- VSync -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Sincronização Vertical (VSync)</span>
+              <span class="option-desc">Sincroniza a apresentação com a taxa de atualização da tela.</span>
+            </div>
+            <div class="option-control">
+              <label class="switch">
+                <input id="toggle-vsync" type="checkbox" checked />
+                <span class="switch-slider"></span>
+              </label>
+            </div>
+          </div>
+
           <!-- Driver de GPU -->
           <div class="option-row">
             <div class="option-meta">
@@ -1357,6 +1430,11 @@
         textureFilter: "0",
         msaa: "1",
         aniso: "4",
+        fov: 0,
+        gfx_fog: true,
+        gfx_mip_bias: "0",
+        gfx_brightness: 100,
+        gfx_vsync: true,
         driver: "system",
         customDriverName: ""
       },
@@ -1482,6 +1560,27 @@
       const selAniso = document.getElementById("select-aniso");
       if (selAniso) selAniso.value = String(appState.video.aniso || "4");
 
+      const rangeFov = document.getElementById("range-fov");
+      const lblFov = document.getElementById("fov-val");
+      if (rangeFov && lblFov) {
+        const fov = Number(appState.video.fov || 0);
+        rangeFov.value = String(fov >= 30 ? Math.min(200, fov) : 29);
+        lblFov.textContent = fov >= 30 ? `${Math.min(200, fov)}°` : "Padrão";
+      }
+      const rangeBrightness = document.getElementById("range-brightness");
+      const lblBrightness = document.getElementById("brightness-val");
+      if (rangeBrightness && lblBrightness) {
+        const br = Number(appState.video.gfx_brightness ?? 100);
+        rangeBrightness.value = String(br);
+        lblBrightness.textContent = `${br}%`;
+      }
+      const selMipBias = document.getElementById("select-mip-bias");
+      if (selMipBias) selMipBias.value = String(appState.video.gfx_mip_bias ?? "0");
+      const togFog = document.getElementById("toggle-fog");
+      if (togFog) togFog.checked = appState.video.gfx_fog !== false;
+      const togVsync = document.getElementById("toggle-vsync");
+      if (togVsync) togVsync.checked = appState.video.gfx_vsync !== false;
+
       const selDriver = document.getElementById("select-driver");
       selDriver.innerHTML = `<option value="system">Driver Padrão do Sistema</option>`;
       INSTALLED_DRIVERS.forEach(item => {
@@ -1535,6 +1634,28 @@
       });
       document.getElementById("select-aniso")?.addEventListener("change", (e) => {
         appState.video.aniso = e.target.value;
+      });
+      document.getElementById("range-fov")?.addEventListener("input", (e) => {
+        const raw = Number(e.target.value);
+        const fov = raw <= 29 ? 0 : Math.min(200, raw);
+        appState.video.fov = fov;
+        const lblFov = document.getElementById("fov-val");
+        if (lblFov) lblFov.textContent = fov > 0 ? `${fov}°` : "Padrão";
+      });
+      document.getElementById("range-brightness")?.addEventListener("input", (e) => {
+        const br = Number(e.target.value);
+        appState.video.gfx_brightness = br;
+        const lbl = document.getElementById("brightness-val");
+        if (lbl) lbl.textContent = `${br}%`;
+      });
+      document.getElementById("select-mip-bias")?.addEventListener("change", (e) => {
+        appState.video.gfx_mip_bias = e.target.value;
+      });
+      document.getElementById("toggle-fog")?.addEventListener("change", (e) => {
+        appState.video.gfx_fog = e.target.checked;
+      });
+      document.getElementById("toggle-vsync")?.addEventListener("change", (e) => {
+        appState.video.gfx_vsync = e.target.checked;
       });
 
       if (selDriver) {

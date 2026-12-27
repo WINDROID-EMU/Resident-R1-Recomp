@@ -54,6 +54,11 @@ struct Settings {
     bool stack_items = true;   // stacks in the pockets, for games whose profile has them (runtime/stacks.cpp)
     bool free_camera = true;       // the right stick turns the camera, for games whose profile has it (freecam.cpp)
     bool camera_invert_y = false;  // ...pushed up, it looks down
+    int fov = 0;                   // 0 = game default, 40..200 = vertical FOV target in degrees
+    bool gfx_fog = true;           // 3D fog enabled (cFog / 0x0075b35c)
+    int gfx_mip_bias = 0;          // Vulkan mipLodBias (-2..2)
+    int gfx_brightness = 100;      // screen brightness % (50..150)
+    bool gfx_vsync = true;         // SDL_SetRenderVSync
     // cheats (Resident Evil: Revelations)
     bool cheat_inf_ammo = false;
     bool cheat_no_reload = false;
