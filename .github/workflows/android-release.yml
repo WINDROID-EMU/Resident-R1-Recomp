@@ -35,10 +35,18 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ninja-build pkg-config
-          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
-          if [ ! -x "$SDKMANAGER" ]; then
-            SDKMANAGER="$(command -v sdkmanager)"
+          ANDROID_SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          if [ ! -d "$ANDROID_SDK" ]; then
+            SDK_BIN="$(command -v sdkmanager || true)"
+            if [ -n "$SDK_BIN" ]; then
+              ANDROID_SDK="$(dirname "$(dirname "$(dirname "$(dirname "$SDK_BIN")")")")"
+            fi
           fi
+          echo "ANDROID_HOME=$ANDROID_SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$ANDROID_SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_HOME=$ANDROID_SDK/ndk/27.2.12479018" >> "$GITHUB_ENV"
+          SDKMANAGER="$ANDROID_SDK/cmdline-tools/latest/bin/sdkmanager"
+          [ -x "$SDKMANAGER" ] || SDKMANAGER="$(command -v sdkmanager)"
           yes | "$SDKMANAGER" --licenses >/dev/null || true
           "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0" "ndk;27.2.12479018" "cmake;3.22.1"
 
@@ -61,8 +69,6 @@ jobs:
           key: deps-${{ runner.os }}-${{ hashFiles('android/build_deps.sh') }}
 
       - name: Build shaderc-prebuilt from NDK
-        env:
-          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/27.2.12479018
         run: |
           if [ ! -f android/external/shaderc-prebuilt/lib/arm64-v8a/libshaderc.a ]; then
             mkdir -p /tmp/shaderc_build/jni
@@ -82,17 +88,14 @@ jobs:
           fi
 
       - name: Build native dependencies
-        env:
-          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/27.2.12479018
         run: |
           chmod +x android/build_deps.sh android/build_apk.sh android/gradlew
           bash android/build_deps.sh
 
       - name: Build Release & Debug APKs
         working-directory: android
-        env:
-          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/27.2.12479018
         run: |
+          printf "sdk.dir=%s\ncmake.dir=%s/cmake/3.22.1\n" "$ANDROID_HOME" "$ANDROID_HOME" > local.properties
           ./gradlew --no-daemon --console=plain assembleRelease assembleDebug
           ls -lh app/build/outputs/apk/release/ app/build/outputs/apk/debug/
 
