@@ -17,6 +17,7 @@ app/.cxx/
 app/build/
 external/
 dist/
+shadercache/
 
 # Signing keys (never commit)
 app/release.jks

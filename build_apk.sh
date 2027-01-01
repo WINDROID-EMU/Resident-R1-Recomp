@@ -10,6 +10,10 @@ cd "$HERE"
 [ -f build/deps/prefix/lib/libSDL3.so ] || { echo "run ./build_deps.sh first" >&2; exit 1; }
 [ -f prebuilt/arm64-v8a/libgamecode.a ] || { echo "missing prebuilt/arm64-v8a/libgamecode.a" >&2; exit 1; }
 
+if [ -x ./precompile_shaders.sh ]; then
+  ./precompile_shaders.sh
+fi
+
 # The host's system gradle is 4.4.1; use the cached Gradle 8.12 distribution instead (or GRADLE=... to override).
 GRADLE_BIN="${GRADLE:-}"
 if [ -z "$GRADLE_BIN" ]; then

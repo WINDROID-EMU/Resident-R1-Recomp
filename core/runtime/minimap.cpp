@@ -1,11 +1,12 @@
-// Native minimap hook for Resident Evil: Revelations (000400000009ff00).
+// Native minimap overlay for Resident Evil: Revelations (000400000009ff00).
 // uGUI_Map's constructor (0x493ddc) sets vtable 0x00a4c1e4 and inherits uGUI::draw2D (0x704b00, vtable +0x74).
 #include "minimap.h"
+
+#include <SDL3/SDL.h>
 
 #include <algorithm>
 #include <chrono>
 #include <cmath>
-#include <cstring>
 #include <mutex>
 #include <vector>
 
@@ -19,41 +20,21 @@ namespace minimap {
 namespace {
 
 constexpr u32 kFnGuiDraw2D = 0x00704b00u;
-constexpr u32 kFnCGuiDraw = 0x001f0364u;
 constexpr u32 kVtblGuiMap = 0x00a4c1e4u;
 constexpr u32 kVtblGuiMapBase = 0x00a4c1d0u;
 constexpr u32 kGlobalScreenCfg = 0x00adf2f8u;
 
 std::mutex g_mu;
-u32 g_map_ugui = 0;
+bool g_map_active = false;
+u32 g_map_obj = 0;
 std::chrono::steady_clock::time_point g_map_last_seen{};
-bool g_drawn_this_top_pass = false;
 u32 g_last_top_cmd_ptr = 0;
 std::vector<u32> g_bot_menu_objs;
 u32 g_last_bot_cmd_ptr = 0;
 bool g_drawn_menu_this_top_pass = false;
 bool g_logged_capture = false;
-bool g_logged_top_draw = false;
-int g_trace_left = 0;
-u32 g_stat_top = 0;
-u32 g_stat_bot = 0;
-u32 g_stat_skip_age = 0;
-u32 g_stat_skip_flags = 0;
 
 thread_local bool t_in_minimap_call = false;
-thread_local bool t_drawing_map = false;
-
-void gui_draw_hook(CPU *c) {
-    if (!t_drawing_map) return;
-    u8 *const M = MEMBASE;
-    const u32 param = c->r[1];
-    if (param >= 0x00100000u && param < 0x20000000u && (param & 3u) == 0) {
-        const float op = std::clamp(g_settings.map_opacity / 100.0f, 0.1f, 1.0f);
-        u32 op_u;
-        memcpy(&op_u, &op, 4);
-        WR32(param + 0x68u, op_u);
-    }
-}
 
 bool valid_guest_ptr(u32 a) {
     return a >= 0x00100000u && a < 0x20000000u && (a & 3u) == 0;
@@ -108,36 +89,36 @@ void draw2d_hook(CPU *c) {
     const bool is_bottom = (vw == 320 && vh == 240) || (vw == 240 && vh == 320);
     const bool is_top = (vw == 400 && vh == 240) || (vw == 240 && vh == 400);
 
-    if (g_logged_capture && g_trace_left > 0) {
-        g_trace_left--;
-        LOG("[minimap] trace %s vtbl=0x%08x ctx=0x%08x cmd=0x%08x view=%u\n",
-            is_top ? "TOP" : (is_bottom ? "BOT" : "OTH"), vtbl, ctx, RD32(ctx + 0x14u),
-            (RD32(ctx + 0x1d4u) << 26) >> 27);
-    }
-
-    // 1. Bottom-screen pass: capture uGUI_Map (or title/load/continue menus), suppress bottom draw, arm top pass.
+    // 1. Bottom-screen pass: track active uGUI_Map (let it draw natively on bottom screen),
+    //    and capture/redirect title/load/continue menus to the top screen.
     if (is_bottom) {
         const u32 bot_cmd_ptr = RD32(ctx + 0x14u);
         std::lock_guard<std::mutex> lk(g_mu);
-        g_drawn_this_top_pass = false;
         g_drawn_menu_this_top_pass = false;
         if (bot_cmd_ptr < g_last_bot_cmd_ptr) g_bot_menu_objs.clear();
         g_last_bot_cmd_ptr = bot_cmd_ptr;
+
         if (is_map_vtbl(vtbl)) {
             g_bot_menu_objs.clear();
-            g_stat_bot++;
-            g_map_ugui = self;
-            g_map_last_seen = std::chrono::steady_clock::now();
-            if (!g_logged_capture && (RD32(self + 0x158u) & 1u) && RD32(self + 0xf4u)) {
-                g_logged_capture = true;
-                g_trace_left = 0;
-                LOG("[minimap] captured active uGUI_Map 0x%08x (vtbl=0x%08x flags=0x%08x gui=0x%08x vp=%dx%d)\n",
-                    self, vtbl, RD32(self + 0x158u), RD32(self + 0xf4u), vw, vh);
+            const u32 flags = RD32(self + 0x158u);
+            const u32 gui = RD32(self + 0xf4u);
+            if ((flags & 1u) && gui) {
+                g_map_obj = self;
+                g_map_active = true;
+                g_map_last_seen = std::chrono::steady_clock::now();
+                if (!g_logged_capture) {
+                    g_logged_capture = true;
+                    LOG("[minimap] active uGUI_Map 0x%08x (vtbl=0x%08x flags=0x%08x gui=0x%08x vp=%dx%d)\n",
+                        self, vtbl, flags, gui, vw, vh);
+                }
+            } else if (self == g_map_obj) {
+                g_map_active = false;
             }
-            c->pc = c->r[14];
             return;
         }
         if (is_title_menu_vtbl(vtbl)) {
+            g_map_active = false;
+            g_map_obj = 0;
             if (std::find(g_bot_menu_objs.begin(), g_bot_menu_objs.end(), self) == g_bot_menu_objs.end()) {
                 g_bot_menu_objs.push_back(self);
             }
@@ -147,17 +128,15 @@ void draw2d_hook(CPU *c) {
         return;
     }
 
-    // 2. Top-screen pass: run per-frame cheats, draw captured title/load/continue menus & uGUI_Map once per top pass.
+    // 2. Top-screen pass: run per-frame cheats and draw captured title/load/continue menus once per top pass.
     if (is_top && !is_map_vtbl(vtbl)) {
         const u32 cmd_ptr = RD32(ctx + 0x14u);
-        u32 map_obj = 0;
         std::vector<u32> menu_objs;
         bool draw_menu = false;
         bool run_cheats = false;
         {
             std::lock_guard<std::mutex> lk(g_mu);
             if (cmd_ptr < g_last_top_cmd_ptr) {
-                g_drawn_this_top_pass = false;
                 g_drawn_menu_this_top_pass = false;
                 run_cheats = true;
             }
@@ -166,10 +145,6 @@ void draw2d_hook(CPU *c) {
                 menu_objs = g_bot_menu_objs;
                 g_drawn_menu_this_top_pass = true;
                 draw_menu = true;
-            }
-            if (!g_drawn_this_top_pass && g_map_ugui) {
-                map_obj = g_map_ugui;
-                g_drawn_this_top_pass = true;
             }
         }
         if (run_cheats) cheats::on_frame(c);
@@ -205,84 +180,6 @@ void draw2d_hook(CPU *c) {
                 WR32(scr_cfg + 0x84u, saved_off_y);
             }
         }
-        if (!map_obj) return;
-
-        if (!valid_guest_ptr(map_obj) || !is_map_vtbl(RD32(map_obj))) return;
-        const u32 flags = RD32(map_obj + 0x158u);
-        if (!(flags & 1u) || !RD32(map_obj + 0xf4u)) {
-            g_stat_skip_flags++;
-            return;
-        }
-        g_stat_top++;
-        if ((g_stat_top % 60) == 1) {
-            auto f32 = [&](u32 a) {
-                u32 u = RD32(a);
-                float v;
-                memcpy(&v, &u, 4);
-                return v;
-            };
-            LOG("[minimap] stat top=%u bot=%u skip_age=%u skip_flags=%u pos=(%.2f,%.2f,ang=%.2f)\n",
-                g_stat_top, g_stat_bot, g_stat_skip_age, g_stat_skip_flags,
-                f32(map_obj + 0x1a0u), f32(map_obj + 0x1a4u), f32(map_obj + 0x1a8u));
-        }
-
-        const u32 scr_cfg = RD32(kGlobalScreenCfg);
-        if (!valid_guest_ptr(scr_cfg)) return;
-
-        const float scale = 0.42f * (std::clamp(g_settings.map_size, 40, 250) / 100.0f);
-        const s32 scaled_w = std::max(vw, (int)std::lround((float)vw / scale));
-        const s32 scaled_h = std::max(vh, (int)std::lround((float)vh / scale));
-
-        // Logical 400x240 space (default top-right corner, or custom dragged position).
-        const float map_w_top = 320.0f * scale;
-        const float map_h_top = 240.0f * scale;
-        const float top_x = g_settings.map_x >= 0
-            ? std::clamp((float)g_settings.map_x, 0.0f, std::max(0.0f, 400.0f - map_w_top))
-            : (400.0f - map_w_top - 6.0f);
-        const float top_y = g_settings.map_y >= 0
-            ? std::clamp((float)g_settings.map_y, 0.0f, std::max(0.0f, 240.0f - map_h_top))
-            : 6.0f;
-        const s32 off_x = (s32)std::lround(top_x / scale);
-        const s32 off_y = (s32)std::lround((top_y - 84.0f) / scale);
-
-        const u32 saved_x1 = RD32(ctx + 0x134u);
-        const u32 saved_y1 = RD32(ctx + 0x138u);
-        const u32 saved_flags = flags;
-        const u32 saved_scr70 = RD32(scr_cfg + 0x70u);
-        const u32 saved_off_x = RD32(scr_cfg + 0x80u);
-        const u32 saved_off_y = RD32(scr_cfg + 0x84u);
-
-        const u32 ctx_view = (RD32(ctx + 0x1d4u) << 26) >> 27;
-        const u32 patched_scr70 = (saved_scr70 & ~0x0000ff00u) | ((ctx_view & 0xffu) << 8);
-
-        if (!g_logged_top_draw) {
-            g_logged_top_draw = true;
-            LOG("[minimap] drawing on top (%dx%d): scale=%.2f scaled=%dx%d off=(%d,%d) ctx_view=%u scr70=0x%08x\n",
-                vw, vh, scale, scaled_w, scaled_h, off_x, off_y, ctx_view, saved_scr70);
-        }
-
-        WR32(ctx + 0x134u, (u32)(x0 + scaled_w));
-        WR32(ctx + 0x138u, (u32)(y0 + scaled_h));
-        WR32(map_obj + 0x158u, saved_flags | 0x10000u);  // DualScreen bit
-        WR32(scr_cfg + 0x70u, patched_scr70);
-        WR32(scr_cfg + 0x80u, (u32)off_x);
-        WR32(scr_cfg + 0x84u, (u32)off_y);
-
-        t_in_minimap_call = true;
-        t_drawing_map = true;
-        rt_guest_call(c, kFnGuiDraw2D, map_obj, param);
-        t_drawing_map = false;
-        t_in_minimap_call = false;
-
-        WR32(ctx + 0x134u, saved_x1);
-        WR32(ctx + 0x138u, saved_y1);
-        WR32(map_obj + 0x158u, saved_flags);
-        WR32(scr_cfg + 0x70u, saved_scr70);
-        WR32(scr_cfg + 0x80u, saved_off_x);
-        WR32(scr_cfg + 0x84u, saved_off_y);
-
-        std::lock_guard<std::mutex> lk(g_mu);
-        g_last_top_cmd_ptr = RD32(ctx + 0x14u);
     }
 }
 
@@ -291,8 +188,93 @@ void draw2d_hook(CPU *c) {
 void init() {
     if (g_game.program_id != 0x000400000009ff00ull) return;
     rt_add_dispatch_hook(kFnGuiDraw2D, draw2d_hook);
-    rt_add_dispatch_hook(kFnCGuiDraw, gui_draw_hook);
-    LOG("[minimap] hooked uGUI::draw2D (0x%08x) for uGUI_Map (0x%08x)\n", kFnGuiDraw2D, kVtblGuiMap);
+    LOG("[minimap] hooked uGUI::draw2D (0x%08x) for uGUI_Map overlay (0x%08x)\n", kFnGuiDraw2D, kVtblGuiMap);
+}
+
+bool is_active() {
+    if (g_game.program_id != 0x000400000009ff00ull) return false;
+    std::lock_guard<std::mutex> lk(g_mu);
+    if (!g_map_active) return false;
+    return (std::chrono::steady_clock::now() - g_map_last_seen) < std::chrono::milliseconds(1500);
+}
+
+void draw(SDL_Renderer *r, SDL_Texture *bottom, const SDL_FRect &top_r) {
+    if (!r || !bottom || top_r.w <= 0 || top_r.h <= 0 || !is_active()) return;
+
+    // Exact map viewport inside the 320x240 bottom screen (excludes weapon/item slots and MENU tab).
+    constexpr float kMapSrcX = 93.0f;
+    constexpr float kMapSrcY = 84.0f;
+    constexpr float kMapSrcW = 197.0f;
+    constexpr float kMapSrcH = 148.0f;
+
+    const float s = bottom->w / 320.0f;
+    const SDL_FRect src{kMapSrcX * s, kMapSrcY * s, kMapSrcW * s, kMapSrcH * s};
+
+    const float scale = 0.42f * (std::clamp(g_settings.map_size, 40, 250) / 100.0f);
+    const float mw = 320.0f * scale;
+    const float mh = mw * (kMapSrcH / kMapSrcW);
+    const float top_x = g_settings.map_x >= 0
+        ? std::clamp((float)g_settings.map_x, 0.0f, std::max(0.0f, 400.0f - mw))
+        : (400.0f - mw - 6.0f);
+    const float top_y = g_settings.map_y >= 0
+        ? std::clamp((float)g_settings.map_y, 0.0f, std::max(0.0f, 240.0f - mh))
+        : 6.0f;
+
+    const SDL_FRect dst{
+        top_r.x + (top_x / 400.0f) * top_r.w,
+        top_r.y + (top_y / 240.0f) * top_r.h,
+        (mw / 400.0f) * top_r.w,
+        (mh / 240.0f) * top_r.h,
+    };
+
+    static SDL_Texture *map_tex = nullptr;
+    static int map_tex_w = 0, map_tex_h = 0;
+    const int sw = std::max(1, (int)std::lround(src.w));
+    const int sh = std::max(1, (int)std::lround(src.h));
+    if (!map_tex || map_tex_w != sw || map_tex_h != sh) {
+        if (map_tex) SDL_DestroyTexture(map_tex);
+        map_tex = SDL_CreateTexture(r, SDL_PIXELFORMAT_ABGR8888, SDL_TEXTUREACCESS_TARGET, sw, sh);
+        map_tex_w = sw;
+        map_tex_h = sh;
+    }
+
+    const float opacity = std::clamp(g_settings.map_opacity / 100.0f, 0.1f, 1.0f);
+    SDL_Texture *draw_tex = bottom;
+    const SDL_FRect *draw_src = &src;
+
+    if (map_tex) {
+        // Flatten bottom texture onto an opaque-alpha target so PICA render-target alpha
+        // variations never cause alternating shadows/brightness across frames.
+        static const SDL_BlendMode kCopyRgbOpaqueAlpha = SDL_ComposeCustomBlendMode(
+            SDL_BLENDFACTOR_ONE, SDL_BLENDFACTOR_ZERO, SDL_BLENDOPERATION_ADD,
+            SDL_BLENDFACTOR_ONE, SDL_BLENDFACTOR_ONE, SDL_BLENDOPERATION_MAXIMUM);
+
+        SDL_Texture *prev_target = SDL_GetRenderTarget(r);
+        SDL_SetRenderTarget(r, map_tex);
+        SDL_SetRenderDrawBlendMode(r, SDL_BLENDMODE_NONE);
+        SDL_SetRenderDrawColor(r, 0, 0, 0, 255);
+        SDL_RenderClear(r);
+        SDL_SetTextureBlendMode(bottom, kCopyRgbOpaqueAlpha != SDL_BLENDMODE_INVALID ? kCopyRgbOpaqueAlpha : SDL_BLENDMODE_NONE);
+        SDL_SetTextureScaleMode(bottom, SDL_SCALEMODE_LINEAR);
+        SDL_SetTextureAlphaModFloat(bottom, 1.0f);
+        SDL_RenderTexture(r, bottom, &src, nullptr);
+        SDL_SetTextureBlendMode(bottom, SDL_BLENDMODE_NONE);
+        SDL_SetRenderTarget(r, prev_target);
+
+        draw_tex = map_tex;
+        draw_src = nullptr;
+    }
+
+    SDL_SetTextureBlendMode(draw_tex, SDL_BLENDMODE_BLEND);
+    SDL_SetTextureScaleMode(draw_tex, SDL_SCALEMODE_LINEAR);
+    SDL_SetTextureAlphaModFloat(draw_tex, opacity);
+    SDL_RenderTexture(r, draw_tex, draw_src, &dst);
+    SDL_SetTextureAlphaModFloat(draw_tex, 1.0f);
+    SDL_SetTextureBlendMode(draw_tex, SDL_BLENDMODE_NONE);
+
+    SDL_SetRenderDrawBlendMode(r, SDL_BLENDMODE_BLEND);
+    SDL_SetRenderDrawColorFloat(r, 0.7f, 0.85f, 0.9f, 0.45f * opacity);
+    SDL_RenderRect(r, &dst);
 }
 
 }  // namespace minimap

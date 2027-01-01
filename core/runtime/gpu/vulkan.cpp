@@ -13,6 +13,8 @@
 // - Unified memory: what the CPU writes for the GPU (vertices, uniforms, LUTs, uploads) goes through host-visible
 //   chunks (arena()), what the CPU reads back through host-cached buffers.
 #ifdef __ANDROID__
+#include <SDL3/SDL_iostream.h>
+
 #include "gpu/vk_android.h"
 #include "settings.h"
 #endif
@@ -464,8 +466,98 @@ constexpr VkImageUsageFlags kUpscaledUsage = VK_IMAGE_USAGE_SAMPLED_BIT | VK_IMA
 constexpr VkImageUsageFlags kTexUsage = VK_IMAGE_USAGE_SAMPLED_BIT | VK_IMAGE_USAGE_TRANSFER_DST_BIT |
                                         VK_IMAGE_USAGE_TRANSFER_SRC_BIT;
 
-// ---------------------------------------------------------------- shaders
+// ---------------------------------------------------------------- shaders & SPIR-V cache
+constexpr u32 kVkspMagic = 0x50534B56;  // "VKSP"
+constexpr u32 kVkspVersion = 1;
+std::mutex &spv_mtx = *new std::mutex;
+std::unordered_map<u64, std::vector<u32>> &spv_cache = *new std::unordered_map<u64, std::vector<u32>>;
+FILE *spv_log = nullptr;
+u32 spv_hits = 0, spv_misses = 0;
+
+u64 spv_key(const std::string &src, shaderc_shader_kind kind) {
+    return fnv64(src) ^ ((u64)(u32)kind << 56);
+}
+
+size_t load_vksp_bytes(const void *data, size_t size) {
+    if (!data || size < 8) return 0;
+    const u8 *p = (const u8 *)data;
+    u32 magic = 0, ver = 0;
+    memcpy(&magic, p, 4);
+    memcpy(&ver, p + 4, 4);
+    if (magic != kVkspMagic || ver != kVkspVersion) return 0;
+    size_t off = 8, loaded = 0;
+    std::lock_guard<std::mutex> lk(spv_mtx);
+    while (off + 12 <= size) {
+        u64 key = 0;
+        u32 words = 0;
+        memcpy(&key, p + off, 8);
+        memcpy(&words, p + off + 8, 4);
+        off += 12;
+        const size_t bytes = (size_t)words * 4;
+        if (!words || off + bytes > size) break;
+        std::vector<u32> spv(words);
+        memcpy(spv.data(), p + off, bytes);
+        spv_cache[key] = std::move(spv);
+        off += bytes;
+        loaded++;
+    }
+    return loaded;
+}
+
+size_t load_vksp_file(const std::string &path) {
+    FILE *f = fopen(path.c_str(), "rb");
+    if (!f) return 0;
+    std::vector<u8> buf;
+    u8 tmp[65536];
+    size_t n;
+    while ((n = fread(tmp, 1, sizeof tmp, f)) > 0) buf.insert(buf.end(), tmp, tmp + n);
+    fclose(f);
+    return load_vksp_bytes(buf.data(), buf.size());
+}
+
+void spv_cache_init() {
+    size_t bundled = 0;
+#ifdef __ANDROID__
+    size_t asset_sz = 0;
+    if (void *asset = SDL_LoadFile("shaders.vkspv", &asset_sz)) {
+        bundled = load_vksp_bytes(asset, asset_sz);
+        SDL_free(asset);
+    }
+#endif
+    if (!g_game.dir.empty()) bundled += load_vksp_file(g_game.dir + "/shaders.vkspv");
+    char tid[20];
+    snprintf(tid, sizeof tid, "%016llx", (unsigned long long)g_game.program_id);
+    const std::string dir = g_save_base + "/shadercache";
+    std::error_code ec;
+    std::filesystem::create_directories(dir, ec);
+    const std::string user_path = dir + "/" + tid + ".vkspv";
+    const size_t user_loaded = load_vksp_file(user_path);
+    {
+        std::lock_guard<std::mutex> lk(spv_mtx);
+        if (user_loaded == 0) {
+            spv_log = fopen(user_path.c_str(), "wb");
+            if (spv_log) {
+                const u32 hdr[2] = {kVkspMagic, kVkspVersion};
+                fwrite(hdr, 4, 2, spv_log);
+                fflush(spv_log);
+            }
+        } else {
+            spv_log = fopen(user_path.c_str(), "ab");
+        }
+    }
+    LOG("gpu vulkan: SPIR-V cache ready (%zu bundled, %zu cached in %s)\n", bundled, user_loaded, user_path.c_str());
+}
+
 std::vector<u32> compile_glsl(const std::string &src, shaderc_shader_kind kind, const char *name) {
+    const u64 k = spv_key(src, kind);
+    {
+        std::lock_guard<std::mutex> lk(spv_mtx);
+        auto it = spv_cache.find(k);
+        if (it != spv_cache.end()) {
+            spv_hits++;
+            return it->second;
+        }
+    }
     thread_local shaderc_compiler_t sc = shaderc_compiler_initialize();
     thread_local shaderc_compile_options_t opt = [] {
         shaderc_compile_options_t o = shaderc_compile_options_initialize();
@@ -478,6 +570,15 @@ std::vector<u32> compile_glsl(const std::string &src, shaderc_shader_kind kind, 
         const size_t n = shaderc_result_get_length(r);
         spv.resize(n / 4);
         memcpy(spv.data(), shaderc_result_get_bytes(r), n);
+        std::lock_guard<std::mutex> lk(spv_mtx);
+        spv_misses++;
+        if (spv_cache.emplace(k, spv).second && spv_log) {
+            const u32 words = (u32)spv.size();
+            fwrite(&k, sizeof k, 1, spv_log);
+            fwrite(&words, sizeof words, 1, spv_log);
+            fwrite(spv.data(), 4, words, spv_log);
+            fflush(spv_log);
+        }
     } else {
         LOG("gpu vulkan: %s does not compile:\n%s\n%s\n", name, shaderc_result_get_error_message(r), src.c_str());
     }
@@ -1423,7 +1524,7 @@ void pipe_worker() {
 void start_workers() {  // (pipe_mtx held)
     if (pipe_workers) return;
 #ifdef __ANDROID__
-    pipe_workers = 2;
+    pipe_workers = (int)std::clamp(std::thread::hardware_concurrency() / 2, 2u, 4u);
 #else
     pipe_workers = (int)std::clamp(std::thread::hardware_concurrency() / 2, 2u, 6u);
 #endif
@@ -1494,11 +1595,7 @@ void vs_compile_async(VsKern *k, std::string blob) {
     static bool started = false;
     if (!started) {
         started = true;
-#ifdef __ANDROID__
-        std::thread(vs_worker).detach();
-#else
         for (int i = 0; i < 2; i++) std::thread(vs_worker).detach();
-#endif
     }
     vs_queue.emplace_back(k, std::move(blob));
     vs_queue_cv.notify_one();
@@ -2276,6 +2373,7 @@ bool vk_init() {
     const char *be = getenv("GPU_BACKEND");
     if (be && (!strcmp(be, "sw") || !strcmp(be, "metal"))) return false;
     if (!init_device()) return false;
+    spv_cache_init();
     // shaders
     vs_module = make_module(compile_glsl(kVkVertexGLSL, shaderc_vertex_shader, "vertex shader"));
     full_module = make_module(compile_glsl(kVkFullGLSL, shaderc_vertex_shader, "full-screen vertex shader"));
@@ -3489,6 +3587,65 @@ bool vk_get_display_image(int screen, const u32 **rgba, int *w, int *h) {
     return vk_get_display_image_for(addr, 0, screen ? 320 : 400, rgba, w, h);
 }
 
+int vulkan_emit_shaders(int argc, char **argv) {
+    if (argc < 1) {
+        fprintf(stderr, "usage: --emit-shaders <outdir> [pipelines.bin / vsprograms.bin ...]\n");
+        return 1;
+    }
+    const std::filesystem::path out = argv[0];
+    std::filesystem::create_directories(out);
+    std::unordered_map<std::string, std::string> files;
+    files["vs.vert"] = kVkVertexGLSL;
+    files["full.vert"] = kVkFullGLSL;
+    files["restore_color.frag"] = kVkRestoreColorGLSL;
+    files["restore_depth.frag"] = kVkRestoreDepthGLSL;
+    files["restore_depth_only.frag"] = kVkRestoreDepthOnlyGLSL;
+    files["restore_stencil_bit.frag"] = kVkRestoreStencilBitGLSL;
+    const char *ksrc[K_COUNT] = {kVkRotGLSL,      kVkEncGLSL,   kVkDecGLSL,  kVkDecDepthGLSL,
+                                 kVkEncDepthGLSL, kVkTconvGLSL, kVkXferGLSL, kVkSnapGLSL};
+    const char *kname[K_COUNT] = {"k_rot", "k_enc", "k_dec", "k_dec_depth", "k_enc_depth", "k_tconv", "k_xfer", "k_snap"};
+    for (int i = 0; i < K_COUNT; i++) files[std::string(kname[i]) + ".comp"] = std::string(kVkKernelHead) + ksrc[i];
+    const char *tfname[kVkTfKernCount] = {"tf_sharp", "tf_smooth", "tf_levels"};
+    for (int i = 0; i < kVkTfKernCount; i++)
+        files[std::string(tfname[i]) + ".comp"] = vk_texfilter_glsl((VkTfKernel)i);
+    size_t nkeys = 0;
+    for (int i = 1; i < argc; i++) {
+        const std::vector<std::string> progs = read_blobs(argv[i], kVsMagic, kVsVersion);
+        if (!progs.empty()) {
+            for (const auto &b : progs) {
+                VsBlob v;
+                if (!parse_vs_blob(b, v)) continue;
+                ShaderProgram *p = shader_decode(v.code.data(), v.code_size, v.swz.data());
+                std::string src = v.spec ? shader_glsl_spec(p, v.entry, v.sp.b, v.sp.iu) : std::string();
+                if (src.empty()) src = shader_glsl(p, v.entry);
+                shader_free(p);
+                if (src.empty()) continue;
+                char name[32];
+                snprintf(name, sizeof name, "vs_%016llx.comp", (unsigned long long)fnv64(src));
+                files[name] = std::string(kVkVsCommonGLSL) + src;
+            }
+            continue;
+        }
+        const std::vector<std::string> keys = read_keys(argv[i]);
+        for (const auto &k : keys) {
+            const std::string src = gen_fs(decode_key(k), {ShaderLang::GLSL, false, 1});
+            files[fs_name(src) + ".frag"] = src;
+            nkeys++;
+        }
+    }
+    size_t written = 0;
+    for (auto &[name, s] : files) {
+        const auto p = out / name;
+        if (FILE *f = fopen(p.c_str(), "wb")) {
+            fwrite(s.data(), 1, s.size(), f);
+            fclose(f);
+            written++;
+        }
+    }
+    printf("emit-shaders (vulkan): %zu pipelines, %zu GLSL shaders written to %s\n", nkeys, written, out.c_str());
+    return 0;
+}
+
 const HwBackend *vulkan_backend() {
     static const HwBackend b = {
         .name = "vulkan",
@@ -3520,7 +3677,7 @@ const HwBackend *vulkan_backend() {
         .texture_filter_name = vk_texture_filter_name,
         .set_clear_after_top_transfer = vk_set_clear_after_top_transfer,
         .set_key_black_bottom = vk_set_key_black_bottom,
-        .emit_shaders = nullptr,
+        .emit_shaders = vulkan_emit_shaders,
         .present_device = vk_present_device,
         .present_image_create = vk_present_image_create,
         .present_image_destroy = vk_present_image_destroy,

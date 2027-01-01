@@ -27,6 +27,7 @@
 #include "kernel.h"
 #include "loader.h"
 #include "hud.h"
+#include "minimap.h"
 #include "onescreen.h"
 #include "profile.h"
 #include "menu.h"
@@ -1233,6 +1234,7 @@ static void present() {
     // the HUD over the top screen: the bottom screen's information when it is out of sight (or always)
     const bool bottom_seen = window2 || (pl.bottom.w && (pl.pip != 1 || pl.alpha > 0.5f));
     if (pl.top.w && pl.pip != 0 && (g_settings.hud == 2 || (g_settings.hud == 1 && !bottom_seen))) hud::draw(renderer, pl.top);
+    if (pl.top.w && pl.pip != 0 && !bottom_seen) minimap::draw(renderer, t_bottom, pl.top);
     onescreen::draw(renderer, t_bottom, f);
     if (touch::enabled() && !menu::is_open() && !menu::keyboard_open()) touch::draw();
     menu::draw();
