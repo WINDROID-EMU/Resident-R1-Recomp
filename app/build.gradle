@@ -7,12 +7,18 @@ android {
     compileSdk 35
     ndkVersion '27.2.12479018'
 
+    def keystorePropsFile = rootProject.file('keystore.properties')
+    def keystoreProps = new Properties()
+    if (keystorePropsFile.exists()) {
+        keystoreProps.load(new FileInputStream(keystorePropsFile))
+    }
+
     defaultConfig {
         applicationId 'org.recomp3ds.rev'
         minSdk 28
         targetSdk 35
-        versionCode 1
-        versionName '1.0'
+        versionCode(project.hasProperty('appVersionCode') ? project.property('appVersionCode').toInteger() : 1)
+        versionName(project.hasProperty('appVersionName') ? project.property('appVersionName').toString() : '1.0.0')
         ndk {
             abiFilters 'arm64-v8a'
         }
@@ -31,14 +37,37 @@ android {
         }
     }
 
+    signingConfigs {
+        release {
+            def envStore = System.getenv('KEYSTORE_FILE')
+            if (envStore && file(envStore).exists()) {
+                storeFile file(envStore)
+                storePassword System.getenv('KEYSTORE_PASSWORD')
+                keyAlias System.getenv('KEY_ALIAS')
+                keyPassword System.getenv('KEY_PASSWORD')
+            } else if (keystoreProps.containsKey('storeFile') && file(keystoreProps.getProperty('storeFile')).exists()) {
+                storeFile file(keystoreProps.getProperty('storeFile'))
+                storePassword keystoreProps.getProperty('storePassword')
+                keyAlias keystoreProps.getProperty('keyAlias')
+                keyPassword keystoreProps.getProperty('keyPassword')
+            }
+        }
+    }
+
     buildTypes {
         debug {
             minifyEnabled false
+            if (signingConfigs.release.storeFile != null) {
+                signingConfig signingConfigs.release
+            }
         }
         release {
             minifyEnabled false
-            // signed with the local debug key so the APK installs without further setup
-            signingConfig signingConfigs.debug
+            if (signingConfigs.release.storeFile != null) {
+                signingConfig signingConfigs.release
+            } else {
+                signingConfig signingConfigs.debug
+            }
         }
     }
 

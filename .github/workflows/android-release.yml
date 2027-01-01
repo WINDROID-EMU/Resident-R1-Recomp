@@ -53,7 +53,7 @@ jobs:
       - name: Fetch external native sources
         run: |
           mkdir -p external
-          [ -d external/SDL ] || git clone --depth 1 https://github.com/libsdl-org/SDL.git external/SDL
+          [ -d external/SDL ] || git clone --depth 1 --branch release-3.4.22 https://github.com/libsdl-org/SDL.git external/SDL
           [ -d external/freetype ] || git clone --depth 1 --branch VER-2-13-3 https://gitlab.freedesktop.org/freetype/freetype.git external/freetype
           [ -d external/harfbuzz ] || git clone --depth 1 --branch 10.1.0 https://github.com/harfbuzz/harfbuzz.git external/harfbuzz
           [ -d external/volk ] || git clone --depth 1 https://github.com/zeux/volk.git external/volk
@@ -66,7 +66,7 @@ jobs:
           path: |
             build/deps
             external/shaderc-prebuilt
-          key: deps-${{ runner.os }}-${{ hashFiles('build_deps.sh') }}
+          key: deps-sdl3.4.22-${{ runner.os }}-${{ hashFiles('build_deps.sh') }}
 
       - name: Build shaderc-prebuilt from NDK
         run: |
@@ -93,9 +93,23 @@ jobs:
           bash build_deps.sh
 
       - name: Build Release & Debug APKs
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           printf "sdk.dir=%s\ncmake.dir=%s/cmake/3.22.1\n" "$ANDROID_HOME" "$ANDROID_HOME" > local.properties
-          ./gradlew --no-daemon --console=plain assembleRelease assembleDebug
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > app/release.jks
+            export KEYSTORE_FILE="$PWD/app/release.jks"
+          fi
+          TAG_NAME="${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || inputs.release_tag }}"
+          VER_NAME="${TAG_NAME#v}"
+          [ -n "$VER_NAME" ] || VER_NAME="1.0.0"
+          ./gradlew --no-daemon --console=plain assembleRelease assembleDebug \
+            -PappVersionCode="${{ github.run_number }}" \
+            -PappVersionName="$VER_NAME"
           ls -lh app/build/outputs/apk/release/ app/build/outputs/apk/debug/
 
       - name: Upload APK artifacts

@@ -72,6 +72,8 @@ public class TitleActivity extends Activity {
             askedPermissionOnLaunch = true;
             requestStoragePermission();
         }
+
+        AppUpdater.checkAndInstallUpdate(this);
     }
 
     @Override

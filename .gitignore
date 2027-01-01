@@ -17,3 +17,7 @@ app/.cxx/
 app/build/
 external/
 dist/
+
+# Signing keys (never commit)
+app/release.jks
+keystore.properties
