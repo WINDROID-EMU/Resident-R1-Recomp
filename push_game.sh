@@ -6,7 +6,7 @@ set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 PKG=org.recomp3ds.rev
-DATA="${REV_DATA:-$HERE/../3dsrecomp/data/rev}"
+DATA="${REV_DATA:-$HERE/data}"
 DEST="/sdcard/Android/data/$PKG/files/game"
 SERIAL="${ANDROID_SERIAL:-${1:-}}"
 ADB=(adb)

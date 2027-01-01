@@ -52,25 +52,25 @@ jobs:
 
       - name: Fetch external native sources
         run: |
-          mkdir -p android/external
-          [ -d android/external/SDL ] || git clone --depth 1 https://github.com/libsdl-org/SDL.git android/external/SDL
-          [ -d android/external/freetype ] || git clone --depth 1 --branch VER-2-13-3 https://gitlab.freedesktop.org/freetype/freetype.git android/external/freetype
-          [ -d android/external/harfbuzz ] || git clone --depth 1 --branch 10.1.0 https://github.com/harfbuzz/harfbuzz.git android/external/harfbuzz
-          [ -d android/external/volk ] || git clone --depth 1 https://github.com/zeux/volk.git android/external/volk
-          [ -d android/external/vulkan-headers ] || git clone --depth 1 https://github.com/KhronosGroup/Vulkan-Headers.git android/external/vulkan-headers
-          [ -d android/external/libadrenotools ] || git clone --depth 1 --recursive https://github.com/bylaws/libadrenotools.git android/external/libadrenotools
+          mkdir -p external
+          [ -d external/SDL ] || git clone --depth 1 https://github.com/libsdl-org/SDL.git external/SDL
+          [ -d external/freetype ] || git clone --depth 1 --branch VER-2-13-3 https://gitlab.freedesktop.org/freetype/freetype.git external/freetype
+          [ -d external/harfbuzz ] || git clone --depth 1 --branch 10.1.0 https://github.com/harfbuzz/harfbuzz.git external/harfbuzz
+          [ -d external/volk ] || git clone --depth 1 https://github.com/zeux/volk.git external/volk
+          [ -d external/vulkan-headers ] || git clone --depth 1 https://github.com/KhronosGroup/Vulkan-Headers.git external/vulkan-headers
+          [ -d external/libadrenotools ] || git clone --depth 1 --recursive https://github.com/bylaws/libadrenotools.git external/libadrenotools
 
       - name: Cache native dependencies (SDL3, FreeType, HarfBuzz, shaderc)
         uses: actions/cache@v4
         with:
           path: |
-            android/build/deps
-            android/external/shaderc-prebuilt
-          key: deps-${{ runner.os }}-${{ hashFiles('android/build_deps.sh') }}
+            build/deps
+            external/shaderc-prebuilt
+          key: deps-${{ runner.os }}-${{ hashFiles('build_deps.sh') }}
 
       - name: Build shaderc-prebuilt from NDK
         run: |
-          if [ ! -f android/external/shaderc-prebuilt/lib/arm64-v8a/libshaderc.a ]; then
+          if [ ! -f external/shaderc-prebuilt/lib/arm64-v8a/libshaderc.a ]; then
             mkdir -p /tmp/shaderc_build/jni
             cat > /tmp/shaderc_build/jni/Application.mk << 'EOF'
           APP_ABI := arm64-v8a
@@ -82,18 +82,17 @@ jobs:
               APP_BUILD_SCRIPT="$ANDROID_NDK_HOME/sources/third_party/shaderc/Android.mk" \
               NDK_APPLICATION_MK=/tmp/shaderc_build/jni/Application.mk \
               libshaderc_combined
-            mkdir -p android/external/shaderc-prebuilt/lib/arm64-v8a android/external/shaderc-prebuilt/include
-            cp -f /tmp/shaderc_build/libs/c++_static/arm64-v8a/libshaderc.a android/external/shaderc-prebuilt/lib/arm64-v8a/libshaderc.a
-            cp -rf "$ANDROID_NDK_HOME/sources/third_party/shaderc/libshaderc/include/shaderc" android/external/shaderc-prebuilt/include/
+            mkdir -p external/shaderc-prebuilt/lib/arm64-v8a external/shaderc-prebuilt/include
+            cp -f /tmp/shaderc_build/libs/c++_static/arm64-v8a/libshaderc.a external/shaderc-prebuilt/lib/arm64-v8a/libshaderc.a
+            cp -rf "$ANDROID_NDK_HOME/sources/third_party/shaderc/libshaderc/include/shaderc" external/shaderc-prebuilt/include/
           fi
 
       - name: Build native dependencies
         run: |
-          chmod +x android/build_deps.sh android/build_apk.sh android/gradlew
-          bash android/build_deps.sh
+          chmod +x build_deps.sh build_apk.sh gradlew
+          bash build_deps.sh
 
       - name: Build Release & Debug APKs
-        working-directory: android
         run: |
           printf "sdk.dir=%s\ncmake.dir=%s/cmake/3.22.1\n" "$ANDROID_HOME" "$ANDROID_HOME" > local.properties
           ./gradlew --no-daemon --console=plain assembleRelease assembleDebug
@@ -104,8 +103,8 @@ jobs:
         with:
           name: re-revelations-android-apks
           path: |
-            android/app/build/outputs/apk/release/*.apk
-            android/app/build/outputs/apk/debug/*.apk
+            app/build/outputs/apk/release/*.apk
+            app/build/outputs/apk/debug/*.apk
 
       - name: Publish GitHub Release
         if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.release_tag != '')
@@ -115,5 +114,5 @@ jobs:
           name: Resident Evil Revelations Recomp ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || inputs.release_tag }}
           generate_release_notes: true
           files: |
-            android/app/build/outputs/apk/release/*.apk
-            android/app/build/outputs/apk/debug/*.apk
+            app/build/outputs/apk/release/*.apk
+            app/build/outputs/apk/debug/*.apk

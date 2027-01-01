@@ -3,19 +3,17 @@ Rev.3ds
 *.3ds
 *.cia
 *.cci
+data/
 work/
 .cloud-attachments/
 .freebuff/
 *.log
 
 # Android build artifacts
-android/local.properties
-android/build/
-android/.gradle/
-android/app/.cxx/
-android/app/build/
-android/external/
-
-# Nested git repo metadata
-3dsrecomp/.git
-3dsrecomp/.git.bak/
+local.properties
+build/
+.gradle/
+app/.cxx/
+app/build/
+external/
+dist/
