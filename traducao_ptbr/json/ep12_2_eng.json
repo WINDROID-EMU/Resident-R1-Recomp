@@ -1,0 +1,395 @@
+{
+  "file": "ep12_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "dummy_13_01",
+      "original": "<CNTR>\"A martyr who died for the\r\n<CNTR>Veltro cause.\"",
+      "translation": "<CNTR>\"Um mártir que morreu pela\r\n<CNTR>causa da Veltro.\""
+    },
+    {
+      "index": 2,
+      "label": "dummy_19_01",
+      "original": "<CNTR>\"This one was of a strong will.\r\n<CNTR>He almost fought off his mutation.\"",
+      "translation": "<CNTR>\"Este tinha uma vontade forte.\r\n<CNTR>Quase venceu sua mutação.\""
+    },
+    {
+      "index": 3,
+      "label": "dummy_20_01",
+      "original": "<CNTR>\"Not only loyal to Veltro, but also a\r\n<CNTR>loyal friend. R.I.P.\"",
+      "translation": "<CNTR>\"Não apenas leal à Veltro, mas também\r\n<CNTR>um amigo leal. Descanse em paz.\""
+    },
+    {
+      "index": 4,
+      "label": "dummy_21_01",
+      "original": "<CNTR>\"His love for his wife was matched only\r\n<CNTR>by his love for Veltro. R.I.P.\"",
+      "translation": "<CNTR>\"Seu amor pela esposa só se igualava\r\n<CNTR>ao seu amor pela Veltro. Descanse em paz.\""
+    },
+    {
+      "index": 5,
+      "label": "dummy_22_01",
+      "original": "<CNTR>\"I will always serve the cause, even\r\n<CNTR>if I am no longer myself.\"",
+      "translation": "<CNTR>\"Sempre servirei à causa, mesmo\r\n<CNTR>que eu não seja mais eu mesmo.\""
+    },
+    {
+      "index": 6,
+      "label": "dummy_23_01",
+      "original": "<CNTR>\"May your children grow up in a world\r\n<CNTR>not corrupted by lies and deceit.\"",
+      "translation": "<CNTR>\"Que seus filhos cresçam em um mundo\r\n<CNTR>não corrompido por mentiras e enganos.\""
+    },
+    {
+      "index": 7,
+      "label": "c1_053_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "c1_053_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "c1_053_0_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "c1_053_0_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "c1_053_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "c1_053_0_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "dummy_06_01",
+      "original": "<FROM CHRIS><VOIC 1c2170 VE>A bunch of martyrs to their cause.",
+      "translation": "<FROM CHRIS><VOIC 1c2170 VE>Um bando de mártires pela própria causa."
+    },
+    {
+      "index": 14,
+      "label": "dummy_06_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "dummy_06_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "c1_060_0_00",
+      "original": "<TKST><FROM CHRIS><VOIC 1c2180 VE>Jack Norman was the head of Veltro.",
+      "translation": "<TKST><FROM CHRIS><VOIC 1c2180 VE>Jack Norman era o líder da Veltro."
+    },
+    {
+      "index": 17,
+      "label": "c1_060_0_01",
+      "original": "<TKED><FROM JILL><VOIC 1c2190 VE>And he has the video we \r\ncan use to nail Lansdale.",
+      "translation": "<TKED><FROM JILL><VOIC 1c2190 VE>E ele tem o vídeo que podemos\r\nusar para incriminar Lansdale."
+    },
+    {
+      "index": 18,
+      "label": "c1_068_0_00",
+      "original": "<FROM NORMAN><VOIC 1c21a0 VE>",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "c1_068_0_01",
+      "original": "<FROM NORMAN><VOIC 1c21b0 VE>",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "c1_068_0_02",
+      "original": "<FROM NORMAN><VOIC 1c21c0 VE>\r\n<FROM NORMAN><VOIC 1c21c1 VE>",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "c1_068_0_03",
+      "original": "<FROM NORMAN><VOIC 1c21d0 VE>\r\n<FROM NORMAN><VOIC 1c21d1 VE>\r\n<FROM NORMAN><VOIC 1c21d2 VE>",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "c1_070_0_00",
+      "original": "<FROM NORMAN><VOIC 1c21e0 VE>I have awaited this moment.<PAGE>\r\n<FROM NORMAN><VOIC 1c21e1 VE>I am Jack Norman. In the name \r\nof Veltro, I watch over the truth.",
+      "translation": "<FROM NORMAN><VOIC 1c21e0 VE>Eu aguardei este momento.<PAGE>\r\n<FROM NORMAN><VOIC 1c21e1 VE>Eu sou Jack Norman. Em nome\r\nda Veltro, eu guardo a verdade."
+    },
+    {
+      "index": 23,
+      "label": "c1_070_0_01",
+      "original": "<FROM CHRIS><VOIC 1c21f0 VE>This is our man...",
+      "translation": "<FROM CHRIS><VOIC 1c21f0 VE>É o nosso homem..."
+    },
+    {
+      "index": 24,
+      "label": "c1_070_0_02",
+      "original": "<FROM JILL><VOIC 1c2200 VE>Jack Norman...",
+      "translation": "<FROM JILL><VOIC 1c2200 VE>Jack Norman..."
+    },
+    {
+      "index": 25,
+      "label": "c1_070_0_03",
+      "original": "<FROM NORMAN><NVIC 1c2210 VE><PAGE>\r\n<FROM NORMAN><VOIC 1c2211 VE>Ungh... Who are you...? \r\nWhat am I -- ",
+      "translation": "<FROM NORMAN><NVIC 1c2210 VE><PAGE>\r\n<FROM NORMAN><VOIC 1c2211 VE>Argh... Quem são vocês...?\r\nO que eu estou -- "
+    },
+    {
+      "index": 26,
+      "label": "c1_070_0_04",
+      "original": "<FROM NORMAN><NVIC 1c2220 VE>",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "c1_070_0_05",
+      "original": "<FROM CHRIS><VOIC 1c2230 VE>NO TEXT",
+      "translation": "<FROM CHRIS><VOIC 1c2230 VE>NO TEXT"
+    },
+    {
+      "index": 28,
+      "label": "c1_070_0_06",
+      "original": "<FROM NORMAN><VOIC 1c2240 VE>Morgan...! Morgan Lansdale! \r\nHow dare you cross Veltro...!",
+      "translation": "<FROM NORMAN><VOIC 1c2240 VE>Morgan...! Morgan Lansdale!\r\nComo ousa trair a Veltro...!"
+    },
+    {
+      "index": 29,
+      "label": "c1_070_0_07",
+      "original": "<FROM NORMAN><NVIC 1c2250 VE>",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "c1_070_0_08",
+      "original": "<FROM NORMAN><VOIC 1c2260 VE>Morgan. This is what \r\nyou seek, is it not?<PAGE>\r\n<FROM NORMAN><VOIC 1c2261 VE>Indeed. This little machine \r\ncontains the truth, <PAGE>\r\n<FROM NORMAN><VOIC 1c2262 VE>all the truth needed to bring down \r\nyour entire charade...Hrk! Hrgggrrah!",
+      "translation": "<FROM NORMAN><VOIC 1c2260 VE>Morgan. É isto o que\r\nvocê procura, não é?<PAGE>\r\n<FROM NORMAN><VOIC 1c2261 VE>De fato. Esta pequena máquina\r\ncontém a verdade, <PAGE>\r\n<FROM NORMAN><VOIC 1c2262 VE>toda a verdade necessária para derrubar\r\ntoda a sua farsa... Argh! Grrrraah!"
+    },
+    {
+      "index": 31,
+      "label": "c1_070_0_09",
+      "original": "<FROM NORMAN><NVIC 1c2270 VE>",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "c1_070_0_0a",
+      "original": "<FROM NORMAN><VOIC 1c2280 VE>Rrrgghh...Morgan...Morgan...",
+      "translation": "<FROM NORMAN><VOIC 1c2280 VE>Rrrgghh... Morgan... Morgan..."
+    },
+    {
+      "index": 33,
+      "label": "c1_070_0_0b",
+      "original": "<FROM NORMAN><VOIC 1c2290 VE>In the name of Veltro...I...I...",
+      "translation": "<FROM NORMAN><VOIC 1c2290 VE>Em nome da Veltro... Eu... Eu..."
+    },
+    {
+      "index": 34,
+      "label": "dummy_07_00",
+      "original": "<FROM CHRIS><VOIC 1c22a0 VE>Jill, hold up. \r\nHe dropped something.",
+      "translation": "<FROM CHRIS><VOIC 1c22a0 VE>Jill, espere.\r\nEle deixou cair algo."
+    },
+    {
+      "index": 35,
+      "label": "c1_090_0_00",
+      "original": "<TKST><FROM JILL><VOIC 1c22b0 VE>This is it. We got the evidence.",
+      "translation": "<TKST><FROM JILL><VOIC 1c22b0 VE>É isso. Conseguimos a prova."
+    },
+    {
+      "index": 36,
+      "label": "c1_090_0_01",
+      "original": "<TKED><FROM CHRIS><VOIC 1c22c0 VE>We have to go. \r\nWe don't want to wait around for this.",
+      "translation": "<TKED><FROM CHRIS><VOIC 1c22c0 VE>Temos que ir.\r\nNão vamos esperar para ver o que acontece."
+    },
+    {
+      "index": 37,
+      "label": "c1_090_0_02",
+      "original": "<FROM NORMAN><VOIC 1c22d00 VE>",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "dummy_08_00",
+      "original": "<VOIC 1c2000 VE>This is agent Dario Barioni of the \r\nFBC armed forces. The time is 19:48.",
+      "translation": "<VOIC 1c2000 VE>Aqui é o agente Dario Barioni, das forças\r\narmadas da FBC. São 19:48."
+    },
+    {
+      "index": 39,
+      "label": "dummy_08_01",
+      "original": "<VOIC 1c2010 VE>I request that this recorder be \r\nhanded over to General Lansdale <PAGE>\r\n<VOIC 1c2011 VE>if found by the next team.",
+      "translation": "<VOIC 1c2010 VE>Solicito que este gravador seja\r\nentregue ao General Lansdale <PAGE>\r\n<VOIC 1c2011 VE>caso seja encontrado pela próxima equipe."
+    },
+    {
+      "index": 40,
+      "label": "dummy_08_02",
+      "original": "<VOIC 1c2020 VE>Everyone on my team is dead, \r\nkilled by the devil himself.",
+      "translation": "<VOIC 1c2020 VE>Todos na minha equipe estão mortos,\r\nmortos pelo próprio demônio."
+    },
+    {
+      "index": 41,
+      "label": "dummy_08_03",
+      "original": "<VOIC 1c2030 VE>We were unable to retrieve the \r\nvideo log. Our mission has failed.",
+      "translation": "<VOIC 1c2030 VE>Não conseguimos recuperar o registro\r\nem vídeo. Nossa missão fracassou."
+    },
+    {
+      "index": 42,
+      "label": "dummy_08_04",
+      "original": "<VOIC 1c2040 VE>Veltro... They weren't sitting around \r\nwaiting for death to come to them.",
+      "translation": "<VOIC 1c2040 VE>A Veltro... Eles não ficaram parados\r\nesperando a morte chegar."
+    },
+    {
+      "index": 43,
+      "label": "dummy_08_05",
+      "original": "<VOIC 1c2050 VE>They all injected themselves with \r\na modified virus in order to survive.",
+      "translation": "<VOIC 1c2050 VE>Todos injetaram em si mesmos\r\num vírus modificado para sobreviver."
+    },
+    {
+      "index": 44,
+      "label": "dummy_08_06",
+      "original": "<VOIC 1c2060 VE>When the FBC arrived, they were waiting\r\nfor us. Even though Terragrigia...\r\n",
+      "translation": "<VOIC 1c2060 VE>Quando a FBC chegou, eles estavam\r\nesperando por nós. Mesmo após Terragrigia...\r\n"
+    },
+    {
+      "index": 45,
+      "label": "dummy_08_07",
+      "original": "<VOIC 1c2070 VE>Some of those Veltro terrorists were \r\nstill alive... After an entire year...",
+      "translation": "<VOIC 1c2070 VE>Alguns daqueles terroristas da Veltro\r\nainda estavam vivos... Depois de um ano inteiro..."
+    },
+    {
+      "index": 46,
+      "label": "dummy_08_08",
+      "original": "<VOIC 1c2080 VE>Thoughts of revenge kept them alive...",
+      "translation": "<VOIC 1c2080 VE>O desejo de vingança os manteve vivos..."
+    },
+    {
+      "index": 47,
+      "label": "dummy_09_00",
+      "original": "<FROM CHRIS><VOIC 1c22e0 VE>Wrong way, Jill. Over here.",
+      "translation": "<FROM CHRIS><VOIC 1c22e0 VE>Caminho errado, Jill. Por aqui."
+    },
+    {
+      "index": 48,
+      "label": "dummy_10_00",
+      "original": "It's an FBC corpse...\r\nGuess they were looking for clues, too.",
+      "translation": "É um cadáver da FBC...\r\nAcho que eles também estavam procurando pistas."
+    },
+    {
+      "index": 49,
+      "label": "dummy_11_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "dummy_12_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "dummy_13_00",
+      "original": "<CNTR>Cafer Tokush\r\n<CNTR>1986 - 2005",
+      "translation": "<CNTR>Cafer Tokush\r\n<CNTR>1986 - 2005"
+    },
+    {
+      "index": 52,
+      "label": "dummy_14_00",
+      "original": "They were counting the days after the\r\nwreck.",
+      "translation": "Eles estavam contando os dias após o\r\nnaufrágio."
+    },
+    {
+      "index": 53,
+      "label": "dummy_15_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "dummy_16_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "dummy_17_00",
+      "original": "The video was shot here.",
+      "translation": "O vídeo foi gravado aqui."
+    },
+    {
+      "index": 56,
+      "label": "dummy_19_00",
+      "original": "<CNTR>Ekrem Ataizi\r\n<CNTR>1977 - 2005",
+      "translation": "<CNTR>Ekrem Ataizi\r\n<CNTR>1977 - 2005"
+    },
+    {
+      "index": 57,
+      "label": "dummy_20_00",
+      "original": "<CNTR>Ugolino Baronio\r\n<CNTR>1961 - 2005",
+      "translation": "<CNTR>Ugolino Baronio\r\n<CNTR>1961 - 2005"
+    },
+    {
+      "index": 58,
+      "label": "dummy_21_00",
+      "original": "<CNTR>Gilberto Leone\r\n<CNTR>1968 - 2005",
+      "translation": "<CNTR>Gilberto Leone\r\n<CNTR>1968 - 2005"
+    },
+    {
+      "index": 59,
+      "label": "dummy_22_00",
+      "original": "<CNTR>Hashim Kadar\r\n<CNTR>1976 - 2005",
+      "translation": "<CNTR>Hashim Kadar\r\n<CNTR>1976 - 2005"
+    },
+    {
+      "index": 60,
+      "label": "dummy_06_02",
+      "original": "<FROM JILL><VOIC 1c2160 VE>How did they manage to survive \r\nan entire year in here?",
+      "translation": "<FROM JILL><VOIC 1c2160 VE>Como eles conseguiram sobreviver\r\num ano inteiro aqui dentro?"
+    },
+    {
+      "index": 61,
+      "label": "dummy_06_00",
+      "original": "<FROM JILL><VOIC 1c2150 VE>Oh my God...",
+      "translation": "<FROM JILL><VOIC 1c2150 VE>Meu Deus..."
+    },
+    {
+      "index": 62,
+      "label": "dummy_18_00",
+      "original": "<FROM JILL><VOIC 1c2500 VE>I hear something...",
+      "translation": "<FROM JILL><VOIC 1c2500 VE>Estou ouvindo alguma coisa..."
+    },
+    {
+      "index": 63,
+      "label": "dummy_18_01",
+      "original": "<FROM CHRIS><VOIC 1c20a0 VE>The air's stale. I don't like this...",
+      "translation": "<FROM CHRIS><VOIC 1c20a0 VE>O ar está viciado. Não estou gostando disso..."
+    },
+    {
+      "index": 64,
+      "label": "dummy_23_00",
+      "original": "<CNTR>Lidiya Leone\r\n<CNTR>1970 - 2005",
+      "translation": "<CNTR>Lidiya Leone\r\n<CNTR>1970 - 2005"
+    }
+  ]
+}

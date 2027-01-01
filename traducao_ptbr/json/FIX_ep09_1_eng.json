@@ -1,0 +1,293 @@
+{
+  "file": "FIX_ep09_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "91_020_0_00",
+      "original": "Well, well, well...",
+      "translation": "Ora, ora, ora..."
+    },
+    {
+      "index": 2,
+      "label": "91_020_0_01",
+      "original": "This thing's amaazing.",
+      "translation": "Essa coisa é incrííível."
+    },
+    {
+      "index": 3,
+      "label": "91_020_0_02",
+      "original": "What the--!?",
+      "translation": "Que diabos--!?"
+    },
+    {
+      "index": 4,
+      "label": "91_020_0_03",
+      "original": "So what the hell did you do?",
+      "translation": "O que diabos você fez?"
+    },
+    {
+      "index": 5,
+      "label": "91_020_0_04",
+      "original": "I didn't do anything.",
+      "translation": "Eu não fiz nada."
+    },
+    {
+      "index": 6,
+      "label": "91_020_0_05",
+      "original": "Aww, don't tell me the battery's dead. \r\nThis blows.",
+      "translation": "Ah, não me diga que a bateria\r\nacabou. Que droga."
+    },
+    {
+      "index": 7,
+      "label": "91_020_0_06",
+      "original": "The upside is this whole conspiracy is \r\nbecoming clearer.",
+      "translation": "O lado positivo é que toda essa\r\nconspiração está ficando mais clara."
+    },
+    {
+      "index": 8,
+      "label": "91_020_0_07",
+      "original": "We have to get back to the airport--on \r\nthe double.",
+      "translation": "Temos que voltar para o aeroporto\r\n-- o quanto antes."
+    },
+    {
+      "index": 9,
+      "label": "91_020_0_08",
+      "original": "Hey, man. Hold up!",
+      "translation": "Ei, cara. Espera aí!"
+    },
+    {
+      "index": 10,
+      "label": "91_020_0_09",
+      "original": "Nobody's home. Even the other \r\nteam has packed it in. ",
+      "translation": "Não tem ninguém. Até a outra equipe\r\njá deu o fora."
+    },
+    {
+      "index": 11,
+      "label": "91_020_0_10",
+      "original": "So what are we doing here?",
+      "translation": "Então o que estamos fazendo aqui?"
+    },
+    {
+      "index": 12,
+      "label": "91_020_0_0a",
+      "original": "He-he-he. It's OK. I set up a back door.\r\nI can use any PDA to get us in.",
+      "translation": "He-he-he. Tudo bem. Eu deixei uma\r\nporta dos fundos. Posso usar o PDA."
+    },
+    {
+      "index": 13,
+      "label": "91_020_0_0b",
+      "original": "Well, why didn't you say that earlier?",
+      "translation": "E por que não disse isso antes?"
+    },
+    {
+      "index": 14,
+      "label": "91_020_0_0c",
+      "original": "If my theory is correct, then the truth \r\nabout Veltro is really...",
+      "translation": "Se minha teoria estiver certa, então\r\na verdade sobre a Veltro é..."
+    },
+    {
+      "index": 15,
+      "label": "91_020_0_0d",
+      "original": "too early to say.",
+      "translation": "cedo demais para dizer."
+    },
+    {
+      "index": 16,
+      "label": "91_020_0_0e",
+      "original": "Are you kidding me?",
+      "translation": "Tá brincando comigo?"
+    },
+    {
+      "index": 17,
+      "label": "91_020_0_0f",
+      "original": "I don't want to jump to conclusions.",
+      "translation": "Não quero tirar conclusões\r\nprecipitadas."
+    },
+    {
+      "index": 18,
+      "label": "91_020_0_11",
+      "original": "I need more intel.",
+      "translation": "Preciso de mais informações."
+    },
+    {
+      "index": 19,
+      "label": "91_090_0_00",
+      "original": "Right, right... That explains it.",
+      "translation": "Certo, certo... Isso explica tudo."
+    },
+    {
+      "index": 20,
+      "label": "91_090_0_01",
+      "original": "Explains what? Who's behind Veltro?",
+      "translation": "Explica o quê? Quem está por trás\r\nda Veltro?"
+    },
+    {
+      "index": 21,
+      "label": "91_090_0_02",
+      "original": "Yeah, probably. There's only one way to \r\nfind out.",
+      "translation": "É, provavelmente. Só há um jeito de\r\ndescobrir."
+    },
+    {
+      "index": 22,
+      "label": "91_090_0_14",
+      "original": "Let's ask him ourselves.",
+      "translation": "Vamos perguntar a ele mesmo."
+    },
+    {
+      "index": 23,
+      "label": "91_090_0_03",
+      "original": "This if Forkball;",
+      "translation": "Aqui é o Forkball;"
+    },
+    {
+      "index": 24,
+      "label": "91_090_0_15",
+      "original": "O'Brian here.",
+      "translation": "O'Brian falando."
+    },
+    {
+      "index": 25,
+      "label": "91_090_0_04",
+      "original": "Huh? What the hell? O'Brian's our man?",
+      "translation": "Hã? Que diabos? O'Brian é o nosso\r\ncara?"
+    },
+    {
+      "index": 26,
+      "label": "91_090_0_05",
+      "original": "Director O'Brian, I think I've put it \r\nall together.",
+      "translation": "Diretor O'Brian, acho que juntei\r\ntodas as peças."
+    },
+    {
+      "index": 27,
+      "label": "91_090_0_06",
+      "original": "Veltro was never back in action.",
+      "translation": "A Veltro nunca voltou à ativa."
+    },
+    {
+      "index": 28,
+      "label": "91_090_0_07",
+      "original": "It was all smoke and mirrors",
+      "translation": "Foi tudo fumaça e espelhos"
+    },
+    {
+      "index": 29,
+      "label": "91_090_0_16",
+      "original": "orchestrated by yourself.",
+      "translation": "orquestrado pelo senhor."
+    },
+    {
+      "index": 30,
+      "label": "91_090_0_08",
+      "original": "Your own little Veltro production. ",
+      "translation": "Sua própria encenação da Veltro."
+    },
+    {
+      "index": 31,
+      "label": "91_090_0_09",
+      "original": "All to get into the head of one certain \r\nsomebody...",
+      "translation": "Tudo para entrar na cabeça de uma\r\ncerta pessoa..."
+    },
+    {
+      "index": 32,
+      "label": "91_090_0_0a",
+      "original": "You've pretty much got it.\r\nI'm glad I'm not paying you for nothing.",
+      "translation": "Você praticamente acertou.\r\nFico feliz por não pagar você à toa."
+    },
+    {
+      "index": 33,
+      "label": "91_090_0_0b",
+      "original": "I analyzed his logs, sir, and there's \r\nsomething you may want to see.",
+      "translation": "Analisei os registros dele, senhor,\r\ne há algo que talvez queira ver."
+    },
+    {
+      "index": 34,
+      "label": "91_090_0_0c",
+      "original": "Then let me see it.",
+      "translation": "Então me mostre."
+    },
+    {
+      "index": 35,
+      "label": "91_090_0_0d",
+      "original": "Yes, sir. I'll send it immediately.",
+      "translation": "Sim, senhor. Enviarei imediatamente."
+    },
+    {
+      "index": 36,
+      "label": "91_090_0_0e",
+      "original": "What's going on?",
+      "translation": "O que está acontecendo?"
+    },
+    {
+      "index": 37,
+      "label": "91_090_0_17",
+      "original": "Connection error!?\r\nWe've been detected!",
+      "translation": "Erro de conexão!?\r\nFomos detectados!"
+    },
+    {
+      "index": 38,
+      "label": "91_090_0_0f",
+      "original": "Two boys, uncovering secrets, wanted \r\ndead or alive! ",
+      "translation": "Dois garotos, revelando segredos,\r\nprocurados vivos ou mortos!"
+    },
+    {
+      "index": 39,
+      "label": "91_090_0_10",
+      "original": "Just like \"The Falcon and the Snowman\"!",
+      "translation": "Igualzinho a \"O Falcão e o Boneco\r\nde Neve\"!"
+    },
+    {
+      "index": 40,
+      "label": "91_090_0_11",
+      "original": "Hey,Quint!",
+      "translation": "Ei, Quint!"
+    },
+    {
+      "index": 41,
+      "label": "91_090_0_12",
+      "original": "You wanna die with your machines, \r\nidiot!?",
+      "translation": "Quer morrer junto com suas máquinas,\r\nidiota!?"
+    },
+    {
+      "index": 42,
+      "label": "91_090_0_13",
+      "original": "Dude, hold up... I'm almost... ",
+      "translation": "Cara, espera... Tô quase..."
+    },
+    {
+      "index": 43,
+      "label": "91_096_0_00",
+      "original": "Quint! Keith!",
+      "translation": "Quint! Keith!"
+    },
+    {
+      "index": 44,
+      "label": "91_096_0_01",
+      "original": "What a disaster...",
+      "translation": "Que desastre..."
+    },
+    {
+      "index": 45,
+      "label": "91_020_0_12",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 46,
+      "label": "91_090_0_18",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 47,
+      "label": "91_090_0_19",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

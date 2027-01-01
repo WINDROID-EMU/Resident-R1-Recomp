@@ -1,0 +1,443 @@
+{
+  "file": "telop_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "episode_current_time_ep1_1",
+      "original": "6:08 P.M.\r\nMediterranean Sea",
+      "translation": "18:08\r\nMar Mediterrâneo"
+    },
+    {
+      "index": 1,
+      "label": "episode_current_time_ep1_2",
+      "original": "3:50 P.M.\r\nMediterranean Sea Coast",
+      "translation": "15:50\r\nCosta do Mar Mediterrâneo"
+    },
+    {
+      "index": 2,
+      "label": "episode_current_time_ep1_3",
+      "original": "6:20 P.M.\r\nQueen Zenobia",
+      "translation": "18:20\r\nQueen Zenobia"
+    },
+    {
+      "index": 3,
+      "label": "episode_current_time_ep1_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "episode_current_time_ep2_1",
+      "original": "6:42 P.M.\r\nMountains in Europe",
+      "translation": "18:42\r\nMontanhas na Europa"
+    },
+    {
+      "index": 5,
+      "label": "episode_current_time_ep2_2",
+      "original": "8:32 P.M.\r\nGuest Cabin",
+      "translation": "20:32\r\nCabine de Hóspedes"
+    },
+    {
+      "index": 6,
+      "label": "episode_current_time_ep2_3",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "episode_current_time_ep2_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "episode_current_time_ep3_1",
+      "original": "One Year Ago\r\nTerragrigia",
+      "translation": "Um Ano Atrás\r\nTerragrigia"
+    },
+    {
+      "index": 9,
+      "label": "episode_current_time_ep3_2",
+      "original": "9:00 P.M.\r\nBridge",
+      "translation": "21:00\r\nPonte de Comando"
+    },
+    {
+      "index": 10,
+      "label": "episode_current_time_ep3_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "episode_current_time_ep3_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "episode_current_time_ep4_1",
+      "original": "9:28 P.M.\r\nEmergency Communication Room",
+      "translation": "21:28\r\nSala de Comunicação de Emergência"
+    },
+    {
+      "index": 13,
+      "label": "episode_current_time_ep4_2",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "episode_current_time_ep4_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "episode_current_time_ep4_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "episode_current_time_ep5_1",
+      "original": "10:20 P.M.\r\nValkoinen Mökki",
+      "translation": "22:20\r\nValkoinen Mökki"
+    },
+    {
+      "index": 17,
+      "label": "episode_current_time_ep5_2",
+      "original": "10:25 P.M.\r\nBilge Passageway",
+      "translation": "22:25\r\nPassagem do Porão"
+    },
+    {
+      "index": 18,
+      "label": "episode_current_time_ep5_3",
+      "original": "10:48 P.M.\r\nNear the Crash Site",
+      "translation": "22:48\r\nPerto do Local da Queda"
+    },
+    {
+      "index": 19,
+      "label": "episode_current_time_ep5_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "episode_current_time_ep6_1",
+      "original": "11:16 P.M.\r\nMediterranean Sea",
+      "translation": "23:16\r\nMar Mediterrâneo"
+    },
+    {
+      "index": 21,
+      "label": "episode_current_time_ep6_2",
+      "original": "11:43 P.M.\r\nBilge Passageway",
+      "translation": "23:43\r\nPassagem do Porão"
+    },
+    {
+      "index": 22,
+      "label": "episode_current_time_ep6_3",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "episode_current_time_ep6_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "episode_current_time_ep7_1",
+      "original": "12:21 A.M.\r\nObservation Deck Roof",
+      "translation": "00:21\r\nTeto do Convés de Observação"
+    },
+    {
+      "index": 25,
+      "label": "episode_current_time_ep7_2",
+      "original": "1:08 A.M.\r\nDeck",
+      "translation": "01:08\r\nConvés"
+    },
+    {
+      "index": 26,
+      "label": "episode_current_time_ep7_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "episode_current_time_ep7_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "episode_current_time_ep8_1",
+      "original": "1:17 A.M.\r\nBSAA Headquarters",
+      "translation": "01:17\r\nQuartel-General da BSAA"
+    },
+    {
+      "index": 29,
+      "label": "episode_current_time_ep8_2",
+      "original": "A Little Earlier\r\nMediterranean Sea",
+      "translation": "Um Pouco Antes\r\nMar Mediterrâneo"
+    },
+    {
+      "index": 30,
+      "label": "episode_current_time_ep8_3",
+      "original": "2:14 A.M.\r\nCasino",
+      "translation": "02:14\r\nCassino"
+    },
+    {
+      "index": 31,
+      "label": "episode_current_time_ep8_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "episode_current_time_ep9_1",
+      "original": "2:50 A.M.\r\nCrash Site",
+      "translation": "02:50\r\nLocal da Queda"
+    },
+    {
+      "index": 33,
+      "label": "episode_current_time_ep9_2",
+      "original": "3:16 A.M.\r\nLaboratory",
+      "translation": "03:16\r\nLaboratório"
+    },
+    {
+      "index": 34,
+      "label": "episode_current_time_ep9_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 35,
+      "label": "episode_current_time_ep9_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 36,
+      "label": "episode_current_time_ep10_1",
+      "original": "2:14 A.M.\r\nCasino",
+      "translation": "02:14\r\nCassino"
+    },
+    {
+      "index": 37,
+      "label": "episode_current_time_ep10_2",
+      "original": "3:50 A.M.\r\nLaboratory",
+      "translation": "03:50\r\nLaboratório"
+    },
+    {
+      "index": 38,
+      "label": "episode_current_time_ep10_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "episode_current_time_ep10_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "episode_current_time_ep11_1",
+      "original": "4:28 A.M.\r\nAbove Queen Zenobia",
+      "translation": "04:28\r\nAcima do Queen Zenobia"
+    },
+    {
+      "index": 41,
+      "label": "episode_current_time_ep11_2",
+      "original": "One Year Ago\r\nTerragrigia",
+      "translation": "Um Ano Atrás\r\nTerragrigia"
+    },
+    {
+      "index": 42,
+      "label": "episode_current_time_ep11_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "episode_current_time_ep11_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 44,
+      "label": "episode_current_time_ep12_1",
+      "original": "5:35 A.M.\r\nAbove Queen Zenobia",
+      "translation": "05:35\r\nAcima do Queen Zenobia"
+    },
+    {
+      "index": 45,
+      "label": "episode_current_time_ep12_2",
+      "original": "6:40 A.M.\r\nQueen Dido",
+      "translation": "06:40\r\nQueen Dido"
+    },
+    {
+      "index": 46,
+      "label": "episode_current_time_ep12_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 47,
+      "label": "episode_current_time_ep12_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "episode_current_time_ep13_1",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "episode_current_time_ep13_2",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "episode_current_time_ep13_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "episode_current_time_ep13_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "episode_current_time_ep14_1",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "episode_current_time_ep14_2",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "episode_current_time_ep14_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "episode_current_time_ep14_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "episode_current_time_ep15_1",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 57,
+      "label": "episode_current_time_ep15_2",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 58,
+      "label": "episode_current_time_ep15_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 59,
+      "label": "episode_current_time_ep15_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 60,
+      "label": "episode_current_time_ep16_1",
+      "original": "8:32 P.M.\r\nGuest Cabin",
+      "translation": "20:32\r\nCabine de Hóspedes"
+    },
+    {
+      "index": 61,
+      "label": "episode_current_time_ep16_2",
+      "original": "1:20 A.M.\r\nBilge Store Room",
+      "translation": "01:20\r\nDepósito do Porão"
+    },
+    {
+      "index": 62,
+      "label": "episode_current_time_ep16_3",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 63,
+      "label": "episode_current_time_ep16_4",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "episode_current_time_21_090",
+      "original": "7:07 P.M.\r\nBSAA Headquarters",
+      "translation": "19:07\r\nQuartel-General da BSAA"
+    },
+    {
+      "index": 65,
+      "label": "episode_current_time_61_070",
+      "original": "Current Time\r\nBilge Passageway",
+      "translation": "Horário Atual\r\nPassagem do Porão"
+    },
+    {
+      "index": 66,
+      "label": "episode_current_time_62_050",
+      "original": "Current Time\r\nQueen Semiramis",
+      "translation": "Horário Atual\r\nQueen Semiramis"
+    },
+    {
+      "index": 67,
+      "label": "episode_current_time_62_090",
+      "original": "Current Time\r\nBSAA Headquarters",
+      "translation": "Horário Atual\r\nQuartel-General da BSAA"
+    },
+    {
+      "index": 68,
+      "label": "episode_current_time_71_080",
+      "original": "1:07 A.M.\r\nFBC Headquarters",
+      "translation": "01:07\r\nQuartel-General da FBC"
+    },
+    {
+      "index": 69,
+      "label": "episode_current_time_72_046",
+      "original": "Current Time\r\nFBC Headquarters",
+      "translation": "Horário Atual\r\nQuartel-General da FBC"
+    },
+    {
+      "index": 70,
+      "label": "episode_current_time_b1_090",
+      "original": "5:02 A.M.\r\nAbove Queen Zenobia",
+      "translation": "05:02\r\nAcima do Queen Zenobia"
+    },
+    {
+      "index": 71,
+      "label": "coop_start",
+      "original": "<STAG> / <DIFF>\r\nStart Mission",
+      "translation": "<STAG> / <DIFF>\r\nIniciar Missão"
+    },
+    {
+      "index": 72,
+      "label": "ghopstship_start",
+      "original": "<STAG>\r\nStart Mission",
+      "translation": "<STAG>\r\nIniciar Missão"
+    }
+  ]
+}

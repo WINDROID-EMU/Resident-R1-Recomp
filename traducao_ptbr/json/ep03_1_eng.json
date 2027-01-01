@@ -1,0 +1,665 @@
+{
+  "file": "ep03_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "31_022_0_00",
+      "original": "<FROM MORGAN><VOIC 131000 VE>Your efforts are commendable.<PAGE>\r\n<FROM MORGAN><VOIC 131001 VE>This is one wake-up call which \r\nwas long overdue... Fine work.",
+      "translation": "<FROM MORGAN><VOIC 131000 VE>Seus esforços são louváveis.<PAGE>\r\n<FROM MORGAN><VOIC 131001 VE>Esse foi um alerta que já passava\r\nda hora... Belo trabalho."
+    },
+    {
+      "index": 1,
+      "label": "31_022_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 2,
+      "label": "31_022_0_02",
+      "original": "<FROM MORGAN><VOIC 1310d0 VE>Jessica, Parker--come in.<PAGE>\r\n<FROM MORGAN><VOIC 1310d1 VE>The facility has been breeched.  \r\nWe're closing shop. Prepare to go home.<PAGE>\r\n<FROM MORGAN><VOIC 1310d2 VE>Split up and get to the helipad \r\non the roof. Morgan out.",
+      "translation": "<FROM MORGAN><VOIC 1310d0 VE>Jessica, Parker -- na escuta.<PAGE>\r\n<FROM MORGAN><VOIC 1310d1 VE>A instalação foi invadida.\r\nEstamos encerrando tudo. Preparem-se para voltar.<PAGE>\r\n<FROM MORGAN><VOIC 1310d2 VE>Dividam-se e vão para o heliporto\r\nno telhado. Câmbio, desligo."
+    },
+    {
+      "index": 3,
+      "label": "31_022_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "31_022_0_04",
+      "original": "<FROM PARKER><VOIC 1310f0 VE>I'll cover the hallway with Jessica.<PAGE>\r\n<FROM PARKER><VOIC 1310f1 VE>Cadet, make sure they \r\nreach the heliport.",
+      "translation": "<FROM PARKER><VOIC 1310f0 VE>Vou cobrir o corredor com a Jessica.<PAGE>\r\n<FROM PARKER><VOIC 1310f1 VE>Cadete, garanta que eles\r\ncheguem ao heliporto."
+    },
+    {
+      "index": 5,
+      "label": "31_022_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "31_022_0_06",
+      "original": "<FROM RAYMOND><VOIC 131110 VE>Grr... Fine.",
+      "translation": "<FROM RAYMOND><VOIC 131110 VE>Grr... Certo."
+    },
+    {
+      "index": 7,
+      "label": "31_022_0_07",
+      "original": "<FROM JESSICA><VOIC 131120 VE>Parker, they've started \r\nevacuation procedures here.",
+      "translation": "<FROM JESSICA><VOIC 131120 VE>Parker, eles iniciaram os\r\nprocedimentos de evacuação aqui."
+    },
+    {
+      "index": 8,
+      "label": "31_030_0_00",
+      "original": "<FROM JESSICA><VOIC 1314e0 VE>O'Brian?",
+      "translation": "<FROM JESSICA><VOIC 1314e0 VE>O'Brian?"
+    },
+    {
+      "index": 9,
+      "label": "31_030_0_01",
+      "original": "<FROM OBRIEN><VOIC 131030 VE> I'm the only one left, General Morgan.\r\nThe BSAA has pulled out.<PAGE>\r\n<FROM OBRIEN><VOIC 131031 VE>I want you to know that the FBC \r\nis making a huge mistake.",
+      "translation": "<FROM OBRIEN><VOIC 131030 VE>Sou o único que restou, General Morgan.\r\nA BSAA se retirou.<PAGE>\r\n<FROM OBRIEN><VOIC 131031 VE>Quero que saiba que a FBC\r\nestá cometendo um erro enorme."
+    },
+    {
+      "index": 10,
+      "label": "31_030_0_02",
+      "original": "<FROM MORGAN><VOIC 131040 VE><PAGE>\r\n<FROM MORGAN><VOIC 131041 VE>We have been at war for three weeks \r\nin an attempt to handle this matter.<PAGE>\r\n<FROM MORGAN><VOIC 131042 VE>There have been rescues. \r\nThere have been losses. Too many.<PAGE>\r\n<FROM MORGAN><VOIC 131043 VE>But any further delays \r\nwould simply cripple our cause. <PAGE>\r\n<FROM MORGAN><VOIC 131044 VE>Surely you can understand that.",
+      "translation": "<FROM MORGAN><VOIC 131040 VE><PAGE>\r\n<FROM MORGAN><VOIC 131041 VE>Estamos em guerra há três semanas\r\ntentando resolver esta questão.<PAGE>\r\n<FROM MORGAN><VOIC 131042 VE>Houve resgates.\r\nHouve perdas. Muitas.<PAGE>\r\n<FROM MORGAN><VOIC 131043 VE>Mas qualquer novo atraso apenas\r\nprejudicaria nossa causa.<PAGE>\r\n<FROM MORGAN><VOIC 131044 VE>Certamente você entende isso."
+    },
+    {
+      "index": 11,
+      "label": "31_030_0_03",
+      "original": "<FROM OBRIEN><VOIC 131050 VE>I'm afraid I cannot. Obliterating the \r\nsite by satellite is only a quick fix. <PAGE>\r\n<FROM OBRIEN><VOIC 131051 VE>We could lose crucial evidence.",
+      "translation": "<FROM OBRIEN><VOIC 131050 VE>Receio que não. Obliterar o local\r\npor satélite é só uma solução rápida.<PAGE>\r\n<FROM OBRIEN><VOIC 131051 VE>Podemos perder provas cruciais."
+    },
+    {
+      "index": 12,
+      "label": "31_030_0_04",
+      "original": "<FROM MORGAN><VOIC 131060 VE>Use of the satellite has already been \r\napproved. We can clean up this mess.",
+      "translation": "<FROM MORGAN><VOIC 131060 VE>O uso do satélite já foi\r\naprovado. Podemos limpar essa bagunça."
+    },
+    {
+      "index": 13,
+      "label": "31_030_0_05",
+      "original": "<FROM OBRIEN><VOIC 131070 VE>I guess you've thought of everything. <PAGE>\r\n<FROM OBRIEN><VOIC 131071 VE>But even the FBC may not be able \r\nto cover its tracks on this one.",
+      "translation": "<FROM OBRIEN><VOIC 131070 VE>Acho que você pensou em tudo.<PAGE>\r\n<FROM OBRIEN><VOIC 131071 VE>Mas nem mesmo a FBC conseguirá\r\napagar seus rastros dessa vez."
+    },
+    {
+      "index": 14,
+      "label": "31_030_0_06",
+      "original": "<FROM MORGAN><VOIC 131080 VE>Let the heavens scorch \r\nthe earth with justice.",
+      "translation": "<FROM MORGAN><VOIC 131080 VE>Que os céus queimem\r\na terra com justiça."
+    },
+    {
+      "index": 15,
+      "label": "31_030_0_07",
+      "original": "<FROM OBRIEN><VOIC 131500 VE>NO TEXT",
+      "translation": "<FROM OBRIEN><VOIC 131500 VE>NO TEXT"
+    },
+    {
+      "index": 16,
+      "label": "31_030_0_08",
+      "original": "<FROM MORGAN><VOIC 1310a0 VE>Yes, there's the rub.<PAGE>\r\n<FROM MORGAN><VOIC 1310a1 VE>Men like us can exist thanks \r\nto groups like that.",
+      "translation": "<FROM MORGAN><VOIC 1310a0 VE>Sim, aí está o problema.<PAGE>\r\n<FROM MORGAN><VOIC 1310a1 VE>Homens como nós só existem graças\r\na grupos como aquele."
+    },
+    {
+      "index": 17,
+      "label": "31_030_0_09",
+      "original": "<FROM OBRIEN><VOIC 1310b0 VE>And you'll just let all \r\nthose people die...",
+      "translation": "<FROM OBRIEN><VOIC 1310b0 VE>E você vai simplesmente deixar\r\ntodas aquelas pessoas morrerem..."
+    },
+    {
+      "index": 18,
+      "label": "31_030_0_0a",
+      "original": "<FROM MORGAN><VOIC 1310c0 VE>Are you finished now, Director O'Brian?",
+      "translation": "<FROM MORGAN><VOIC 1310c0 VE>Já terminou agora, Diretor O'Brian?"
+    },
+    {
+      "index": 19,
+      "label": "31_030_0_0b",
+      "original": "<FROM MORGAN><VOIC 131010 VE>Everyone, you have your orders. \r\nMove into position.<PAGE>\r\n<FROM MORGAN><VOIC 131011 VE>Raymond, with me.",
+      "translation": "<FROM MORGAN><VOIC 131010 VE>Todos, vocês têm suas ordens.\r\nEm posição.<PAGE>\r\n<FROM MORGAN><VOIC 131011 VE>Raymond, comigo."
+    },
+    {
+      "index": 20,
+      "label": "31_030_0_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "31_030_0_0d",
+      "original": "<FROM RAYMOND><VOIC 131020 VE>Yes, sir...",
+      "translation": "<FROM RAYMOND><VOIC 131020 VE>Sim, senhor..."
+    },
+    {
+      "index": 22,
+      "label": "31_030_0_0e",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "31_030_0_0f",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "31_030_0_10",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "31_030_0_11",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "31_038_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "31_038_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "31_10a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "31_10a_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "31_041_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 131170 VE>That takes care of that.",
+      "translation": "<TKST><FROM JESSICA><VOIC 131170 VE>Isso resolve a situação."
+    },
+    {
+      "index": 31,
+      "label": "31_041_0_01",
+      "original": "<FROM PARKER><VOIC 131180 VE>Right, now it's our turn \r\nto get on that chopper.",
+      "translation": "<FROM PARKER><VOIC 131180 VE>Certo, agora é a nossa vez\r\nde subir naquele helicóptero."
+    },
+    {
+      "index": 32,
+      "label": "31_048_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 131190 VE>Sorry to drag you into this.",
+      "translation": "<TKST><FROM PARKER><VOIC 131190 VE>Desculpa te meter nessa."
+    },
+    {
+      "index": 33,
+      "label": "31_048_0_01",
+      "original": "<TKED><FROM JESSICA><VOIC 1311a0 VE>That's fine, but you're buying me dinner\r\nnext time. And I'm ordering lobster.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1311a0 VE>Tudo bem, mas você paga meu jantar\r\nna próxima. E vou pedir lagosta."
+    },
+    {
+      "index": 34,
+      "label": "31_05d_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1311b0 VE>Persistent little bastards. \r\nI hope this holds 'em.",
+      "translation": "<TKST><FROM PARKER><VOIC 1311b0 VE>Desgraçados persistentes.\r\nEspero que isso os segure."
+    },
+    {
+      "index": 35,
+      "label": "31_05d_0_01",
+      "original": "<TKED><FROM JESSICA><VOIC 1311c0 VE>Come on, the elevator's just ahead.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1311c0 VE>Vamos, o elevador está logo ali."
+    },
+    {
+      "index": 36,
+      "label": "31_044_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1311d0 VE>They climb the walls, too? Great...",
+      "translation": "<TKST><FROM PARKER><VOIC 1311d0 VE>Eles também escalam paredes? Ótimo..."
+    },
+    {
+      "index": 37,
+      "label": "31_044_0_01",
+      "original": "<TKED><FROM JESSICA><VOIC 1311e0 VE>We'll be cornered. We have to hurry.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1311e0 VE>Vamos ficar encurralados. Temos que correr."
+    },
+    {
+      "index": 38,
+      "label": "31_050_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1311f0 VE>How many are there? Did Veltro make them all?",
+      "translation": "<TKST><FROM JESSICA><VOIC 1311f0 VE>Quantos são? A Veltro fez todos eles?"
+    },
+    {
+      "index": 39,
+      "label": "31_050_0_01",
+      "original": "<FROM PARKER><VOIC 131200 VE>We can't contain this. God help \r\nthe world when they find out.<PAGE>\r\n<FROM PARKER><VOIC 131201 VE>Everyone will equate Veltro \r\nwith terrorism.",
+      "translation": "<FROM PARKER><VOIC 131200 VE>Não dá para conter isso. Que Deus ajude\r\no mundo quando descobrirem.<PAGE>\r\n<FROM PARKER><VOIC 131201 VE>Todos vão associar a Veltro\r\nao terrorismo."
+    },
+    {
+      "index": 40,
+      "label": "31_050_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "31_050_0_03",
+      "original": "<TKED><FROM JESSICA><VOIC 131210 VE>I think that's what they're hoping.",
+      "translation": "<TKED><FROM JESSICA><VOIC 131210 VE>Acho que é isso que eles querem."
+    },
+    {
+      "index": 42,
+      "label": "31_06c_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 131220 VE>So, what do you think about\r\nthat O'Brian guy?",
+      "translation": "<TKST><FROM PARKER><VOIC 131220 VE>Então, o que você acha daquele\r\ntal de O'Brian?"
+    },
+    {
+      "index": 43,
+      "label": "31_06c_0_01",
+      "original": "<FROM JESSICA><VOIC 131230 VE>The BSAA director? Not my type.",
+      "translation": "<FROM JESSICA><VOIC 131230 VE>O diretor da BSAA? Não faz meu tipo."
+    },
+    {
+      "index": 44,
+      "label": "31_06c_0_02",
+      "original": "<FROM PARKER><VOIC 131240 VE>That's not what I meant.",
+      "translation": "<FROM PARKER><VOIC 131240 VE>Não foi isso que eu quis dizer."
+    },
+    {
+      "index": 45,
+      "label": "31_06c_0_03",
+      "original": "<FROM JESSICA><VOIC 131250 VE>...I think he's in the right. \r\nHe needs to stand up to General Morgan.",
+      "translation": "<FROM JESSICA><VOIC 131250 VE>...Acho que ele está certo.\r\nEle precisa enfrentar o General Morgan."
+    },
+    {
+      "index": 46,
+      "label": "31_06c_0_04",
+      "original": "<FROM PARKER><VOIC 131260 VE>Yeah, I agree.<PAGE>\r\n<FROM PARKER><VOIC 131261 VE>I think being in the FBC \r\ndistorts your moral compass.",
+      "translation": "<FROM PARKER><VOIC 131260 VE>É, eu concordo.<PAGE>\r\n<FROM PARKER><VOIC 131261 VE>Acho que estar na FBC\r\ndistorce sua bússola moral."
+    },
+    {
+      "index": 47,
+      "label": "31_06c_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "31_06c_0_06",
+      "original": "<TKED><FROM JESSICA><VOIC 131270 VE>You sound just like him.<PAGE>\r\n<FROM JESSICA><VOIC 131271 VE>Still, I wouldn't mind being \r\non the right side of the fight.",
+      "translation": "<TKED><FROM JESSICA><VOIC 131270 VE>Você fala igualzinho a ele.<PAGE>\r\n<FROM JESSICA><VOIC 131271 VE>Ainda assim, eu não me importaria\r\nde estar do lado certo da luta."
+    },
+    {
+      "index": 49,
+      "label": "31_06c_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "31_060_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 131280 VE>Damn. Come on!",
+      "translation": "<TKST><FROM PARKER><VOIC 131280 VE>Droga. Vamos!"
+    },
+    {
+      "index": 51,
+      "label": "31_060_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 131290 VE>They're almost here.",
+      "translation": "<TKED><FROM PARKER><VOIC 131290 VE>Eles estão quase aqui."
+    },
+    {
+      "index": 52,
+      "label": "31_068_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1312a0 VE>They're here!",
+      "translation": "<TKST><FROM JESSICA><VOIC 1312a0 VE>Eles chegaram!"
+    },
+    {
+      "index": 53,
+      "label": "31_068_0_01",
+      "original": "<FROM PARKER><VOIC 1312b0 VE>I think they're here for you. \r\nIt's because you're a flirt.",
+      "translation": "<FROM PARKER><VOIC 1312b0 VE>Acho que vieram atrás de você.\r\nÉ porque você fica flertando."
+    },
+    {
+      "index": 54,
+      "label": "31_068_0_02",
+      "original": "<TKED><FROM JESSICA><VOIC 1312c0 VE>Sorry, I don't date cannibal monsters.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1312c0 VE>Desculpa, não saio com monstros canibais."
+    },
+    {
+      "index": 55,
+      "label": "31_070_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1312d0 VE><PAGE>\r\n<WAIT 30><PAGE>\r\n<FROM JESSICA><VOIC 1312d1 VE>Jesus, I thought it \r\nwas gonna stop again.",
+      "translation": "<TKST><FROM JESSICA><VOIC 1312d0 VE><PAGE>\r\n<WAIT 30><PAGE>\r\n<FROM JESSICA><VOIC 1312d1 VE>Jesus, achei que ia\r\nparar de novo."
+    },
+    {
+      "index": 56,
+      "label": "31_070_0_01",
+      "original": "<FROM PARKER><VOIC 1312e0 VE>Yeah, we're fine. But that was crazy.<PAGE>\r\n<FROM PARKER><VOIC 1312e1 VE>I can't believe Morgan decided to fry \r\nthe city with the solar energy satellite.",
+      "translation": "<FROM PARKER><VOIC 1312e0 VE>É, estamos bem. Mas foi por pouco.<PAGE>\r\n<FROM PARKER><VOIC 1312e1 VE>Não acredito que Morgan decidiu fritar\r\na cidade com o satélite de energia solar."
+    },
+    {
+      "index": 57,
+      "label": "31_070_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 58,
+      "label": "31_070_0_03",
+      "original": "<FROM JESSICA><VOIC 1312f0 VE>Raccoon City all over again.",
+      "translation": "<FROM JESSICA><VOIC 1312f0 VE>Raccoon City tudo de novo."
+    },
+    {
+      "index": 59,
+      "label": "31_070_0_04",
+      "original": "<FROM PARKER><VOIC 131300 VE>Yes, wiped off the face of the earth.<PAGE>\r\n<FROM PARKER><VOIC 131301 VE>By tomorrow morning, Terragrigia will\r\nbe just be a name in a history book.",
+      "translation": "<FROM PARKER><VOIC 131300 VE>Sim, varrida da face da Terra.<PAGE>\r\n<FROM PARKER><VOIC 131301 VE>Amanhã de manhã, Terragrigia será\r\napenas um nome num livro de história."
+    },
+    {
+      "index": 60,
+      "label": "31_070_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 61,
+      "label": "31_071_0_00",
+      "original": "<FROM JESSICA><VOIC 131310 VE>...We did do everything we could, right?",
+      "translation": "<FROM JESSICA><VOIC 131310 VE>...Nós fizemos tudo o que podíamos, né?"
+    },
+    {
+      "index": 62,
+      "label": "31_071_0_01",
+      "original": "<FROM PARKER><VOIC 131320 VE>I hope we did.",
+      "translation": "<FROM PARKER><VOIC 131320 VE>Espero que sim."
+    },
+    {
+      "index": 63,
+      "label": "31_071_0_02",
+      "original": "<FROM JESSICA><VOIC 131330 VE>Well... Just don't forget about \r\nthat lobster dinner you owe me.",
+      "translation": "<FROM JESSICA><VOIC 131330 VE>Bom... Só não se esqueça daquele\r\njantar de lagosta que está me devendo."
+    },
+    {
+      "index": 64,
+      "label": "31_071_0_03",
+      "original": "<TKED><FROM PARKER><VOIC 131340 VE>Heh. When have I ever \r\ngone back on my word?",
+      "translation": "<TKED><FROM PARKER><VOIC 131340 VE>Heh. Quando foi que eu já\r\nvoltei atrás na minha palavra?"
+    },
+    {
+      "index": 65,
+      "label": "31_078_0_00",
+      "original": "<TKST><VOIC 131350 VE>Get the lead out! We gotta go!",
+      "translation": "<TKST><VOIC 131350 VE>Mexam-se! Temos que ir!"
+    },
+    {
+      "index": 66,
+      "label": "31_078_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 131360 VE>OK, ladies first!",
+      "translation": "<TKED><FROM PARKER><VOIC 131360 VE>Certo, primeiro as damas!"
+    },
+    {
+      "index": 67,
+      "label": "31_100_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "31_101_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "31_102_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 70,
+      "label": "31_103_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "31_104_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 72,
+      "label": "31_118_0_00",
+      "original": "No good. It's broken.",
+      "translation": "Não dá. Está quebrado."
+    },
+    {
+      "index": 73,
+      "label": "31_120_0_00",
+      "original": "Guess I'm not going that way anymore.",
+      "translation": "Acho que não vou mais por esse caminho."
+    },
+    {
+      "index": 74,
+      "label": "31_128_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 75,
+      "label": "31_105_0_00",
+      "original": "I'll leave it to Lansdale to take care\r\nof the higher-ups.",
+      "translation": "Vou deixar para o Lansdale cuidar\r\ndos superiores."
+    },
+    {
+      "index": 76,
+      "label": "31_105_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 77,
+      "label": "31_11b_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 78,
+      "label": "31_122_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "31_125_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 80,
+      "label": "31_129_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 81,
+      "label": "31_12a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "11_00",
+      "original": "<FROM PARKER><VOIC 1314a0 VE>Jessica, what are you waiting for!?",
+      "translation": "<FROM PARKER><VOIC 1314a0 VE>Jessica, o que está esperando!?"
+    },
+    {
+      "index": 83,
+      "label": "11_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 84,
+      "label": "12_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 85,
+      "label": "12_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 86,
+      "label": "0_00",
+      "original": "<TKST><FROM PARKER><VOIC 131130 VE>You think this is it?",
+      "translation": "<TKST><FROM PARKER><VOIC 131130 VE>Acha que é isso?"
+    },
+    {
+      "index": 87,
+      "label": "0_01",
+      "original": "<TKED><FROM JESSICA><VOIC 131140 VE>Not if we shoot all them \r\nsons of bitches first.",
+      "translation": "<TKED><FROM JESSICA><VOIC 131140 VE>Não se enchermos esses filhos da\r\nputa de bala primeiro."
+    },
+    {
+      "index": 88,
+      "label": "1_00",
+      "original": "<TKST><FROM PARKER><VOIC 131370 VE>Here they come! Open fire!",
+      "translation": "<TKST><FROM PARKER><VOIC 131370 VE>Aí vêm eles! Abram fogo!"
+    },
+    {
+      "index": 89,
+      "label": "1_01",
+      "original": "<FROM JESSICA><VOIC 131380 VE>I don't think the two \r\nof us will be enough!",
+      "translation": "<FROM JESSICA><VOIC 131380 VE>Acho que só nós dois\r\nnão vamos dar conta!"
+    },
+    {
+      "index": 90,
+      "label": "1_02",
+      "original": "<TKED><FROM PARKER><VOIC 131390 VE>If we wanna make it outta \r\nhere, it's gotta be. <PAGE>\r\n<FROM PARKER><VOIC 131391 VE>After this we head for the chopper.",
+      "translation": "<TKED><FROM PARKER><VOIC 131390 VE>Se quisermos sair daqui,\r\ntemos que dar.<PAGE>\r\n<FROM PARKER><VOIC 131391 VE>Depois disso vamos para o helicóptero."
+    },
+    {
+      "index": 91,
+      "label": "2_00",
+      "original": "<FROM JESSICA><VOIC 1313a0 VE>What are you waiting for. Come on.",
+      "translation": "<FROM JESSICA><VOIC 1313a0 VE>O que está esperando? Vamos."
+    },
+    {
+      "index": 92,
+      "label": "3_00",
+      "original": "<FROM JESSICA><VOIC 1313b0 VE>You're not thinking of leaving me \r\nhe with this mess, are you?",
+      "translation": "<FROM JESSICA><VOIC 1313b0 VE>Não está pensando em me deixar\r\naqui com essa bagunça, está?"
+    },
+    {
+      "index": 93,
+      "label": "31_041_0_02",
+      "original": "<FROM JESSICA><VOIC 1313c0 VE>That elevator should \r\nstill be operational.",
+      "translation": "<FROM JESSICA><VOIC 1313c0 VE>Aquele elevador ainda deve\r\nestar funcionando."
+    },
+    {
+      "index": 94,
+      "label": "4_00",
+      "original": "<FROM JESSICA><VOIC 1313d0 VE>Didn't you hear me!? \r\nThe elevator's this way!",
+      "translation": "<FROM JESSICA><VOIC 1313d0 VE>Não me ouviu!?\r\nO elevador é por aqui!"
+    },
+    {
+      "index": 95,
+      "label": "5_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1313e0 VE>What the--!?",
+      "translation": "<TKST><FROM JESSICA><VOIC 1313e0 VE>Mas o qu--!?"
+    },
+    {
+      "index": 96,
+      "label": "5_01",
+      "original": "<FROM PARKER><VOIC 1313f0 VE>Broke already?",
+      "translation": "<FROM PARKER><VOIC 1313f0 VE>Já quebrou?"
+    },
+    {
+      "index": 97,
+      "label": "6_00",
+      "original": "<FROM JESSICA><VOIC 131410 VE>And that was the last working elevator. \r\nHow do you feel about stairs?",
+      "translation": "<FROM JESSICA><VOIC 131410 VE>E esse era o último elevador funcionando.\r\nO que acha de escadas?"
+    },
+    {
+      "index": 98,
+      "label": "6_01",
+      "original": "<TKED><FROM JESSICA><VOIC 131411 VE>Actually, I'm not sure how \r\nI feel about stairs...",
+      "translation": "<TKED><FROM JESSICA><VOIC 131411 VE>Na verdade, não sei o que\r\nacho de escadas..."
+    },
+    {
+      "index": 99,
+      "label": "7_00",
+      "original": "<FROM JESSICA><VOIC 131420 VE>The elevator's on the \r\nsixth floor! Hurry!",
+      "translation": "<FROM JESSICA><VOIC 131420 VE>O elevador fica no\r\nsexto andar! Depressa!"
+    },
+    {
+      "index": 100,
+      "label": "8_00",
+      "original": "<TKST><FROM PARKER><VOIC 131430 VE>We can get through here. Give me a hand.",
+      "translation": "<TKST><FROM PARKER><VOIC 131430 VE>Dá para passar por aqui. Me dê uma mão."
+    },
+    {
+      "index": 101,
+      "label": "8_01",
+      "original": "<FROM JESSICA><VOIC 131440 VE>OK, I'm coming!",
+      "translation": "<FROM JESSICA><VOIC 131440 VE>Certo, estou indo!"
+    },
+    {
+      "index": 102,
+      "label": "8_02",
+      "original": "<FROM JESSICA><VOIC 131460 VE>For the love of God!",
+      "translation": "<FROM JESSICA><VOIC 131460 VE>Pelo amor de Deus!"
+    },
+    {
+      "index": 103,
+      "label": "8_03",
+      "original": "<TKED><FROM PARKER><VOIC 131450 VE>Jessica, hurry!",
+      "translation": "<TKED><FROM PARKER><VOIC 131450 VE>Jessica, depressa!"
+    },
+    {
+      "index": 104,
+      "label": "9_00",
+      "original": "<FROM JESSICA><VOIC 131470 VE>How many are there? They're gonna \r\nmake us late for that chopper!",
+      "translation": "<FROM JESSICA><VOIC 131470 VE>Quantos são? Eles vão nos\r\nfazer perder aquele helicóptero!"
+    },
+    {
+      "index": 105,
+      "label": "9_01",
+      "original": "<FROM PARKER><VOIC 131480 VE>There's no end to them. \r\nI'm opening the shutter!",
+      "translation": "<FROM PARKER><VOIC 131480 VE>Eles não acabam nunca.\r\nEstou abrindo a persiana!"
+    },
+    {
+      "index": 106,
+      "label": "10_00",
+      "original": "<FROM JESSICA><VOIC 131490 VE>We're out of time. We have \r\nto get to the heliport.",
+      "translation": "<FROM JESSICA><VOIC 131490 VE>Estamos sem tempo. Temos\r\nque chegar ao heliporto."
+    },
+    {
+      "index": 107,
+      "label": "7_01",
+      "original": "I need to get to the 6th floor.",
+      "translation": "Preciso chegar ao 6º andar."
+    },
+    {
+      "index": 108,
+      "label": "13_00",
+      "original": "<FROM JESSICA><VOIC 1314f0 VE>Are you kidding me!? A dead end?",
+      "translation": "<FROM JESSICA><VOIC 1314f0 VE>Tá brincando comigo!? Beco sem saída?"
+    },
+    {
+      "index": 109,
+      "label": "31_041_0_03",
+      "original": "<TKED><FROM JESSICA><VOIC 1313c1 VE>This way.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1313c1 VE>Por aqui."
+    }
+  ]
+}

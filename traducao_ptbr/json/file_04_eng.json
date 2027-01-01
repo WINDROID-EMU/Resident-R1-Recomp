@@ -1,0 +1,131 @@
+{
+  "file": "file_04_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_04_txt",
+      "original": "Flight Plan\r\n\r\nType of Flight: IFR\r\n\r\nAircraft Identification: EC6177\r\n\r\nType of Aircraft: C-1306",
+      "translation": "Plano de Voo\r\n\r\nTipo de Voo: IFR\r\n\r\nIdentificação da Aeronave: EC6177\r\n\r\nTipo de Aeronave: C-1306"
+    },
+    {
+      "index": 2,
+      "label": "file_04_1_txt",
+      "original": "Departure Point: \r\n   Redecilla del Monte Air Base\r\n\r\nDestination: \r\n   Valkoinen Mökki Airport",
+      "translation": "Ponto de Partida:\r\n   Base Aérea de Redecilla del Monte\r\n\r\nDestino:\r\n   Aeroporto de Valkoinen Mökki"
+    },
+    {
+      "index": 3,
+      "label": "file_04_2_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "file_04_3_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "file_04_4_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "file_04_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_04_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_04_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_04_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_04_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_04_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_04_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_04_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_04_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_04_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_04_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_04_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_04_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_04_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_04_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

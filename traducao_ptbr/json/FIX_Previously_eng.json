@@ -1,0 +1,869 @@
+{
+  "file": "FIX_Previously_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "00_010_0_00",
+      "original": "Previously on Resident Evil: Revelations.",
+      "translation": "Anteriormente, em Resident Evil: Revelations."
+    },
+    {
+      "index": 1,
+      "label": "21_010_0_00",
+      "original": "We lost contact with Chris and Jessica.",
+      "translation": "Perdemos contato com Chris e Jessica."
+    },
+    {
+      "index": 2,
+      "label": "21_010_0_01",
+      "original": "The signal was lost over the ocean.",
+      "translation": "O sinal foi perdido sobre o oceano."
+    },
+    {
+      "index": 3,
+      "label": "21_010_0_02",
+      "original": "The Queen Zenobia?",
+      "translation": "O Queen Zenobia?"
+    },
+    {
+      "index": 4,
+      "label": "21_010_0_03",
+      "original": "Right here on this ship.",
+      "translation": "Bem aqui neste navio."
+    },
+    {
+      "index": 5,
+      "label": "21_010_0_04",
+      "original": "No signs of life, but I feel \r\nlike something's here.",
+      "translation": "Sem sinais de vida, mas sinto\r\nque há algo aqui."
+    },
+    {
+      "index": 6,
+      "label": "21_010_0_05",
+      "original": "I think it's a gun.",
+      "translation": "Acho que é uma arma."
+    },
+    {
+      "index": 7,
+      "label": "21_010_0_06",
+      "original": "This is not good. ",
+      "translation": "Isso não é bom."
+    },
+    {
+      "index": 8,
+      "label": "21_010_0_07",
+      "original": "Where are you, Chris...",
+      "translation": "Onde você está, Chris..."
+    },
+    {
+      "index": 9,
+      "label": "21_010_0_08",
+      "original": "Chris!",
+      "translation": "Chris!"
+    },
+    {
+      "index": 10,
+      "label": "21_010_0_09",
+      "original": "What is this?",
+      "translation": "O que é isso?"
+    },
+    {
+      "index": 11,
+      "label": "21_010_0_0a",
+      "original": "Oh, great...",
+      "translation": "Ah, ótimo..."
+    },
+    {
+      "index": 12,
+      "label": "21_010_0_0b",
+      "original": "Shit, it's a trap!",
+      "translation": "Merda, é uma armadilha!"
+    },
+    {
+      "index": 13,
+      "label": "21_010_0_0c",
+      "original": "It's time you learned the truth, ",
+      "translation": "É hora de você saber a verdade,"
+    },
+    {
+      "index": 14,
+      "label": "21_010_0_0d",
+      "original": "Ms. Valentine.",
+      "translation": "Srta. Valentine."
+    },
+    {
+      "index": 15,
+      "label": "31_010_0_00",
+      "original": "Jesus... No one could have\r\nlived through that.",
+      "translation": "Meu Deus... Ninguém poderia ter\r\nsobrevivido a isso."
+    },
+    {
+      "index": 16,
+      "label": "31_010_0_01",
+      "original": "Then stories of their resurrection \r\nare true!",
+      "translation": "Então as histórias da ressurreição\r\ndeles são verdadeiras!"
+    },
+    {
+      "index": 17,
+      "label": "31_010_0_02",
+      "original": "Then the setup that got Jill and \r\nParker, it was all--",
+      "translation": "Então a armação que pegou Jill e\r\nParker, foi tudo--"
+    },
+    {
+      "index": 18,
+      "label": "31_010_0_03",
+      "original": "Shit, it's a trap!",
+      "translation": "Merda, é uma armadilha!"
+    },
+    {
+      "index": 19,
+      "label": "31_010_0_04",
+      "original": "Yeah, I'd almost guarantee it.",
+      "translation": "É, eu quase garantiria."
+    },
+    {
+      "index": 20,
+      "label": "31_010_0_05",
+      "original": "We'll go after Jill and Parker. ",
+      "translation": "Nós iremos atrás de Jill e Parker."
+    },
+    {
+      "index": 21,
+      "label": "31_010_0_06",
+      "original": "Make your way to the Mediterranean,",
+      "translation": "Sigam para o Mediterrâneo,"
+    },
+    {
+      "index": 22,
+      "label": "31_010_0_07",
+      "original": "Where...?",
+      "translation": "Onde...?"
+    },
+    {
+      "index": 23,
+      "label": "31_010_0_08",
+      "original": "Dammit, bastard took all my weapons.",
+      "translation": "Droga, o desgraçado levou minhas armas."
+    },
+    {
+      "index": 24,
+      "label": "31_010_0_09",
+      "original": "Can you reach HQ?",
+      "translation": "Consegue falar com o QG?"
+    },
+    {
+      "index": 25,
+      "label": "31_010_0_0a",
+      "original": "No, comms are out it seems.",
+      "translation": "Não, parece que o rádio está fora."
+    },
+    {
+      "index": 26,
+      "label": "31_010_0_0b",
+      "original": "Shit, we'll be stuck here!",
+      "translation": "Merda, vamos ficar presos aqui!"
+    },
+    {
+      "index": 27,
+      "label": "31_010_0_0c",
+      "original": "Jill!",
+      "translation": "Jill!"
+    },
+    {
+      "index": 28,
+      "label": "31_010_0_0d",
+      "original": "Who the hell are you?",
+      "translation": "Quem diabos é você?"
+    },
+    {
+      "index": 29,
+      "label": "41_010_0_00",
+      "original": "Raymond? That's you, isn't it?",
+      "translation": "Raymond? É você, não é?"
+    },
+    {
+      "index": 30,
+      "label": "41_010_0_01",
+      "original": "Still hurting, cadet?",
+      "translation": "Ainda machucado, cadete?"
+    },
+    {
+      "index": 31,
+      "label": "41_010_0_02",
+      "original": "No, I can still fight.",
+      "translation": "Não, ainda posso lutar."
+    },
+    {
+      "index": 32,
+      "label": "41_010_0_03",
+      "original": "That's the spirit.",
+      "translation": "Esse é o espírito."
+    },
+    {
+      "index": 33,
+      "label": "41_010_0_04",
+      "original": "I guess you've thought of everything. ",
+      "translation": "Acho que você pensou em tudo."
+    },
+    {
+      "index": 34,
+      "label": "41_010_0_05",
+      "original": "But even the FBC may not be able to \r\ncover its tracks on this one.",
+      "translation": "Mas talvez nem a FBC consiga\r\nencobrir seus rastros dessa vez."
+    },
+    {
+      "index": 35,
+      "label": "41_010_0_06",
+      "original": "Let the heavens scorch \r\nthe earth with justice.",
+      "translation": "Que os céus queimem\r\na terra com justiça."
+    },
+    {
+      "index": 36,
+      "label": "41_010_0_07",
+      "original": "Raccoon City all over again.",
+      "translation": "Raccoon City tudo de novo."
+    },
+    {
+      "index": 37,
+      "label": "41_010_0_08",
+      "original": "And Terragrigia is... no more.",
+      "translation": "E Terragrigia... já era."
+    },
+    {
+      "index": 38,
+      "label": "41_010_0_09",
+      "original": "Looks like we both were too late.",
+      "translation": "Parece que nós dois chegamos tarde."
+    },
+    {
+      "index": 39,
+      "label": "41_010_0_0a",
+      "original": "Both of you, look.",
+      "translation": "Vocês dois, olhem."
+    },
+    {
+      "index": 40,
+      "label": "41_010_0_0b",
+      "original": "\"Abandon hope all ye who enter here.\"",
+      "translation": "\"Abandonai toda a esperança, vós que entrais.\""
+    },
+    {
+      "index": 41,
+      "label": "41_010_0_0c",
+      "original": "\"Abandon hope...\" ",
+      "translation": "\"Abandonai toda a esperança...\""
+    },
+    {
+      "index": 42,
+      "label": "41_010_0_0d",
+      "original": "He's quoting Dante.",
+      "translation": "Ele está citando Dante."
+    },
+    {
+      "index": 43,
+      "label": "41_010_0_0e",
+      "original": "We'll find you, Jill...",
+      "translation": "Vamos encontrar você, Jill..."
+    },
+    {
+      "index": 44,
+      "label": "41_010_0_0f",
+      "original": "I promise...",
+      "translation": "Eu prometo..."
+    },
+    {
+      "index": 45,
+      "label": "51_010_0_00",
+      "original": "This is the T-Abyss virus, and we are \r\nequipped to ",
+      "translation": "Este é o vírus T-Abyss, e estamos\r\nequipados para"
+    },
+    {
+      "index": 46,
+      "label": "51_010_0_01",
+      "original": "infect one-fifth of the earth's waters.",
+      "translation": "infectar um quinto das águas da Terra."
+    },
+    {
+      "index": 47,
+      "label": "51_010_0_02",
+      "original": "Damn terrorists!",
+      "translation": "Malditos terroristas!"
+    },
+    {
+      "index": 48,
+      "label": "51_010_0_03",
+      "original": "And now they want to use the virus",
+      "translation": "E agora eles querem usar o vírus"
+    },
+    {
+      "index": 49,
+      "label": "51_010_0_04",
+      "original": "to stage another attack.",
+      "translation": "para lançar outro ataque."
+    },
+    {
+      "index": 50,
+      "label": "51_010_0_05",
+      "original": "They seek the truth about Terragrigia...\r\nand vengeance.",
+      "translation": "Eles buscam a verdade sobre Terragrigia...\r\ne vingança."
+    },
+    {
+      "index": 51,
+      "label": "51_010_0_06",
+      "original": "Raymond!",
+      "translation": "Raymond!"
+    },
+    {
+      "index": 52,
+      "label": "51_010_0_07",
+      "original": "That corpse you ran into earlier?",
+      "translation": "Aquele cadáver que você encontrou antes?"
+    },
+    {
+      "index": 53,
+      "label": "51_010_0_08",
+      "original": "Send a team to Valkoinen Mökki airport.",
+      "translation": "Envie uma equipe ao aeroporto Valkoinen Mökki."
+    },
+    {
+      "index": 54,
+      "label": "51_010_0_09",
+      "original": "Look for something linked to this ship.",
+      "translation": "Procurem algo ligado a este navio."
+    },
+    {
+      "index": 55,
+      "label": "51_010_0_0a",
+      "original": "I'll send Quint and Keith. ",
+      "translation": "Vou enviar Quint e Keith."
+    },
+    {
+      "index": 56,
+      "label": "51_010_0_0b",
+      "original": "Aww, I hate snow.",
+      "translation": "Ah, eu odeio neve."
+    },
+    {
+      "index": 57,
+      "label": "51_010_0_0c",
+      "original": "Snow hates you.",
+      "translation": "A neve odeia você."
+    },
+    {
+      "index": 58,
+      "label": "51_010_0_0d",
+      "original": "Just find out anything you can on \r\nVeltro.",
+      "translation": "Apenas descubram tudo o que puderem\r\nsobre a Veltro."
+    },
+    {
+      "index": 59,
+      "label": "61_010_0_00",
+      "original": "What took you two so long?",
+      "translation": "O que demorou tanto?"
+    },
+    {
+      "index": 60,
+      "label": "61_010_0_01",
+      "original": "At least we're here. What's up with \r\nVeltro?",
+      "translation": "Pelo menos estamos aqui. Qual é a\r\nda Veltro?"
+    },
+    {
+      "index": 61,
+      "label": "61_010_0_02",
+      "original": "Straight into the depths of hell.",
+      "translation": "Direto para as profundezas do inferno."
+    },
+    {
+      "index": 62,
+      "label": "61_010_0_03",
+      "original": "It's a security token. ",
+      "translation": "É um token de segurança."
+    },
+    {
+      "index": 63,
+      "label": "61_010_0_04",
+      "original": "It means that we can scavenge the data \r\non that freighter.",
+      "translation": "Significa que podemos extrair os dados\r\ndaquele cargueiro."
+    },
+    {
+      "index": 64,
+      "label": "61_010_0_05",
+      "original": "What the--!",
+      "translation": "Mas o que--!"
+    },
+    {
+      "index": 65,
+      "label": "61_010_0_06",
+      "original": "What happened!?",
+      "translation": "O que aconteceu!?"
+    },
+    {
+      "index": 66,
+      "label": "61_010_0_07",
+      "original": "Boss, have you heard from Jill and \r\nParker yet?",
+      "translation": "Chefe, já teve notícias de Jill e\r\nParker?"
+    },
+    {
+      "index": 67,
+      "label": "61_010_0_08",
+      "original": "They're investigation led them out to \r\nsea, but we've lost track of the ship.",
+      "translation": "A investigação os levou para o mar,\r\nmas perdemos o rastro do navio."
+    },
+    {
+      "index": 68,
+      "label": "61_010_0_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "61_010_0_0a",
+      "original": "This is Jackass. I got the coordinates \r\non the ship. I'm sending them now.",
+      "translation": "Aqui é o Jackass. Peguei as coordenadas\r\ndo navio. Estou enviando agora."
+    },
+    {
+      "index": 70,
+      "label": "61_010_0_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "61_010_0_0c",
+      "original": "That's not that far! ",
+      "translation": "Não é tão longe assim!"
+    },
+    {
+      "index": 72,
+      "label": "61_010_0_0d",
+      "original": "Chris here. I received the coordinates.",
+      "translation": "Aqui é o Chris. Recebi as coordenadas."
+    },
+    {
+      "index": 73,
+      "label": "61_010_0_0e",
+      "original": "We're running out of time!",
+      "translation": "Estamos ficando sem tempo!"
+    },
+    {
+      "index": 74,
+      "label": "61_010_0_0f",
+      "original": "Damn it! ",
+      "translation": "Droga!"
+    },
+    {
+      "index": 75,
+      "label": "61_010_0_10",
+      "original": "O'Brian, we're on our way!",
+      "translation": "O'Brian, estamos a caminho!"
+    },
+    {
+      "index": 76,
+      "label": "71_010_0_00",
+      "original": "No. We're on the Queen Semiramis.",
+      "translation": "Não. Estamos no Queen Semiramis."
+    },
+    {
+      "index": 77,
+      "label": "71_010_0_01",
+      "original": "I don't have a signal.",
+      "translation": "Estou sem sinal."
+    },
+    {
+      "index": 78,
+      "label": "71_010_0_02",
+      "original": "Maybe we can fix it.",
+      "translation": "Talvez possamos consertar."
+    },
+    {
+      "index": 79,
+      "label": "71_010_0_03",
+      "original": "Are you two alright?",
+      "translation": "Vocês dois estão bem?"
+    },
+    {
+      "index": 80,
+      "label": "71_010_0_04",
+      "original": "We did it!",
+      "translation": "Conseguimos!"
+    },
+    {
+      "index": 81,
+      "label": "71_010_0_05",
+      "original": "Shit hit the fan here",
+      "translation": "A coisa desandou por aqui."
+    },
+    {
+      "index": 82,
+      "label": "71_010_0_06",
+      "original": "All hell's about to break loose. \r\nThe solar energy matrix has activated.",
+      "translation": "O inferno vai começar.\r\nA matriz de energia solar foi ativada."
+    },
+    {
+      "index": 83,
+      "label": "71_010_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 84,
+      "label": "71_010_0_08",
+      "original": "The satellites that destroyed \r\nTerragrigia!",
+      "translation": "Os satélites que destruíram\r\nTerragrigia!"
+    },
+    {
+      "index": 85,
+      "label": "71_010_0_09",
+      "original": "Boss. Get us out of here!",
+      "translation": "Chefe. Tire a gente daqui!"
+    },
+    {
+      "index": 86,
+      "label": "71_010_0_0a",
+      "original": "Sorry, but I can't authorize that.",
+      "translation": "Desculpe, mas não posso autorizar isso."
+    },
+    {
+      "index": 87,
+      "label": "81_010_0_00",
+      "original": "Looks like somebody has found the \r\nQueen Zenobia.",
+      "translation": "Parece que alguém encontrou o\r\nQueen Zenobia."
+    },
+    {
+      "index": 88,
+      "label": "81_010_0_01",
+      "original": "You haven't changed a bit.",
+      "translation": "Você não mudou nada."
+    },
+    {
+      "index": 89,
+      "label": "81_010_0_02",
+      "original": "The time has come. O'Brian.",
+      "translation": "Chegou a hora, O'Brian."
+    },
+    {
+      "index": 90,
+      "label": "81_010_0_03",
+      "original": " \"Abandon hope all ye who enter here.\"",
+      "translation": "\"Abandonai toda a esperança, vós que entrais.\""
+    },
+    {
+      "index": 91,
+      "label": "81_010_0_04",
+      "original": "It's like all more worst enemies \r\ncome back to haunt me!",
+      "translation": "Parece que todos os meus piores inimigos\r\nvoltaram para me assombrar!"
+    },
+    {
+      "index": 92,
+      "label": "81_010_0_05",
+      "original": "Let the heavens scorch \r\nthe earth with justice.",
+      "translation": "Que os céus queimem\r\na terra com justiça."
+    },
+    {
+      "index": 93,
+      "label": "81_010_0_06",
+      "original": "These unilateral \"solutions\" of yours ",
+      "translation": "Essas suas \"soluções\" unilaterais"
+    },
+    {
+      "index": 94,
+      "label": "81_010_0_07",
+      "original": "will only create a new Veltro, \r\nperhaps a dozen of them.",
+      "translation": "só vão criar uma nova Veltro,\r\ntalvez uma dúzia delas."
+    },
+    {
+      "index": 95,
+      "label": "81_010_0_08",
+      "original": "Yes, there's the rub.",
+      "translation": "Pois é, aí está o problema."
+    },
+    {
+      "index": 96,
+      "label": "81_010_0_09",
+      "original": "Men like us can exist thanks \r\nto groups like that.",
+      "translation": "Homens como nós só existem graças\r\na grupos como aquele."
+    },
+    {
+      "index": 97,
+      "label": "91_010_0_00",
+      "original": "We're approaching the Queen Zenobia\r\nnow. Rendezvous at the ship's hall.",
+      "translation": "Estamos nos aproximando do Queen Zenobia\r\nagora. Encontro no salão do navio."
+    },
+    {
+      "index": 98,
+      "label": "91_010_0_01",
+      "original": "Everything about the Queen Zenobia and\r\nthe secrets she keeps!",
+      "translation": "Tudo sobre o Queen Zenobia e\r\nos segredos que ele guarda!"
+    },
+    {
+      "index": 99,
+      "label": "91_010_0_02",
+      "original": "What secrets?",
+      "translation": "Que segredos?"
+    },
+    {
+      "index": 100,
+      "label": "91_010_0_03",
+      "original": "Jessica! Why did you fire?",
+      "translation": "Jessica! Por que você atirou?"
+    },
+    {
+      "index": 101,
+      "label": "91_010_0_04",
+      "original": "Raymond?!",
+      "translation": "Raymond?!"
+    },
+    {
+      "index": 102,
+      "label": "91_010_0_05",
+      "original": "What, why...?",
+      "translation": "O quê, por quê...?"
+    },
+    {
+      "index": 103,
+      "label": "91_010_0_06",
+      "original": "Why play the part of Veltro?",
+      "translation": "Por que fazer o papel da Veltro?"
+    },
+    {
+      "index": 104,
+      "label": "91_010_0_07",
+      "original": "What do you mean?",
+      "translation": "Como assim?"
+    },
+    {
+      "index": 105,
+      "label": "91_010_0_08",
+      "original": "Find the truth about Terragrigia...",
+      "translation": "Encontrar a verdade sobre Terragrigia..."
+    },
+    {
+      "index": 106,
+      "label": "91_010_0_09",
+      "original": "So, this is the secret of Zenobia.",
+      "translation": "Então este é o segredo do Zenobia."
+    },
+    {
+      "index": 107,
+      "label": "a1_010_0_00",
+      "original": "Director O'Brian, I think I've put it \r\nall together.",
+      "translation": "Diretor O'Brian, acho que juntei\r\ntodas as peças."
+    },
+    {
+      "index": 108,
+      "label": "a1_010_0_01",
+      "original": "It was all smoke and mirrors,",
+      "translation": "Foi tudo cortina de fumaça,"
+    },
+    {
+      "index": 109,
+      "label": "a1_010_0_02",
+      "original": "orchestrated by yourself.",
+      "translation": "orquestrada por você mesmo."
+    },
+    {
+      "index": 110,
+      "label": "a1_010_0_03",
+      "original": "We'll have to speed things up. ",
+      "translation": "Teremos que acelerar as coisas."
+    },
+    {
+      "index": 111,
+      "label": "a1_010_0_04",
+      "original": "Damn it, it's all a setup.",
+      "translation": "Droga, é tudo uma armação."
+    },
+    {
+      "index": 112,
+      "label": "a1_010_0_05",
+      "original": "What do you mean?",
+      "translation": "Como assim?"
+    },
+    {
+      "index": 113,
+      "label": "a1_010_0_06",
+      "original": "You've pretty much got it.\r\nI'm glad I'm not paying you for nothing.",
+      "translation": "Você praticamente acertou.\r\nFico feliz de não pagar você à toa."
+    },
+    {
+      "index": 114,
+      "label": "a1_010_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 115,
+      "label": "a1_010_0_08",
+      "original": "I'll try to find a way to \r\ndelay the sinking.",
+      "translation": "Vou tentar achar um jeito de\r\natrasar o naufrágio."
+    },
+    {
+      "index": 116,
+      "label": "a1_010_0_09",
+      "original": "Roger that. We'll take care of the \r\nvirus.",
+      "translation": "Entendido. Nós cuidamos do\r\nvírus."
+    },
+    {
+      "index": 117,
+      "label": "a1_010_0_0a",
+      "original": "Well done, BSAA. Your activities \r\nhave been... eye opening.",
+      "translation": "Bom trabalho, BSAA. Suas ações\r\nforam... reveladoras."
+    },
+    {
+      "index": 118,
+      "label": "a1_010_0_0b",
+      "original": "Morgan Lansdale...",
+      "translation": "Morgan Lansdale..."
+    },
+    {
+      "index": 119,
+      "label": "a1_010_0_0c",
+      "original": "Hey,Quint!",
+      "translation": "Ei, Quint!"
+    },
+    {
+      "index": 120,
+      "label": "a1_010_0_0d",
+      "original": "You wanna die with your machines, \r\nidiot!?",
+      "translation": "Quer morrer com suas máquinas,\r\nidiota!?"
+    },
+    {
+      "index": 121,
+      "label": "a1_010_0_0e",
+      "original": "Hold up, I'm almost--",
+      "translation": "Espera, estou quase--"
+    },
+    {
+      "index": 122,
+      "label": "a1_010_0_0f",
+      "original": "Your destiny... is in my hands.",
+      "translation": "Seu destino... está em minhas mãos."
+    },
+    {
+      "index": 123,
+      "label": "b1_010_0_00",
+      "original": "Hold it right there.",
+      "translation": "Parada aí mesmo."
+    },
+    {
+      "index": 124,
+      "label": "b1_010_0_01",
+      "original": "She's trying to activate the ship's \r\nself-destruct mechanism. ",
+      "translation": "Ela está tentando ativar o mecanismo\r\nde autodestruição do navio."
+    },
+    {
+      "index": 125,
+      "label": "b1_010_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 126,
+      "label": "b1_010_0_03",
+      "original": "To destroy the evidence.",
+      "translation": "Para destruir as provas."
+    },
+    {
+      "index": 127,
+      "label": "b1_010_0_04",
+      "original": "It appears my bright young assistant \r\nhas made the last move.",
+      "translation": "Parece que minha brilhante assistente\r\nfez a última jogada."
+    },
+    {
+      "index": 128,
+      "label": "b1_010_0_05",
+      "original": "Now...have I made things clear to you?",
+      "translation": "Agora... deixei tudo claro para vocês?"
+    },
+    {
+      "index": 129,
+      "label": "b1_010_0_06",
+      "original": "Jessica...",
+      "translation": "Jessica..."
+    },
+    {
+      "index": 130,
+      "label": "b1_010_0_07",
+      "original": "I'm sorry, Parker.",
+      "translation": "Desculpe, Parker."
+    },
+    {
+      "index": 131,
+      "label": "b1_010_0_08",
+      "original": "See you, guys.",
+      "translation": "Até mais, pessoal."
+    },
+    {
+      "index": 132,
+      "label": "b1_010_0_09",
+      "original": "Parker...",
+      "translation": "Parker..."
+    },
+    {
+      "index": 133,
+      "label": "c1_010_0_00",
+      "original": "Come clean with us, O'Brian. \r\nDon't leave anything out...",
+      "translation": "Abra o jogo conosco, O'Brian.\r\nNão deixe nada de fora..."
+    },
+    {
+      "index": 134,
+      "label": "c1_010_0_01",
+      "original": "Everything is in perfect order.",
+      "translation": "Tudo está em perfeita ordem."
+    },
+    {
+      "index": 135,
+      "label": "c1_010_0_02",
+      "original": "Enjoy the rest of the celebration on \r\nthe Queen Dido, Norman.",
+      "translation": "Aproveite o resto da festa no\r\nQueen Dido, Norman."
+    },
+    {
+      "index": 136,
+      "label": "c1_010_0_03",
+      "original": "Raymond realized that Morgan was not \r\nwho he seemed. ",
+      "translation": "Raymond percebeu que Morgan não era\r\nquem parecia ser."
+    },
+    {
+      "index": 137,
+      "label": "c1_010_0_04",
+      "original": "So, we set this trap together.",
+      "translation": "Então armamos esta cilada juntos."
+    },
+    {
+      "index": 138,
+      "label": "c1_010_0_05",
+      "original": "The whole Veltro revival act.",
+      "translation": "Toda essa encenação da volta da Veltro."
+    },
+    {
+      "index": 139,
+      "label": "c1_010_0_06",
+      "original": "The mountain hideout, and the \r\ncoordination of the ships. ",
+      "translation": "O esconderijo na montanha e a\r\ncoordenação dos navios."
+    },
+    {
+      "index": 140,
+      "label": "c1_010_0_07",
+      "original": "All to put heat on Morgan?",
+      "translation": "Tudo para pressionar o Morgan?"
+    },
+    {
+      "index": 141,
+      "label": "c1_010_0_08",
+      "original": "But I haven't given up yet.",
+      "translation": "Mas ainda não desisti."
+    },
+    {
+      "index": 142,
+      "label": "c1_010_0_09",
+      "original": "They've left us with an ace \r\nin the hole.",
+      "translation": "Eles nos deixaram com um ás\r\nna manga."
+    },
+    {
+      "index": 143,
+      "label": "c1_010_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

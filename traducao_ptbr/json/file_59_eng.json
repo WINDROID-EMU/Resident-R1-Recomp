@@ -1,0 +1,131 @@
+{
+  "file": "file_59_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_58",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_58_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Memo Left in the Engine Room",
+      "translation": "\r\n\r\n\r\n<CNTR>Bilhete Deixado na Sala de Máquinas"
+    },
+    {
+      "index": 2,
+      "label": "file_58_1_txt",
+      "original": "Timing is needed to restore power.\r\nTwo keys must be used at the same time.",
+      "translation": "É preciso sincronia para restaurar a\r\nenergia. Duas chaves devem ser usadas\r\nao mesmo tempo."
+    },
+    {
+      "index": 3,
+      "label": "file_58_2_txt",
+      "original": "Just in case, I put the restart key\r\n\"you know where\"...\r\n\r\nKnow where I'm talking about?\r\nYou don't? Geez, you really need\r\nto \"get it in gear\"!",
+      "translation": "Por via das dúvidas, deixei a chave de\r\nreinício \"você sabe onde\"...\r\n\r\nSabe do que estou falando?\r\nNão? Puxa, você precisa mesmo\r\n\"engatar a marcha\"!"
+    },
+    {
+      "index": 4,
+      "label": "file_58_3_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "file_58_4_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "file_58_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_58_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_58_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_58_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_58_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_58_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_58_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_58_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_58_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_58_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_58_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_58_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_58_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_58_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_58_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

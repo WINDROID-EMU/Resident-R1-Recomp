@@ -1,0 +1,785 @@
+{
+  "file": "ep06_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "62_018_0_00",
+      "original": "<FROM PARKER><VOIC 162000 VE>This is not good...",
+      "translation": "<FROM PARKER><VOIC 162000 VE>Isso não é nada bom..."
+    },
+    {
+      "index": 2,
+      "label": "62_018_0_01",
+      "original": "<FROM JILL><VOIC 162010 VE>There must be some way...",
+      "translation": "<FROM JILL><VOIC 162010 VE>Deve haver algum jeito..."
+    },
+    {
+      "index": 3,
+      "label": "62_190_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "62_190_1_00",
+      "original": "<FROM PARKER><VOIC 162060 VE>There has to be a way out...",
+      "translation": "<FROM PARKER><VOIC 162060 VE>Tem que haver uma saída..."
+    },
+    {
+      "index": 5,
+      "label": "62_020_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "62_020_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "62_034_0_00",
+      "original": "<TKST><FROM JILL><VOIC 162070 VE>It's still filling up...",
+      "translation": "<TKST><FROM JILL><VOIC 162070 VE>Ainda está enchendo..."
+    },
+    {
+      "index": 8,
+      "label": "62_034_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 162080 VE>The power's back. We can bring down \r\na bulkhead in the control room.",
+      "translation": "<TKED><FROM PARKER><VOIC 162080 VE>A energia voltou. Podemos baixar\r\numa comporta na sala de controle."
+    },
+    {
+      "index": 9,
+      "label": "62_100_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "62_100_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "62_100_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "62_101_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "62_101_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "62_100_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "62_100_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "62_100_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "62_052_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "62_052_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "62_052_0_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "62_052_0_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "62_052_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "62_052_0_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "62_052_0_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "dummy_01_00",
+      "original": "<FROM PARKER><VOIC 062570 VE>The observation deck! \r\nWe can climb up there from the hall.",
+      "translation": "<FROM PARKER><VOIC 062570 VE>O convés de observação!\r\nPodemos subir até lá pelo salão."
+    },
+    {
+      "index": 25,
+      "label": "dummy_01_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "62_054_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "1_00",
+      "original": "<TKST><FROM JILL><VOIC 1620f0 VE>It's moving.",
+      "translation": "<TKST><FROM JILL><VOIC 1620f0 VE>Está se mexendo."
+    },
+    {
+      "index": 28,
+      "label": "1_01",
+      "original": "<TKED><FROM PARKER><VOIC 162100 VE>Good, now we can get to \r\nthe observation deck.",
+      "translation": "<TKED><FROM PARKER><VOIC 162100 VE>Ótimo, agora podemos chegar\r\nao convés de observação."
+    },
+    {
+      "index": 29,
+      "label": "62_058_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 162090 VE>Did that stop it? The water's still--",
+      "translation": "<TKST><FROM PARKER><VOIC 162090 VE>Isso parou? A água ainda--"
+    },
+    {
+      "index": 30,
+      "label": "62_058_0_01",
+      "original": "<TKED><FROM JILL><VOIC 1620a0 VE>It's OK. The bulkhead's closed. \r\nWe just have to wait.",
+      "translation": "<TKED><FROM JILL><VOIC 1620a0 VE>Tudo bem. A comporta fechou.\r\nSó temos que esperar."
+    },
+    {
+      "index": 31,
+      "label": "62_060_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1620b0 VE>Any idea what Veltro's trying to do, <PAGE>\r\n<FROM PARKER><VOIC 1620b1 VE>aside from jerking us around \r\nso we don't know what we're doing?",
+      "translation": "<TKST><FROM PARKER><VOIC 1620b0 VE>Alguma ideia do que a Veltro quer fazer,<PAGE>\r\n<FROM PARKER><VOIC 1620b1 VE>além de nos enrolar para que\r\nnão saibamos o que estamos fazendo?"
+    },
+    {
+      "index": 32,
+      "label": "62_060_0_01",
+      "original": "<FROM JILL><VOIC 1620c0 VE>Who knows? We haven't seen hide nor \r\nhair from them since that video.",
+      "translation": "<FROM JILL><VOIC 1620c0 VE>Quem sabe? Não vimos nem sombra\r\ndeles desde aquele vídeo."
+    },
+    {
+      "index": 33,
+      "label": "62_060_0_02",
+      "original": "<FROM PARKER><VOIC 162540 VE>Yeah, I don't like it. <PAGE>\r\n<FROM PARKER><VOIC 162541 VE>The sooner we get to the observation \r\ndeck and contact HQ the better.",
+      "translation": "<FROM PARKER><VOIC 162540 VE>É, não estou gostando disso.<PAGE>\r\n<FROM PARKER><VOIC 162541 VE>Quanto antes chegarmos ao convés de\r\nobservação e contatarmos o QG, melhor."
+    },
+    {
+      "index": 34,
+      "label": "62_060_0_03",
+      "original": "<TKED><FROM JILL><VOIC 162550 VE>At the very least, I hope they've \r\npicked up Chris' whereabouts.",
+      "translation": "<TKED><FROM JILL><VOIC 162550 VE>Pelo menos espero que tenham\r\ndescoberto o paradeiro do Chris."
+    },
+    {
+      "index": 35,
+      "label": "62_063_0_00",
+      "original": "<FROM PARKER><VOIC 1620d0 VE>This way, Jill.",
+      "translation": "<FROM PARKER><VOIC 1620d0 VE>Por aqui, Jill."
+    },
+    {
+      "index": 36,
+      "label": "0_00",
+      "original": "<FROM PARKER><VOIC 1620e0 VE>We can't go that way. \r\nThis way looks more doable.",
+      "translation": "<FROM PARKER><VOIC 1620e0 VE>Não dá pra ir por ali.\r\nPor aqui parece mais viável."
+    },
+    {
+      "index": 37,
+      "label": "62_064_0_00",
+      "original": "<FROM JILL><VOIC 162110 VE>Did... Did you hear that?",
+      "translation": "<FROM JILL><VOIC 162110 VE>Você... Você ouviu isso?"
+    },
+    {
+      "index": 38,
+      "label": "62_064_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "62_066_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 162130 VE>What the--!?",
+      "translation": "<TKST><FROM PARKER><VOIC 162130 VE>Que diabos--!?"
+    },
+    {
+      "index": 40,
+      "label": "62_066_0_01",
+      "original": "<TKED><FROM JILL><VOIC 162140 VE>Something's up there!",
+      "translation": "<TKED><FROM JILL><VOIC 162140 VE>Tem algo lá em cima!"
+    },
+    {
+      "index": 41,
+      "label": "62_06b_1_00",
+      "original": "<FROM PARKER><VOIC 162270 VE>Where are you going? We need \r\nto fix the antennae first.",
+      "translation": "<FROM PARKER><VOIC 162270 VE>Aonde você vai? Precisamos\r\nconsertar a antena primeiro."
+    },
+    {
+      "index": 42,
+      "label": "62_06b_1_01",
+      "original": "<FROM PARKER><VOIC 162280 VE>First we take care of this guy, OK?",
+      "translation": "<FROM PARKER><VOIC 162280 VE>Primeiro cuidamos desse cara, beleza?"
+    },
+    {
+      "index": 43,
+      "label": "62_06b_1_00",
+      "original": "<FROM PARKER><VOIC 162150 VE>Wonderful! That thing'll put \r\nus over the weight limit!",
+      "translation": "<FROM PARKER><VOIC 162150 VE>Maravilha! Essa coisa vai fazer\r\na gente passar do limite de peso!"
+    },
+    {
+      "index": 44,
+      "label": "62_06b_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "62_078_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 162260 VE>Alright, we're finally here.",
+      "translation": "<TKST><FROM PARKER><VOIC 162260 VE>Certo, finalmente chegamos."
+    },
+    {
+      "index": 46,
+      "label": "62_078_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 162261 VE>And...it's night out, so \r\nthere's nothing to see.",
+      "translation": "<TKED><FROM PARKER><VOIC 162261 VE>E... está de noite, então\r\nnão dá para ver nada."
+    },
+    {
+      "index": 47,
+      "label": "62_079_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 162290 VE>Is this the same one from before!?",
+      "translation": "<TKST><FROM PARKER><VOIC 162290 VE>É o mesmo de antes!?"
+    },
+    {
+      "index": 48,
+      "label": "62_079_0_01",
+      "original": "<TKED><FROM JILL><VOIC 1622a0 VE>Yeah, I think it's stalking us!",
+      "translation": "<TKED><FROM JILL><VOIC 1622a0 VE>Sim, acho que está nos perseguindo!"
+    },
+    {
+      "index": 49,
+      "label": "62_07b_1_00",
+      "original": "<FROM PARKER><VOIC 162360 VE>This thing has a one-track mind.",
+      "translation": "<FROM PARKER><VOIC 162360 VE>Essa coisa só pensa em uma coisa."
+    },
+    {
+      "index": 50,
+      "label": "62_07b_1_01",
+      "original": "<FROM JILL><VOIC 162370 VE>Careful, one hit and you'll be done for.",
+      "translation": "<FROM JILL><VOIC 162370 VE>Cuidado, um golpe e você já era."
+    },
+    {
+      "index": 51,
+      "label": "62_07b_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "4_00",
+      "original": "<FROM PARKER><VOIC 1622b0 VE>Take that, you son of a bitch!",
+      "translation": "<FROM PARKER><VOIC 1622b0 VE>Tome isso, seu filho da puta!"
+    },
+    {
+      "index": 53,
+      "label": "62_087_0_00",
+      "original": "<FROM JILL><VOIC 1623c0 VE>The antennae is up above.",
+      "translation": "<FROM JILL><VOIC 1623c0 VE>A antena fica lá em cima."
+    },
+    {
+      "index": 54,
+      "label": "62_088_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 162490 VE>This is Vermillion. \r\nHeadquarters, do you read..",
+      "translation": "<TKST><FROM PARKER><VOIC 162490 VE>Aqui é o Vermillion.\r\nQuartel-General, na escuta..."
+    },
+    {
+      "index": 55,
+      "label": "62_088_0_01",
+      "original": "<FROM OBRIEN TRANSCEIVER><VOIC 1624a0 VE>O'Brian here... Are you two alright?",
+      "translation": "<FROM OBRIEN TRANSCEIVER><VOIC 1624a0 VE>Aqui é o O'Brian... Vocês dois estão bem?"
+    },
+    {
+      "index": 56,
+      "label": "62_088_0_02",
+      "original": "<FROM JILL><VOIC 1624b0 VE>We did it!",
+      "translation": "<FROM JILL><VOIC 1624b0 VE>Conseguimos!"
+    },
+    {
+      "index": 57,
+      "label": "62_088_0_03",
+      "original": "<FROM PARKER><VOIC 1624c0 VE>Boss, it's Parker. Shit hit the fan \r\nhere, and it hit really hard.",
+      "translation": "<FROM PARKER><VOIC 1624c0 VE>Chefe, é o Parker. A coisa ficou feia\r\npor aqui, e ficou feia pra valer."
+    },
+    {
+      "index": 58,
+      "label": "62_088_0_04",
+      "original": "<FROM OBRIEN TRANSCEIVER><VOIC 1624d0 VE>I know. The whole thing was a \r\nsetup, and we fell for it.",
+      "translation": "<FROM OBRIEN TRANSCEIVER><VOIC 1624d0 VE>Eu sei. Tudo isso foi uma\r\narmadilha, e nós caímos nela."
+    },
+    {
+      "index": 59,
+      "label": "62_088_0_05",
+      "original": "<FROM JILL><VOIC 162560 VE>How do you know!?",
+      "translation": "<FROM JILL><VOIC 162560 VE>Como você sabe!?"
+    },
+    {
+      "index": 60,
+      "label": "62_088_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 61,
+      "label": "62_088_0_07",
+      "original": "<TKED><FROM OBRIEN TRANSCEIVER><VOIC 1624f0 VE>",
+      "translation": ""
+    },
+    {
+      "index": 62,
+      "label": "62_088_0_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 63,
+      "label": "62_088_0_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "62_088_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 65,
+      "label": "62_10a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 66,
+      "label": "62_10a_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "62_06b_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "62_06d_3_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "62_06d_3_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 70,
+      "label": "62_06d_3_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "62_06e_4_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 72,
+      "label": "62_06e_4_01",
+      "original": "<FROM JILL><VOIC 162240 VE>Is it gone...? Are we in the clear?",
+      "translation": "<FROM JILL><VOIC 162240 VE>Ele foi embora...? Estamos seguros?"
+    },
+    {
+      "index": 73,
+      "label": "62_06e_4_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 74,
+      "label": "4_01",
+      "original": "<FROM PARKER><VOIC 1622c0 VE>Damn, this thing's tough!",
+      "translation": "<FROM PARKER><VOIC 1622c0 VE>Droga, essa coisa é resistente!"
+    },
+    {
+      "index": 75,
+      "label": "4_02",
+      "original": "<FROM PARKER><VOIC 1622d0 VE>How do you like that, bitch!?",
+      "translation": "<FROM PARKER><VOIC 1622d0 VE>Como você gosta disso, desgraçado!?"
+    },
+    {
+      "index": 76,
+      "label": "62_07d_3_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 77,
+      "label": "62_07d_3_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 78,
+      "label": "62_07d_3_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "4_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 80,
+      "label": "4_04",
+      "original": "<FROM PARKER><VOIC 1622f0 VE>Here he comes! Get ready!",
+      "translation": "<FROM PARKER><VOIC 1622f0 VE>Lá vem ele! Prepare-se!"
+    },
+    {
+      "index": 81,
+      "label": "4_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "62_088_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1623f0 VE>...Ah... It's good to \r\ntake in the fresh air again.",
+      "translation": "<TKST><FROM PARKER><VOIC 1623f0 VE>...Ah... É bom respirar\r\nar puro de novo."
+    },
+    {
+      "index": 83,
+      "label": "62_088_0_01",
+      "original": "<FROM JILL><VOIC 162400 VE>We got a lot more than we \r\nbargained for on this ship.",
+      "translation": "<FROM JILL><VOIC 162400 VE>Encontramos muito mais do que\r\nesperávamos neste navio."
+    },
+    {
+      "index": 84,
+      "label": "62_088_0_02",
+      "original": "<FROM PARKER><VOIC 162410 VE>Yeah, we've been fighting for \r\nour lives this whole time.",
+      "translation": "<FROM PARKER><VOIC 162410 VE>É, estamos lutando pelas\r\nnossas vidas esse tempo todo."
+    },
+    {
+      "index": 85,
+      "label": "62_088_0_03",
+      "original": "<TKED><FROM JILL><VOIC 162420 VE>I hope we can catch our breaths \r\nafter checking in with HQ.",
+      "translation": "<TKED><FROM JILL><VOIC 162420 VE>Espero que possamos recuperar o\r\nfôlego depois de falar com o QG."
+    },
+    {
+      "index": 86,
+      "label": "a_00",
+      "original": "<FROM JILL><VOIC 162430 VE>I'll check the antennae's wiring.",
+      "translation": "<FROM JILL><VOIC 162430 VE>Vou verificar a fiação da antena."
+    },
+    {
+      "index": 87,
+      "label": "a_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 88,
+      "label": "62_089_0_00",
+      "original": "<TKST><FROM JILL><VOIC 162450 VE>I think that should do it. \r\nI'll give it a shot.",
+      "translation": "<TKST><FROM JILL><VOIC 162450 VE>Acho que isso deve resolver.\r\nVou tentar agora."
+    },
+    {
+      "index": 89,
+      "label": "62_089_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 162460 VE>I hope it works.",
+      "translation": "<TKED><FROM PARKER><VOIC 162460 VE>Tomara que funcione."
+    },
+    {
+      "index": 90,
+      "label": "62_089_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 91,
+      "label": "62_089_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 92,
+      "label": "62_105_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 93,
+      "label": "62_065_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "62_107_0_00",
+      "original": "The elevator gave out, but we made it.",
+      "translation": "O elevador cedeu, mas conseguimos."
+    },
+    {
+      "index": 95,
+      "label": "62_108_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 96,
+      "label": "62_108_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 97,
+      "label": "2_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 98,
+      "label": "2_01",
+      "original": "<FROM PARKER><VOIC 162180 VE>Shit, here it comes!",
+      "translation": "<FROM PARKER><VOIC 162180 VE>Merda, lá vem ele!"
+    },
+    {
+      "index": 99,
+      "label": "2_02",
+      "original": "<FROM PARKER><VOIC 162190 VE>...Dammit, he's a tough one.",
+      "translation": "<FROM PARKER><VOIC 162190 VE>...Droga, ele é durão."
+    },
+    {
+      "index": 100,
+      "label": "2_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 101,
+      "label": "2_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 102,
+      "label": "2_05",
+      "original": "<FROM PARKER><VOIC 1621c0 VE>You sneaky sonuvabitch! Take this!",
+      "translation": "<FROM PARKER><VOIC 1621c0 VE>Seu filho da puta sorrateiro! Toma essa!"
+    },
+    {
+      "index": 103,
+      "label": "2_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "2_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 105,
+      "label": "2_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 106,
+      "label": "2_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 107,
+      "label": "2_0a",
+      "original": "<FROM PARKER><VOIC 162210 VE>What does it take to kill this thing!",
+      "translation": "<FROM PARKER><VOIC 162210 VE>O que é preciso para matar essa coisa!"
+    },
+    {
+      "index": 108,
+      "label": "4_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 109,
+      "label": "4_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 110,
+      "label": "4_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 111,
+      "label": "4_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 112,
+      "label": "4_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 113,
+      "label": "5_00",
+      "original": "<FROM PARKER><VOIC 1623d0 VE>Jill, we need to repair \r\nthe antennae first.",
+      "translation": "<FROM PARKER><VOIC 1623d0 VE>Jill, precisamos consertar\r\na antena primeiro."
+    },
+    {
+      "index": 114,
+      "label": "6_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 115,
+      "label": "62_066_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 116,
+      "label": "dummy_02_00",
+      "original": "The bulkhead's shut tight.",
+      "translation": "A comporta está bem fechada."
+    },
+    {
+      "index": 117,
+      "label": "dummy_03_00",
+      "original": "I've gotta get to the observation deck\r\nand fix the antenna.",
+      "translation": "Tenho que chegar ao convés de observação\r\ne consertar a antena."
+    },
+    {
+      "index": 118,
+      "label": "dummy_04_00",
+      "original": "<FROM PARKER><VOIC 162580 VE>What the hell is that!?",
+      "translation": "<FROM PARKER><VOIC 162580 VE>Que diabos é aquilo!?"
+    },
+    {
+      "index": 119,
+      "label": "dummy_04_01",
+      "original": "<FROM JILL><VOIC 162590 VE>Watch out!",
+      "translation": "<FROM JILL><VOIC 162590 VE>Cuidado!"
+    },
+    {
+      "index": 120,
+      "label": "dummy_04_02",
+      "original": "<FROM PARKER><VOIC 1625a0 VE>Kill it! We don't have \r\ntime to talk to it!",
+      "translation": "<FROM PARKER><VOIC 1625a0 VE>Mate isso! Não temos\r\ntempo para conversar!"
+    },
+    {
+      "index": 121,
+      "label": "dummy_05_00",
+      "original": "<FROM PARKER><VOIC 1621b0 VE>At least we were able to kill it.",
+      "translation": "<FROM PARKER><VOIC 1621b0 VE>Pelo menos conseguimos matá-lo."
+    },
+    {
+      "index": 122,
+      "label": "dummy_05_01",
+      "original": "<FROM PARKER><VOIC 1621a0 VE>What a pain in the ass piece of shit. \r\nWhat a night!",
+      "translation": "<FROM PARKER><VOIC 1621a0 VE>Que pedaço de merda irritante.\r\nQue noite!"
+    },
+    {
+      "index": 123,
+      "label": "dummy_06_00",
+      "original": "<TKST><FROM PARKER><VOIC 162160 VE>What the hell is this thing!?",
+      "translation": "<TKST><FROM PARKER><VOIC 162160 VE>Que diabos é essa coisa!?"
+    },
+    {
+      "index": 124,
+      "label": "dummy_06_01",
+      "original": "<TKED><FROM PARKER><VOIC 162170 VE>Look at it! How is it even alive!?",
+      "translation": "<TKED><FROM PARKER><VOIC 162170 VE>Olhe para isso! Como ainda está vivo!?"
+    },
+    {
+      "index": 125,
+      "label": "dummy_04_00",
+      "original": "The door closed!",
+      "translation": "A porta fechou!"
+    },
+    {
+      "index": 126,
+      "label": "dummy_05_00",
+      "original": "I have to find a way to get it open.",
+      "translation": "Tenho que achar um jeito de abri-la."
+    },
+    {
+      "index": 127,
+      "label": "dummy_06_00",
+      "original": "Shit! I almost had it open!",
+      "translation": "Merda! Quase consegui abrir!"
+    },
+    {
+      "index": 128,
+      "label": "dummy_07_00",
+      "original": "The door's been shut.\r\nI should be okay for now.",
+      "translation": "A porta foi fechada.\r\nDevo estar segura por enquanto."
+    },
+    {
+      "index": 129,
+      "label": "dummy_08_00",
+      "original": "<FROM PARKER><VOIC 1625b0 VE>What are you looking for?",
+      "translation": "<FROM PARKER><VOIC 1625b0 VE>O que você está procurando?"
+    }
+  ]
+}

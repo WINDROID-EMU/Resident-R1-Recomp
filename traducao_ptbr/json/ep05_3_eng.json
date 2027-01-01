@@ -1,0 +1,317 @@
+{
+  "file": "ep05_3_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "0_00",
+      "original": "<TKST><FROM KEITH><VOIC 153000 VE>Pretty bright out for \r\nthis time of night.",
+      "translation": "<TKST><FROM KEITH><VOIC 153000 VE>Bem claro lá fora para\r\nessa hora da noite."
+    },
+    {
+      "index": 2,
+      "label": "0_01",
+      "original": "<TKED><FROM KEITH><VOIC 153010 VE>I guess that why they \r\ncall it the Midnight Sun.",
+      "translation": "<TKED><FROM KEITH><VOIC 153010 VE>Acho que é por isso que\r\nchamam de Sol da Meia-Noite."
+    },
+    {
+      "index": 3,
+      "label": "52_048_0_00",
+      "original": "<TKST><FROM QUINT><VOIC 153020 VE>B.O.W.s! I knew something \r\nlike this would happen!",
+      "translation": "<TKST><FROM QUINT><VOIC 153020 VE>B.O.W.s! Eu sabia que algo\r\nassim ia acontecer!"
+    },
+    {
+      "index": 4,
+      "label": "52_048_0_01",
+      "original": "<TKED><FROM KEITH><VOIC 153030 VE>No, because they're wolves \r\nand their heads don't split open.",
+      "translation": "<TKED><FROM KEITH><VOIC 153030 VE>Não, porque são lobos\r\ne a cabeça deles não se abre."
+    },
+    {
+      "index": 5,
+      "label": "1_00",
+      "original": "<TKST><FROM QUINT><VOIC 153060 VE>Grinder! I'm gonna go check \r\nout the terminals!<PAGE>\r\n<FROM QUINT><VOIC 153061 VE>You have fun with these.",
+      "translation": "<TKST><FROM QUINT><VOIC 153060 VE>Grinder! Vou dar uma olhada\r\nnos terminais!<PAGE>\r\n<FROM QUINT><VOIC 153061 VE>Divirta-se com esses aí."
+    },
+    {
+      "index": 6,
+      "label": "1_01",
+      "original": "<TKED><FROM KEITH><VOIC 153070 VE>Quint! Don't just leave me here... \r\nDamn computer nerds.",
+      "translation": "<TKED><FROM KEITH><VOIC 153070 VE>Quint! Não me deixe aqui...\r\nMalditos nerds de computador."
+    },
+    {
+      "index": 7,
+      "label": "2_00",
+      "original": "<TKST><FROM QUINT><VOIC 153090 VE>",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "2_01",
+      "original": "<FROM KEITH><VOIC 1530a0 VE>Yo, calm down. What's wrong with you?",
+      "translation": "<FROM KEITH><VOIC 1530a0 VE>Ei, calma. O que deu em você?"
+    },
+    {
+      "index": 9,
+      "label": "2_02",
+      "original": "<FROM QUINT><VOIC 1530b0 VE>Something--! I don't know! \r\nIt's like something hit me!",
+      "translation": "<FROM QUINT><VOIC 1530b0 VE>Algo--! Não sei!\r\nFoi como se algo tivesse me batido!"
+    },
+    {
+      "index": 10,
+      "label": "2_03",
+      "original": "<FROM KEITH><VOIC 1530c0 VE>What?",
+      "translation": "<FROM KEITH><VOIC 1530c0 VE>O quê?"
+    },
+    {
+      "index": 11,
+      "label": "2_04",
+      "original": "<FROM QUINT><VOIC 1530d0 VE>Look! I just got hit! <PAGE>\r\n<FROM QUINT><VOIC 1530d1 VE>It was the invisible man or \r\nsomething! I'm sure of it!",
+      "translation": "<FROM QUINT><VOIC 1530d0 VE>Olha! Acabei de ser atingido!<PAGE>\r\n<FROM QUINT><VOIC 1530d1 VE>Foi o homem invisível ou\r\nalgo assim! Tenho certeza!"
+    },
+    {
+      "index": 12,
+      "label": "2_05",
+      "original": "<FROM KEITH><VOIC 1530e0 VE>For real?",
+      "translation": "<FROM KEITH><VOIC 1530e0 VE>Sério mesmo?"
+    },
+    {
+      "index": 13,
+      "label": "2_06",
+      "original": "<FROM QUINT><VOIC 1530f0 VE>It's a Hunter!",
+      "translation": "<FROM QUINT><VOIC 1530f0 VE>É um Hunter!"
+    },
+    {
+      "index": 14,
+      "label": "2_07",
+      "original": "<FROM KEITH><VOIC 153100 VE>It disappeared!",
+      "translation": "<FROM KEITH><VOIC 153100 VE>Ele desapareceu!"
+    },
+    {
+      "index": 15,
+      "label": "2_08",
+      "original": "<FROM QUINT><VOIC 153110 VE>Now I get what happened \r\non the security feeds!<PAGE>\r\n<FROM QUINT><VOIC 153111 VE>That was the ghost! \r\nIt's a new type of Hunter!",
+      "translation": "<FROM QUINT><VOIC 153110 VE>Agora entendi o que houve\r\nnas câmeras de segurança!<PAGE>\r\n<FROM QUINT><VOIC 153111 VE>Aquele era o fantasma!\r\nÉ um novo tipo de Hunter!"
+    },
+    {
+      "index": 16,
+      "label": "2_09",
+      "original": "<TKED><FROM KEITH><VOIC 153120 VE>Thanks for the explanation... \r\nDid I mention this blows?",
+      "translation": "<TKED><FROM KEITH><VOIC 153120 VE>Valeu pela explicação...\r\nJá mencionei que isso é uma droga?"
+    },
+    {
+      "index": 17,
+      "label": "3_00",
+      "original": "<FROM KEITH><VOIC 153130 VE>How do I know where to shoot if \r\nI can't see it?",
+      "translation": "<FROM KEITH><VOIC 153130 VE>Como vou saber onde atirar\r\nse não consigo ver?"
+    },
+    {
+      "index": 18,
+      "label": "3_01",
+      "original": "<FROM QUINT><VOIC 153140 VE>We can't see it, but it's there, \r\nwhich means it'll leave tracks.",
+      "translation": "<FROM QUINT><VOIC 153140 VE>Não vemos, mas ele está lá,\r\no que significa que deixa pegadas."
+    },
+    {
+      "index": 19,
+      "label": "3_02",
+      "original": "<FROM KEITH><VOIC 153150 VE>So I gotta follow footprints \r\nin the snow? Great.",
+      "translation": "<FROM KEITH><VOIC 153150 VE>Então tenho que seguir pegadas\r\nna neve? Maravilha."
+    },
+    {
+      "index": 20,
+      "label": "4_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "4_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "4_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "4_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "4_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "5_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "5_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "5_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "6_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "7_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "7_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "8_00",
+      "original": "<TKST><FROM KEITH><VOIC 153210 VE>One down!",
+      "translation": "<TKST><FROM KEITH><VOIC 153210 VE>Um já foi!"
+    },
+    {
+      "index": 32,
+      "label": "8_01",
+      "original": "<FROM KEITH><VOIC 153220 VE>Which leave us with...",
+      "translation": "<FROM KEITH><VOIC 153220 VE>O que nos deixa com..."
+    },
+    {
+      "index": 33,
+      "label": "8_02",
+      "original": "<FROM QUINT><VOIC 153230 VE>...I can't tell 'cause \r\nI can't see 'em!",
+      "translation": "<FROM QUINT><VOIC 153230 VE>...Não sei dizer porque\r\nnão consigo vê-los!"
+    },
+    {
+      "index": 34,
+      "label": "8_03",
+      "original": "<TKED><FROM KEITH><VOIC 153240 VE>This blows.",
+      "translation": "<TKED><FROM KEITH><VOIC 153240 VE>Isso é uma droga."
+    },
+    {
+      "index": 35,
+      "label": "9_00",
+      "original": "<TKST><FROM KEITH><VOIC 153250 VE>Another one goes down! Quint, \r\nhow many left!?",
+      "translation": "<TKST><FROM KEITH><VOIC 153250 VE>Mais um caiu! Quint,\r\nquantos faltam!?"
+    },
+    {
+      "index": 36,
+      "label": "9_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 37,
+      "label": "9_02",
+      "original": "<FROM QUINT><VOIC 153270 VE>I told you, \r\nI don't know 'cause I can't see them!",
+      "translation": "<FROM QUINT><VOIC 153270 VE>Já disse,\r\nnão sei porque não os vejo!"
+    },
+    {
+      "index": 38,
+      "label": "9_03",
+      "original": "<TKED><FROM KEITH><VOIC 153280 VE>This really blows.",
+      "translation": "<TKED><FROM KEITH><VOIC 153280 VE>Isso realmente é uma droga."
+    },
+    {
+      "index": 39,
+      "label": "a_00",
+      "original": "<FROM QUINT><VOIC 153290 VE>No time for that now! \r\nI gotta focus on that fight!",
+      "translation": "<FROM QUINT><VOIC 153290 VE>Sem tempo pra isso agora!\r\nTenho que focar na luta!"
+    },
+    {
+      "index": 40,
+      "label": "b_00",
+      "original": "<TKST><FROM KEITH><VOIC 1532a0 VE>I don't think there's anymore.",
+      "translation": "<TKST><FROM KEITH><VOIC 1532a0 VE>Acho que não há mais nenhum."
+    },
+    {
+      "index": 41,
+      "label": "b_01",
+      "original": "<FROM QUINT><VOIC 1532b0 VE>Yeah, that was the last one I believe.",
+      "translation": "<FROM QUINT><VOIC 1532b0 VE>É, acredito que era o último."
+    },
+    {
+      "index": 42,
+      "label": "b_02",
+      "original": "<FROM KEITH><VOIC 1532c0 VE>We can only hope.",
+      "translation": "<FROM KEITH><VOIC 1532c0 VE>Só nos resta esperar."
+    },
+    {
+      "index": 43,
+      "label": "b_03",
+      "original": "<TKED><FROM QUINT><VOIC 1532d0 VE>Then let's get to the terminal on the \r\nplane before any more monsters show up.",
+      "translation": "<TKED><FROM QUINT><VOIC 1532d0 VE>Então vamos ao terminal no avião\r\nantes que apareçam mais monstros."
+    },
+    {
+      "index": 44,
+      "label": "c_00",
+      "original": "<FROM KEITH><VOIC 1532e0 VE>",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "c_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 46,
+      "label": "52_108_0_00",
+      "original": "<TKST><FROM KEITH><VOIC 153300 VE>OK, everything appears to \r\nbe in working order..",
+      "translation": "<TKST><FROM KEITH><VOIC 153300 VE>Certo, tudo parece estar\r\nfuncionando bem..."
+    },
+    {
+      "index": 47,
+      "label": "52_108_0_01",
+      "original": "<TKED><FROM KEITH><VOIC 153310 VE>Yo, Quint. Time to do your job.",
+      "translation": "<TKED><FROM KEITH><VOIC 153310 VE>Ei, Quint. Hora de fazer seu trabalho."
+    },
+    {
+      "index": 48,
+      "label": "52_108_0_02",
+      "original": "<NVIC 000511 5><PAGE>\r\n<WAIT VE>Used <COL 00FF00FF>Security Token</COL>.",
+      "translation": "<NVIC 000511 5><PAGE>\r\n<WAIT VE>Usou o <COL 00FF00FF>Token de Segurança</COL>."
+    },
+    {
+      "index": 49,
+      "label": "d_00",
+      "original": "<FROM QUINT><VOIC 153320 VE>C'mon, Grinder. Whatchya doing?",
+      "translation": "<FROM QUINT><VOIC 153320 VE>Qual é, Grinder. O que está fazendo?"
+    },
+    {
+      "index": 50,
+      "label": "52_048_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "52_048_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

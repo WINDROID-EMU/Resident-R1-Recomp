@@ -1,0 +1,131 @@
+{
+  "file": "file_28_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_28",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_28_txt",
+      "original": "\r\n\r\n\r\n<CNTR>New-Type Virus Development Report",
+      "translation": "\r\n\r\n\r\n<CNTR>Relatório de Desenvolvimento do Novo Vírus"
+    },
+    {
+      "index": 2,
+      "label": "file_28_1_txt",
+      "original": "As our genetic mapping of the new virus\r\n(The Abyss) neared completion, the\r\nGlobal Pharmaceutical Consortium\r\noffered the assistance of their research\r\nbranch via their contacts in an unnamed\r\ncountry.\r\n\r\nThey proposed combining The Abyss with",
+      "translation": "Quando nosso mapeamento genético do\r\nnovo vírus (The Abyss) estava quase\r\npronto, o Consórcio Farmacêutico Global\r\nofereceu a ajuda de sua divisão de\r\npesquisa por meio de contatos em um\r\npaís não identificado.\r\n\r\nEles propuseram combinar The Abyss com"
+    },
+    {
+      "index": 3,
+      "label": "file_28_2_txt",
+      "original": "a weaponized virus called the T-Virus to\r\nmake our virus more suited for research\r\nand experimentation. The new\r\nrecombinant virus, which utilizes the\r\nDNA of sea-based organisms as its base,\r\nshould make it easier to create B.O.W.s.\r\n\r\nWe have successfully broken down one of",
+      "translation": "um vírus militarizado chamado T-Virus\r\npara tornar nosso vírus mais apto a\r\npesquisas e experimentos. O novo vírus\r\nrecombinante, que usa DNA de organismos\r\nmarinhos como base, deve facilitar a\r\ncriação de B.O.W.s.\r\n\r\nSuperamos com sucesso uma das barreiras"
+    },
+    {
+      "index": 4,
+      "label": "file_28_3_txt",
+      "original": "the barriers to the creation of bio-\r\norganic weapons.\r\n\r\nThe T-Virus includes human genetic\r\nmaterial and is capable of cross-\r\ninfection.\r\n\r\nHowever, the speed at which The Abyss ",
+      "translation": "para a criação de armas bio-orgânicas.\r\n\r\nO T-Virus inclui material genético\r\nhumano e é capaz de infecção cruzada.\r\n\r\nContudo, a velocidade com que The Abyss"
+    },
+    {
+      "index": 5,
+      "label": "file_28_4_txt",
+      "original": "triggers transformation is so rapid, it\r\nbreaks down the cellular structure of\r\nthe host. Fortunately, this problem was\r\novercome by adjusting the rate at which\r\ninfection occurs in the host's body.\r\n\r\nThere is one side effect, however, that\r\nwe did not anticipate. While cellular",
+      "translation": "dispara a transformação é tão rápida\r\nque destrói a estrutura celular do\r\nhospedeiro. Felizmente, esse problema\r\nfoi superado ajustando-se a taxa com\r\nque a infecção ocorre no corpo.\r\n\r\nHá um efeito colateral, porém, que não\r\nprevíamos. Embora a degradação celular"
+    },
+    {
+      "index": 6,
+      "label": "file_28_5_txt",
+      "original": "breakdown is no longer a problem, half\r\nof the host's solid mass, including\r\nmusculature and bones, is liquefied\r\nduring infection. The host's body\r\nbecomes highly malleable, allowing it to\r\nattack a target from unexpected places.\r\n\r\nSome hosts have shown the ability to",
+      "translation": "não seja mais um problema, metade da\r\nmassa sólida do hospedeiro, incluindo\r\nmúsculos e ossos, liquefaz-se durante a\r\ninfecção. O corpo torna-se altamente\r\nmaleável, permitindo atacar um alvo de\r\nlugares inesperados.\r\n\r\nAlguns hospedeiros demonstraram poder"
+    },
+    {
+      "index": 7,
+      "label": "file_28_6_txt",
+      "original": "secrete their liquefied bony material\r\nfrom their hands and feet, thus giving\r\ntheir appendages sharp, protective\r\ncoverings. Human hosts such as these\r\nhave been designated with the codename\r\n\"Ooze.\"\r\n\r\nSuch hosts only retain humanoid form",
+      "translation": "secretar o material ósseo liquefeito\r\npelas mãos e pés, dando aos membros\r\nrevestimentos afiados e protetores.\r\nHospedeiros humanos assim receberam\r\no codinome \"Ooze\".\r\n\r\nTais hospedeiros só mantêm forma\r\nhumanoide com muito esforço e, mesmo"
+    },
+    {
+      "index": 8,
+      "label": "file_28_7_txt",
+      "original": "with much effort, and while they can\r\nsustain this form, they lack all visible\r\nresemblance to their former selves.\r\n\r\nWith each experiment and every\r\ninfected host, we draw ever closer to\r\nperfecting the virus.\r\n",
+      "translation": "quando conseguem sustentar essa forma,\r\nperdem toda semelhança visível com\r\nseus antigos eus.\r\n\r\nA cada experimento e a cada hospedeiro\r\ninfectado, ficamos mais perto de\r\naperfeiçoar o vírus.\r\n"
+    },
+    {
+      "index": 9,
+      "label": "file_28_8_txt",
+      "original": "As far as the bio-weapon industry is\r\nconcerned, the product itself is useless\r\nuntil a vaccine that can prevent\r\ninfection is also developed.\r\n\r\nWe will need much more data from \r\nclinical trials for that to happen.\r\nDeriving antibodies from a few test",
+      "translation": "No que diz respeito à indústria de\r\nbioarmas, o produto em si é inútil até\r\nque também se desenvolva uma vacina\r\ncapaz de prevenir a infecção.\r\n\r\nPrecisaremos de muito mais dados de\r\ntestes clínicos para isso acontecer.\r\nExtrair anticorpos de algumas cobaias"
+    },
+    {
+      "index": 10,
+      "label": "file_28_9_txt",
+      "original": "subjects will require time and luck.\r\n\r\nI recently heard some mumblings from the\r\nhigher-ups about a manmade pandemic.\r\nI suppose that's a business\r\neuphemism for bio-terrorism.\r\n\r\n",
+      "translation": "exigirá tempo e sorte.\r\n\r\nRecentemente ouvi alguns murmúrios dos\r\nsuperiores sobre uma pandemia provocada\r\npelo homem. Suponho que seja um\r\neufemismo corporativo para\r\nbioterrorismo.\r\n\r\n"
+    },
+    {
+      "index": 11,
+      "label": "file_28_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_28_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_28_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_28_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_28_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_28_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_28_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_28_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_28_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_28_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

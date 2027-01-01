@@ -1,0 +1,197 @@
+{
+  "file": "ep10_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1a1000 VE>So, what's the plan?",
+      "translation": "<TKST><FROM JESSICA><VOIC 1a1000 VE>Então, qual é o plano?"
+    },
+    {
+      "index": 2,
+      "label": "0_01",
+      "original": "<FROM PARKER><VOIC 1a1010 VE>Get to the bridge, \r\nactivate the bulwarks, <PAGE>\r\n<FROM PARKER><VOIC 1a1011 VE>and pray the ship stops sinking.",
+      "translation": "<FROM PARKER><VOIC 1a1010 VE>Ir até a ponte de comando,\r\nativar as anteparas,<PAGE>\r\n<FROM PARKER><VOIC 1a1011 VE>e rezar para o navio parar de afundar."
+    },
+    {
+      "index": 3,
+      "label": "0_02",
+      "original": "<FROM PARKER><VOIC 1a1012 VE>Now that the power's back, we should be \r\nable to access the maintenance system.",
+      "translation": "<FROM PARKER><VOIC 1a1012 VE>Agora que a energia voltou, devemos\r\nconseguir acessar o sistema de manutenção."
+    },
+    {
+      "index": 4,
+      "label": "0_03",
+      "original": "<FROM JESSICA><VOIC 1a1020 VE>OK. We should split up then.<PAGE>\r\n<FROM JESSICA><VOIC 1a1021 VE>There's something \r\nI need to check on first.",
+      "translation": "<FROM JESSICA><VOIC 1a1020 VE>Certo. Vamos nos separar então.<PAGE>\r\n<FROM JESSICA><VOIC 1a1021 VE>Há algo que preciso\r\nverificar antes."
+    },
+    {
+      "index": 5,
+      "label": "0_04",
+      "original": "<TKED><FROM PARKER><VOIC 1a1030 VE>OK, fine. I'll see you on the bridge.",
+      "translation": "<TKED><FROM PARKER><VOIC 1a1030 VE>Certo, tudo bem. Vejo você na ponte."
+    },
+    {
+      "index": 6,
+      "label": "1_00",
+      "original": "<FROM JESSICA><VOIC 1a1050 VE>What? What's wrong? \r\nYou trying to ask me on a date?",
+      "translation": "<FROM JESSICA><VOIC 1a1050 VE>O quê? Algum problema?\r\nTentando me chamar pra sair?"
+    },
+    {
+      "index": 7,
+      "label": "2_00",
+      "original": "<FROM JESSICA><VOIC 1a1060 VE>Parker, the bridge is \r\nnot that way, dear.",
+      "translation": "<FROM JESSICA><VOIC 1a1060 VE>Parker, a ponte não fica\r\npor aí, querido."
+    },
+    {
+      "index": 8,
+      "label": "2_01",
+      "original": "<FROM PARKER><VOIC 1a1070 VE>No time for sightseeing. \r\nI have to get to the bridge.",
+      "translation": "<FROM PARKER><VOIC 1a1070 VE>Sem tempo para passeios.\r\nPreciso chegar à ponte."
+    },
+    {
+      "index": 9,
+      "label": "3_00",
+      "original": "<TKST><FROM PARKER><VOIC 1a1080 VE>Damn! It's a new type!",
+      "translation": "<TKST><FROM PARKER><VOIC 1a1080 VE>Droga! É um tipo novo!"
+    },
+    {
+      "index": 10,
+      "label": "3_01",
+      "original": "<TKED><FROM PARKER><VOIC 1a1090 VE>Damn these creatures always \r\nshowing up at the worst times.",
+      "translation": "<TKED><FROM PARKER><VOIC 1a1090 VE>Malditas criaturas sempre\r\naparecem na pior hora."
+    },
+    {
+      "index": 11,
+      "label": "3_02",
+      "original": "<FROM PARKER><VOIC 1a10a0 VE>Should I just make a run for it?",
+      "translation": "<FROM PARKER><VOIC 1a10a0 VE>Será que devo simplesmente correr?"
+    },
+    {
+      "index": 12,
+      "label": "3_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "3_04",
+      "original": "<FROM PARKER><VOIC 1a10c0 VE>No, I have to get to the bridge. \r\nNo time for getting lost.",
+      "translation": "<FROM PARKER><VOIC 1a10c0 VE>Não, preciso chegar à ponte.\r\nSem tempo para me perder."
+    },
+    {
+      "index": 14,
+      "label": "4_00",
+      "original": "<TKST><TRST><FROM OBRIEN TRANSCEIVER><VOIC 1a10d0 VE>O'Brian here.<PAGE>\r\n<TRED><FROM OBRIEN TRANSCEIVER><VOIC 1a10d1 VE>Did Raymond tell you everything?",
+      "translation": "<TKST><TRST><FROM OBRIEN TRANSCEIVER><VOIC 1a10d0 VE>Aqui é O'Brian.<PAGE>\r\n<TRED><FROM OBRIEN TRANSCEIVER><VOIC 1a10d1 VE>Raymond contou tudo a você?"
+    },
+    {
+      "index": 15,
+      "label": "4_01",
+      "original": "<FROM PARKER><VOIC 1a10e0 VE>Yeah, he told me, boss.",
+      "translation": "<FROM PARKER><VOIC 1a10e0 VE>Sim, ele contou, chefe."
+    },
+    {
+      "index": 16,
+      "label": "4_02",
+      "original": "<FROM OBRIEN TRANSCEIVER><VOIC 1a10f0 VE>Then you know what you have to do. \r\nO'Brian out.",
+      "translation": "<FROM OBRIEN TRANSCEIVER><VOIC 1a10f0 VE>Então sabe o que precisa fazer.\r\nO'Brian desligando."
+    },
+    {
+      "index": 17,
+      "label": "4_03",
+      "original": "<TKED><FROM PARKER><VOIC 1a1100 VE>Yeah, boss... I do...",
+      "translation": "<TKED><FROM PARKER><VOIC 1a1100 VE>Sim, chefe... Eu sei..."
+    },
+    {
+      "index": 18,
+      "label": "5_00",
+      "original": "<TKST><FROM JESSICA TRANSCEIVER><VOIC 1a1110 VE>Parker, where are you?",
+      "translation": "<TKST><FROM JESSICA TRANSCEIVER><VOIC 1a1110 VE>Parker, onde você está?"
+    },
+    {
+      "index": 19,
+      "label": "5_01",
+      "original": "<FROM PARKER><VOIC 1a1120 VE>I'm almost at the bridge.",
+      "translation": "<FROM PARKER><VOIC 1a1120 VE>Estou quase na ponte."
+    },
+    {
+      "index": 20,
+      "label": "5_02",
+      "original": "<FROM JESSICA TRANSCEIVER><VOIC 1a1130 VE>I'm already here. I'm going to \r\nstart lowering the bulwarks.",
+      "translation": "<FROM JESSICA TRANSCEIVER><VOIC 1a1130 VE>Já estou aqui. Vou começar\r\na baixar as anteparas."
+    },
+    {
+      "index": 21,
+      "label": "5_03",
+      "original": "<FROM PARKER><VOIC 1a1140 VE>That was fast.",
+      "translation": "<FROM PARKER><VOIC 1a1140 VE>Isso foi rápido."
+    },
+    {
+      "index": 22,
+      "label": "5_04",
+      "original": "<FROM JESSICA TRANSCEIVER><VOIC 1a1150 VE>You're just slow. And you \r\nowe me another dinner.",
+      "translation": "<FROM JESSICA TRANSCEIVER><VOIC 1a1150 VE>Você que é lento. E está\r\nme devendo outro jantar."
+    },
+    {
+      "index": 23,
+      "label": "5_05",
+      "original": "<FROM PARKER><VOIC 1a1160 VE>That reminds me, I never got \r\nyou that drink. That was a year ago.",
+      "translation": "<FROM PARKER><VOIC 1a1160 VE>Isso me lembra, nunca paguei\r\naquele drinque. Foi há um ano."
+    },
+    {
+      "index": 24,
+      "label": "5_06",
+      "original": "<FROM JESSICA TRANSCEIVER><VOIC 1a1170 VE>That's fine. You can make it all \r\nup to me in one big spending spree.",
+      "translation": "<FROM JESSICA TRANSCEIVER><VOIC 1a1170 VE>Tudo bem. Pode compensar tudo\r\nem uma grande gastança só."
+    },
+    {
+      "index": 25,
+      "label": "5_07",
+      "original": "<TKED><FROM PARKER><VOIC 1a1180 VE>OK, fine. Just sit tight and \r\nI'll be there soon.",
+      "translation": "<TKED><FROM PARKER><VOIC 1a1180 VE>Certo, tudo bem. Fique firme aí,\r\nchego logo."
+    },
+    {
+      "index": 26,
+      "label": "6_00",
+      "original": "<FROM PARKER><VOIC 1a1070 VE>This is no time for sightseeing. \r\nI have to get to the bridge.",
+      "translation": "<FROM PARKER><VOIC 1a1070 VE>Não é hora para passeios.\r\nPreciso chegar à ponte."
+    },
+    {
+      "index": 27,
+      "label": "7_00",
+      "original": "<TKST><FROM PARKER><VOIC 1a1190 VE>Great, you again.",
+      "translation": "<TKST><FROM PARKER><VOIC 1a1190 VE>Ótimo, você de novo."
+    },
+    {
+      "index": 28,
+      "label": "7_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "7_02",
+      "original": "<TKED><FROM PARKER><VOIC 1a11b0 VE>I'm really sick of seeing your face.",
+      "translation": "<TKED><FROM PARKER><VOIC 1a11b0 VE>Já estou de saco cheio de ver sua cara."
+    },
+    {
+      "index": 30,
+      "label": "8_00",
+      "original": "Saved by the device that caused the \r\nTerragrigia Panic. How poetic.",
+      "translation": "Salvo pelo dispositivo que causou o\r\nPânico de Terragrigia. Que poético."
+    },
+    {
+      "index": 31,
+      "label": "9_00",
+      "original": "<FROM JESSICA><VOIC 0a11c0 VE>What? What's wrong? ",
+      "translation": "<FROM JESSICA><VOIC 0a11c0 VE>O quê? Algum problema? "
+    }
+  ]
+}

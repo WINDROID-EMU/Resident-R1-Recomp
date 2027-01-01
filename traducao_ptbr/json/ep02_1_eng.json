@@ -1,0 +1,713 @@
+{
+  "file": "ep02_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "21_030_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 121000 VE>Maybe it's the weather, but\r\nI still can't make contact with HQ.",
+      "translation": "<TKST><FROM JESSICA><VOIC 121000 VE>Talvez seja o clima, mas ainda\r\nnão consigo contato com o QG."
+    },
+    {
+      "index": 2,
+      "label": "21_030_0_01",
+      "original": "<TKED><FROM JESSICA><VOIC 121010 VE>Who'd of thought we'd be\r\nstuck here for so long.",
+      "translation": "<TKED><FROM JESSICA><VOIC 121010 VE>Quem diria que ficaríamos\r\npresos aqui por tanto tempo."
+    },
+    {
+      "index": 3,
+      "label": "21_038_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 121020 VE>The plane!",
+      "translation": "<TKST><FROM JESSICA><VOIC 121020 VE>O avião!"
+    },
+    {
+      "index": 4,
+      "label": "21_038_0_01",
+      "original": "<FROM JESSICA><VOIC 121030 VE>My God... It crashed.",
+      "translation": "<FROM JESSICA><VOIC 121030 VE>Meu Deus... Ele caiu."
+    },
+    {
+      "index": 5,
+      "label": "21_038_0_02",
+      "original": "<FROM CHRIS><VOIC 121040 VE>There shouldn't be any shipping \r\nroutes in this area.",
+      "translation": "<FROM CHRIS><VOIC 121040 VE>Não deveria haver nenhuma rota\r\nnesta área."
+    },
+    {
+      "index": 6,
+      "label": "21_038_0_03",
+      "original": "<TKED><FROM CHRIS><VOIC 121050 VE>Then the intel we got on Veltro \r\nwas on the money. Come on.",
+      "translation": "<TKED><FROM CHRIS><VOIC 121050 VE>Então a informação sobre a Veltro\r\nera certeira. Vamos."
+    },
+    {
+      "index": 7,
+      "label": "21_038_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "dummy_01_00",
+      "original": "<TKST><FROM JESSICA><VOIC 121070 VE>Chris, do you really think \r\nwe're dealing with Veltro again?",
+      "translation": "<TKST><FROM JESSICA><VOIC 121070 VE>Chris, você acha mesmo que\r\nestamos lidando com a Veltro de novo?"
+    },
+    {
+      "index": 9,
+      "label": "dummy_01_01",
+      "original": "<TKED><FROM CHRIS><VOIC 121080 VE>Hard to say. <PAGE>\r\n<FROM CHRIS><VOIC 121081 VE>I find it difficult to believe \r\nthey survived Terragrigia though.",
+      "translation": "<TKED><FROM CHRIS><VOIC 121080 VE>Difícil dizer.<PAGE>\r\n<FROM CHRIS><VOIC 121081 VE>Mas acho difícil acreditar que\r\neles sobreviveram a Terragrigia."
+    },
+    {
+      "index": 10,
+      "label": "21_040_0_00",
+      "original": "<FROM JESSICA><VOIC 121090 VE>Jesus... No one could have\r\nlived through that.",
+      "translation": "<FROM JESSICA><VOIC 121090 VE>Jesus... Ninguém poderia ter\r\nsobrevivido àquilo."
+    },
+    {
+      "index": 11,
+      "label": "21_041_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "21_041_0_01",
+      "original": "<FROM CHRIS><VOIC 1210a0 VE>Investigate the site. Let me \r\nknow if you find anything.",
+      "translation": "<FROM CHRIS><VOIC 1210a0 VE>Investigue o local. Me avise\r\nse encontrar alguma coisa."
+    },
+    {
+      "index": 13,
+      "label": "21_041_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "21_042_0_01",
+      "original": "<TKST><FROM CHRIS><TO JESSICA><VOIC 1210c0 VE>You make contact with HQ yet?",
+      "translation": "<TKST><FROM CHRIS><TO JESSICA><VOIC 1210c0 VE>Já conseguiu contato com o QG?"
+    },
+    {
+      "index": 15,
+      "label": "21_042_0_02",
+      "original": "<TKED><FROM JESSICA><VOIC 1210d0 VE>No luck. Too much interference still.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1210d0 VE>Sem chance. Ainda há muita interferência."
+    },
+    {
+      "index": 16,
+      "label": "21_042_0_00",
+      "original": "<FROM CHRIS><VOIC 1210b0 VE>I found some faint \r\ntraces of a virus here.",
+      "translation": "<FROM CHRIS><VOIC 1210b0 VE>Encontrei alguns vestígios\r\nleves de um vírus aqui."
+    },
+    {
+      "index": 17,
+      "label": "21_101_0_00",
+      "original": "<FROM CHRIS><VOIC 1210e0 VE>What the hell were they carrying?",
+      "translation": "<FROM CHRIS><VOIC 1210e0 VE>O que diabos eles estavam levando?"
+    },
+    {
+      "index": 18,
+      "label": "21_101_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "21_101_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "dummy_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "dummy_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "21_107_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "21_107_0_00",
+      "original": "<TKST><FROM CHRIS><VOIC 121110 VE>The manifest should give\r\nus a lead to work with.",
+      "translation": "<TKST><FROM CHRIS><VOIC 121110 VE>O manifesto de carga deve nos\r\ndar uma pista."
+    },
+    {
+      "index": 24,
+      "label": "21_052_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "21_052_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "21_052_0_00",
+      "original": "<FROM JESSICA><VOIC 121120 VE>Let's see... They were headed \r\nfor... Valkoinen Mokki Airport.",
+      "translation": "<FROM JESSICA><VOIC 121120 VE>Vejamos... Eles estavam indo\r\npara... o Aeroporto Valkoinen Mökki."
+    },
+    {
+      "index": 27,
+      "label": "21_052_0_01",
+      "original": "<TKED><FROM CHRIS><VOIC 121130 VE>If that's where they are, \r\nthis mine should take us there.",
+      "translation": "<TKED><FROM CHRIS><VOIC 121130 VE>Se é lá que estão, esta mina\r\ndeve nos levar até lá."
+    },
+    {
+      "index": 28,
+      "label": "21_058_0_00",
+      "original": "<TKST><FROM CHRIS><VOIC 121190 VE>I think they're infected.\r\nCareful, Jessica!",
+      "translation": "<TKST><FROM CHRIS><VOIC 121190 VE>Acho que estão infectados.\r\nCuidado, Jessica!"
+    },
+    {
+      "index": 29,
+      "label": "21_058_0_01",
+      "original": "<TKED><FROM JESSICA><VOIC 1211a0 VE>See? This is why I like Chihuahuas.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1211a0 VE>Viu? É por isso que gosto de chihuahuas."
+    },
+    {
+      "index": 30,
+      "label": "21_108_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "21_109_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "21_059_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1211f0 VE>So... Jill, was it?",
+      "translation": "<TKST><FROM JESSICA><VOIC 1211f0 VE>Então... Jill, não era?"
+    },
+    {
+      "index": 33,
+      "label": "21_059_0_01",
+      "original": "<FROM CHRIS><VOIC 121200 VE>Was what? Stay focused.",
+      "translation": "<FROM CHRIS><VOIC 121200 VE>Era o quê? Mantenha o foco."
+    },
+    {
+      "index": 34,
+      "label": "21_059_0_02",
+      "original": "<FROM JESSICA><VOIC 121210 VE>She was your partner before, right?",
+      "translation": "<FROM JESSICA><VOIC 121210 VE>Ela era sua parceira antes, certo?"
+    },
+    {
+      "index": 35,
+      "label": "21_059_0_03",
+      "original": "<FROM CHRIS><VOIC 121220 VE>Yeah, my partner.\r\nFrom before. What about it?",
+      "translation": "<FROM CHRIS><VOIC 121220 VE>Sim, minha parceira.\r\nDe antes. O que tem isso?"
+    },
+    {
+      "index": 36,
+      "label": "21_059_0_04",
+      "original": "<TKED><FROM JESSICA><VOIC 121230 VE>I was, you know, just asking.",
+      "translation": "<TKED><FROM JESSICA><VOIC 121230 VE>Eu só, sabe, estava perguntando."
+    },
+    {
+      "index": 37,
+      "label": "21_060_0_00",
+      "original": "<TKST><FROM CHRIS><VOIC 121240 VE>Oh, shit...",
+      "translation": "<TKST><FROM CHRIS><VOIC 121240 VE>Oh, merda..."
+    },
+    {
+      "index": 38,
+      "label": "21_062_0_00",
+      "original": "<FROM CHRIS><VOIC 121440 VE>",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "21_062_0_01",
+      "original": "<FROM JESSICA><VOIC 121250 VE>Chris! Are you OK?",
+      "translation": "<FROM JESSICA><VOIC 121250 VE>Chris! Você está bem?"
+    },
+    {
+      "index": 40,
+      "label": "21_062_0_02",
+      "original": "<TKED><FROM CHRIS><VOIC 121260 VE>...It's just my leg.\r\nI'm not going anywhere for awhile.",
+      "translation": "<TKED><FROM CHRIS><VOIC 121260 VE>...É só a minha perna.\r\nNão vou a lugar nenhum por enquanto."
+    },
+    {
+      "index": 41,
+      "label": "21_062_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "21_062_0_04",
+      "original": "<FROM JESSICA><VOIC 121270 VE>Hold on, I'll be right there!",
+      "translation": "<FROM JESSICA><VOIC 121270 VE>Aguenta firme, já estou indo!"
+    },
+    {
+      "index": 43,
+      "label": "21_064_0_00",
+      "original": "<FROM CHRIS><VOIC 121280 VE>Damn, there's too many of 'em...",
+      "translation": "<FROM CHRIS><VOIC 121280 VE>Droga, são muitos deles..."
+    },
+    {
+      "index": 44,
+      "label": "21_064_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "21_066_0_01",
+      "original": "<TKST><FROM JESSICA><TO CHRIS><VOIC 1212d0 VE>Can you stand?",
+      "translation": "<TKST><FROM JESSICA><TO CHRIS><VOIC 1212d0 VE>Consegue ficar de pé?"
+    },
+    {
+      "index": 46,
+      "label": "21_066_0_02",
+      "original": "<TKED><FROM CHRIS><VOIC 1212e0 VE>Thanks... I'll be OK.",
+      "translation": "<TKED><FROM CHRIS><VOIC 1212e0 VE>Valeu... Vou ficar bem."
+    },
+    {
+      "index": 47,
+      "label": "21_068_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "21_068_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "21_070_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "21_072_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "21_072_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "21_072_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "21_072_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "21_072_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "21_072_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "21_074_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 57,
+      "label": "21_074_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 58,
+      "label": "21_076_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 59,
+      "label": "21_076_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 60,
+      "label": "21_078_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 61,
+      "label": "21_078_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 62,
+      "label": "21_078_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 63,
+      "label": "21_078_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "21_080_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1213b0 VE>Sorry to bring this up again, but...",
+      "translation": "<TKST><FROM JESSICA><VOIC 1213b0 VE>Desculpa tocar nisso de novo, mas..."
+    },
+    {
+      "index": 65,
+      "label": "21_080_0_01",
+      "original": "<FROM CHRIS><VOIC 1213c0 VE>Bring what up?",
+      "translation": "<FROM CHRIS><VOIC 1213c0 VE>Tocar no quê?"
+    },
+    {
+      "index": 66,
+      "label": "21_080_0_02",
+      "original": "<FROM JESSICA><VOIC 1213d0 VE>Do you trust me as much as Jill?",
+      "translation": "<FROM JESSICA><VOIC 1213d0 VE>Você confia em mim tanto quanto na Jill?"
+    },
+    {
+      "index": 67,
+      "label": "21_080_0_03",
+      "original": "<FROM CHRIS><VOIC 1213e0 VE>There's no need to compare. \r\nI trust you both.<PAGE>\r\n<FROM CHRIS><VOIC 1213e1 VE>Besides trust is built \r\nthrough actions, not words.",
+      "translation": "<FROM CHRIS><VOIC 1213e0 VE>Não precisa comparar.\r\nConfio nas duas.<PAGE>\r\n<FROM CHRIS><VOIC 1213e1 VE>Além disso, confiança se constrói\r\ncom ações, não com palavras."
+    },
+    {
+      "index": 68,
+      "label": "21_080_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "21_080_0_05",
+      "original": "<TKED><FROM JESSICA><VOIC 1213f0 VE>That's so like you, Chris. \r\nIt's always about the job, isn't it.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1213f0 VE>Isso é tão a sua cara, Chris.\r\nÉ sempre sobre o trabalho, não é?"
+    },
+    {
+      "index": 70,
+      "label": "21_080_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "21_088_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 121400 VE>Look. Is that the airstrip?",
+      "translation": "<TKST><FROM JESSICA><VOIC 121400 VE>Olha. Aquela é a pista de pouso?"
+    },
+    {
+      "index": 72,
+      "label": "21_088_0_01",
+      "original": "<TKED><FROM CHRIS><VOIC 121410 VE>That's their hideout.",
+      "translation": "<TKED><FROM CHRIS><VOIC 121410 VE>Esse é o esconderijo deles."
+    },
+    {
+      "index": 73,
+      "label": "dummy_03",
+      "original": "<FROM CHRIS><VOIC 1214e0 VE>Shit, my ammo's not gonna last.",
+      "translation": "<FROM CHRIS><VOIC 1214e0 VE>Merda, minha munição não vai durar."
+    },
+    {
+      "index": 74,
+      "label": "dummy_04",
+      "original": "<FROM JESSICA><VOIC 1214c0 VE>Aren't there anymore decoys?",
+      "translation": "<FROM JESSICA><VOIC 1214c0 VE>Não tem mais iscas?"
+    },
+    {
+      "index": 75,
+      "label": "1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 76,
+      "label": "2_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 77,
+      "label": "2_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 78,
+      "label": "3_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "3_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 80,
+      "label": "21_088_3_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 81,
+      "label": "21_088_3_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "21_088_3_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 83,
+      "label": "21_088_3_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 84,
+      "label": "21_088_3_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 85,
+      "label": "21_088_3_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 86,
+      "label": "21_088_3_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 87,
+      "label": "21_088_3_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 88,
+      "label": "21_088_3_0d",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 89,
+      "label": "21_088_3_0e",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 90,
+      "label": "21_103_1_00",
+      "original": "He might have been Veltro.\r\nI'd better use the Genesis.",
+      "translation": "Ele pode ter sido da Veltro.\r\nMelhor usar o Genesis."
+    },
+    {
+      "index": 91,
+      "label": "21_100_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 92,
+      "label": "21_100_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 93,
+      "label": "21_11a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "21_108_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 95,
+      "label": "21_109_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 96,
+      "label": "21_088_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 97,
+      "label": "21_088_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 98,
+      "label": "21_10b_0_00",
+      "original": "It won't work without a <COL 00FF00FF>key</COL>.",
+      "translation": "Não vai funcionar sem uma <COL 00FF00FF>chave</COL>."
+    },
+    {
+      "index": 99,
+      "label": "21_098_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1211b0 VE>Was the plane transporting these things?",
+      "translation": "<TKST><FROM JESSICA><VOIC 1211b0 VE>O avião estava transportando essas coisas?"
+    },
+    {
+      "index": 100,
+      "label": "21_098_0_01",
+      "original": "<FROM CHRIS><VOIC 1211c0 VE>Looks that way, doesn't it.",
+      "translation": "<FROM CHRIS><VOIC 1211c0 VE>Parece que sim, não acha?"
+    },
+    {
+      "index": 101,
+      "label": "0_00",
+      "original": "<FROM JESSICA><VOIC 121290 VE>I've got your back!",
+      "translation": "<FROM JESSICA><VOIC 121290 VE>Eu cubro você!"
+    },
+    {
+      "index": 102,
+      "label": "0_01",
+      "original": "<FROM JESSICA><VOIC 1212a0 VE>Damn it! Why now of all times!?",
+      "translation": "<FROM JESSICA><VOIC 1212a0 VE>Droga! Por que logo agora!?"
+    },
+    {
+      "index": 103,
+      "label": "0_02",
+      "original": "<FROM JESSICA><VOIC 1212b0 VE>Hang in there, Chris!",
+      "translation": "<FROM JESSICA><VOIC 1212b0 VE>Aguenta aí, Chris!"
+    },
+    {
+      "index": 104,
+      "label": "0_03",
+      "original": "<FROM JESSICA><VOIC 1212c0 VE>Me and my sweet ass are on the way!",
+      "translation": "<FROM JESSICA><VOIC 1212c0 VE>Eu e meu belo traseiro estamos a caminho!"
+    },
+    {
+      "index": 105,
+      "label": "21_10b_0_01",
+      "original": "All the controls have been shorted out.",
+      "translation": "Todos os controles entraram em curto."
+    },
+    {
+      "index": 106,
+      "label": "21_053_0_01",
+      "original": "<TKED><FROM CHRIS><VOIC 121170 VE>You should've worn\r\nyour thermal underwear.",
+      "translation": "<TKED><FROM CHRIS><VOIC 121170 VE>Você devia ter vestido\r\nsua roupa térmica."
+    },
+    {
+      "index": 107,
+      "label": "21_053_0_02",
+      "original": "<FROM JESSICA><VOIC 121180 VE>Hey, did you hear that?",
+      "translation": "<FROM JESSICA><VOIC 121180 VE>Ei, você ouviu isso?"
+    },
+    {
+      "index": 108,
+      "label": "21_044_0_00",
+      "original": "<FROM JESSICA><VOIC 121470 VE>We should check out the plane more \r\nthoroughly, see what we find.",
+      "translation": "<FROM JESSICA><VOIC 121470 VE>Devemos checar o avião mais\r\na fundo e ver o que achamos."
+    },
+    {
+      "index": 109,
+      "label": "21_053_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1214d0 VE>This cave is too cold.",
+      "translation": "<TKST><FROM JESSICA><VOIC 1214d0 VE>Esta caverna é fria demais."
+    },
+    {
+      "index": 110,
+      "label": "21_053_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 111,
+      "label": "4_00",
+      "original": "I could probably break this with my\r\nweapon.",
+      "translation": "Eu provavelmente consigo quebrar\r\nisso com a minha arma."
+    },
+    {
+      "index": 112,
+      "label": "5_00",
+      "original": "<TKST><FROM CHRIS><VOIC 1214f0 VE>Jessica, I need a hand!",
+      "translation": "<TKST><FROM CHRIS><VOIC 1214f0 VE>Jessica, preciso de uma mão!"
+    },
+    {
+      "index": 113,
+      "label": "5_01",
+      "original": "<TKED><FROM JESSICA><VOIC 0214a0 VE>Hold on.",
+      "translation": "<TKED><FROM JESSICA><VOIC 0214a0 VE>Espera aí."
+    },
+    {
+      "index": 114,
+      "label": "21_066_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 115,
+      "label": "21_098_0_02",
+      "original": "<FROM JESSICA><VOIC 121100 VE>Then Veltro is back from the dead...",
+      "translation": "<FROM JESSICA><VOIC 121100 VE>Então a Veltro voltou dos mortos..."
+    },
+    {
+      "index": 116,
+      "label": "21_098_0_03",
+      "original": "<TKED><FROM CHRIS><VOIC 121140 VE>Yeah, and we have to stop \r\nthem before anyone gets hurt.",
+      "translation": "<TKED><FROM CHRIS><VOIC 121140 VE>Sim, e temos que detê-los\r\nantes que alguém se machuque."
+    },
+    {
+      "index": 117,
+      "label": "21_103_1_01",
+      "original": "I've learned all I can here. Time to\r\nkeep moving.",
+      "translation": "Já descobri tudo o que podia aqui.\r\nHora de seguir em frente."
+    }
+  ]
+}

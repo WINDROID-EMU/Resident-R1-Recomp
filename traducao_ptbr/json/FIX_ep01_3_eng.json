@@ -1,0 +1,83 @@
+{
+  "file": "FIX_ep01_3_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "13_010_0_00",
+      "original": "Think these things got to Chris and \r\nJessica?",
+      "translation": "Acha que essas coisas pegaram Chris\r\ne Jessica?"
+    },
+    {
+      "index": 2,
+      "label": "13_010_0_01",
+      "original": "I hope not.",
+      "translation": "Espero que não."
+    },
+    {
+      "index": 3,
+      "label": "13_010_0_02",
+      "original": "Hey, no one's saying Chris is dead...",
+      "translation": "Ei, ninguém disse que o Chris morreu..."
+    },
+    {
+      "index": 4,
+      "label": "13_010_0_03",
+      "original": "Alright, then let's find him already.",
+      "translation": "Certo, então vamos encontrá-lo logo."
+    },
+    {
+      "index": 5,
+      "label": "13_060_0_00",
+      "original": "Chris!",
+      "translation": "Chris!"
+    },
+    {
+      "index": 6,
+      "label": "13_060_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "13_060_0_02",
+      "original": "Chris?",
+      "translation": "Chris?"
+    },
+    {
+      "index": 8,
+      "label": "13_060_0_03",
+      "original": "What is this?",
+      "translation": "O que é isso?"
+    },
+    {
+      "index": 9,
+      "label": "13_060_0_04",
+      "original": "Oh, great...",
+      "translation": "Ah, ótimo..."
+    },
+    {
+      "index": 10,
+      "label": "13_060_0_05",
+      "original": "Shit, it's a trap!",
+      "translation": "Merda, é uma armadilha!"
+    },
+    {
+      "index": 11,
+      "label": "13_060_0_06",
+      "original": "It's time you learned the truth...",
+      "translation": "É hora de você saber a verdade..."
+    },
+    {
+      "index": 12,
+      "label": "13_060_0_07",
+      "original": "Ms. Valentine.",
+      "translation": "Srta. Valentine."
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "file": "gameover_hint_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "gameover_hint_00",
+      "original": "You can view basic controls from the\r\nmanual in the Menu.",
+      "translation": "Você pode ver os controles básicos\r\nno manual dentro do Menu."
+    },
+    {
+      "index": 1,
+      "label": "gameover_hint_01",
+      "original": "<ICON PAD_ADOWN> <ICON PLUS> <ICON PAD_B> will allow you\r\nto do a quick turn.",
+      "translation": "<ICON PAD_ADOWN> <ICON PLUS> <ICON PAD_B> permite fazer\r\numa meia-volta rápida."
+    },
+    {
+      "index": 2,
+      "label": "gameover_hint_02",
+      "original": "<ICON PAD_CUP> will allow you to\r\ndo a quick turn.",
+      "translation": "<ICON PAD_CUP> permite fazer uma\r\nmeia-volta rápida."
+    },
+    {
+      "index": 3,
+      "label": "gameover_hint_03",
+      "original": "<ICON PAD_ADOWN> <ICON PLUS> <ICON PAD_B> will allow you\r\nto do a quick turn.",
+      "translation": "<ICON PAD_ADOWN> <ICON PLUS> <ICON PAD_B> permite fazer\r\numa meia-volta rápida."
+    },
+    {
+      "index": 4,
+      "label": "gameover_hint_04",
+      "original": "Use a herb after taking\r\ndamage to avoid death.",
+      "translation": "Use uma erva após sofrer dano\r\npara evitar a morte."
+    },
+    {
+      "index": 5,
+      "label": "gameover_hint_05",
+      "original": "Use your ammo wisely.",
+      "translation": "Use sua munição com sabedoria."
+    },
+    {
+      "index": 6,
+      "label": "gameover_hint_06",
+      "original": "Watch your remaining\r\nammo when reloading.",
+      "translation": "Fique de olho na munição restante\r\nao recarregar."
+    },
+    {
+      "index": 7,
+      "label": "gameover_hint_07",
+      "original": "The Genesis will help\r\nyou find hidden items.",
+      "translation": "O Genesis ajuda você a\r\nencontrar itens ocultos."
+    },
+    {
+      "index": 8,
+      "label": "gameover_hint_08",
+      "original": "Swap weapons with <ICON PAD_CRIGHT> or\r\nby touching the gun icon.",
+      "translation": "Troque de arma com <ICON PAD_CRIGHT> ou\r\ntocando no ícone da arma."
+    },
+    {
+      "index": 9,
+      "label": "gameover_hint_09",
+      "original": "Swap weapons by touching the gun icon.",
+      "translation": "Troque de arma tocando no\r\nícone da arma."
+    },
+    {
+      "index": 10,
+      "label": "gameover_hint_10",
+      "original": "Search the entire ship for\r\npowerful weapons.",
+      "translation": "Vasculhe todo o navio em busca\r\nde armas poderosas."
+    },
+    {
+      "index": 11,
+      "label": "technical_hint_00",
+      "original": "If you can't hold more ammo, you can\r\npick it up later.",
+      "translation": "Se não puder carregar mais munição,\r\nvocê pode pegá-la depois."
+    },
+    {
+      "index": 12,
+      "label": "technical_hint_01",
+      "original": "Swap subweapons with <ICON PAD_CLEFT>\r\nor by touching the icon.",
+      "translation": "Troque de arma secundária com <ICON PAD_CLEFT>\r\nou tocando no ícone."
+    },
+    {
+      "index": 13,
+      "label": "technical_hint_02",
+      "original": "Swap subweapons by touching\r\nthe subweapon icon.",
+      "translation": "Troque de arma secundária tocando\r\nno ícone da arma secundária."
+    },
+    {
+      "index": 14,
+      "label": "technical_hint_03",
+      "original": "You can easily reload by touching\r\nthe gun icon.",
+      "translation": "Você pode recarregar facilmente\r\ntocando no ícone da arma."
+    },
+    {
+      "index": 15,
+      "label": "technical_hint_04",
+      "original": "Use grenades when low on ammo.",
+      "translation": "Use granadas quando estiver com\r\npouca munição."
+    },
+    {
+      "index": 16,
+      "label": "technical_hint_05",
+      "original": "Use custom parts on guns\r\nto make them stronger.",
+      "translation": "Use peças personalizadas nas armas\r\npara deixá-las mais fortes."
+    },
+    {
+      "index": 17,
+      "label": "technical_hint_06",
+      "original": "Get a 100% analysis with the Genesis\r\nto receive a health item.",
+      "translation": "Obtenha 100% de análise com o Genesis\r\npara receber um item de cura."
+    },
+    {
+      "index": 18,
+      "label": "technical_hint_07",
+      "original": "You can aim your gun\r\nwhile walking with <ICON PAD_L>.",
+      "translation": "Você pode mirar sua arma\r\nenquanto anda com <ICON PAD_L>."
+    },
+    {
+      "index": 19,
+      "label": "technical_hint_08",
+      "original": "Use the Circle Stick to\r\naim your gun while walking.",
+      "translation": "Use o Botão Deslizante para mirar\r\nsua arma enquanto anda."
+    },
+    {
+      "index": 20,
+      "label": "technical_hint_09",
+      "original": "You can strafe using <ICON PAD_L>.",
+      "translation": "Você pode andar de lado usando <ICON PAD_L>."
+    },
+    {
+      "index": 21,
+      "label": "technical_hint_10",
+      "original": "You can strafe using <ICON PAD_ALR>.",
+      "translation": "Você pode andar de lado usando <ICON PAD_ALR>."
+    },
+    {
+      "index": 22,
+      "label": "technical_hint_11",
+      "original": "Hitting certain areas on enemies\r\ninflicts greater damage.",
+      "translation": "Acertar certas áreas dos inimigos\r\ncausa maior dano."
+    },
+    {
+      "index": 23,
+      "label": "technical_hint_12",
+      "original": "Use physical attacks on\r\nenemies when they falter.",
+      "translation": "Use ataques físicos nos inimigos\r\nquando eles cambalearem."
+    },
+    {
+      "index": 24,
+      "label": "technical_hint_13",
+      "original": "Shock grenades in water\r\ncan take out many enemies.",
+      "translation": "Granadas de choque na água podem\r\neliminar vários inimigos."
+    },
+    {
+      "index": 25,
+      "label": "technical_hint_14",
+      "original": "The closer you are to an enemy,\r\nthe more data you can get.",
+      "translation": "Quanto mais perto estiver de um inimigo,\r\nmais dados você pode obter."
+    },
+    {
+      "index": 26,
+      "label": "technical_hint_15",
+      "original": "Holding <ICON PAD_Y> will power\r\nup your physical attacks.",
+      "translation": "Segurar <ICON PAD_Y> carrega o poder\r\ndos seus ataques físicos."
+    },
+    {
+      "index": 27,
+      "label": "technical_hint_16",
+      "original": "Holding <ICON PAD_R> will power\r\nup your physical attacks.",
+      "translation": "Segurar <ICON PAD_R> carrega o poder\r\ndos seus ataques físicos."
+    },
+    {
+      "index": 28,
+      "label": "technical_hint_17",
+      "original": "Holding <ICON PAD_ZR> will power\r\nup your physical attacks.",
+      "translation": "Segurar <ICON PAD_ZR> carrega o poder\r\ndos seus ataques físicos."
+    },
+    {
+      "index": 29,
+      "label": "technical_hint_18",
+      "original": "You can dodge while reloading.",
+      "translation": "Você pode esquivar enquanto recarrega."
+    },
+    {
+      "index": 30,
+      "label": "technical_hint_19",
+      "original": "If you press <ICON PAD_Y> at the right time after\r\ndodging, you can do a physical attack.",
+      "translation": "Se pressionar <ICON PAD_Y> na hora certa após\r\nesquivar, você fará um ataque físico."
+    },
+    {
+      "index": 31,
+      "label": "technical_hint_20",
+      "original": "If you press <ICON PAD_R> at the right time after\r\ndodging, you can do a physical attack.",
+      "translation": "Se pressionar <ICON PAD_R> na hora certa após\r\nesquivar, você fará um ataque físico."
+    },
+    {
+      "index": 32,
+      "label": "technical_hint_21",
+      "original": "If you press <ICON PAD_ZR> at the right time after\r\ndodging, you can do a physical attack.",
+      "translation": "Se pressionar <ICON PAD_ZR> na hora certa após\r\nesquivar, você fará um ataque físico."
+    },
+    {
+      "index": 33,
+      "label": "technical_hint_22",
+      "original": "The indicator on the bottom right of the\r\nGenesis will flash when you can use it.",
+      "translation": "O indicador no canto inferior direito do\r\nGenesis pisca quando você pode usá-lo."
+    },
+    {
+      "index": 34,
+      "label": "Special_hint_00",
+      "original": "The <VWPN 52> attracts enemies to\r\nit before exploding.",
+      "translation": "O <VWPN 52> atrai os inimigos para\r\nperto antes de explodir."
+    },
+    {
+      "index": 35,
+      "label": "Special_hint_01",
+      "original": "You can't dodge repeatedly.",
+      "translation": "Você não pode esquivar repetidamente."
+    },
+    {
+      "index": 36,
+      "label": "Special_hint_02",
+      "original": "Evade attacks by moving or doing\r\na quick turn.",
+      "translation": "Desvie de ataques se movendo ou\r\nfazendo uma meia-volta rápida."
+    },
+    {
+      "index": 37,
+      "label": "Special_hint_03",
+      "original": "You'll die if you can't breathe.",
+      "translation": "Você morrerá se não puder respirar."
+    },
+    {
+      "index": 38,
+      "label": "Special_hint_04",
+      "original": "The <VWPN 53> can be used underwater.",
+      "translation": "A <VWPN 53> pode ser usada debaixo d'água."
+    },
+    {
+      "index": 39,
+      "label": "Special_hint_05",
+      "original": "Dodge underwater attacks\r\nby moving up or down.",
+      "translation": "Desvie de ataques subaquáticos\r\nmovendo-se para cima ou para baixo."
+    },
+    {
+      "index": 40,
+      "label": "Special_hint_06",
+      "original": "Not all body parts are susceptible to\r\ndamage.",
+      "translation": "Nem todas as partes do corpo são\r\nsuscetíveis a dano."
+    },
+    {
+      "index": 41,
+      "label": "Special_hint_07",
+      "original": "Use the gas cylinders to temporarily\r\nstop the enemy.",
+      "translation": "Use os cilindros de gás para deter\r\no inimigo temporariamente."
+    },
+    {
+      "index": 42,
+      "label": "Special_hint_08",
+      "original": "Put gas cylinders in an\r\nenemy's mouth and shoot.",
+      "translation": "Coloque cilindros de gás na boca\r\nde um inimigo e atire."
+    },
+    {
+      "index": 43,
+      "label": "Special_hint_09",
+      "original": "You can intercept enemy projectiles.",
+      "translation": "Você pode interceptar projéteis inimigos."
+    },
+    {
+      "index": 44,
+      "label": "Special_hint_10",
+      "original": "Cool down with <ICON PAD_B>\r\nwhen overheating.",
+      "translation": "Resfrie com <ICON PAD_B> quando houver\r\nsuperaquecimento."
+    },
+    {
+      "index": 45,
+      "label": "Special_hint_11",
+      "original": "Cool down with <ICON PAD_CUP>\r\nwhen overheating.",
+      "translation": "Resfrie com <ICON PAD_CUP> quando houver\r\nsuperaquecimento."
+    },
+    {
+      "index": 46,
+      "label": "Special_hint_12",
+      "original": "Cool down with <ICON PAD_ZL>\r\nwhen overheating.",
+      "translation": "Resfrie com <ICON PAD_ZL> quando houver\r\nsuperaquecimento."
+    },
+    {
+      "index": 47,
+      "label": "Special_hint_13",
+      "original": "You can destroy enemy traps.",
+      "translation": "Você pode destruir armadilhas inimigas."
+    },
+    {
+      "index": 48,
+      "label": "Special_hint_14",
+      "original": "Shoot Norman when he tries to use his\r\nspecial abilities.",
+      "translation": "Atire em Norman quando ele tentar\r\nusar suas habilidades especiais."
+    },
+    {
+      "index": 49,
+      "label": "Special_hint_15",
+      "original": "Keep your focus to see through Norman's\r\nillusions.",
+      "translation": "Mantenha o foco para enxergar através\r\ndas ilusões de Norman."
+    },
+    {
+      "index": 50,
+      "label": "Special_hint_16",
+      "original": "See the unseen with the Genesis.",
+      "translation": "Veja o invisível com o Genesis."
+    },
+    {
+      "index": 51,
+      "label": "Special_hint_17",
+      "original": "Use the vaccine before the virus gets\r\nin the water.",
+      "translation": "Use a vacina antes que o vírus\r\ncontamine a água."
+    },
+    {
+      "index": 52,
+      "label": "Special_hint_18",
+      "original": "Go above the laser traps to avoid them.",
+      "translation": "Passe por cima das armadilhas de\r\nlaser para evitá-las."
+    },
+    {
+      "index": 53,
+      "label": "coop_hint_01",
+      "original": "Watch out for opponents that are\r\nstronger than you.",
+      "translation": "Cuidado com oponentes que são\r\nmais fortes que você."
+    },
+    {
+      "index": 54,
+      "label": "coop_hint_02",
+      "original": "Enemies with names will drop\r\ncustom parts.",
+      "translation": "Inimigos com nome derrubam\r\npeças personalizadas."
+    },
+    {
+      "index": 55,
+      "label": "coop_hint_03",
+      "original": "Don't fight those 10 levels\r\nhigher than you.",
+      "translation": "Não enfrente inimigos 10 níveis\r\nacima do seu."
+    },
+    {
+      "index": 56,
+      "label": "coop_hint_04",
+      "original": "Weapons have required levels for use.",
+      "translation": "Armas têm níveis mínimos para uso."
+    },
+    {
+      "index": 57,
+      "label": "coop_hint_05",
+      "original": "Go back and level up if you are stuck.",
+      "translation": "Volte e suba de nível se estiver\r\ncom dificuldades."
+    },
+    {
+      "index": 58,
+      "label": "coop_hint_06",
+      "original": "Items in the store can change every time\r\nyou visit.",
+      "translation": "Os itens da loja podem mudar toda\r\nvez que você a visita."
+    },
+    {
+      "index": 59,
+      "label": "coop_hint_07",
+      "original": "Similar weapons can have different\r\nproperties.",
+      "translation": "Armas semelhantes podem ter\r\npropriedades diferentes."
+    },
+    {
+      "index": 60,
+      "label": "coop_hint_08",
+      "original": "Enemies with icons are strong.",
+      "translation": "Inimigos com ícones são fortes."
+    },
+    {
+      "index": 61,
+      "label": "coop_hint_09",
+      "original": "The higher your level, the\r\nmore items the store has.",
+      "translation": "Quanto maior seu nível, mais itens\r\na loja terá."
+    },
+    {
+      "index": 62,
+      "label": "coop_hint_10",
+      "original": "Weapons differ for each character.",
+      "translation": "As armas variam para cada personagem."
+    },
+    {
+      "index": 63,
+      "label": "coop_hint_11",
+      "original": "Receive rewards at the Missions screen.",
+      "translation": "Receba recompensas na tela de Missões."
+    },
+    {
+      "index": 64,
+      "label": "coop_hint_12",
+      "original": "Running away can prolong your life.",
+      "translation": "Fugir pode prolongar sua vida."
+    },
+    {
+      "index": 65,
+      "label": "coop_hint_13",
+      "original": "Doing things alone can be dangerous.",
+      "translation": "Fazer tudo sozinho pode ser perigoso."
+    },
+    {
+      "index": 66,
+      "label": "coop_hint_14",
+      "original": "There is enough ammo for everyone.",
+      "translation": "Há munição suficiente para todos."
+    },
+    {
+      "index": 67,
+      "label": "coop_hint_15",
+      "original": "Order your partner with\r\n<ICON PAD_CDOWN> <ICON PLUS> <ICON PAD_A>, <ICON PAD_B>, <ICON PAD_X>, and <ICON PAD_Y>.",
+      "translation": "Dê ordens ao seu parceiro com\r\n<ICON PAD_CDOWN> <ICON PLUS> <ICON PAD_A>, <ICON PAD_B>, <ICON PAD_X> e <ICON PAD_Y>."
+    },
+    {
+      "index": 68,
+      "label": "coop_hint_16",
+      "original": "Order your partner with\r\n<ICON PAD_CLEFT> <ICON PLUS> <ICON PAD_A>, <ICON PAD_B>, <ICON PAD_X>, and <ICON PAD_Y>.",
+      "translation": "Dê ordens ao seu parceiro com\r\n<ICON PAD_CLEFT> <ICON PLUS> <ICON PAD_A>, <ICON PAD_B>, <ICON PAD_X> e <ICON PAD_Y>."
+    },
+    {
+      "index": 69,
+      "label": "coop_hint_17",
+      "original": "You can help a downed\r\npartner with herbs.",
+      "translation": "Você pode ajudar um parceiro caído\r\ncom ervas."
+    },
+    {
+      "index": 70,
+      "label": "coop_hint_18",
+      "original": "The Rifle and the Assault Rifle have\r\npiercing power.",
+      "translation": "O Rifle e o Rifle de Assalto têm\r\npoder de perfuração."
+    },
+    {
+      "index": 71,
+      "label": "coop_hint_19",
+      "original": "The Rocket Launcher only fires one shot,\r\nbut will be a big help.",
+      "translation": "O Lança-Foguetes dispara apenas um\r\ntiro, mas será uma grande ajuda."
+    },
+    {
+      "index": 72,
+      "label": "coop_hint_20",
+      "original": "You can purchase ammo, grenades, and\r\nherbs from the store.",
+      "translation": "Você pode comprar munição, granadas e\r\nervas na loja."
+    },
+    {
+      "index": 73,
+      "label": "coop_hint_21",
+      "original": "There are items in the store that will\r\nincrease your carrying capacity.",
+      "translation": "Há itens na loja que aumentam sua\r\ncapacidade de carga."
+    },
+    {
+      "index": 74,
+      "label": "coop_hint_22",
+      "original": "If you feel like an easy target, you can\r\nalways purchase some body armor.",
+      "translation": "Se estiver se sentindo um alvo fácil,\r\nvocê sempre pode comprar um colete."
+    },
+    {
+      "index": 75,
+      "label": "coop_hint_23",
+      "original": "Grenades are a great for taking out\r\nenemies that lurk in the shadows.",
+      "translation": "Granadas são ótimas para eliminar\r\ninimigos que espreitam nas sombras."
+    },
+    {
+      "index": 76,
+      "label": "coop_hint_24",
+      "original": "It's easier to use herbs when there are\r\nno enemies around.",
+      "translation": "É mais fácil usar ervas quando não\r\nhá inimigos por perto."
+    },
+    {
+      "index": 77,
+      "label": "coop_hint_25",
+      "original": "Enemies have trouble opening doors.\r\nRunning away is never a bad strategy.",
+      "translation": "Inimigos têm dificuldade para abrir\r\nportas. Fugir nunca é má estratégia."
+    },
+    {
+      "index": 78,
+      "label": "coop_hint_26",
+      "original": "Attacking enemy weak points can result\r\nin critical damage for them.",
+      "translation": "Atacar pontos fracos dos inimigos\r\npode causar dano crítico."
+    },
+    {
+      "index": 79,
+      "label": "coop_hint_27",
+      "original": "Keep coming back to the store until an\r\nitem you want is in stock.",
+      "translation": "Continue voltando à loja até que um\r\nitem desejado esteja em estoque."
+    },
+    {
+      "index": 80,
+      "label": "coop_hint_28",
+      "original": "Save your partner from death by using a\r\nhealing herb on them.",
+      "translation": "Salve seu parceiro da morte usando\r\numa erva curativa nele."
+    },
+    {
+      "index": 81,
+      "label": "coop_hint_29",
+      "original": "Your knife and physical attacks can do\r\nserious harm to enemies.",
+      "translation": "Sua faca e ataques físicos podem\r\ncausar sérios danos aos inimigos."
+    }
+  ]
+}

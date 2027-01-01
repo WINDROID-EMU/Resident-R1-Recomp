@@ -1,0 +1,35 @@
+{
+  "file": "FIX_ep07_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "71_020_0_00",
+      "original": "Sir, what is going on?",
+      "translation": "Senhor, o que está acontecendo?"
+    },
+    {
+      "index": 2,
+      "label": "71_080_0_00",
+      "original": "What could the BSAA want with me?",
+      "translation": "O que a BSAA poderia querer comigo?"
+    },
+    {
+      "index": 3,
+      "label": "71_080_0_01",
+      "original": "Uhh, how long has it been? \r\nOne whole year?",
+      "translation": "Ora, quanto tempo faz?\r\nUm ano inteiro?"
+    },
+    {
+      "index": 4,
+      "label": "71_080_0_02",
+      "original": "I hate to disappoint, but you're too \r\nlate.",
+      "translation": "Odeio decepcionar, mas você chegou\r\ntarde demais."
+    }
+  ]
+}

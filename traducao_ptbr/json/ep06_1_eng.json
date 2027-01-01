@@ -1,0 +1,341 @@
+{
+  "file": "ep06_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "61_022_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 161000 VE>How are you planning to find them?",
+      "translation": "<TKST><FROM JESSICA><VOIC 161000 VE>Como você planeja encontrá-los?"
+    },
+    {
+      "index": 2,
+      "label": "61_022_0_01",
+      "original": "<FROM CHRIS><VOIC 161010 VE>No plan, just search every room.",
+      "translation": "<FROM CHRIS><VOIC 161010 VE>Sem plano, só revistar cada sala."
+    },
+    {
+      "index": 3,
+      "label": "61_022_0_02",
+      "original": "<TKED><FROM JESSICA><VOIC 161020 VE>Great...",
+      "translation": "<TKED><FROM JESSICA><VOIC 161020 VE>Ótimo..."
+    },
+    {
+      "index": 4,
+      "label": "61_024_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 161030 VE>What if Veltro finds us first?",
+      "translation": "<TKST><FROM JESSICA><VOIC 161030 VE>E se a Veltro nos achar primeiro?"
+    },
+    {
+      "index": 5,
+      "label": "61_024_0_01",
+      "original": "<TKED><FROM CHRIS><VOIC 161040 VE>Then we capture 'em, \r\nand interrogate 'em.",
+      "translation": "<TKED><FROM CHRIS><VOIC 161040 VE>Então nós os capturamos\r\ne interrogamos."
+    },
+    {
+      "index": 6,
+      "label": "61_030_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "61_031_0_00",
+      "original": "<TKST><FROM CHRIS><VOIC 161060 VE>This is a new mutation... \r\nA reaction to a new virus.",
+      "translation": "<TKST><FROM CHRIS><VOIC 161060 VE>É uma nova mutação...\r\nReação a um novo vírus."
+    },
+    {
+      "index": 8,
+      "label": "61_031_0_01",
+      "original": "<TKED><FROM JESSICA><VOIC 161070 VE>I knew this would happen.",
+      "translation": "<TKED><FROM JESSICA><VOIC 161070 VE>Eu sabia que isso ia acontecer."
+    },
+    {
+      "index": 9,
+      "label": "61_034_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 161080 VE>God, what is with this ship!",
+      "translation": "<TKST><FROM JESSICA><VOIC 161080 VE>Deus, o que há com este navio!"
+    },
+    {
+      "index": 10,
+      "label": "61_034_0_01",
+      "original": "<TKED><FROM CHRIS><VOIC 161090 VE>I just hope that \r\nJill and Parker are OK!",
+      "translation": "<TKED><FROM CHRIS><VOIC 161090 VE>Só espero que a Jill\r\ne o Parker estejam bem!"
+    },
+    {
+      "index": 11,
+      "label": "61_035_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1610a0 VE>So Veltro wants to unleash \r\nthis virus on the world.",
+      "translation": "<TKST><FROM JESSICA><VOIC 1610a0 VE>Então a Veltro quer espalhar\r\nesse vírus pelo mundo."
+    },
+    {
+      "index": 12,
+      "label": "61_035_0_01",
+      "original": "<FROM CHRIS><VOIC 1610b0 VE>Right, but it has already \r\ninfected the ship...",
+      "translation": "<FROM CHRIS><VOIC 1610b0 VE>Isso, mas ele já infectou\r\no navio..."
+    },
+    {
+      "index": 13,
+      "label": "61_035_0_02",
+      "original": "<TKED><FROM JESSICA><VOIC 1610c0 VE>And Jill and Parker had a \r\nwelcome party waiting for them.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1610c0 VE>E a Jill e o Parker tinham uma\r\nfesta de boas-vindas esperando por eles."
+    },
+    {
+      "index": 14,
+      "label": "61_036_0_00",
+      "original": "<FROM JESSICA><VOIC 1610d0 VE>I'm pretty sure there's \r\nsomething in there...",
+      "translation": "<FROM JESSICA><VOIC 1610d0 VE>Tenho quase certeza de que\r\nhá algo aí dentro..."
+    },
+    {
+      "index": 15,
+      "label": "61_038_0_00",
+      "original": "<FROM JESSICA><VOIC 1610e0 VE>See? I told you!",
+      "translation": "<FROM JESSICA><VOIC 1610e0 VE>Viu? Eu avisei!"
+    },
+    {
+      "index": 16,
+      "label": "61_038_0_01",
+      "original": "<FROM CHRIS><VOIC 1610f0 VE>No need to gloat. Just shoot it!",
+      "translation": "<FROM CHRIS><VOIC 1610f0 VE>Não precisa se gabar. Só atire!"
+    },
+    {
+      "index": 17,
+      "label": "61_039_0_00",
+      "original": "<FROM JESSICA><VOIC 161100 VE>Oh, please! Stay the hell the way, ugly!",
+      "translation": "<FROM JESSICA><VOIC 161100 VE>Ah, por favor! Fique longe, coisa feia!"
+    },
+    {
+      "index": 18,
+      "label": "61_039_1_00",
+      "original": "<FROM CHRIS><VOIC 161110 VE>Chris, I got a bad feeling. I think this\r\n ugly piece of work has the key we need.",
+      "translation": "<FROM CHRIS><VOIC 161110 VE>Chris, estou com um mau pressentimento.\r\nAcho que essa coisa feia tem a chave."
+    },
+    {
+      "index": 19,
+      "label": "61_039_2_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "3_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "61_03d_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "61_03d_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "61_03d_0_02",
+      "original": "<FROM JESSICA><VOIC 161150 VE>I just had no idea it'd take \r\nso much to rescue them.<PAGE>\r\n<FROM JESSICA><VOIC 161160 VE>Parker is going to owe me a nice \r\ndinner for saving his ass.",
+      "translation": "<FROM JESSICA><VOIC 161150 VE>Não fazia ideia de que daria\r\ntanto trabalho resgatá-los.<PAGE>\r\n<FROM JESSICA><VOIC 161160 VE>O Parker vai me dever um belo\r\njantar por salvar a pele dele."
+    },
+    {
+      "index": 24,
+      "label": "61_03d_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "61_03d_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "61_075_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 161180 VE>There's more of them here!",
+      "translation": "<TKST><FROM JESSICA><VOIC 161180 VE>Tem mais deles aqui!"
+    },
+    {
+      "index": 27,
+      "label": "61_075_0_01",
+      "original": "<TKED><FROM CHRIS><VOIC 161190 VE>Don't stop shooting!",
+      "translation": "<TKED><FROM CHRIS><VOIC 161190 VE>Não pare de atirar!"
+    },
+    {
+      "index": 28,
+      "label": "61_080_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "61_080_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "61_104_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "0_00",
+      "original": "<FROM JESSICA><VOIC 1611c0 VE>They just keep coming! We'll \r\nhave to blitz through them!",
+      "translation": "<FROM JESSICA><VOIC 1611c0 VE>Não param de vir! Vamos\r\nter que abrir caminho à força!"
+    },
+    {
+      "index": 32,
+      "label": "0_01",
+      "original": "<FROM JESSICA><VOIC 1611d0 VE>Chris, come on!",
+      "translation": "<FROM JESSICA><VOIC 1611d0 VE>Chris, vamos!"
+    },
+    {
+      "index": 33,
+      "label": "0_02",
+      "original": "It's not working.",
+      "translation": "Não está funcionando."
+    },
+    {
+      "index": 34,
+      "label": "0_03",
+      "original": "That didn't work.",
+      "translation": "Isso não funcionou."
+    },
+    {
+      "index": 35,
+      "label": "0_04",
+      "original": "The elevator's broken.",
+      "translation": "O elevador está quebrado."
+    },
+    {
+      "index": 36,
+      "label": "0_05",
+      "original": "It won't move.",
+      "translation": "Não se mexe."
+    },
+    {
+      "index": 37,
+      "label": "0_06",
+      "original": "Now's not the time. I gotta find those\r\ntwo first.",
+      "translation": "Agora não é hora. Tenho que\r\nencontrar aqueles dois primeiro."
+    },
+    {
+      "index": 38,
+      "label": "0_07",
+      "original": "Shit...\r\nIt smells horrible.",
+      "translation": "Merda...\r\nEstá um cheiro horrível."
+    },
+    {
+      "index": 39,
+      "label": "dummy_01_00",
+      "original": "<FROM JESSICA><VOIC 161240 VE>Didn't that \r\ncreature drop something?",
+      "translation": "<FROM JESSICA><VOIC 161240 VE>Aquela criatura não\r\ndeixou cair algo?"
+    },
+    {
+      "index": 40,
+      "label": "dummy_02_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "dummy_02_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "dummy_02_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "dummy_03_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 44,
+      "label": "dummy_03_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "dummy_04_00",
+      "original": "<TKST><FROM QUINT TRANSCEIVER><VOIC 1611e0 VE>Come in. Jackass here. \r\nGive me a sit-rep.",
+      "translation": "<TKST><FROM QUINT TRANSCEIVER><VOIC 1611e0 VE>Na escuta. Aqui é o Jackass.\r\nMe dê um relatório da situação."
+    },
+    {
+      "index": 46,
+      "label": "dummy_04_01",
+      "original": "<FROM JESSICA><VOIC 1611f0 VE>Hey, there. Any idea where we \r\ncan find Parker and Jill?",
+      "translation": "<FROM JESSICA><VOIC 1611f0 VE>Ei. Alguma ideia de onde\r\npodemos achar o Parker e a Jill?"
+    },
+    {
+      "index": 47,
+      "label": "dummy_04_02",
+      "original": "<TRST><FROM QUINT TRANSCEIVER><VOIC 161200 VE>J-Jessica!? Um, yeah... Uh, hold on!",
+      "translation": "<TRST><FROM QUINT TRANSCEIVER><VOIC 161200 VE>J-Jessica!? É, sim... Ah, espera!"
+    },
+    {
+      "index": 48,
+      "label": "dummy_04_03",
+      "original": "<FROM QUINT TRANSCEIVER><VOIC 161210 VE>Judging by the ship's condition, <PAGE>\r\n<FROM QUINT TRANSCEIVER><VOIC 161211 VE>I believe there's a \r\nproblem with the engines.",
+      "translation": "<FROM QUINT TRANSCEIVER><VOIC 161210 VE>A julgar pelas condições do navio,<PAGE>\r\n<FROM QUINT TRANSCEIVER><VOIC 161211 VE>acredito que haja um\r\nproblema nos motores."
+    },
+    {
+      "index": 49,
+      "label": "dummy_04_04",
+      "original": "<TRED><FROM QUINT TRANSCEIVER><VOIC 161220 VE>I'd wager there in the ship's \r\nbilge trying to get them going again.",
+      "translation": "<TRED><FROM QUINT TRANSCEIVER><VOIC 161220 VE>Aposto que estão no porão do\r\nnavio tentando religá-los."
+    },
+    {
+      "index": 50,
+      "label": "dummy_04_05",
+      "original": "<TKED><FROM CHRIS><VOIC 161230 VE>That makes sense. \r\nWe'll head down there now.",
+      "translation": "<TKED><FROM CHRIS><VOIC 161230 VE>Faz sentido.\r\nVamos descer para lá agora."
+    },
+    {
+      "index": 51,
+      "label": "dummy_05_00",
+      "original": "<VOIC 161250 VE>Attention! Engine trouble found. \r\nReport to the engine room immediately.",
+      "translation": "<VOIC 161250 VE>Atenção! Problema nos motores detectado.\r\nApresentem-se à sala de máquinas imediatamente."
+    },
+    {
+      "index": 52,
+      "label": "dummy_06_00",
+      "original": "<FROM QUINT TRANSCEIVER><VOIC 161260 VE>The engine room's around there! Hurry!",
+      "translation": "<FROM QUINT TRANSCEIVER><VOIC 161260 VE>A sala de máquinas fica por aí! Rápido!"
+    },
+    {
+      "index": 53,
+      "label": "dummy_06_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "dummy_06_02",
+      "original": "<FROM CHRIS><VOIC 161270 VE>Where are they!?",
+      "translation": "<FROM CHRIS><VOIC 161270 VE>Onde eles estão!?"
+    },
+    {
+      "index": 55,
+      "label": "0_08",
+      "original": "No response.",
+      "translation": "Sem resposta."
+    }
+  ]
+}

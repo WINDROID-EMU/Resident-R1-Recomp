@@ -1,0 +1,77 @@
+{
+  "file": "result_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "title_accuracy",
+      "original": "ACCURACY",
+      "translation": "PRECISÃO"
+    },
+    {
+      "index": 1,
+      "label": "title_enemy",
+      "original": "ENEMYS ROUTED",
+      "translation": "INIMIGOS DERROTADOS"
+    },
+    {
+      "index": 2,
+      "label": "title_deaths",
+      "original": "DEATHS",
+      "translation": "MORTES"
+    },
+    {
+      "index": 3,
+      "label": "title_clear",
+      "original": "CLEAR TIME",
+      "translation": "TEMPO TOTAL"
+    },
+    {
+      "index": 4,
+      "label": "title_damage",
+      "original": "DAMAGE",
+      "translation": "DANO"
+    },
+    {
+      "index": 5,
+      "label": "result",
+      "original": "RESULTS",
+      "translation": "RESULTADOS"
+    },
+    {
+      "index": 6,
+      "label": "episode_result",
+      "original": "EPISODE RESULTS",
+      "translation": "RESULTADOS DO EPISÓDIO"
+    },
+    {
+      "index": 7,
+      "label": "result_09",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "bonus_00",
+      "original": "<COL 00FF00FF>Trinity Bonus</COL>\r\n\r\n<CNTR>+<NUM><BP>",
+      "translation": "<COL 00FF00FF>Bônus Trindade</COL>\r\n\r\n<CNTR>+<NUM><BP>"
+    },
+    {
+      "index": 9,
+      "label": "bonus_01",
+      "original": "<COL 00FF00FF>Perfect Shot Bonus</COL>\r\n\r\n<CNTR>+<NUM><BP>",
+      "translation": "<COL 00FF00FF>Bônus Tiro Perfeito</COL>\r\n\r\n<CNTR>+<NUM><BP>"
+    },
+    {
+      "index": 10,
+      "label": "bonus_02",
+      "original": "<COL 00FF00FF>Genocide Bonus</COL>\r\n\r\n<CNTR>+<NUM><BP>",
+      "translation": "<COL 00FF00FF>Bônus Genocídio</COL>\r\n\r\n<CNTR>+<NUM><BP>"
+    },
+    {
+      "index": 11,
+      "label": "bonus_03",
+      "original": "<COL 00FF00FF>No Damage Bonus</COL>\r\n\r\n<CNTR>+<NUM><BP>",
+      "translation": "<COL 00FF00FF>Bônus Sem Dano</COL>\r\n\r\n<CNTR>+<NUM><BP>"
+    }
+  ]
+}

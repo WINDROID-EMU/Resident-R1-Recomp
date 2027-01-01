@@ -1,0 +1,161 @@
+{
+  "file": "FIX_ep11_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "b1_020_0_00",
+      "original": "This is Hat Trick. Do you read? ",
+      "translation": "Aqui é Hat Trick. Na escuta?"
+    },
+    {
+      "index": 2,
+      "label": "b1_020_0_01",
+      "original": "Extraction is not possible at this time.",
+      "translation": "A extração não é possível no momento."
+    },
+    {
+      "index": 3,
+      "label": "b1_020_0_02",
+      "original": "I'll execute a holding pattern. \r\nHat Trick out.",
+      "translation": "Vou manter padrão de espera.\r\nHat Trick desligando."
+    },
+    {
+      "index": 4,
+      "label": "b1_020_0_03",
+      "original": "What have they created?",
+      "translation": "O que eles criaram?"
+    },
+    {
+      "index": 5,
+      "label": "b1_020_0_04",
+      "original": "We can do this, Chris.",
+      "translation": "Nós conseguimos, Chris."
+    },
+    {
+      "index": 6,
+      "label": "b1_060_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "b1_060_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "b1_060_0_02",
+      "original": "Chris!",
+      "translation": "Chris!"
+    },
+    {
+      "index": 9,
+      "label": "b1_060_0_03",
+      "original": "Hold on! I'll get us out of here.",
+      "translation": "Aguente firme! Vou tirar a gente daqui."
+    },
+    {
+      "index": 10,
+      "label": "b1_060_0_04",
+      "original": "No, not yet.",
+      "translation": "Não, ainda não."
+    },
+    {
+      "index": 11,
+      "label": "b1_060_0_05",
+      "original": "Agreed.",
+      "translation": "Concordo."
+    },
+    {
+      "index": 12,
+      "label": "b1_060_0_06",
+      "original": "Ready, Chris?",
+      "translation": "Pronta, Chris?"
+    },
+    {
+      "index": 13,
+      "label": "b1_090_0_00",
+      "original": "And that's all she wrote for the \r\nZenobia.",
+      "translation": "E foi assim que terminou o\r\nQueen Zenobia."
+    },
+    {
+      "index": 14,
+      "label": "b1_090_0_01",
+      "original": "It's me. What's happening?",
+      "translation": "Sou eu. O que está acontecendo?"
+    },
+    {
+      "index": 15,
+      "label": "b1_090_0_02",
+      "original": "On our way out... We lost Parker.",
+      "translation": "Na saída... Perdemos o Parker."
+    },
+    {
+      "index": 16,
+      "label": "b1_090_0_03",
+      "original": "Jessica took the whole ship down. ",
+      "translation": "A Jessica afundou o navio inteiro."
+    },
+    {
+      "index": 17,
+      "label": "b1_090_0_04",
+      "original": "The FBC... well, Morgan, he was one step \r\nahead of us the whole way.",
+      "translation": "A FBC... bem, o Morgan esteve um passo\r\nà nossa frente o tempo todo."
+    },
+    {
+      "index": 18,
+      "label": "b1_090_0_05",
+      "original": "Yes, I see...",
+      "translation": "Sim, entendo..."
+    },
+    {
+      "index": 19,
+      "label": "b1_090_0_06",
+      "original": "Come clean with us, O'Brian. \r\nDon't leave anything out...",
+      "translation": "Abra o jogo conosco, O'Brian.\r\nNão deixe nada de fora..."
+    },
+    {
+      "index": 20,
+      "label": "b1_090_0_07",
+      "original": "Alright. It all started one year ago...",
+      "translation": "Tudo bem. Tudo começou há um ano..."
+    },
+    {
+      "index": 21,
+      "label": "b1_060_0_07",
+      "original": "We can't let this thing roam free.",
+      "translation": "Não podemos deixar essa coisa à solta."
+    },
+    {
+      "index": 22,
+      "label": "b1_090_0_08",
+      "original": "I hate to think this all could \r\nbe a mistake... My mistake.",
+      "translation": "Odeio pensar que tudo isso possa\r\nser um erro... Meu erro."
+    },
+    {
+      "index": 23,
+      "label": "b1_090_0_09",
+      "original": "Right there, in Terragrigia...",
+      "translation": "Bem ali, em Terragrigia..."
+    },
+    {
+      "index": 24,
+      "label": "b1_090_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "b1_090_0_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

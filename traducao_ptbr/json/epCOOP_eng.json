@@ -1,0 +1,599 @@
+{
+  "file": "epCOOP_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "start_Jill_00_00",
+      "original": "<VOIC 1ff000 VE>I'm ready.",
+      "translation": "<VOIC 1ff000 VE>Estou pronta."
+    },
+    {
+      "index": 2,
+      "label": "start_Jill_01_00",
+      "original": "<VOIC 1ff010 VE>Be careful.",
+      "translation": "<VOIC 1ff010 VE>Tenha cuidado."
+    },
+    {
+      "index": 3,
+      "label": "start_Parker_00_00",
+      "original": "<VOIC 1ff050 VE>Alright, let's do this!",
+      "translation": "<VOIC 1ff050 VE>Certo, vamos nessa!"
+    },
+    {
+      "index": 4,
+      "label": "start_Parker_01_00",
+      "original": "<VOIC 1ff060 VE>This reminds me of last year.",
+      "translation": "<VOIC 1ff060 VE>Isso me lembra o ano passado."
+    },
+    {
+      "index": 5,
+      "label": "start_Chris_00_00",
+      "original": "<VOIC 1ff0a0 VE>OK, it's time to do this.",
+      "translation": "<VOIC 1ff0a0 VE>Certo, chegou a hora."
+    },
+    {
+      "index": 6,
+      "label": "start_Chris_01_00",
+      "original": "<VOIC 1ff0b0 VE>Make sure you get my back.",
+      "translation": "<VOIC 1ff0b0 VE>Garanta a minha retaguarda."
+    },
+    {
+      "index": 7,
+      "label": "start_Jessica_00_00",
+      "original": "<VOIC 1ff0f0 VE>Ooh, I'm getting chills.",
+      "translation": "<VOIC 1ff0f0 VE>Ui, estou tendo calafrios."
+    },
+    {
+      "index": 8,
+      "label": "start_Jessica_01_00",
+      "original": "<VOIC 1ff100 VE>You sure you have the right\r\nequipment for this?",
+      "translation": "<VOIC 1ff100 VE>Tem certeza de que trouxe o\r\nequipamento certo para isso?"
+    },
+    {
+      "index": 9,
+      "label": "start_Keith_00_00",
+      "original": "<VOIC 1ff140 VE>Let's have some fun out there.",
+      "translation": "<VOIC 1ff140 VE>Vamos nos divertir lá fora."
+    },
+    {
+      "index": 10,
+      "label": "start_Keith_01_00",
+      "original": "<VOIC 1ff150 VE>This doesn't feel right.",
+      "translation": "<VOIC 1ff150 VE>Isso não parece certo."
+    },
+    {
+      "index": 11,
+      "label": "start_Quint_00_00",
+      "original": "<VOIC 1ff190 VE>Wh-Where are we!?",
+      "translation": "<VOIC 1ff190 VE>O-Onde estamos?!"
+    },
+    {
+      "index": 12,
+      "label": "start_Quint_01_00",
+      "original": "<VOIC 1ff1a0 VE>I calculate the probability of\r\nsurviving this mission...",
+      "translation": "<VOIC 1ff1a0 VE>Calculo que a probabilidade de\r\nsobreviver a esta missão..."
+    },
+    {
+      "index": 13,
+      "label": "start_Raymond_00_00",
+      "original": "<VOIC 1ff1f0 VE>All I need is five minutes.",
+      "translation": "<VOIC 1ff1f0 VE>Só preciso de cinco minutos."
+    },
+    {
+      "index": 14,
+      "label": "start_Raymond_01_00",
+      "original": "<VOIC 1ff1e0 VE>Stay out of my way!",
+      "translation": "<VOIC 1ff1e0 VE>Fique fora do meu caminho!"
+    },
+    {
+      "index": 15,
+      "label": "start_OBrian_00_00",
+      "original": "<VOIC 1ff230 VE>Ah, I missed field work.",
+      "translation": "<VOIC 1ff230 VE>Ah, eu sentia falta do trabalho de campo."
+    },
+    {
+      "index": 16,
+      "label": "start_OBrian_01_00",
+      "original": "<VOIC 1ff240 VE>The most important thing is surviving.",
+      "translation": "<VOIC 1ff240 VE>O mais importante é sobreviver."
+    },
+    {
+      "index": 17,
+      "label": "start_Morgan_00_00",
+      "original": "<VOIC 1ff280 VE>I hate to have to dirty my hands.",
+      "translation": "<VOIC 1ff280 VE>Odeio ter que sujar as mãos."
+    },
+    {
+      "index": 18,
+      "label": "start_Morgan_01_00",
+      "original": "<VOIC 1ff290 VE>You take care of this.",
+      "translation": "<VOIC 1ff290 VE>Você cuida disso."
+    },
+    {
+      "index": 19,
+      "label": "start_Norman_00_00",
+      "original": "<VOIC 1ff2d0 VE>Abandon all hope ye who enter.",
+      "translation": "<VOIC 1ff2d0 VE>Abandonai toda esperança, vós que entrais."
+    },
+    {
+      "index": 20,
+      "label": "start_Norman_01_00",
+      "original": "<VOIC 1ff2e0 VE>Give in to the pain.",
+      "translation": "<VOIC 1ff2e0 VE>Entregue-se à dor."
+    },
+    {
+      "index": 21,
+      "label": "start_Rachel_00_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "start_Rachel_01_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "start_HUNK_00_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "start_HUNK_01_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "start_HUNKO_00_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "start_HUNKO_01_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "start_Ji_Pa_00_00",
+      "original": "<TKST><VOIC 1ff410 VE>You ready?",
+      "translation": "<TKST><VOIC 1ff410 VE>Está pronto?"
+    },
+    {
+      "index": 28,
+      "label": "start_Ji_Pa_01_00",
+      "original": "<TKED><VOIC 1ff420 VE>I'm always ready, Jill.",
+      "translation": "<TKED><VOIC 1ff420 VE>Estou sempre pronto, Jill."
+    },
+    {
+      "index": 29,
+      "label": "start_Ji_Ch_00_00",
+      "original": "<TKST><VOIC 1ff430 VE>Chris.",
+      "translation": "<TKST><VOIC 1ff430 VE>Chris."
+    },
+    {
+      "index": 30,
+      "label": "start_Ji_Ch_01_00",
+      "original": "<TKED><VOIC 1ff440 VE>Yeah, I know.",
+      "translation": "<TKED><VOIC 1ff440 VE>É, eu sei."
+    },
+    {
+      "index": 31,
+      "label": "start_Pa_Je_00_00",
+      "original": "<TKST><VOIC 1ff450 VE>You're gonna owe me a nice dinner for this.",
+      "translation": "<TKST><VOIC 1ff450 VE>Você vai me dever um belo jantar por isso."
+    },
+    {
+      "index": 32,
+      "label": "start_Pa_Je_01_00",
+      "original": "<TKED><VOIC 1ff460 VE>You sure you just want a dinner?",
+      "translation": "<TKED><VOIC 1ff460 VE>Tem certeza de que quer só um jantar?"
+    },
+    {
+      "index": 33,
+      "label": "start_Pa_Ra_00_00",
+      "original": "<TKST><VOIC 1ff470 VE>Come on, Cadet!",
+      "translation": "<TKST><VOIC 1ff470 VE>Vamos lá, Cadete!"
+    },
+    {
+      "index": 34,
+      "label": "start_Pa_Ra_01_00",
+      "original": "<TKED><VOIC 1ff480 VE>I told you to stop calling me that!",
+      "translation": "<TKED><VOIC 1ff480 VE>Eu já disse para parar de me chamar assim!"
+    },
+    {
+      "index": 35,
+      "label": "start_Ch_Je_00_00",
+      "original": "<TKST><VOIC 1ff490 VE>It's just you and me again.",
+      "translation": "<TKST><VOIC 1ff490 VE>Somos só você e eu de novo."
+    },
+    {
+      "index": 36,
+      "label": "start_Ch_Je_01_00",
+      "original": "<TKED><VOIC 1ff4a0 VE>Focus on the mission.",
+      "translation": "<TKED><VOIC 1ff4a0 VE>Foque na missão."
+    },
+    {
+      "index": 37,
+      "label": "start_Ch_HU_00_00",
+      "original": "<TKST>",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "start_Ch_HU_01_00",
+      "original": "<TKED>",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "start_Je_Qu_00_00",
+      "original": "<TKST><VOIC 1ff4d0 VE>So, it's you an me today.",
+      "translation": "<TKST><VOIC 1ff4d0 VE>Então, hoje somos você e eu."
+    },
+    {
+      "index": 40,
+      "label": "start_Je_Qu_01_00",
+      "original": "<TKED><VOIC 1ff4e0 VE>Y-Yes! Looking, uh, forward to it!",
+      "translation": "<TKED><VOIC 1ff4e0 VE>S-Sim! Mal, uh, posso esperar!"
+    },
+    {
+      "index": 41,
+      "label": "start_Qu_Ke_00_00",
+      "original": "<TKST><VOIC 1ff4f0 VE>Ready to go where no man has gone\r\nbefore, Grinder?",
+      "translation": "<TKST><VOIC 1ff4f0 VE>Pronto para ir aonde nenhum homem jamais\r\nesteve, Grinder?"
+    },
+    {
+      "index": 42,
+      "label": "start_Qu_Ke_01_00",
+      "original": "<TKED><VOIC 1ff540 VE>Uh, yeah, sure. Whatever you say, Quint.",
+      "translation": "<TKED><VOIC 1ff540 VE>É, claro. O que você disser, Quint."
+    },
+    {
+      "index": 43,
+      "label": "start_O_Mo_00_00",
+      "original": "<TKST><VOIC 1ff550 VE>Ah, the former Commissioner Morgan.\r\nHow are you?",
+      "translation": "<TKST><VOIC 1ff550 VE>Ah, o ex-Comissário Morgan.\r\nComo vai?"
+    },
+    {
+      "index": 44,
+      "label": "start_O_Mo_01_00",
+      "original": "<TKED><VOIC 1ff560 VE>I have nothing to say to you.",
+      "translation": "<TKED><VOIC 1ff560 VE>Não tenho nada a dizer a você."
+    },
+    {
+      "index": 45,
+      "label": "start_Mo_No_00_00",
+      "original": "<TKST><VOIC 1ff570 VE>I'll finish you later.",
+      "translation": "<TKST><VOIC 1ff570 VE>Eu acabo com você depois."
+    },
+    {
+      "index": 46,
+      "label": "start_Mo_No_01_00",
+      "original": "<TKED><VOIC 1ff580 VE>If you live long enough to do it.",
+      "translation": "<TKED><VOIC 1ff580 VE>Se viver tempo suficiente para isso."
+    },
+    {
+      "index": 47,
+      "label": "start_Ra_Ra_00_00",
+      "original": "<TKST>",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "start_Ra_Ra_01_00",
+      "original": "<TKED>",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "start_HU_Ra_00_00",
+      "original": "<TKST>",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "start_HU_Ra_01_00",
+      "original": "<TKED>",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "start_Ra_HK_00_00",
+      "original": "<TKST>",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "start_Ra_HK_01_00",
+      "original": "<TKED>",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "start_HU_HK_00_00",
+      "original": "<TKST>",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "start_HU_HK_01_00",
+      "original": "<TKED>",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "finish_Jill_00_00",
+      "original": "<VOIC 1ff020 VE>That was flawless.",
+      "translation": "<VOIC 1ff020 VE>Foi impecável."
+    },
+    {
+      "index": 56,
+      "label": "finish_Jill_01_00",
+      "original": "<VOIC 1ff030 VE>OK, managed to get through that.",
+      "translation": "<VOIC 1ff030 VE>Certo, conseguimos passar por isso."
+    },
+    {
+      "index": 57,
+      "label": "finish_Jill_02_00",
+      "original": "<VOIC 1ff040 VE>At least I'm still alive.",
+      "translation": "<VOIC 1ff040 VE>Pelo menos ainda estou vivo."
+    },
+    {
+      "index": 58,
+      "label": "finish_Parker_00_00",
+      "original": "<VOIC 1ff070 VE>So, we gonna grab a drink now?",
+      "translation": "<VOIC 1ff070 VE>E aí, vamos tomar uma bebida agora?"
+    },
+    {
+      "index": 59,
+      "label": "finish_Parker_01_00",
+      "original": "<VOIC 1ff080 VE>Hm, pretty good job.",
+      "translation": "<VOIC 1ff080 VE>Hm, até que foi um bom trabalho."
+    },
+    {
+      "index": 60,
+      "label": "finish_Parker_02_00",
+      "original": "<VOIC 1ff090 VE>That was hell.",
+      "translation": "<VOIC 1ff090 VE>Aquilo foi um inferno."
+    },
+    {
+      "index": 61,
+      "label": "finish_Chris_00_00",
+      "original": "<VOIC 1ff0c0 VE>That went well.",
+      "translation": "<VOIC 1ff0c0 VE>Isso correu bem."
+    },
+    {
+      "index": 62,
+      "label": "finish_Chris_01_00",
+      "original": "<VOIC 1ff0d0 VE>OK. We're done here.",
+      "translation": "<VOIC 1ff0d0 VE>Certo. Terminamos por aqui."
+    },
+    {
+      "index": 63,
+      "label": "finish_Chris_02_00",
+      "original": "<VOIC 1ff0e0 VE>Are you hurt?",
+      "translation": "<VOIC 1ff0e0 VE>Você está ferido?"
+    },
+    {
+      "index": 64,
+      "label": "finish_Jessica_00_00",
+      "original": "<VOIC 1ff110 VE>That was awesome.",
+      "translation": "<VOIC 1ff110 VE>Isso foi incrível."
+    },
+    {
+      "index": 65,
+      "label": "finish_Jessica_01_00",
+      "original": "<VOIC 1ff120 VE>Look at me. I'm covered in sweat.",
+      "translation": "<VOIC 1ff120 VE>Olhe para mim. Estou coberta de suor."
+    },
+    {
+      "index": 66,
+      "label": "finish_Jessica_02_00",
+      "original": "<VOIC 1ff130 VE>I feel unsatisfied by that.",
+      "translation": "<VOIC 1ff130 VE>Não me senti satisfeita com isso."
+    },
+    {
+      "index": 67,
+      "label": "finish_Keith_00_00",
+      "original": "<VOIC 1ff160 VE>Bravo!",
+      "translation": "<VOIC 1ff160 VE>Bravo!"
+    },
+    {
+      "index": 68,
+      "label": "finish_Keith_01_00",
+      "original": "<VOIC 1ff170 VE>That was almost fun.",
+      "translation": "<VOIC 1ff170 VE>Isso foi quase divertido."
+    },
+    {
+      "index": 69,
+      "label": "finish_Keith_02_00",
+      "original": "<VOIC 1ff180 VE>I think I need a new line of work...",
+      "translation": "<VOIC 1ff180 VE>Acho que preciso de outro ramo de trabalho..."
+    },
+    {
+      "index": 70,
+      "label": "finish_Quint_00_00",
+      "original": "<VOIC 1ff1b0 VE>Don't think. FEEL.",
+      "translation": "<VOIC 1ff1b0 VE>Não pense. SINTA."
+    },
+    {
+      "index": 71,
+      "label": "finish_Quint_01_00",
+      "original": "<VOIC 1ff1c0 VE>Klaatu barada nikto!",
+      "translation": "<VOIC 1ff1c0 VE>Klaatu barada nikto!"
+    },
+    {
+      "index": 72,
+      "label": "finish_Quint_02_00",
+      "original": "<VOIC 1ff1d0 VE>This is harder than the Kobayshi Maru.",
+      "translation": "<VOIC 1ff1d0 VE>Isso é mais difícil que o Kobayashi Maru."
+    },
+    {
+      "index": 73,
+      "label": "finish_Raymond_00_00",
+      "original": "<VOIC 1ff200 VE>Perfect.",
+      "translation": "<VOIC 1ff200 VE>Perfeito."
+    },
+    {
+      "index": 74,
+      "label": "finish_Raymond_01_00",
+      "original": "<VOIC 1ff210 VE>You almost served a purpose.",
+      "translation": "<VOIC 1ff210 VE>Você quase serviu para alguma coisa."
+    },
+    {
+      "index": 75,
+      "label": "finish_Raymond_02_00",
+      "original": "<VOIC 1ff220 VE>You have something to say to me?",
+      "translation": "<VOIC 1ff220 VE>Tem alguma coisa para me dizer?"
+    },
+    {
+      "index": 76,
+      "label": "finish_OBrian_00_00",
+      "original": "<VOIC 1ff250 VE>There we go. Mission accomplished.",
+      "translation": "<VOIC 1ff250 VE>Aí está. Missão cumprida."
+    },
+    {
+      "index": 77,
+      "label": "finish_OBrian_01_00",
+      "original": "<VOIC 1ff260 VE>Not bad for someone your age.",
+      "translation": "<VOIC 1ff260 VE>Nada mal para alguém da sua idade."
+    },
+    {
+      "index": 78,
+      "label": "finish_OBrian_02_00",
+      "original": "<VOIC 1ff270 VE>We'll try again next time.",
+      "translation": "<VOIC 1ff270 VE>Tentaremos de novo da próxima vez."
+    },
+    {
+      "index": 79,
+      "label": "finish_Morgan_00_00",
+      "original": "<VOIC 1ff2a0 VE>Everything should be this easy.",
+      "translation": "<VOIC 1ff2a0 VE>Tudo deveria ser fácil assim."
+    },
+    {
+      "index": 80,
+      "label": "finish_Morgan_01_00",
+      "original": "<VOIC 1ff2b0 VE>That was nonsense.",
+      "translation": "<VOIC 1ff2b0 VE>Isso foi um absurdo."
+    },
+    {
+      "index": 81,
+      "label": "finish_Morgan_02_00",
+      "original": "<VOIC 1ff2c0 VE>Well, that didn't go well.",
+      "translation": "<VOIC 1ff2c0 VE>Bem, isso não deu muito certo."
+    },
+    {
+      "index": 82,
+      "label": "finish_Norman_00_00",
+      "original": "<VOIC 1ff2f0 VE>The great Veltro conquers all.",
+      "translation": "<VOIC 1ff2f0 VE>A grande Veltro conquista tudo."
+    },
+    {
+      "index": 83,
+      "label": "finish_Norman_01_00",
+      "original": "<VOIC 1ff300 VE>I can't die yet.",
+      "translation": "<VOIC 1ff300 VE>Ainda não posso morrer."
+    },
+    {
+      "index": 84,
+      "label": "finish_Norman_02_00",
+      "original": "<VOIC 1ff310 VE>...I can still fight...",
+      "translation": "<VOIC 1ff310 VE>...Ainda consigo lutar..."
+    },
+    {
+      "index": 85,
+      "label": "finish_Rachel_00_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 86,
+      "label": "finish_Rachel_01_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 87,
+      "label": "finish_Rachel_02_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 88,
+      "label": "finish_HUNK_00_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 89,
+      "label": "finish_HUNK_01_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 90,
+      "label": "finish_HUNK_02_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 91,
+      "label": "finish_HUNKO_00_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 92,
+      "label": "finish_HUNKO_01_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 93,
+      "label": "finish_HUNKO_02_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "dummy_00_00",
+      "original": "I need the <COL 00FF00FF>Old Key</COL>.",
+      "translation": "Preciso da <COL 00FF00FF>Chave Antiga</COL>."
+    },
+    {
+      "index": 95,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 96,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 97,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 98,
+      "label": "",
+      "original": "I need the <COL 00FF00FF>Crew Quarters Area Key</COL>.",
+      "translation": "Preciso da <COL 00FF00FF>Chave da Área dos Alojamentos</COL>."
+    }
+  ]
+}

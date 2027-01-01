@@ -1,0 +1,131 @@
+{
+  "file": "file_46_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_46",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_46_txt",
+      "original": "\"Changing Weapons\"\r\nWhen you change your weapon, it will\r\nautomatically be available for retrieval\r\nfrom any Weapon Box. Weapon Box\r\nlocations are displayed on the Map\r\nin the MENU.",
+      "translation": "\"Trocando de Armas\"\r\nQuando você troca de arma, ela fica\r\nautomaticamente disponível para coleta\r\nem qualquer Caixa de Armas. Os locais\r\ndas Caixas de Armas são exibidos no\r\nMapa do MENU."
+    },
+    {
+      "index": 2,
+      "label": "file_46_1_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "file_46_2_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "file_46_3_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "file_46_4_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "file_46_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_46_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_46_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_46_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_46_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_46_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_46_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_46_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_46_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_46_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_46_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_46_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_46_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_46_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_46_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

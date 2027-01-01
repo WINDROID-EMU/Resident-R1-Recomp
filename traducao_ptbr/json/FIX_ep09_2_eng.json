@@ -1,0 +1,95 @@
+{
+  "file": "FIX_ep09_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "92_020_0_00",
+      "original": "That's the virus...",
+      "translation": "Esse é o vírus..."
+    },
+    {
+      "index": 2,
+      "label": "92_080_0_00",
+      "original": "I do hope you understand the gravity of \r\nmy making a personal appearance. ",
+      "translation": "Espero que compreendam a gravidade\r\nde eu comparecer pessoalmente."
+    },
+    {
+      "index": 3,
+      "label": "92_080_0_01",
+      "original": "I have a great weakness. I am fearful \r\nof things, even little things, ",
+      "translation": "Tenho uma grande fraqueza. Temo\r\nqualquer coisa, até as menores,"
+    },
+    {
+      "index": 4,
+      "label": "92_080_0_02",
+      "original": "and must clean up every last\r\nimperfection:",
+      "translation": "e preciso limpar até a última\r\nimperfeição:"
+    },
+    {
+      "index": 5,
+      "label": "92_080_0_03",
+      "original": "The BSAA, my dear Director O'Brian-- \r\nyour whole organization.",
+      "translation": "A BSAA, meu caro Diretor O'Brian —\r\ntoda a sua organização."
+    },
+    {
+      "index": 6,
+      "label": "92_080_0_04",
+      "original": "You cause nothing but trouble.",
+      "translation": "Vocês só causam problemas."
+    },
+    {
+      "index": 7,
+      "label": "92_080_0_05",
+      "original": "Surely you didn't expect me to just let \r\nyou snoop around unbridled?",
+      "translation": "Com certeza não esperavam que eu os\r\ndeixasse bisbilhotar livremente?"
+    },
+    {
+      "index": 8,
+      "label": "92_080_0_06",
+      "original": "Don't kid yourselves. Have a look.",
+      "translation": "Não se iludam. Deem uma olhada."
+    },
+    {
+      "index": 9,
+      "label": "92_080_0_07",
+      "original": "What the...",
+      "translation": "Mas o quê..."
+    },
+    {
+      "index": 10,
+      "label": "92_080_0_08",
+      "original": "The Queen Zenobia!",
+      "translation": "O Queen Zenobia!"
+    },
+    {
+      "index": 11,
+      "label": "92_080_0_09",
+      "original": "Your destiny...is in my hands.",
+      "translation": "O destino de vocês... está em minhas mãos."
+    },
+    {
+      "index": 12,
+      "label": "92_080_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "92_080_0_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "92_080_0_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

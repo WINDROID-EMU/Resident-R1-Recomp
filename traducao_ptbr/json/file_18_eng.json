@@ -1,0 +1,131 @@
+{
+  "file": "file_18_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_18",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_18_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Communication Officer's Journal",
+      "translation": "\r\n\r\n\r\n<CNTR>Diário do Oficial de Comunicações"
+    },
+    {
+      "index": 2,
+      "label": "file_18_1_txt",
+      "original": "Day 1\r\n\r\nI made the right decision coming up to\r\nthe promenade. I've got food and\r\nbeverages to last me a long time.\r\nI can still hear those things out there,\r\nclawing on my door or looking for prey.\r\nToo bad they ain't getting in here!",
+      "translation": "Dia 1\r\n\r\nTomei a decisão certa ao subir para o\r\npromenade. Tenho comida e bebidas para\r\ndurar um bom tempo.\r\nAinda ouço aquelas coisas lá fora,\r\narranhando minha porta ou caçando.\r\nPena que não vão entrar aqui!"
+    },
+    {
+      "index": 3,
+      "label": "file_18_2_txt",
+      "original": "I have no idea if anyone else is still\r\nalive, but I know I'm going to make it\r\nthrough this alright.\r\n\r\nDay 2\r\nShit! Those damn things got in through\r\nthe air ducts! But I put them all down\r\nbefore they could do any real damage.",
+      "translation": "Não faço ideia se mais alguém está\r\nvivo, mas sei que vou sair dessa bem.\r\n\r\nDia 2\r\nMerda! Aquelas malditas coisas entraram\r\npelos dutos de ar! Mas dei conta de\r\ntodas antes que fizessem algum estrago."
+    },
+    {
+      "index": 4,
+      "label": "file_18_3_txt",
+      "original": "I've trained for this, and I trained\r\nhard. Hats off to me.\r\nGood thing I was up when it happened.\r\nNo more deep sleeps for me.\r\n\r\nDay 3\r\nAfter yesterday's surprise party, I\r\nhaven't been able to sleep a wink. My",
+      "translation": "Treinei para isso, e treinei duro.\r\nTiro o chapéu para mim mesmo.\r\nAinda bem que eu estava acordado.\r\nChega de dormir pesado para mim.\r\n\r\nDia 3\r\nDepois da festa surpresa de ontem, não\r\npreguei o olho. Meus nervos estão em"
+    },
+    {
+      "index": 5,
+      "label": "file_18_4_txt",
+      "original": "nerves are frayed. I wish I wasn't the\r\nonly one here.\r\n\r\nPretty tired today. Don't feel well.\r\nI better not get sick. I shouldn't move.\r\n\r\nNeed to conserve energy. Just hang\r\nin there.",
+      "translation": "frangalhos. Queria não ser o único aqui.\r\n\r\nMuito cansado hoje. Não me sinto bem.\r\nÉ melhor não adoecer. Não devo me mexer.\r\n\r\nPreciso poupar energia. Só aguente\r\nfirme."
+    },
+    {
+      "index": 6,
+      "label": "file_18_5_txt",
+      "original": "I think this is Day 4.\r\nI got a fever. \r\nHope those monsters don't find me like\r\nthis. I'm so out of it. Am I infected?\r\nIs it just a cold? \r\n\r\nThere's a big lump on my head. It hurts.\r\nWish I had someone to talk to. So alone.",
+      "translation": "Acho que é o Dia 4.\r\nEstou com febre.\r\nEspero que os monstros não me achem\r\nassim. Estou tão zonzo. Fui infectado?\r\nOu é só um resfriado?\r\n\r\nHá um caroço grande na minha cabeça.\r\nDói. Queria alguém para conversar. Tão só."
+    },
+    {
+      "index": 7,
+      "label": "file_18_6_txt",
+      "original": "How many days is it?\r\nI found someone to talk to. So happy.\r\nHe's very funny. Tells lots of jokes.\r\nLots. They're funny. I laugh...laugh\r\nHis face is too close... In my face...",
+      "translation": "Quantos dias se passaram?\r\nAchei alguém para conversar. Tão feliz.\r\nEle é engraçado. Conta muitas piadas.\r\nMuitas. São engraçadas. Eu rio... rio\r\nO rosto dele está perto... No meu rosto..."
+    },
+    {
+      "index": 8,
+      "label": "file_18_7_txt",
+      "original": "He thinks so too\r\nNo room to move\r\nHad a fight\r\nHe wanted all the foods\r\nHe was eating meat... Good, tasty meat\r\nI saw his face... Chewing... Eating...\r\nNo meat for me... Looked tasty...\r\nHis head looks tasty...",
+      "translation": "Ele pensa assim também\r\nSem espaço para mexer\r\nTivemos uma briga\r\nEle queria toda a comida\r\nEle comia carne... Carne boa e gostosa\r\nVi o rosto dele... Mastigando... Comendo...\r\nSem carne pra mim... Parecia gostosa...\r\nA cabeça dele parece gostosa..."
+    },
+    {
+      "index": 9,
+      "label": "file_18_8_txt",
+      "original": "help\r\ncant move\r\ntrapped\r\nme not me\r\nwho is me\r\nhelp please help\r\nmayday maydayyyyyyy\r\n",
+      "translation": "socorro\r\nnao consigo mexer\r\npreso\r\neu nao eu\r\nquem sou eu\r\nsocorro por favor socorro\r\nmayday maydayyyyyyyy\r\n"
+    },
+    {
+      "index": 10,
+      "label": "file_18_9_txt",
+      "original": "maaaa aa aa aaa y\r\n    daaaaaaaaaa  a aaay\r\n\r\n meat     meat   \r\n      eat   eat eaty  \r\n\r\n              meat\r\n",
+      "translation": "maaaa aa aa aaa y\r\n    daaaaaaaaaa  a aaay\r\n\r\n carne    carne   \r\n     comer  comer gostosa \r\n\r\n             carne\r\n"
+    },
+    {
+      "index": 11,
+      "label": "file_18_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_18_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_18_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_18_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_18_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_18_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_18_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_18_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_18_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_18_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

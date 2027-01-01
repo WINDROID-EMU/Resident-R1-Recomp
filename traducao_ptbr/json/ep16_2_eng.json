@@ -1,0 +1,173 @@
+{
+  "file": "ep16_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "0_00",
+      "original": "<FROM OBRIEN TRANSCEIVER><VOIC 1e2000 VE>The ship's taken heavy damage!\r\nIt'll sink in no time.",
+      "translation": "<FROM OBRIEN TRANSCEIVER><VOIC 1e2000 VE>O navio sofreu danos graves!\r\nVai afundar em pouco tempo."
+    },
+    {
+      "index": 2,
+      "label": "0_01",
+      "original": "<FROM OBRIEN TRANSCEIVER><VOIC 1e2001 VE>Get off the ship now!\r\nRepeat -- get off that ship!",
+      "translation": "<FROM OBRIEN TRANSCEIVER><VOIC 1e2001 VE>Saiam do navio agora!\r\nRepito -- saiam desse navio!"
+    },
+    {
+      "index": 3,
+      "label": "1_00",
+      "original": "<FROM CHRIS TRANSCEIVER><VOIC 1e2010 VE>This is Chris. Are you two OK?",
+      "translation": "<FROM CHRIS TRANSCEIVER><VOIC 1e2010 VE>Aqui é o Chris. Vocês dois estão bem?"
+    },
+    {
+      "index": 4,
+      "label": "1_01",
+      "original": "<FROM PARKER><VOIC 1e2020 VE>Chris! We're fine,\r\nbut the ship is...not so good.",
+      "translation": "<FROM PARKER><VOIC 1e2020 VE>Chris! Estamos bem,\r\nmas o navio... não está nada bom."
+    },
+    {
+      "index": 5,
+      "label": "1_02",
+      "original": "<FROM CHRIS TRANSCEIVER><VOIC 1e2030 VE>Jessica and I will be boarding the Queen\r\nZenobia soon. Meet us on the foredeck.",
+      "translation": "<FROM CHRIS TRANSCEIVER><VOIC 1e2030 VE>Jessica e eu vamos embarcar no Queen\r\nZenobia em breve. Encontrem-nos na proa."
+    },
+    {
+      "index": 6,
+      "label": "1_03",
+      "original": "<COL FF3EC6FF>上のセルと結合",
+      "translation": "<COL FF3EC6FF>上のセルと結合"
+    },
+    {
+      "index": 7,
+      "label": "1_04",
+      "original": "<FROM PARKER><VOIC 1e1040 VE>Roger that. We'll be waiting.",
+      "translation": "<FROM PARKER><VOIC 1e1040 VE>Entendido. Estaremos esperando."
+    },
+    {
+      "index": 8,
+      "label": "1_05",
+      "original": "<FROM CHRIS TRANSCEIVER><VOIC 1e2050 VE>OK, see you there. Chris out.",
+      "translation": "<FROM CHRIS TRANSCEIVER><VOIC 1e2050 VE>Certo, vejo vocês lá. Chris desligando."
+    },
+    {
+      "index": 9,
+      "label": "2_00",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "2_01",
+      "original": "<ICON PAD_B>  Swim",
+      "translation": "<ICON PAD_B>  Nadar"
+    },
+    {
+      "index": 11,
+      "label": "2_02",
+      "original": "<ICON PAD_B>  Press fast, swim fast",
+      "translation": "<ICON PAD_B>  Aperte rápido, nade rápido"
+    },
+    {
+      "index": 12,
+      "label": "2_03",
+      "original": "<ICON PAD_ANALOG>  Rotate",
+      "translation": "<ICON PAD_ANALOG>  Girar"
+    },
+    {
+      "index": 13,
+      "label": "2_04",
+      "original": "<ICON PAD_ANALOG>  Above water movement",
+      "translation": "<ICON PAD_ANALOG>  Movimento na superfície"
+    },
+    {
+      "index": 14,
+      "label": "2_05",
+      "original": "<ICON PAD_B>  Dive",
+      "translation": "<ICON PAD_B>  Mergulhar"
+    },
+    {
+      "index": 15,
+      "label": "2_06",
+      "original": "<VOIC 000507 15><PAGE>\r\n<WAIT VE>It's not opening.",
+      "translation": "<VOIC 000507 15><PAGE>\r\n<WAIT VE>Não está abrindo."
+    },
+    {
+      "index": 16,
+      "label": "2_07",
+      "original": "It's <COL 00FF00FF>locked</COL>.",
+      "translation": "Está <COL 00FF00FF>trancada</COL>."
+    },
+    {
+      "index": 17,
+      "label": "2_08",
+      "original": "You used the <COL 00FF00FF>Passageway Key</COL>.",
+      "translation": "Você usou a <COL 00FF00FF>Chave da Passagem</COL>."
+    },
+    {
+      "index": 18,
+      "label": "2_09",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "2_0a",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "2_0b",
+      "original": "<VOIC 000507 15><PAGE>\r\n<WAIT VE>Hmm... It's stuck on something and\r\nwon't open.",
+      "translation": "<VOIC 000507 15><PAGE>\r\n<WAIT VE>Hmm... Está preso em algo e\r\nnão abre."
+    },
+    {
+      "index": 21,
+      "label": "2_0c",
+      "original": "It's out of order. Guess I'll look for\r\nanother exit.",
+      "translation": "Está fora de serviço. Acho que vou procurar\r\noutra saída."
+    },
+    {
+      "index": 22,
+      "label": "2_0d",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "2_0e",
+      "original": "Thank you for your time!",
+      "translation": "Obrigado pelo seu tempo!"
+    },
+    {
+      "index": 24,
+      "label": "2_0f",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "2_10",
+      "original": "Looks like the radar still works.",
+      "translation": "Parece que o radar ainda funciona."
+    },
+    {
+      "index": 26,
+      "label": "2_11",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "2_12",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    }
+  ]
+}

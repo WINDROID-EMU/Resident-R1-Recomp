@@ -1,0 +1,131 @@
+{
+  "file": "myBag_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "w_st_01",
+      "original": "Firepower",
+      "translation": "Poder de Fogo"
+    },
+    {
+      "index": 1,
+      "label": "w_st_02",
+      "original": "Capacity",
+      "translation": "Capacidade"
+    },
+    {
+      "index": 2,
+      "label": "w_st_04",
+      "original": "Auto Fire",
+      "translation": "Tiro Automático"
+    },
+    {
+      "index": 3,
+      "label": "m_own",
+      "original": "Owned:",
+      "translation": "Possuído:"
+    },
+    {
+      "index": 4,
+      "label": "title_equip",
+      "original": "EQUIP",
+      "translation": "EQUIPAR"
+    },
+    {
+      "index": 5,
+      "label": "title_upgrade",
+      "original": "UPGRADE",
+      "translation": "MELHORAR"
+    },
+    {
+      "index": 6,
+      "label": "title_upgradable",
+      "original": "UPGRADABLE",
+      "translation": "MELHORÁVEL"
+    },
+    {
+      "index": 7,
+      "label": "confirm_drop",
+      "original": "Are you sure you want to drop this?\r\n(Any equipped custom parts will be\r\nremoved.)",
+      "translation": "Tem certeza de que deseja descartar?\r\n(Quaisquer peças personalizadas\r\nequipadas serão removidas.)"
+    },
+    {
+      "index": 8,
+      "label": "error_weapon_over",
+      "original": "Storage is full.\r\nPlease get rid of any unneeded\r\nweapons.",
+      "translation": "O armazenamento está cheio.\r\nDescarte quaisquer armas\r\ndesnecessárias."
+    },
+    {
+      "index": 9,
+      "label": "error_parts_over",
+      "original": "Storage is full.\r\nPlease get rid of any unneeded parts.",
+      "translation": "O armazenamento está cheio.\r\nDescarte quaisquer peças desnecessárias."
+    },
+    {
+      "index": 10,
+      "label": "error_parts_same",
+      "original": "You cannot equip two parts of the\r\nsame kind.",
+      "translation": "Você não pode equipar duas peças do\r\nmesmo tipo."
+    },
+    {
+      "index": 11,
+      "label": "error_parts_comb",
+      "original": "This part cannot be equipped in\r\ncombination with another equipped\r\npart.",
+      "translation": "Esta peça não pode ser equipada em\r\ncombinação com outra peça já\r\nequipada."
+    },
+    {
+      "index": 12,
+      "label": "error_parts_forbid",
+      "original": "Cannot be equipped on this weapon.",
+      "translation": "Não pode ser equipada nesta arma."
+    },
+    {
+      "index": 13,
+      "label": "error_lv_low",
+      "original": "Higher level required to equip.",
+      "translation": "Nível mais alto necessário para equipar."
+    },
+    {
+      "index": 14,
+      "label": "confirm_buy",
+      "original": "Purchase this item?",
+      "translation": "Comprar este item?"
+    },
+    {
+      "index": 15,
+      "label": "error_bp_low",
+      "original": "Not enough BP.",
+      "translation": "BP insuficiente."
+    },
+    {
+      "index": 16,
+      "label": "error_item_over",
+      "original": "You cannot hold any more.",
+      "translation": "Você não pode carregar mais."
+    },
+    {
+      "index": 17,
+      "label": "confirm_lv_low",
+      "original": "Higher level required to equip.\r\nContinue?",
+      "translation": "Nível mais alto necessário para equipar.\r\nContinuar?"
+    },
+    {
+      "index": 18,
+      "label": "error_coin_low",
+      "original": "You don't have enough Play Coins.",
+      "translation": "Você não tem Moedas de Jogo suficientes."
+    },
+    {
+      "index": 19,
+      "label": "confirm_coin_buy",
+      "original": "Would you like to use Play Coins?",
+      "translation": "Gostaria de usar Moedas de Jogo?"
+    },
+    {
+      "index": 20,
+      "label": "mybag_tutorial",
+      "original": "You can equip or switch weapons on\r\nthis screen. You can also customize\r\nweapons if you have custom parts.\r\nAny weapon you obtain will be\r\nautomatically added to this screen.",
+      "translation": "Você pode equipar ou trocar armas\r\nnesta tela. Também pode personalizar\r\narmas se tiver peças personalizadas.\r\nQualquer arma obtida será adicionada\r\nautomaticamente a esta tela."
+    }
+  ]
+}

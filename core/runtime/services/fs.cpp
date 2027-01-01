@@ -10,6 +10,7 @@
 #include <map>
 #include <mutex>
 
+#include <SDL3/SDL_iostream.h>
 #include "../cloud.h"
 #include "../loader.h"
 #include "../service.h"
@@ -194,7 +195,7 @@ struct RomfsPatch { u64 at; u8 bytes[16]; };
 static std::vector<RomfsPatch> romfs_patches;
 // RECOMP_ROMFS_REPLACE="<path>=<host file>,...": serve a host file in place of a RomFS file (for mods and tests).
 // Its data is placed past the end of the image, where reads are redirected to the host file.
-struct RomfsExtra { u64 off, size; int fd; };
+struct RomfsExtra { u64 off, size; int fd; std::vector<u8> data; };
 static std::vector<RomfsExtra> romfs_extra;
 
 static void build_romfs_index() {
@@ -227,7 +228,12 @@ static void build_romfs_index() {
         }
     };
     walk(0, "");
-    if (const char *rp = getenv("RECOMP_ROMFS_REPLACE")) {
+    struct ReplaceEntry {
+        std::string rpath, hpath;
+        std::vector<u8> data;
+    };
+    auto apply_replace_list = [&](std::vector<ReplaceEntry> &items) {
+        if (items.empty()) return;
         std::map<std::string, u32> entry;
         std::function<void(u32, std::string)> walk2 = [&](u32 d, std::string path) {
             for (u32 f = u32at(dm, d + 12); f != 0xFFFFFFFF; f = u32at(fm, f + 4))
@@ -237,32 +243,84 @@ static void build_romfs_index() {
         };
         walk2(0, "");
         u64 end = (romfs_size + 0xFFF) & ~0xFFFull;
+        for (auto &item : items) {
+            auto it = entry.find(item.rpath);
+            if (it == entry.end()) {
+                LOG("[fs] romfs replace: unknown path '%s'\n", item.rpath.c_str());
+                continue;
+            }
+            u64 sz = 0;
+            if (!item.data.empty()) {
+                sz = (u64)item.data.size();
+                romfs_extra.push_back({end, sz, -1, std::move(item.data)});
+                LOG("[fs] romfs replace (asset): %s (%llu bytes)\n", it->first.c_str(), (unsigned long long)sz);
+            } else {
+                int fd = open(item.hpath.c_str(), O_RDONLY);
+                if (fd < 0) {
+                    LOG("[fs] romfs replace: cannot use '%s=%s'\n", item.rpath.c_str(), item.hpath.c_str());
+                    continue;
+                }
+                struct stat st;
+                fstat(fd, &st);
+                sz = (u64)st.st_size;
+                romfs_extra.push_back({end, sz, fd, {}});
+                LOG("[fs] romfs replace: %s <- %s\n", it->first.c_str(), item.hpath.c_str());
+            }
+            RomfsPatch p;
+            p.at = fmeta_off + it->second + 8;
+            u64 fo = end - data_off;
+            memcpy(p.bytes, &fo, 8);
+            memcpy(p.bytes + 8, &sz, 8);
+            romfs_patches.push_back(p);
+            end = (end + sz + 0xFFF) & ~0xFFFull;
+        }
+        romfs_size = end;
+    };
+
+    std::vector<ReplaceEntry> replace_items;
+    size_t manifest_sz = 0;
+    if (void *manifest_buf = SDL_LoadFile("romfs_patch/manifest.txt", &manifest_sz)) {
+        std::string manifest((const char *)manifest_buf, manifest_sz);
+        SDL_free(manifest_buf);
+        size_t pos = 0;
+        while (pos < manifest.size()) {
+            size_t e = manifest.find('\n', pos);
+            std::string rel = manifest.substr(pos, e == std::string::npos ? std::string::npos : e - pos);
+            pos = e == std::string::npos ? manifest.size() : e + 1;
+            while (!rel.empty() && (rel.back() == '\r' || rel.back() == ' ')) rel.pop_back();
+            if (rel.empty()) continue;
+            size_t fsz = 0;
+            if (void *fbuf = SDL_LoadFile(("romfs_patch/" + rel).c_str(), &fsz)) {
+                std::vector<u8> bytes((const u8 *)fbuf, (const u8 *)fbuf + fsz);
+                SDL_free(fbuf);
+                replace_items.push_back({"/" + rel, "", std::move(bytes)});
+            }
+        }
+    }
+    std::error_code ec;
+    fsys::path patch_root = fsys::path(g_game.dir) / "romfs_patch";
+    if (fsys::is_directory(patch_root, ec)) {
+        for (auto &de : fsys::recursive_directory_iterator(patch_root, ec)) {
+            if (!de.is_regular_file(ec)) continue;
+            std::string rel = "/" + de.path().lexically_relative(patch_root).generic_string();
+            replace_items.push_back({rel, de.path().string(), {}});
+        }
+    }
+    if (const char *rp = getenv("RECOMP_ROMFS_REPLACE")) {
         std::string spec = rp;
         for (size_t pos = 0; pos < spec.size();) {
             size_t e = spec.find(',', pos);
             std::string item = spec.substr(pos, e == std::string::npos ? std::string::npos : e - pos);
             pos = e == std::string::npos ? spec.size() : e + 1;
             size_t eq = item.find('=');
-            auto it = eq == std::string::npos ? entry.end() : entry.find(item.substr(0, eq));
-            int fd = eq == std::string::npos ? -1 : open(item.substr(eq + 1).c_str(), O_RDONLY);
-            if (it == entry.end() || fd < 0) {
+            if (eq == std::string::npos) {
                 LOG("[fs] romfs replace: cannot use '%s'\n", item.c_str());
                 continue;
             }
-            struct stat st;
-            fstat(fd, &st);
-            romfs_extra.push_back({end, (u64)st.st_size, fd});
-            RomfsPatch p;
-            p.at = fmeta_off + it->second + 8;
-            u64 fo = end - data_off, sz = (u64)st.st_size;
-            memcpy(p.bytes, &fo, 8);
-            memcpy(p.bytes + 8, &sz, 8);
-            romfs_patches.push_back(p);
-            LOG("[fs] romfs replace: %s <- %s\n", it->first.c_str(), item.substr(eq + 1).c_str());
-            end = (end + sz + 0xFFF) & ~0xFFFull;
+            replace_items.push_back({item.substr(0, eq), item.substr(eq + 1), {}});
         }
-        romfs_size = end;
     }
+    apply_replace_list(replace_items);
     if (const char *sw = getenv("RECOMP_ROMFS_SWAP")) {
         std::map<std::string, u32> entry;  // path -> offset of its file metadata entry
         std::function<void(u32, std::string)> walk2 = [&](u32 d, std::string path) {
@@ -424,9 +482,15 @@ struct FileSession : Service {
                 if (off >= size) n = 0;
                 else n = pread(romfs_fd, gptr(dst), (size_t)std::min<u64>(len, size - off), (off_t)(base + off));
                 for (auto &x : romfs_extra)
-                    if (base + off >= x.off && base + off < x.off + x.size)
-                        n = pread(x.fd, gptr(dst), (size_t)std::min<u64>(len, x.off + x.size - base - off),
-                                  (off_t)(base + off - x.off));
+                    if (base + off >= x.off && base + off < x.off + x.size) {
+                        size_t chunk = (size_t)std::min<u64>(len, x.off + x.size - base - off);
+                        if (!x.data.empty()) {
+                            memcpy(gptr(dst), x.data.data() + (base + off - x.off), chunk);
+                            n = (s64)chunk;
+                        } else {
+                            n = pread(x.fd, gptr(dst), chunk, (off_t)(base + off - x.off));
+                        }
+                    }
                 for (auto &p : romfs_patches)
                     for (u32 i = 0; i < 16; i++)
                         if (p.at + i >= base + off && p.at + i < base + off + (u64)std::max<s64>(n, 0))

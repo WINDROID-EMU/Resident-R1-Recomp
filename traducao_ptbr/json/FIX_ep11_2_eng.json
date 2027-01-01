@@ -1,0 +1,401 @@
+{
+  "file": "FIX_ep11_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "b2_020_0_00",
+      "original": "Are we in hell?",
+      "translation": "Estamos no inferno?"
+    },
+    {
+      "index": 2,
+      "label": "b2_020_0_01",
+      "original": "Yes. They call it Terragrigia.",
+      "translation": "Sim. Eles chamam de Terragrigia."
+    },
+    {
+      "index": 3,
+      "label": "b2_078_0_00",
+      "original": "How bad are you hurt?",
+      "translation": "Quão grave é o ferimento?"
+    },
+    {
+      "index": 4,
+      "label": "b2_078_0_01",
+      "original": "Alright, Cadet. Now you owe me one. ",
+      "translation": "Certo, Cadete. Agora você me deve uma."
+    },
+    {
+      "index": 5,
+      "label": "b2_078_0_02",
+      "original": "OK, I get it. You want justice served.\r\nBut no more heroics.",
+      "translation": "OK, eu entendi. Você quer justiça.\r\nMas chega de heroísmo."
+    },
+    {
+      "index": 6,
+      "label": "b2_078_0_03",
+      "original": "You'll end up getting your whole unit\r\nkilled.",
+      "translation": "Vai acabar matando toda a sua\r\nunidade."
+    },
+    {
+      "index": 7,
+      "label": "b2_078_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "b2_078_0_05",
+      "original": "Welcome to the real world.",
+      "translation": "Bem-vindo ao mundo real."
+    },
+    {
+      "index": 9,
+      "label": "b2_078_0_06",
+      "original": "Yes, sir.",
+      "translation": "Sim, senhor."
+    },
+    {
+      "index": 10,
+      "label": "b2_078_0_07",
+      "original": "OK, that should ease the pain.",
+      "translation": "Pronto, isso deve aliviar a dor."
+    },
+    {
+      "index": 11,
+      "label": "b2_078_0_08",
+      "original": "I should be able to walk.",
+      "translation": "Devo conseguir andar."
+    },
+    {
+      "index": 12,
+      "label": "b2_078_0_09",
+      "original": "Then follow us. The elevator to the \r\ncommand room is right there.",
+      "translation": "Então nos siga. O elevador para a\r\nsala de comando fica logo ali."
+    },
+    {
+      "index": 13,
+      "label": "b2_090_0_00",
+      "original": "Yes, I understand, and I can hear you \r\njust fine.",
+      "translation": "Sim, eu entendo, e consigo ouvir\r\nmuito bem."
+    },
+    {
+      "index": 14,
+      "label": "b2_090_0_14",
+      "original": "That is simply splendid news.",
+      "translation": "Essa é uma notícia simplesmente esplêndida."
+    },
+    {
+      "index": 15,
+      "label": "b2_090_0_01",
+      "original": "Everything is in perfect order.",
+      "translation": "Tudo está em perfeita ordem."
+    },
+    {
+      "index": 16,
+      "label": "b2_090_0_02",
+      "original": "Enjoy the rest of the celebration on \r\nthe Queen Dido, Norman.",
+      "translation": "Aproveite o resto da celebração no\r\nQueen Dido, Norman."
+    },
+    {
+      "index": 17,
+      "label": "b2_090_0_03",
+      "original": "Morgan...",
+      "translation": "Morgan..."
+    },
+    {
+      "index": 18,
+      "label": "b2_090_0_04",
+      "original": "You intended for the virus to break \r\nout on our ship.",
+      "translation": "Você planejou que o vírus escapasse\r\nno nosso navio."
+    },
+    {
+      "index": 19,
+      "label": "b2_090_0_05",
+      "original": "Well, we've certainly been had.",
+      "translation": "Bem, certamente fomos enganados."
+    },
+    {
+      "index": 20,
+      "label": "b2_090_0_06",
+      "original": "I'm not done yet. You still have an \r\nimportant purpose.",
+      "translation": "Ainda não terminei. Você ainda tem um\r\npropósito importante."
+    },
+    {
+      "index": 21,
+      "label": "b2_090_0_07",
+      "original": "The ship serves as a controlled \r\nenvironment,",
+      "translation": "O navio serve como um ambiente\r\ncontrolado,"
+    },
+    {
+      "index": 22,
+      "label": "b2_090_0_08",
+      "original": "and the data on your mutation will \r\nserve a venerable purpose.",
+      "translation": "e os dados da sua mutação servirão\r\na um propósito nobre."
+    },
+    {
+      "index": 23,
+      "label": "b2_090_0_09",
+      "original": "The boldness of your self-absorbed \r\nambitions is impressive.",
+      "translation": "A audácia das suas ambições egoístas\r\né impressionante."
+    },
+    {
+      "index": 24,
+      "label": "b2_090_0_0a",
+      "original": "I am always disgusted by what you \r\nAmericans can dream up.",
+      "translation": "Sempre sinto repulsa pelo que vocês,\r\namericanos, conseguem inventar."
+    },
+    {
+      "index": 25,
+      "label": "b2_090_0_0b",
+      "original": "I will take that as a compliment.",
+      "translation": "Vou aceitar isso como um elogio."
+    },
+    {
+      "index": 26,
+      "label": "b2_090_0_0c",
+      "original": "We knew that you could end up being a\r\nliability, ",
+      "translation": "Sabíamos que você poderia acabar se\r\ntornando um problema,"
+    },
+    {
+      "index": 27,
+      "label": "b2_090_0_0d",
+      "original": "so we have kept video records of \r\nall of our interactions.",
+      "translation": "então mantivemos registros em vídeo de\r\ntodas as nossas interações."
+    },
+    {
+      "index": 28,
+      "label": "b2_090_0_0e",
+      "original": "If they go public, your life is \r\nfinished.",
+      "translation": "Se vierem a público, sua vida\r\nacabou."
+    },
+    {
+      "index": 29,
+      "label": "b2_090_0_0f",
+      "original": "You may do as you please.",
+      "translation": "Faça como quiser."
+    },
+    {
+      "index": 30,
+      "label": "b2_090_0_10",
+      "original": "Use of the satellite has been\r\napproved. ",
+      "translation": "O uso do satélite foi\r\naprovado."
+    },
+    {
+      "index": 31,
+      "label": "b2_090_0_15",
+      "original": "The new virus will be completely \r\neradicated.",
+      "translation": "O novo vírus será completamente\r\nerradicado."
+    },
+    {
+      "index": 32,
+      "label": "b2_090_0_11",
+      "original": "You bastard!",
+      "translation": "Seu desgraçado!"
+    },
+    {
+      "index": 33,
+      "label": "b2_090_0_12",
+      "original": "\"Full soon shalt thou be where Thine \r\neye shall answer make to thee of this,  ",
+      "translation": "\"Logo estarás onde teus próprios\r\nolhos te darão a resposta disso,"
+    },
+    {
+      "index": 34,
+      "label": "b2_090_0_13",
+      "original": "Seeing the cause which raineth down \r\nthe blast.\"",
+      "translation": "vendo a causa que faz chover\r\na explosão.\""
+    },
+    {
+      "index": 35,
+      "label": "b2_099_0_00",
+      "original": "How could you--",
+      "translation": "Como você pôde—"
+    },
+    {
+      "index": 36,
+      "label": "b2_099_0_01",
+      "original": "Jessica has escaped.",
+      "translation": "A Jessica escapou."
+    },
+    {
+      "index": 37,
+      "label": "b2_099_0_17",
+      "original": "We were so close...",
+      "translation": "Estávamos tão perto..."
+    },
+    {
+      "index": 38,
+      "label": "b2_099_0_02",
+      "original": "I'm sorry, Raymond. ",
+      "translation": "Me desculpe, Raymond."
+    },
+    {
+      "index": 39,
+      "label": "b2_099_0_18",
+      "original": "You were right\r\n... all along.",
+      "translation": "Você estava certo\r\n...o tempo todo."
+    },
+    {
+      "index": 40,
+      "label": "b2_099_0_03",
+      "original": "Thank god somebody was on top of things.",
+      "translation": "Graças a Deus alguém estava atento."
+    },
+    {
+      "index": 41,
+      "label": "b2_099_0_04",
+      "original": "Don't be so hard on yourself, Parker.",
+      "translation": "Não seja tão duro consigo mesmo, Parker."
+    },
+    {
+      "index": 42,
+      "label": "b2_099_0_05",
+      "original": "Now it's my turn to save you.",
+      "translation": "Agora é a minha vez de salvar você."
+    },
+    {
+      "index": 43,
+      "label": "b2_099_0_19",
+      "original": "C'mon, we're getting out of here.",
+      "translation": "Vamos, vamos sair daqui."
+    },
+    {
+      "index": 44,
+      "label": "b2_099_0_06",
+      "original": "That's the spirit, Cadet.",
+      "translation": "Assim que se fala, Cadete."
+    },
+    {
+      "index": 45,
+      "label": "b2_099_0_07",
+      "original": "Raymond realized that Morgan was not \r\nwho he seemed. ",
+      "translation": "Raymond percebeu que Morgan não era\r\nquem parecia ser."
+    },
+    {
+      "index": 46,
+      "label": "b2_099_0_08",
+      "original": "So, we set this trap together.",
+      "translation": "Então, armamos essa armadilha juntos."
+    },
+    {
+      "index": 47,
+      "label": "b2_099_0_09",
+      "original": "The whole Veltro revival act.",
+      "translation": "Toda essa farsa do retorno da Veltro."
+    },
+    {
+      "index": 48,
+      "label": "b2_099_0_0a",
+      "original": "The mountain hideout, and the \r\ncoordination of the ships. ",
+      "translation": "O esconderijo na montanha e a\r\ncoordenação dos navios."
+    },
+    {
+      "index": 49,
+      "label": "b2_099_0_0b",
+      "original": "All to put heat on Morgan...",
+      "translation": "Tudo para pressionar o Morgan..."
+    },
+    {
+      "index": 50,
+      "label": "b2_099_0_0c",
+      "original": "But, sir, couldn't you have at least \r\ntold us?",
+      "translation": "Mas, senhor, não podia ter ao menos\r\nnos contado?"
+    },
+    {
+      "index": 51,
+      "label": "b2_099_0_0d",
+      "original": "I couldn't risk it, not with a mole \r\ninside the BSAA.",
+      "translation": "Não podia arriscar, não com um\r\ninfiltrado dentro da BSAA."
+    },
+    {
+      "index": 52,
+      "label": "b2_099_0_1a",
+      "original": "My apologies.",
+      "translation": "Minhas desculpas."
+    },
+    {
+      "index": 53,
+      "label": "b2_099_0_0e",
+      "original": "All that work...",
+      "translation": "Todo esse trabalho..."
+    },
+    {
+      "index": 54,
+      "label": "b2_099_0_1b",
+      "original": "And both the Zenobia and \r\nthe Semiramis...",
+      "translation": "E tanto o Zenobia quanto\r\no Semiramis..."
+    },
+    {
+      "index": 55,
+      "label": "b2_099_0_0f",
+      "original": "Yeah, I know, but I haven't given\r\nup yet.",
+      "translation": "É, eu sei, mas ainda não desisti."
+    },
+    {
+      "index": 56,
+      "label": "b2_099_0_10",
+      "original": "Keith and Quint,",
+      "translation": "Keith e Quint,"
+    },
+    {
+      "index": 57,
+      "label": "b2_099_0_1c",
+      "original": "they've left us with an ace \r\nin the hole...",
+      "translation": "eles nos deixaram com uma carta\r\nna manga..."
+    },
+    {
+      "index": 58,
+      "label": "b2_099_0_11",
+      "original": "The data analysis they sent us?\r\nThe results are in.",
+      "translation": "A análise de dados que enviaram?\r\nOs resultados chegaram."
+    },
+    {
+      "index": 59,
+      "label": "b2_099_0_12",
+      "original": "Well, what were they?",
+      "translation": "Bem, o que deu?"
+    },
+    {
+      "index": 60,
+      "label": "b2_099_0_13",
+      "original": "We assumed Veltro made use of two \r\nsister ships in the Terragrigia Panic.",
+      "translation": "Presumimos que a Veltro usou dois\r\nnavios irmãos no Pânico de Terragrigia."
+    },
+    {
+      "index": 61,
+      "label": "b2_099_0_14",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 62,
+      "label": "b2_099_0_15",
+      "original": "But there was a third.",
+      "translation": "Mas havia um terceiro."
+    },
+    {
+      "index": 63,
+      "label": "b2_099_0_16",
+      "original": "The final queen...",
+      "translation": "A última rainha..."
+    },
+    {
+      "index": 64,
+      "label": "b2_090_0_16",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 65,
+      "label": "b2_099_0_1d",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

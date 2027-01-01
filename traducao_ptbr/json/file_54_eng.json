@@ -1,0 +1,131 @@
+{
+  "file": "file_54_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_54",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_54_txt",
+      "original": "\"Ammo Case\"\r\nIncreases your ammo capacity.\r\n\r\nYou can check the maximum capacity in\r\nthe Menu on the bottom screen.",
+      "translation": "\"Estojo de Munição\"\r\nAumenta sua capacidade de munição.\r\n\r\nVocê pode conferir a capacidade máxima\r\nno Menu da tela inferior."
+    },
+    {
+      "index": 2,
+      "label": "file_54_1_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "file_54_2_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "file_54_3_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "file_54_4_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "file_54_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_54_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_54_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_54_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_54_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_54_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_54_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_54_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_54_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_54_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_54_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_54_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_54_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_54_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_54_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

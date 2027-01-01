@@ -1,0 +1,1073 @@
+{
+  "file": "goal_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "goal_00",
+      "original": "Search for Chris",
+      "translation": "Procure por Chris"
+    },
+    {
+      "index": 1,
+      "label": "goal_01",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 2,
+      "label": "goal_02",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "goal_03",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "goal_04",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "goal_05",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "goal_06",
+      "original": "Investigate corpse",
+      "translation": "Investigue o cadáver"
+    },
+    {
+      "index": 7,
+      "label": "goal_07",
+      "original": "Get a 100% analysis",
+      "translation": "Obtenha 100% de análise"
+    },
+    {
+      "index": 8,
+      "label": "goal_08",
+      "original": "Join up with O'Brian",
+      "translation": "Encontre-se com O'Brian"
+    },
+    {
+      "index": 9,
+      "label": "goal_09",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "goal_10",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "goal_11",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "goal_12",
+      "original": "Search for Chris",
+      "translation": "Procure por Chris"
+    },
+    {
+      "index": 13,
+      "label": "goal_13",
+      "original": "Search for key",
+      "translation": "Procure a chave"
+    },
+    {
+      "index": 14,
+      "label": "goal_14",
+      "original": "Go to room Chris was in",
+      "translation": "Vá ao quarto onde Chris estava"
+    },
+    {
+      "index": 15,
+      "label": "goal_15",
+      "original": "Join up with Parker",
+      "translation": "Encontre-se com Parker"
+    },
+    {
+      "index": 16,
+      "label": "goal_16",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "goal_17",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "goal_18",
+      "original": "Head for the crash site",
+      "translation": "Vá ao local da queda"
+    },
+    {
+      "index": 19,
+      "label": "goal_19",
+      "original": "Search the crash site",
+      "translation": "Vasculhe o local da queda"
+    },
+    {
+      "index": 20,
+      "label": "goal_20",
+      "original": "Go through the mine",
+      "translation": "Atravesse a mina"
+    },
+    {
+      "index": 21,
+      "label": "goal_21",
+      "original": "Wait for Jessica",
+      "translation": "Espere por Jessica"
+    },
+    {
+      "index": 22,
+      "label": "goal_22",
+      "original": "Go through the mine",
+      "translation": "Atravesse a mina"
+    },
+    {
+      "index": 23,
+      "label": "goal_23",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "goal_24",
+      "original": "Escape the room",
+      "translation": "Escape da sala"
+    },
+    {
+      "index": 25,
+      "label": "goal_25",
+      "original": "Join up with Parker",
+      "translation": "Encontre-se com Parker"
+    },
+    {
+      "index": 26,
+      "label": "goal_26",
+      "original": "Retrieve weapons",
+      "translation": "Recupere suas armas"
+    },
+    {
+      "index": 27,
+      "label": "goal_27",
+      "original": "Head for the bridge",
+      "translation": "Vá para a ponte"
+    },
+    {
+      "index": 28,
+      "label": "goal_28",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "goal_29",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "goal_30",
+      "original": "Kill all enemies in hall",
+      "translation": "Elimine os inimigos no salão"
+    },
+    {
+      "index": 31,
+      "label": "goal_31",
+      "original": "Head for the elevator",
+      "translation": "Vá para o elevador"
+    },
+    {
+      "index": 32,
+      "label": "goal_32",
+      "original": "Head for the other elevator",
+      "translation": "Vá para o outro elevador"
+    },
+    {
+      "index": 33,
+      "label": "goal_33",
+      "original": "Head for the heliport",
+      "translation": "Vá para o heliporto"
+    },
+    {
+      "index": 34,
+      "label": "goal_34",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 35,
+      "label": "goal_35",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 36,
+      "label": "goal_36",
+      "original": "Search the bridge",
+      "translation": "Vasculhe a ponte"
+    },
+    {
+      "index": 37,
+      "label": "goal_37",
+      "original": "Go to Communication Room",
+      "translation": "Vá à Sala de Comunicações"
+    },
+    {
+      "index": 38,
+      "label": "goal_38",
+      "original": "Find Comm. Room key",
+      "translation": "Ache a chave da Sala de Com."
+    },
+    {
+      "index": 39,
+      "label": "goal_39",
+      "original": "Go to Communication Room",
+      "translation": "Vá à Sala de Comunicações"
+    },
+    {
+      "index": 40,
+      "label": "goal_40",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "goal_41",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "goal_42",
+      "original": "Head for the bilge",
+      "translation": "Vá para o porão"
+    },
+    {
+      "index": 43,
+      "label": "goal_43",
+      "original": "Search for key to the lift",
+      "translation": "Procure a chave do elevador"
+    },
+    {
+      "index": 44,
+      "label": "goal_44",
+      "original": "Get the key to lift",
+      "translation": "Pegue a chave do elevador"
+    },
+    {
+      "index": 45,
+      "label": "goal_45",
+      "original": "Head for the bilge",
+      "translation": "Vá para o porão"
+    },
+    {
+      "index": 46,
+      "label": "goal_46",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 47,
+      "label": "goal_47",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "goal_48",
+      "original": "Search the hideout",
+      "translation": "Vasculhe o esconderijo"
+    },
+    {
+      "index": 49,
+      "label": "goal_49",
+      "original": "Search for lost item",
+      "translation": "Procure o item perdido"
+    },
+    {
+      "index": 50,
+      "label": "goal_50",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "goal_51",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "goal_52",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "goal_53",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "goal_54",
+      "original": "Restore power",
+      "translation": "Restaure a energia"
+    },
+    {
+      "index": 55,
+      "label": "goal_55",
+      "original": "Search for the engine room",
+      "translation": "Procure a sala de máquinas"
+    },
+    {
+      "index": 56,
+      "label": "goal_56",
+      "original": "Investigate other panel",
+      "translation": "Investigue o outro painel"
+    },
+    {
+      "index": 57,
+      "label": "goal_57",
+      "original": "Search for the restart key",
+      "translation": "Procure a chave de reinício"
+    },
+    {
+      "index": 58,
+      "label": "goal_58",
+      "original": "Restart power",
+      "translation": "Reinicie a energia"
+    },
+    {
+      "index": 59,
+      "label": "goal_59",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 60,
+      "label": "goal_60",
+      "original": "Head for the crash site",
+      "translation": "Vá ao local da queda"
+    },
+    {
+      "index": 61,
+      "label": "goal_61",
+      "original": "Destroy the enemy",
+      "translation": "Destrua o inimigo"
+    },
+    {
+      "index": 62,
+      "label": "goal_62",
+      "original": "Start up the terminal",
+      "translation": "Inicie o terminal"
+    },
+    {
+      "index": 63,
+      "label": "goal_63",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "goal_64",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 65,
+      "label": "goal_65",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 66,
+      "label": "goal_66",
+      "original": "Search for Jill and Parker",
+      "translation": "Procure Jill e Parker"
+    },
+    {
+      "index": 67,
+      "label": "goal_67",
+      "original": "Head for the bilge",
+      "translation": "Vá para o porão"
+    },
+    {
+      "index": 68,
+      "label": "goal_68",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "goal_69",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 70,
+      "label": "goal_70",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "goal_71",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 72,
+      "label": "goal_72",
+      "original": "Leave engine room",
+      "translation": "Saia da sala de máquinas"
+    },
+    {
+      "index": 73,
+      "label": "goal_73",
+      "original": "Close the bulkhead",
+      "translation": "Feche a antepara"
+    },
+    {
+      "index": 74,
+      "label": "goal_74",
+      "original": "Head for the hall",
+      "translation": "Vá para o salão"
+    },
+    {
+      "index": 75,
+      "label": "goal_75",
+      "original": "Repel the enemy",
+      "translation": "Repele o inimigo"
+    },
+    {
+      "index": 76,
+      "label": "goal_76",
+      "original": "Kill the enemy",
+      "translation": "Elimine o inimigo"
+    },
+    {
+      "index": 77,
+      "label": "goal_77",
+      "original": "Start up the antenna",
+      "translation": "Ative a antena"
+    },
+    {
+      "index": 78,
+      "label": "goal_78",
+      "original": "Head to the deck",
+      "translation": "Vá para o convés"
+    },
+    {
+      "index": 79,
+      "label": "goal_79",
+      "original": "Kill the Hunters",
+      "translation": "Elimine os Hunters"
+    },
+    {
+      "index": 80,
+      "label": "goal_80",
+      "original": "Open the UAV container",
+      "translation": "Abra o contêiner do VANT"
+    },
+    {
+      "index": 81,
+      "label": "goal_81",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "goal_82",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 83,
+      "label": "goal_83",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 84,
+      "label": "goal_84",
+      "original": "Head to the control room",
+      "translation": "Vá à sala de controle"
+    },
+    {
+      "index": 85,
+      "label": "goal_85",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 86,
+      "label": "goal_86",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 87,
+      "label": "goal_87",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 88,
+      "label": "goal_88",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 89,
+      "label": "goal_89",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 90,
+      "label": "goal_90",
+      "original": "Make it out of the flood",
+      "translation": "Escape da inundação"
+    },
+    {
+      "index": 91,
+      "label": "goal_91",
+      "original": "Head for the hall",
+      "translation": "Vá para o salão"
+    },
+    {
+      "index": 92,
+      "label": "goal_92",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 93,
+      "label": "goal_93",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "goal_94",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 95,
+      "label": "goal_95",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 96,
+      "label": "goal_96",
+      "original": "Board the Zenobia",
+      "translation": "Embarque no Zenobia"
+    },
+    {
+      "index": 97,
+      "label": "goal_97",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 98,
+      "label": "goal_98",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 99,
+      "label": "goal_99",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 100,
+      "label": "goal_100",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 101,
+      "label": "goal_101",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 102,
+      "label": "goal_102",
+      "original": "Go to laboratory",
+      "translation": "Vá ao laboratório"
+    },
+    {
+      "index": 103,
+      "label": "goal_103",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "goal_104",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 105,
+      "label": "goal_105",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 106,
+      "label": "goal_106",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 107,
+      "label": "goal_107",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 108,
+      "label": "goal_108",
+      "original": "Search for the PC",
+      "translation": "Procure o computador"
+    },
+    {
+      "index": 109,
+      "label": "goal_109",
+      "original": "Start up power generator",
+      "translation": "Ligue o gerador de energia"
+    },
+    {
+      "index": 110,
+      "label": "goal_110",
+      "original": "Neutralize enemies",
+      "translation": "Neutralize os inimigos"
+    },
+    {
+      "index": 111,
+      "label": "goal_111",
+      "original": "Restart power generator",
+      "translation": "Reinicie o gerador"
+    },
+    {
+      "index": 112,
+      "label": "goal_112",
+      "original": "Neutralize enemies",
+      "translation": "Neutralize os inimigos"
+    },
+    {
+      "index": 113,
+      "label": "goal_113",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 114,
+      "label": "goal_114",
+      "original": "Stop the virus",
+      "translation": "Contenha o vírus"
+    },
+    {
+      "index": 115,
+      "label": "goal_115",
+      "original": "Search for passcode",
+      "translation": "Procure a senha"
+    },
+    {
+      "index": 116,
+      "label": "goal_116",
+      "original": "Go back to Chris",
+      "translation": "Volte para Chris"
+    },
+    {
+      "index": 117,
+      "label": "goal_117",
+      "original": "Make the area safe",
+      "translation": "Proteja a área"
+    },
+    {
+      "index": 118,
+      "label": "goal_118",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 119,
+      "label": "goal_119",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 120,
+      "label": "goal_120",
+      "original": "Head for the bridge",
+      "translation": "Vá para a ponte"
+    },
+    {
+      "index": 121,
+      "label": "goal_121",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 122,
+      "label": "goal_122",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 123,
+      "label": "goal_123",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 124,
+      "label": "goal_124",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 125,
+      "label": "goal_125",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 126,
+      "label": "goal_126",
+      "original": "Get off the ship",
+      "translation": "Saia do navio"
+    },
+    {
+      "index": 127,
+      "label": "goal_127",
+      "original": "Get Parker off the ship",
+      "translation": "Tire Parker do navio"
+    },
+    {
+      "index": 128,
+      "label": "goal_128",
+      "original": "Get off the ship",
+      "translation": "Saia do navio"
+    },
+    {
+      "index": 129,
+      "label": "goal_129",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 130,
+      "label": "goal_130",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 131,
+      "label": "goal_131",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 132,
+      "label": "goal_132",
+      "original": "Defeat the giant enemy",
+      "translation": "Derrote o inimigo gigante"
+    },
+    {
+      "index": 133,
+      "label": "goal_133",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 134,
+      "label": "goal_134",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 135,
+      "label": "goal_135",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 136,
+      "label": "goal_136",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 137,
+      "label": "goal_137",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 138,
+      "label": "goal_138",
+      "original": "Go to the command room",
+      "translation": "Vá à sala de comando"
+    },
+    {
+      "index": 139,
+      "label": "goal_139",
+      "original": "Obtain tourniquet",
+      "translation": "Obtenha um torniquete"
+    },
+    {
+      "index": 140,
+      "label": "goal_140",
+      "original": "Tend to Raymond",
+      "translation": "Cuide de Raymond"
+    },
+    {
+      "index": 141,
+      "label": "goal_141",
+      "original": "Go to the command room",
+      "translation": "Vá à sala de comando"
+    },
+    {
+      "index": 142,
+      "label": "goal_142",
+      "original": "Get Raymond to safety",
+      "translation": "Leve Raymond a salvo"
+    },
+    {
+      "index": 143,
+      "label": "goal_143",
+      "original": "Kill the Hunters",
+      "translation": "Elimine os Hunters"
+    },
+    {
+      "index": 144,
+      "label": "goal_144",
+      "original": "Go to the command room",
+      "translation": "Vá à sala de comando"
+    },
+    {
+      "index": 145,
+      "label": "goal_145",
+      "original": "Search the sunken ship",
+      "translation": "Vasculhe o navio afundado"
+    },
+    {
+      "index": 146,
+      "label": "goal_146",
+      "original": "Search for power",
+      "translation": "Procure energia"
+    },
+    {
+      "index": 147,
+      "label": "goal_147",
+      "original": "Go back to Chris",
+      "translation": "Volte para Chris"
+    },
+    {
+      "index": 148,
+      "label": "goal_148",
+      "original": "Find video evidence",
+      "translation": "Ache a prova em vídeo"
+    },
+    {
+      "index": 149,
+      "label": "goal_149",
+      "original": "Leave with PDA evidence",
+      "translation": "Saia com as provas do PDA"
+    },
+    {
+      "index": 150,
+      "label": "goal_150",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 151,
+      "label": "goal_151",
+      "original": "Defeat Norman",
+      "translation": "Derrote Norman"
+    },
+    {
+      "index": 152,
+      "label": "goal_152",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 153,
+      "label": "goal_153",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 154,
+      "label": "goal_154",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 155,
+      "label": "goal_155",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 156,
+      "label": "goal_156",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 157,
+      "label": "goal_157",
+      "original": "Head for the kitchen",
+      "translation": "Vá para a cozinha"
+    },
+    {
+      "index": 158,
+      "label": "goal_158",
+      "original": "Defeat enemies on beach",
+      "translation": "Derrote inimigos na praia"
+    },
+    {
+      "index": 159,
+      "label": "goal_159",
+      "original": "Head for detention room",
+      "translation": "Vá à sala de detenção"
+    },
+    {
+      "index": 160,
+      "label": "goal_160",
+      "original": "Go through the mine",
+      "translation": "Atravesse a mina"
+    },
+    {
+      "index": 161,
+      "label": "goal_161",
+      "original": "Head for the elevator",
+      "translation": "Vá para o elevador"
+    },
+    {
+      "index": 162,
+      "label": "goal_162",
+      "original": "Go through the promenade",
+      "translation": "Atravesse o calçadão"
+    },
+    {
+      "index": 163,
+      "label": "goal_163",
+      "original": "Get to the heliport",
+      "translation": "Chegue ao heliporto"
+    },
+    {
+      "index": 164,
+      "label": "goal_164",
+      "original": "Defeat Rachael",
+      "translation": "Derrote Rachael"
+    },
+    {
+      "index": 165,
+      "label": "goal_165",
+      "original": "Restart power",
+      "translation": "Reinicie a energia"
+    },
+    {
+      "index": 166,
+      "label": "goal_166",
+      "original": "Defeat crash site enemies",
+      "translation": "Derrote inimigos na queda"
+    },
+    {
+      "index": 167,
+      "label": "goal_167",
+      "original": "Kill enemies in casino",
+      "translation": "Elimine inimigos no cassino"
+    },
+    {
+      "index": 168,
+      "label": "goal_168",
+      "original": "Defeat all enemies",
+      "translation": "Derrote todos os inimigos"
+    },
+    {
+      "index": 169,
+      "label": "goal_169",
+      "original": "Go to UAV control room",
+      "translation": "Vá à sala de contr. do VANT"
+    },
+    {
+      "index": 170,
+      "label": "goal_170",
+      "original": "Take Epidemic Prev. Blck",
+      "translation": "Pegue o Bloco Prev. Epid."
+    },
+    {
+      "index": 171,
+      "label": "goal_171",
+      "original": "Head to the deck",
+      "translation": "Vá para o convés"
+    },
+    {
+      "index": 172,
+      "label": "goal_172",
+      "original": "Defeat enemies in storage",
+      "translation": "Derrote inimigos no depósito"
+    },
+    {
+      "index": 173,
+      "label": "goal_173",
+      "original": "Get to the last room",
+      "translation": "Chegue à última sala"
+    },
+    {
+      "index": 174,
+      "label": "goal_174",
+      "original": "Get off the ship",
+      "translation": "Saia do navio"
+    },
+    {
+      "index": 175,
+      "label": "goal_175",
+      "original": "Head for command room",
+      "translation": "Vá à sala de comando"
+    },
+    {
+      "index": 176,
+      "label": "goal_176",
+      "original": "Defeat Norman",
+      "translation": "Derrote Norman"
+    },
+    {
+      "index": 177,
+      "label": "goal_177",
+      "original": "Get to the deck",
+      "translation": "Chegue ao convés"
+    }
+  ]
+}

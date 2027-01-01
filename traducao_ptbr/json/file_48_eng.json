@@ -1,0 +1,131 @@
+{
+  "file": "file_48_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_48",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_48_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Game Manual - Touch Controls",
+      "translation": "\r\n\r\n\r\n<CNTR>Manual do Jogo - Controles de Toque"
+    },
+    {
+      "index": 2,
+      "label": "file_48_1_txt",
+      "original": "Touching the icon of a currently\r\nequiped weapon will reload that weapon.\r\nTouching any other weapon will equip\r\nthat weapon.\r\n<IMG 1>",
+      "translation": "Tocar no ícone de uma arma equipada\r\nvai recarregá-la.\r\nTocar em qualquer outra arma vai\r\nequipá-la.\r\n<IMG 1>"
+    },
+    {
+      "index": 3,
+      "label": "file_48_2_txt",
+      "original": "Touching the subweapon icon will\r\nopen the subweapon list.\r\nTouch the weapon you want to equip.\r\n<IMG 2>",
+      "translation": "Tocar no ícone de arma secundária\r\nabrirá a lista de armas secundárias.\r\nToque na arma que deseja equipar.\r\n<IMG 2>"
+    },
+    {
+      "index": 4,
+      "label": "file_48_3_txt",
+      "original": "Touching the Genesis icon will\r\nequip the Genesis.\r\nTouching it again will unequip it.\r\n<IMG 3>",
+      "translation": "Tocar no ícone do Genesis irá\r\nequipar o Genesis.\r\nTocar novamente irá desequipá-lo.\r\n<IMG 3>"
+    },
+    {
+      "index": 5,
+      "label": "file_48_4_txt",
+      "original": "Sliding the mini map display area\r\nallows for camera control.\r\n<IMG 4>",
+      "translation": "Deslizar pela área do minimapa\r\npermite controlar a câmera.\r\n<IMG 4>"
+    },
+    {
+      "index": 6,
+      "label": "file_48_5_txt",
+      "original": "Touch the Menu button to enter\r\nthe sub-menu.\r\n<IMG 5>",
+      "translation": "Toque no botão Menu para entrar\r\nno submenu.\r\n<IMG 5>"
+    },
+    {
+      "index": 7,
+      "label": "file_48_6_txt",
+      "original": "<ICON C_1> Items\r\n<ICON C_2> Ammo\r\n<ICON C_3> Key Items\r\n<ICON C_4> Map\r\n<IMG 6>",
+      "translation": "<ICON C_1> Itens\r\n<ICON C_2> Munição\r\n<ICON C_3> Itens-chave\r\n<ICON C_4> Mapa\r\n<IMG 6>"
+    },
+    {
+      "index": 8,
+      "label": "file_48_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_48_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_48_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_48_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_48_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_48_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_48_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_48_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_48_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_48_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_48_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_48_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_48_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

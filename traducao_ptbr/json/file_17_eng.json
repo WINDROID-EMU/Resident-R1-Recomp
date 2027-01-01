@@ -1,0 +1,131 @@
+{
+  "file": "file_17_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_17",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_17_0_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Note Left in Front of the\r\n<CNTR>Emergency Communications Room",
+      "translation": "\r\n\r\n\r\n<CNTR>Bilhete Deixado em Frente à Sala\r\n<CNTR>de Comunicações de Emergência"
+    },
+    {
+      "index": 2,
+      "label": "file_17_1_txt",
+      "original": "This is the emergency communication\r\nroom. No one gets in without my\r\npermission, and not without my key!\r\nIf you want in, come find me at my usual\r\nspot on the promenade deck.\r\n\r\n                      Your comms officer",
+      "translation": "Esta é a sala de comunicação de\r\nemergência. Ninguém entra sem minha\r\npermissão, nem sem a minha chave!\r\nSe quiser entrar, venha me achar no meu\r\ncanto de sempre no deck do promenade.\r\n\r\n              Seu oficial de comunicações"
+    },
+    {
+      "index": 3,
+      "label": "file_17_2_txt",
+      "original": "(There's a message scrawled underneath.)\r\n\r\nThis is crap. The ship is crawling with\r\nfreaks and monsters. I'm going to the\r\npromenade, cause at least I can find\r\nfood there.\r\n\r\n",
+      "translation": "(Há uma mensagem rabiscada abaixo.)\r\n\r\nQue droga. O navio está infestado de\r\naberrações e monstros. Estou indo para\r\no promenade, porque pelo menos lá\r\nconsigo encontrar comida.\r\n\r\n"
+    },
+    {
+      "index": 4,
+      "label": "file_17_3_txt",
+      "original": "Anyone who's still alive can meet me up\r\nthere. You know where to find me.\r\nI am not going out like that, I can\r\npromise you that. Hope I'm not the\r\nonly survivor.\r\n\r\nYour friendly neighborhood comms officer\r\n",
+      "translation": "Quem ainda estiver vivo pode me\r\nencontrar lá em cima. Vocês sabem onde\r\nme achar. Não vou morrer desse jeito,\r\npodem ter certeza. Espero não ser o\r\núnico sobrevivente.\r\n\r\nSeu amigável oficial de comunicações\r\n"
+    },
+    {
+      "index": 5,
+      "label": "file_17_4_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "file_17_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_17_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_17_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_17_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_17_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_17_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_17_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_17_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_17_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_17_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_17_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_17_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_17_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_17_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_17_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

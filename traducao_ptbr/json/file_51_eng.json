@@ -1,0 +1,131 @@
+{
+  "file": "file_51_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_51",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_51_txt",
+      "original": "Getting your analyze rate up to 100%\r\nwill earn you a health recovery item.\r\n\r\nThe rate you receive will go down if\r\nyou analyze enemies of the same kind.",
+      "translation": "Atingir 100% na taxa de análise\r\nrenderá um item de recuperação.\r\n\r\nA taxa recebida diminui se você\r\nanalisar inimigos do mesmo tipo."
+    },
+    {
+      "index": 2,
+      "label": "file_51_1_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "file_51_2_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "file_51_3_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "file_51_4_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "file_51_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_51_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_51_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_51_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_51_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_51_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_51_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_51_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_51_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_51_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_51_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_51_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_51_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_51_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_51_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

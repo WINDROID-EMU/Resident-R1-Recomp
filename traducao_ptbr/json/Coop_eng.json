@@ -1,0 +1,1019 @@
+{
+  "file": "Coop_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "stage_no_01",
+      "original": "Stage 1",
+      "translation": "Fase 1"
+    },
+    {
+      "index": 1,
+      "label": "stage_no_02",
+      "original": "Stage 2",
+      "translation": "Fase 2"
+    },
+    {
+      "index": 2,
+      "label": "stage_no_03",
+      "original": "Stage 3",
+      "translation": "Fase 3"
+    },
+    {
+      "index": 3,
+      "label": "stage_no_04",
+      "original": "Stage 4",
+      "translation": "Fase 4"
+    },
+    {
+      "index": 4,
+      "label": "stage_no_05",
+      "original": "Stage 5",
+      "translation": "Fase 5"
+    },
+    {
+      "index": 5,
+      "label": "stage_no_06",
+      "original": "Stage 6",
+      "translation": "Fase 6"
+    },
+    {
+      "index": 6,
+      "label": "stage_no_07",
+      "original": "Stage 7",
+      "translation": "Fase 7"
+    },
+    {
+      "index": 7,
+      "label": "stage_no_08",
+      "original": "Stage 8",
+      "translation": "Fase 8"
+    },
+    {
+      "index": 8,
+      "label": "stage_no_09",
+      "original": "Stage 9",
+      "translation": "Fase 9"
+    },
+    {
+      "index": 9,
+      "label": "stage_no_10",
+      "original": "Stage 10",
+      "translation": "Fase 10"
+    },
+    {
+      "index": 10,
+      "label": "stage_no_11",
+      "original": "Stage 11",
+      "translation": "Fase 11"
+    },
+    {
+      "index": 11,
+      "label": "stage_no_12",
+      "original": "Stage 12",
+      "translation": "Fase 12"
+    },
+    {
+      "index": 12,
+      "label": "stage_no_13",
+      "original": "Stage 13",
+      "translation": "Fase 13"
+    },
+    {
+      "index": 13,
+      "label": "stage_no_14",
+      "original": "Stage 14",
+      "translation": "Fase 14"
+    },
+    {
+      "index": 14,
+      "label": "stage_no_15",
+      "original": "Stage 15",
+      "translation": "Fase 15"
+    },
+    {
+      "index": 15,
+      "label": "stage_no_16",
+      "original": "Stage 16",
+      "translation": "Fase 16"
+    },
+    {
+      "index": 16,
+      "label": "stage_no_17",
+      "original": "Stage 17",
+      "translation": "Fase 17"
+    },
+    {
+      "index": 17,
+      "label": "stage_no_18",
+      "original": "Stage 18",
+      "translation": "Fase 18"
+    },
+    {
+      "index": 18,
+      "label": "stage_no_19",
+      "original": "Stage 19",
+      "translation": "Fase 19"
+    },
+    {
+      "index": 19,
+      "label": "stage_no_20",
+      "original": "Stage 20",
+      "translation": "Fase 20"
+    },
+    {
+      "index": 20,
+      "label": "stage_no_21",
+      "original": "Bonus Stage",
+      "translation": "Fase Bônus"
+    },
+    {
+      "index": 21,
+      "label": "stage_name_01",
+      "original": "Crew Quarters Area 1",
+      "translation": "Alojamento da Tripulação 1"
+    },
+    {
+      "index": 22,
+      "label": "stage_name_02",
+      "original": "Beach",
+      "translation": "Praia"
+    },
+    {
+      "index": 23,
+      "label": "stage_name_03",
+      "original": "Crew Quarters Area 2",
+      "translation": "Alojamento da Tripulação 2"
+    },
+    {
+      "index": 24,
+      "label": "stage_name_04",
+      "original": "Snowy Mountain 1",
+      "translation": "Montanha Nevada 1"
+    },
+    {
+      "index": 25,
+      "label": "stage_name_05",
+      "original": "Guest Cabin",
+      "translation": "Cabine de Hóspedes"
+    },
+    {
+      "index": 26,
+      "label": "stage_name_06",
+      "original": "Promenade Deck",
+      "translation": "Convés de Passeio"
+    },
+    {
+      "index": 27,
+      "label": "stage_name_07",
+      "original": "Terragrigia 1",
+      "translation": "Terragrigia 1"
+    },
+    {
+      "index": 28,
+      "label": "stage_name_08",
+      "original": "Crew Quarters Area 3",
+      "translation": "Alojamento da Tripulação 3"
+    },
+    {
+      "index": 29,
+      "label": "stage_name_09",
+      "original": "Bilge Block",
+      "translation": "Bloco do Porão"
+    },
+    {
+      "index": 30,
+      "label": "stage_name_10",
+      "original": "Snow Mountain 2",
+      "translation": "Montanha Nevada 2"
+    },
+    {
+      "index": 31,
+      "label": "stage_name_11",
+      "original": "Semiramis",
+      "translation": "Semiramis"
+    },
+    {
+      "index": 32,
+      "label": "stage_name_12",
+      "original": "Observation Deck",
+      "translation": "Convés de Observação"
+    },
+    {
+      "index": 33,
+      "label": "stage_name_13",
+      "original": "Side Deck",
+      "translation": "Convés Lateral"
+    },
+    {
+      "index": 34,
+      "label": "stage_name_14",
+      "original": "Flood",
+      "translation": "Inundação"
+    },
+    {
+      "index": 35,
+      "label": "stage_name_15",
+      "original": "Zenobia",
+      "translation": "Zenobia"
+    },
+    {
+      "index": 36,
+      "label": "stage_name_16",
+      "original": "Airstrip",
+      "translation": "Pista de Pouso"
+    },
+    {
+      "index": 37,
+      "label": "stage_name_17",
+      "original": "Laboratory",
+      "translation": "Laboratório"
+    },
+    {
+      "index": 38,
+      "label": "stage_name_18",
+      "original": "Emergency Passageway",
+      "translation": "Passagem de Emergência"
+    },
+    {
+      "index": 39,
+      "label": "stage_name_19",
+      "original": "Terragrigia 2",
+      "translation": "Terragrigia 2"
+    },
+    {
+      "index": 40,
+      "label": "stage_name_20",
+      "original": "Mad Banquet",
+      "translation": "Banquete Insano"
+    },
+    {
+      "index": 41,
+      "label": "stage_name_21",
+      "original": "The Ghost Ship",
+      "translation": "O Navio Fantasma"
+    },
+    {
+      "index": 42,
+      "label": "single_button",
+      "original": "Solo Play",
+      "translation": "Jogo Solo"
+    },
+    {
+      "index": 43,
+      "label": "local_button",
+      "original": "Nintendo 3DS Local Play",
+      "translation": "Jogo Local Nintendo 3DS"
+    },
+    {
+      "index": 44,
+      "label": "internet_button",
+      "original": "Online Play",
+      "translation": "Jogo Online"
+    },
+    {
+      "index": 45,
+      "label": "single_info",
+      "original": "Play alone.",
+      "translation": "Jogue sozinho."
+    },
+    {
+      "index": 46,
+      "label": "local_info",
+      "original": "Play with someone else\r\nusing a local wireless connection.",
+      "translation": "Jogue com outra pessoa usando\r\numa conexão sem fio local."
+    },
+    {
+      "index": 47,
+      "label": "internet_info",
+      "original": "Play with someone else\r\nusing an Internet connection.",
+      "translation": "Jogue com outra pessoa usando\r\numa conexão com a Internet."
+    },
+    {
+      "index": 48,
+      "label": "host_button",
+      "original": "Recruit",
+      "translation": "Recrutar"
+    },
+    {
+      "index": 49,
+      "label": "guest_button",
+      "original": "Join",
+      "translation": "Entrar"
+    },
+    {
+      "index": 50,
+      "label": "host_info",
+      "original": "Request for other players to join\r\nyour game session.",
+      "translation": "Solicite que outros jogadores\r\nentrem na sua sessão de jogo."
+    },
+    {
+      "index": 51,
+      "label": "guest_info",
+      "original": "Join another player's game session.",
+      "translation": "Entre na sessão de outro jogador."
+    },
+    {
+      "index": 52,
+      "label": "world_button",
+      "original": "World",
+      "translation": "Mundial"
+    },
+    {
+      "index": 53,
+      "label": "friend_button",
+      "original": "Friend",
+      "translation": "Amigo"
+    },
+    {
+      "index": 54,
+      "label": "world_info",
+      "original": "Play with people from around\r\nthe world.",
+      "translation": "Jogue com pessoas do mundo todo."
+    },
+    {
+      "index": 55,
+      "label": "friend_info",
+      "original": "Play with a friend.",
+      "translation": "Jogue com um amigo."
+    },
+    {
+      "index": 56,
+      "label": "search_diff",
+      "original": "Difficulty",
+      "translation": "Dificuldade"
+    },
+    {
+      "index": 57,
+      "label": "search_stage",
+      "original": "Stage",
+      "translation": "Fase"
+    },
+    {
+      "index": 58,
+      "label": "search_region",
+      "original": "Region",
+      "translation": "Região"
+    },
+    {
+      "index": 59,
+      "label": "search_none",
+      "original": "Any",
+      "translation": "Qualquer"
+    },
+    {
+      "index": 60,
+      "label": "search_mycountry",
+      "original": "Home Region Only",
+      "translation": "Apenas Região Local"
+    },
+    {
+      "index": 61,
+      "label": "search_diff_info",
+      "original": "Search by difficulty.",
+      "translation": "Busca por dificuldade."
+    },
+    {
+      "index": 62,
+      "label": "search_stage_info",
+      "original": "Search by stage.",
+      "translation": "Busca por fase."
+    },
+    {
+      "index": 63,
+      "label": "search_region_info",
+      "original": "Search by region set on your system.",
+      "translation": "Busca pela região definida no sistema."
+    },
+    {
+      "index": 64,
+      "label": "memu_cooptime",
+      "original": "Total Co-op Plays: ",
+      "translation": "Total de Partidas Co-op: "
+    },
+    {
+      "index": 65,
+      "label": "partner_recruit",
+      "original": "Waiting",
+      "translation": "Aguardando"
+    },
+    {
+      "index": 66,
+      "label": "partner_waiting",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "partner_ready",
+      "original": "Ready",
+      "translation": "Pronto"
+    },
+    {
+      "index": 68,
+      "label": "gamestart_button",
+      "original": "Start",
+      "translation": "Iniciar"
+    },
+    {
+      "index": 69,
+      "label": "stage_button",
+      "original": "Stages",
+      "translation": "Fases"
+    },
+    {
+      "index": 70,
+      "label": "mission_button",
+      "original": "Missions",
+      "translation": "Missões"
+    },
+    {
+      "index": 71,
+      "label": "mybag_button",
+      "original": "Weapons",
+      "translation": "Armas"
+    },
+    {
+      "index": 72,
+      "label": "shop_button",
+      "original": "Store",
+      "translation": "Loja"
+    },
+    {
+      "index": 73,
+      "label": "character_button",
+      "original": "Characters",
+      "translation": "Personagens"
+    },
+    {
+      "index": 74,
+      "label": "partner_button",
+      "original": "Partner Select",
+      "translation": "Selecionar Parceiro"
+    },
+    {
+      "index": 75,
+      "label": "gamestart_info",
+      "original": "Starts the game.",
+      "translation": "Inicia o jogo."
+    },
+    {
+      "index": 76,
+      "label": "stage_button_info",
+      "original": "Change the stage.",
+      "translation": "Altera a fase."
+    },
+    {
+      "index": 77,
+      "label": "mission_button_info",
+      "original": "Check missions.",
+      "translation": "Verifica as missões."
+    },
+    {
+      "index": 78,
+      "label": "mybag_button_info",
+      "original": "Change and modify weapons.",
+      "translation": "Troca e modifica armas."
+    },
+    {
+      "index": 79,
+      "label": "shop_button_info",
+      "original": "Use BP and Play Coins to shop.",
+      "translation": "Use BP e Moedas de Jogo para comprar."
+    },
+    {
+      "index": 80,
+      "label": "character_button_info",
+      "original": "Change characters.",
+      "translation": "Troca de personagens."
+    },
+    {
+      "index": 81,
+      "label": "partner_button_info",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "partner_waiting_info",
+      "original": "Waiting for other player.",
+      "translation": "Aguardando o outro jogador."
+    },
+    {
+      "index": 83,
+      "label": "partner_on",
+      "original": "<ICON PAD_X> On",
+      "translation": "<ICON PAD_X> Ligado"
+    },
+    {
+      "index": 84,
+      "label": "partner_off",
+      "original": "<ICON PAD_Y> Off",
+      "translation": "<ICON PAD_Y> Desligado"
+    },
+    {
+      "index": 85,
+      "label": "char_name_00",
+      "original": "Jill Valentine",
+      "translation": "Jill Valentine"
+    },
+    {
+      "index": 86,
+      "label": "char_name_01",
+      "original": "Chris Redfield",
+      "translation": "Chris Redfield"
+    },
+    {
+      "index": 87,
+      "label": "char_name_02",
+      "original": "Parker Luciani",
+      "translation": "Parker Luciani"
+    },
+    {
+      "index": 88,
+      "label": "char_name_03",
+      "original": "Keith Lumley",
+      "translation": "Keith Lumley"
+    },
+    {
+      "index": 89,
+      "label": "char_name_04",
+      "original": "Jessica Sherawat",
+      "translation": "Jessica Sherawat"
+    },
+    {
+      "index": 90,
+      "label": "char_name_05",
+      "original": "Quint Cetcham ",
+      "translation": "Quint Cetcham "
+    },
+    {
+      "index": 91,
+      "label": "char_name_06",
+      "original": "Raymond Vester",
+      "translation": "Raymond Vester"
+    },
+    {
+      "index": 92,
+      "label": "char_name_07",
+      "original": "Clive R. O'Brian",
+      "translation": "Clive R. O'Brian"
+    },
+    {
+      "index": 93,
+      "label": "char_name_08",
+      "original": "Morgan Lansdale",
+      "translation": "Morgan Lansdale"
+    },
+    {
+      "index": 94,
+      "label": "char_name_09",
+      "original": "Jack Norman",
+      "translation": "Jack Norman"
+    },
+    {
+      "index": 95,
+      "label": "char_name_10",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 96,
+      "label": "char_name_11",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 97,
+      "label": "char_name_s_00",
+      "original": "Jill",
+      "translation": "Jill"
+    },
+    {
+      "index": 98,
+      "label": "char_name_s_01",
+      "original": "Chris",
+      "translation": "Chris"
+    },
+    {
+      "index": 99,
+      "label": "char_name_s_02",
+      "original": "Parker",
+      "translation": "Parker"
+    },
+    {
+      "index": 100,
+      "label": "char_name_s_03",
+      "original": "Keith",
+      "translation": "Keith"
+    },
+    {
+      "index": 101,
+      "label": "char_name_s_04",
+      "original": "Jessica",
+      "translation": "Jessica"
+    },
+    {
+      "index": 102,
+      "label": "char_name_s_05",
+      "original": "Quint",
+      "translation": "Quint"
+    },
+    {
+      "index": 103,
+      "label": "char_name_s_06",
+      "original": "Raymond",
+      "translation": "Raymond"
+    },
+    {
+      "index": 104,
+      "label": "char_name_s_07",
+      "original": "O'Brian",
+      "translation": "O'Brian"
+    },
+    {
+      "index": 105,
+      "label": "char_name_s_08",
+      "original": "Morgan",
+      "translation": "Morgan"
+    },
+    {
+      "index": 106,
+      "label": "char_name_s_09",
+      "original": "Norman",
+      "translation": "Norman"
+    },
+    {
+      "index": 107,
+      "label": "char_name_s_10",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 108,
+      "label": "char_name_s_11",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 109,
+      "label": "talent_name_00",
+      "original": "Handgun Mastery",
+      "translation": "Maestria em Pistola"
+    },
+    {
+      "index": 110,
+      "label": "talent_name_01",
+      "original": "Shotgun Mastery",
+      "translation": "Maestria em Escopeta"
+    },
+    {
+      "index": 111,
+      "label": "talent_name_02",
+      "original": "Machine Gun Mastery",
+      "translation": "Maestria em Metralhadora"
+    },
+    {
+      "index": 112,
+      "label": "talent_name_03",
+      "original": "Rifle Mastery",
+      "translation": "Maestria em Rifle"
+    },
+    {
+      "index": 113,
+      "label": "talent_name_04",
+      "original": "Magnum Mastery",
+      "translation": "Maestria em Magnum"
+    },
+    {
+      "index": 114,
+      "label": "talent_name_05",
+      "original": "Grenade Mastery",
+      "translation": "Maestria em Granada"
+    },
+    {
+      "index": 115,
+      "label": "talent_name_06",
+      "original": "CC Mastery",
+      "translation": "Maestria em Corpo a Corpo"
+    },
+    {
+      "index": 116,
+      "label": "talent_name_07",
+      "original": "Jolly Roger",
+      "translation": "Jolly Roger"
+    },
+    {
+      "index": 117,
+      "label": "talent_name_08",
+      "original": "Sailor Man",
+      "translation": "Marinheiro"
+    },
+    {
+      "index": 118,
+      "label": "talent_name_09",
+      "original": "Shadow Dancer",
+      "translation": "Dançarina das Sombras"
+    },
+    {
+      "index": 119,
+      "label": "talent_name_10",
+      "original": "Lovers' High",
+      "translation": "Êxtase dos Amantes"
+    },
+    {
+      "index": 120,
+      "label": "talent_name_11",
+      "original": "Greed",
+      "translation": "Ganância"
+    },
+    {
+      "index": 121,
+      "label": "talent_info_00",
+      "original": "Handgun Reload Speed 200%",
+      "translation": "Recarga de Pistola 200%"
+    },
+    {
+      "index": 122,
+      "label": "talent_info_01",
+      "original": "Shotgun Reload Speed 200%",
+      "translation": "Recarga de Escopeta 200%"
+    },
+    {
+      "index": 123,
+      "label": "talent_info_02",
+      "original": "Machine G. Reload Speed 200%",
+      "translation": "Recarga de Metralhadora 200%"
+    },
+    {
+      "index": 124,
+      "label": "talent_info_03",
+      "original": "Rifle Reload Speed 200%",
+      "translation": "Recarga de Rifle 200%"
+    },
+    {
+      "index": 125,
+      "label": "talent_info_04",
+      "original": "Magnum Reload Speed 200%",
+      "translation": "Recarga de Magnum 200%"
+    },
+    {
+      "index": 126,
+      "label": "talent_info_05",
+      "original": "Grenade Blast Range +50%",
+      "translation": "Alcance de Explosão de Granada +50%"
+    },
+    {
+      "index": 127,
+      "label": "talent_info_06",
+      "original": "Physical Attack Damage +50%\r\nKnife Damage +100%",
+      "translation": "Dano de Ataque Físico +50%\r\nDano de Faca +100%"
+    },
+    {
+      "index": 128,
+      "label": "talent_info_07",
+      "original": "Copy partner's ability",
+      "translation": "Copia a habilidade do parceiro"
+    },
+    {
+      "index": 129,
+      "label": "talent_info_08",
+      "original": "Invincible for 5 seconds\r\nafter using herb",
+      "translation": "Invencível por 5 segundos\r\napós usar erva"
+    },
+    {
+      "index": 130,
+      "label": "talent_info_09",
+      "original": "Easier to dodge attacks",
+      "translation": "Mais fácil esquivar de ataques"
+    },
+    {
+      "index": 131,
+      "label": "talent_info_10",
+      "original": "Health regenerates when\r\nnear partner",
+      "translation": "Vida regenera quando\r\nperto do parceiro"
+    },
+    {
+      "index": 132,
+      "label": "talent_info_11",
+      "original": "Easier to obtain high\r\nperformance weapons",
+      "translation": "Mais fácil obter armas\r\nde alto desempenho"
+    },
+    {
+      "index": 133,
+      "label": "char_ctrl",
+      "original": "<ICON PAD_CROSS> Move\r\n<ICON PAD_AUD> Zoom\r\n<ICON PAD_ALR> Rotate",
+      "translation": "<ICON PAD_CROSS> Mover\r\n<ICON PAD_AUD> Zoom\r\n<ICON PAD_ALR> Girar"
+    },
+    {
+      "index": 134,
+      "label": "lv_change_name",
+      "original": "Change Level",
+      "translation": "Alterar Nível"
+    },
+    {
+      "index": 135,
+      "label": "lv_change_info",
+      "original": "Change the level to what\r\nyou want.",
+      "translation": "Altere o nível para o que\r\nvocê desejar."
+    },
+    {
+      "index": 136,
+      "label": "error_stage_locked",
+      "original": "Other player cannot use\r\nthis stage yet.",
+      "translation": "O outro jogador ainda não pode\r\nusar esta fase."
+    },
+    {
+      "index": 137,
+      "label": "coop_error_mes_00",
+      "original": "Your system is in wireless-disabled \r\nmode. Push the wireless switch to \r\nenable wireless communication.",
+      "translation": "Seu sistema está com o modo sem fio\r\ndesativado. Mova a chave sem fio para\r\nativar a comunicação sem fio."
+    },
+    {
+      "index": 138,
+      "label": "coop_error_mes_01",
+      "original": "The session you are trying to join\r\nis already full.",
+      "translation": "A sessão em que você está tentando\r\nentrar já está cheia."
+    },
+    {
+      "index": 139,
+      "label": "coop_error_mes_02",
+      "original": "Could not find a session to join.\r\nPlease try searching again.",
+      "translation": "Não foi possível encontrar uma sessão.\r\nTente buscar novamente."
+    },
+    {
+      "index": 140,
+      "label": "coop_error_mes_03",
+      "original": "Connection has failed.",
+      "translation": "A conexão falhou."
+    },
+    {
+      "index": 141,
+      "label": "coop_error_mes_04",
+      "original": "Failed to connect to the Internet.",
+      "translation": "Falha ao conectar-se à Internet."
+    },
+    {
+      "index": 142,
+      "label": "coop_error_mes_05",
+      "original": "Could not find a friend. Please\r\ntry searching again.",
+      "translation": "Não foi possível encontrar um amigo.\r\nTente buscar novamente."
+    },
+    {
+      "index": 143,
+      "label": "coop_error_mes_06",
+      "original": "Failed to create a session.",
+      "translation": "Falha ao criar uma sessão."
+    },
+    {
+      "index": 144,
+      "label": "coop_error_mes_07",
+      "original": "The session you have tried to join\r\ndoes not exist.",
+      "translation": "A sessão em que você tentou entrar\r\nnão existe."
+    },
+    {
+      "index": 145,
+      "label": "coop_error_mes_08",
+      "original": "Search has failed.",
+      "translation": "A busca falhou."
+    },
+    {
+      "index": 146,
+      "label": "coop_error_mes_09",
+      "original": "Connection to the other player(s) \r\nhas been terminated.",
+      "translation": "A conexão com o(s) outro(s) jogador(es)\r\nfoi encerrada."
+    },
+    {
+      "index": 147,
+      "label": "coop_error_mes_10",
+      "original": "An error has occurred.Please\r\nturn your system off and try again.",
+      "translation": "Ocorreu um erro. Desligue seu\r\nsistema e tente novamente."
+    },
+    {
+      "index": 148,
+      "label": "coop_error_mes_11",
+      "original": "Connection has been terminated.",
+      "translation": "A conexão foi encerrada."
+    },
+    {
+      "index": 149,
+      "label": "coop_error_mes_12",
+      "original": "Failed to join session.",
+      "translation": "Falha ao entrar na sessão."
+    },
+    {
+      "index": 150,
+      "label": "coop_guide_mes_00",
+      "original": "Pushing the wireless switch will\r\ndisable wireless communication.",
+      "translation": "Mover a chave sem fio desativará\r\na comunicação sem fio."
+    },
+    {
+      "index": 151,
+      "label": "coop_guide_mes_01",
+      "original": "There is still another player in\r\nthe session. Do you still want \r\nto close this session?",
+      "translation": "Ainda há outro jogador na sessão.\r\nDeseja mesmo encerrar esta sessão?"
+    },
+    {
+      "index": 152,
+      "label": "coop_guide_mes_02",
+      "original": "<USER> has closed the session.",
+      "translation": "<USER> encerrou a sessão."
+    },
+    {
+      "index": 153,
+      "label": "coop_guide_mes_03",
+      "original": "Waiting for <USER> to continue.\r\nYou can end the session by\r\npressing <ICON PAD_B>.",
+      "translation": "Aguardando <USER> continuar.\r\nVocê pode encerrar a sessão\r\npressionando <ICON PAD_B>."
+    },
+    {
+      "index": 154,
+      "label": "coop_guide_mes_04",
+      "original": "Connecting to the Internet. \r\nPlease wait.",
+      "translation": "Conectando-se à Internet.\r\nPor favor, aguarde."
+    },
+    {
+      "index": 155,
+      "label": "coop_guide_mes_05",
+      "original": "Connected to the Internet.",
+      "translation": "Conectado à Internet."
+    },
+    {
+      "index": 156,
+      "label": "coop_guide_mes_06",
+      "original": "Search has finished.",
+      "translation": "A busca foi concluída."
+    },
+    {
+      "index": 157,
+      "label": "coop_guide_mes_07",
+      "original": "User names will be transmitted to \r\nother users. Please do not use any\r\ninappropriate or personal content. \r\nCharacters or symbols not supported\r\nby the game will not be displayed.",
+      "translation": "Os nomes de usuário serão transmitidos a\r\noutros usuários. Não use conteúdo\r\ninapropriado ou pessoal. Caracteres ou\r\nsímbolos não suportados pelo jogo\r\nnão serão exibidos."
+    },
+    {
+      "index": 158,
+      "label": "coop_guide_mes_08",
+      "original": "Creating session.",
+      "translation": "Criando sessão."
+    },
+    {
+      "index": 159,
+      "label": "coop_guide_mes_09",
+      "original": "Joining session.",
+      "translation": "Entrando na sessão."
+    },
+    {
+      "index": 160,
+      "label": "coop_guide_mes_10",
+      "original": "<USER> has left.",
+      "translation": "<USER> saiu."
+    },
+    {
+      "index": 161,
+      "label": "coop_guide_mes_11",
+      "original": "Looking for session.",
+      "translation": "Procurando sessão."
+    },
+    {
+      "index": 162,
+      "label": "coop_guide_mes_12",
+      "original": "Leave game?",
+      "translation": "Sair do jogo?"
+    },
+    {
+      "index": 163,
+      "label": "coop_guide_mes_14",
+      "original": "<USER> has restarted the game.",
+      "translation": "<USER> reiniciou o jogo."
+    },
+    {
+      "index": 164,
+      "label": "coop_continue_mes_00",
+      "original": "Returning to lobby.",
+      "translation": "Retornando ao saguão."
+    },
+    {
+      "index": 165,
+      "label": "coop_continue_mes_01",
+      "original": "Returning to lobby.",
+      "translation": "Retornando ao saguão."
+    },
+    {
+      "index": 166,
+      "label": "coop_join",
+      "original": "<USER> has joined.",
+      "translation": "<USER> entrou."
+    },
+    {
+      "index": 167,
+      "label": "coop_ready",
+      "original": "<USER> is ready.",
+      "translation": "<USER> está pronto."
+    },
+    {
+      "index": 168,
+      "label": "coop_lvup_mes_00",
+      "original": "You have reached <LV><NUM>!",
+      "translation": "Você alcançou o <LV><NUM>!"
+    }
+  ]
+}

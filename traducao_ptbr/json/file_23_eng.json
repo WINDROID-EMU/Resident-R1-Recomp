@@ -1,0 +1,131 @@
+{
+  "file": "file_23_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_23",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_23_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Suicide Note",
+      "translation": "\r\n\r\n\r\n<CNTR>Carta de Suicídio"
+    },
+    {
+      "index": 2,
+      "label": "file_23_1_txt",
+      "original": "(The writing is small and shaky.)\r\n\r\nIt's the end of the line for me.\r\nI only have one bullet left. Lot of\r\ngood that'll do me in a fight.\r\nNope, that bullet's all for me.\r\nSo long, everybody. It was a good ride\r\nwhile it lasted.",
+      "translation": "(A letra é pequena e trêmula.)\r\n\r\nÉ o fim da linha para mim.\r\nSó me resta uma bala. De nada vai\r\nadantar em uma luta.\r\nNão, essa bala é só minha.\r\nAdeus a todos. Foi uma boa viagem\r\nenquanto durou."
+    },
+    {
+      "index": 3,
+      "label": "file_23_2_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "file_23_3_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "file_23_4_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "file_23_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_23_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_23_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_23_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_23_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_23_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_23_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_23_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_23_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_23_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_23_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_23_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_23_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_23_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_23_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

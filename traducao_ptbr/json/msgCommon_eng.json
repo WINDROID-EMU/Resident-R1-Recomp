@@ -1,0 +1,1265 @@
+{
+  "file": "msgCommon_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "now_loading",
+      "original": "NOW LOADING...",
+      "translation": "CARREGANDO..."
+    },
+    {
+      "index": 1,
+      "label": "tutorial_01",
+      "original": "<ICON PAD_A>  Use herb",
+      "translation": "<ICON PAD_A>  Usar erva"
+    },
+    {
+      "index": 2,
+      "label": "tutorial_02",
+      "original": "<ICON PAD_X>  Throw",
+      "translation": "<ICON PAD_X>  Arremessar"
+    },
+    {
+      "index": 3,
+      "label": "diff_name_1",
+      "original": "CASUAL",
+      "translation": "CASUAL"
+    },
+    {
+      "index": 4,
+      "label": "diff_name_2",
+      "original": "NORMAL",
+      "translation": "NORMAL"
+    },
+    {
+      "index": 5,
+      "label": "diff_name_3",
+      "original": "HELL",
+      "translation": "INFERNO"
+    },
+    {
+      "index": 6,
+      "label": "diff_name_c1",
+      "original": "CHASM",
+      "translation": "ABISMO I"
+    },
+    {
+      "index": 7,
+      "label": "diff_name_c2",
+      "original": "TRENCH",
+      "translation": "FOSSA"
+    },
+    {
+      "index": 8,
+      "label": "diff_name_c3",
+      "original": "ABYSS",
+      "translation": "ABISMO"
+    },
+    {
+      "index": 9,
+      "label": "common_back",
+      "original": "Back",
+      "translation": "Voltar"
+    },
+    {
+      "index": 10,
+      "label": "common_back_i",
+      "original": "<ICON PAD_B> Back",
+      "translation": "<ICON PAD_B> Voltar"
+    },
+    {
+      "index": 11,
+      "label": "common_upgrade_i",
+      "original": "<ICON PAD_Y> Upgrade",
+      "translation": "<ICON PAD_Y> Melhorar"
+    },
+    {
+      "index": 12,
+      "label": "common_remove_i",
+      "original": "<ICON PAD_A> Remove",
+      "translation": "<ICON PAD_A> Remover"
+    },
+    {
+      "index": 13,
+      "label": "common_drop_i",
+      "original": "<ICON PAD_X> Discard",
+      "translation": "<ICON PAD_X> Descartar"
+    },
+    {
+      "index": 14,
+      "label": "common_switch_i",
+      "original": "<ICON PAD_A> Switch",
+      "translation": "<ICON PAD_A> Trocar"
+    },
+    {
+      "index": 15,
+      "label": "common_buy_i",
+      "original": "<ICON PAD_A> Buy",
+      "translation": "<ICON PAD_A> Comprar"
+    },
+    {
+      "index": 16,
+      "label": "common_yes1",
+      "original": "Yes",
+      "translation": "Sim"
+    },
+    {
+      "index": 17,
+      "label": "common_no1",
+      "original": "No",
+      "translation": "Não"
+    },
+    {
+      "index": 18,
+      "label": "common_yes2",
+      "original": "Yes",
+      "translation": "Sim"
+    },
+    {
+      "index": 19,
+      "label": "common_no2",
+      "original": "No",
+      "translation": "Não"
+    },
+    {
+      "index": 20,
+      "label": "common_search",
+      "original": "Search",
+      "translation": "Vasculhar"
+    },
+    {
+      "index": 21,
+      "label": "common_ok",
+      "original": "OK",
+      "translation": "OK"
+    },
+    {
+      "index": 22,
+      "label": "common_decide_i",
+      "original": "<ICON PAD_A> OK",
+      "translation": "<ICON PAD_A> OK"
+    },
+    {
+      "index": 23,
+      "label": "common_next_i",
+      "original": "<ICON PAD_A> Next",
+      "translation": "<ICON PAD_A> Avançar"
+    },
+    {
+      "index": 24,
+      "label": "common_next",
+      "original": "Next",
+      "translation": "Avançar"
+    },
+    {
+      "index": 25,
+      "label": "common_quit",
+      "original": "Save and quit",
+      "translation": "Salvar e sair"
+    },
+    {
+      "index": 26,
+      "label": "common_copy_i",
+      "original": "<ICON PAD_Y> Copy",
+      "translation": "<ICON PAD_Y> Copiar"
+    },
+    {
+      "index": 27,
+      "label": "common_delete_i",
+      "original": "<ICON PAD_X> Delete",
+      "translation": "<ICON PAD_X> Excluir"
+    },
+    {
+      "index": 28,
+      "label": "commom_delete_x_i",
+      "original": "<ICON PAD_X> Delete",
+      "translation": "<ICON PAD_X> Excluir"
+    },
+    {
+      "index": 29,
+      "label": "commom_finish_a_i",
+      "original": "<ICON PAD_A> Done",
+      "translation": "<ICON PAD_A> Concluir"
+    },
+    {
+      "index": 30,
+      "label": "common_cancel",
+      "original": "Cancel",
+      "translation": "Cancelar"
+    },
+    {
+      "index": 31,
+      "label": "common_cancel_x_i",
+      "original": "<ICON PAD_X> Cancel",
+      "translation": "<ICON PAD_X> Cancelar"
+    },
+    {
+      "index": 32,
+      "label": "common_cancel_y_i",
+      "original": "<ICON PAD_Y> Cancel",
+      "translation": "<ICON PAD_Y> Cancelar"
+    },
+    {
+      "index": 33,
+      "label": "common_zoom_x_i",
+      "original": "<ICON PAD_X> Zoom",
+      "translation": "<ICON PAD_X> Zoom"
+    },
+    {
+      "index": 34,
+      "label": "common_lv_y_i",
+      "original": "<ICON PAD_Y> Adjust <LV>",
+      "translation": "<ICON PAD_Y> Ajustar <LV>"
+    },
+    {
+      "index": 35,
+      "label": "common_zoomin_x_i",
+      "original": "<ICON PAD_CROSS> Change area",
+      "translation": "<ICON PAD_CROSS> Mudar área"
+    },
+    {
+      "index": 36,
+      "label": "common_zoominout_xy_i",
+      "original": "<ICON PAD_X> Zoom in  <ICON PAD_A> Zoom out",
+      "translation": "<ICON PAD_X> Aproximar  <ICON PAD_A> Afastar"
+    },
+    {
+      "index": 37,
+      "label": "commom_slash",
+      "original": "/",
+      "translation": "/"
+    },
+    {
+      "index": 38,
+      "label": "commom_colon",
+      "original": ":",
+      "translation": ":"
+    },
+    {
+      "index": 39,
+      "label": "commom_apostr",
+      "original": "'",
+      "translation": "'"
+    },
+    {
+      "index": 40,
+      "label": "commom_doubleq",
+      "original": "\"",
+      "translation": "\""
+    },
+    {
+      "index": 41,
+      "label": "commom_percent ",
+      "original": "%",
+      "translation": "%"
+    },
+    {
+      "index": 42,
+      "label": "common_lv",
+      "original": "Lv.",
+      "translation": "Nv."
+    },
+    {
+      "index": 43,
+      "label": "common_bp",
+      "original": "BP",
+      "translation": "BP"
+    },
+    {
+      "index": 44,
+      "label": "commom_paren1",
+      "original": "(",
+      "translation": "("
+    },
+    {
+      "index": 45,
+      "label": "commom_paren2",
+      "original": ")",
+      "translation": ")"
+    },
+    {
+      "index": 46,
+      "label": "commom_unknown",
+      "original": "????",
+      "translation": "????"
+    },
+    {
+      "index": 47,
+      "label": "weapon_00",
+      "original": "Handgun M92F",
+      "translation": "Pistola M92F"
+    },
+    {
+      "index": 48,
+      "label": "weapon_01",
+      "original": "Handgun Government",
+      "translation": "Pistola Government"
+    },
+    {
+      "index": 49,
+      "label": "weapon_04",
+      "original": "Handgun G18",
+      "translation": "Pistola G18"
+    },
+    {
+      "index": 50,
+      "label": "weapon_06",
+      "original": "Handgun PC356",
+      "translation": "Pistola PC356"
+    },
+    {
+      "index": 51,
+      "label": "weapon_08",
+      "original": "Magnum Python",
+      "translation": "Magnum Python"
+    },
+    {
+      "index": 52,
+      "label": "weapon_09",
+      "original": "Magnum L. Hawk",
+      "translation": "Magnum L. Hawk"
+    },
+    {
+      "index": 53,
+      "label": "weapon_12",
+      "original": "Machine Gun MP5",
+      "translation": "Metralhadora MP5"
+    },
+    {
+      "index": 54,
+      "label": "weapon_13",
+      "original": "Machine Gun P-90",
+      "translation": "Metralhadora P-90"
+    },
+    {
+      "index": 55,
+      "label": "weapon_14",
+      "original": "Machine Gun AUG",
+      "translation": "Metralhadora AUG"
+    },
+    {
+      "index": 56,
+      "label": "weapon_15",
+      "original": "Machine Gun G36",
+      "translation": "Metralhadora G36"
+    },
+    {
+      "index": 57,
+      "label": "weapon_18",
+      "original": "Shotgun Windham",
+      "translation": "Escopeta Windham"
+    },
+    {
+      "index": 58,
+      "label": "weapon_19",
+      "original": "Shotgun M3",
+      "translation": "Escopeta M3"
+    },
+    {
+      "index": 59,
+      "label": "weapon_20",
+      "original": "Shotgun Hydra",
+      "translation": "Escopeta Hydra"
+    },
+    {
+      "index": 60,
+      "label": "weapon_23",
+      "original": "Rifle M40A1",
+      "translation": "Rifle M40A1"
+    },
+    {
+      "index": 61,
+      "label": "weapon_24",
+      "original": "Rifle PSG1",
+      "translation": "Rifle PSG1"
+    },
+    {
+      "index": 62,
+      "label": "weapon_27",
+      "original": "Rocket Launcher",
+      "translation": "Lança-Foguetes"
+    },
+    {
+      "index": 63,
+      "label": "weapon_30",
+      "original": "Knife",
+      "translation": "Faca"
+    },
+    {
+      "index": 64,
+      "label": "weapon_31",
+      "original": "Knife",
+      "translation": "Faca"
+    },
+    {
+      "index": 65,
+      "label": "weapon_32",
+      "original": "Hatchet",
+      "translation": "Machadinha"
+    },
+    {
+      "index": 66,
+      "label": "weapon_33",
+      "original": "Machete",
+      "translation": "Facão"
+    },
+    {
+      "index": 67,
+      "label": "weapon_50",
+      "original": "Hand Grenade",
+      "translation": "Granada de Mão"
+    },
+    {
+      "index": 68,
+      "label": "weapon_51",
+      "original": "Shock Grenade",
+      "translation": "Granada de Choque"
+    },
+    {
+      "index": 69,
+      "label": "weapon_52",
+      "original": "B.O.W. Decoy",
+      "translation": "Isca de B.O.W."
+    },
+    {
+      "index": 70,
+      "label": "weapon_53",
+      "original": "Pulse Grenade",
+      "translation": "Granada de Pulso"
+    },
+    {
+      "index": 71,
+      "label": "weapon_63",
+      "original": "Supply Scanner",
+      "translation": "Scanner de Suprimentos"
+    },
+    {
+      "index": 72,
+      "label": "weapon_70",
+      "original": "Pale Rider",
+      "translation": "Pale Rider"
+    },
+    {
+      "index": 73,
+      "label": "weapon_71",
+      "original": "High Roller",
+      "translation": "High Roller"
+    },
+    {
+      "index": 74,
+      "label": "weapon_72",
+      "original": "Drake",
+      "translation": "Drake"
+    },
+    {
+      "index": 75,
+      "label": "weapon_73",
+      "original": "Muramasa",
+      "translation": "Muramasa"
+    },
+    {
+      "index": 76,
+      "label": "weapon_74",
+      "original": "Samurai Edge",
+      "translation": "Samurai Edge"
+    },
+    {
+      "index": 77,
+      "label": "weapon_75",
+      "original": "Infinite Rocket Launcher",
+      "translation": "Lança-Foguetes Infinito"
+    },
+    {
+      "index": 78,
+      "label": "weapon_77",
+      "original": "Supply Scanner",
+      "translation": "Scanner de Suprimentos"
+    },
+    {
+      "index": 79,
+      "label": "weapon_00_another",
+      "original": "HANDGUN - M92F",
+      "translation": "PISTOLA - M92F"
+    },
+    {
+      "index": 80,
+      "label": "weapon_01_another",
+      "original": "HANDGUN - GOVERNMENT",
+      "translation": "PISTOLA - GOVERNMENT"
+    },
+    {
+      "index": 81,
+      "label": "weapon_04_another",
+      "original": "HANDGUN - G18",
+      "translation": "PISTOLA - G18"
+    },
+    {
+      "index": 82,
+      "label": "weapon_06_another",
+      "original": "HANDGUN - PC356",
+      "translation": "PISTOLA - PC356"
+    },
+    {
+      "index": 83,
+      "label": "weapon_08_another",
+      "original": "MAGNUM - PYTHON",
+      "translation": "MAGNUM - PYTHON"
+    },
+    {
+      "index": 84,
+      "label": "weapon_09_another",
+      "original": "MAGNUM - L. HAWK",
+      "translation": "MAGNUM - L. HAWK"
+    },
+    {
+      "index": 85,
+      "label": "weapon_12_another",
+      "original": "MACHINE GUN - MP5",
+      "translation": "METRALHADORA - MP5"
+    },
+    {
+      "index": 86,
+      "label": "weapon_13_another",
+      "original": "MACHINE GUN - P-90",
+      "translation": "METRALHADORA - P-90"
+    },
+    {
+      "index": 87,
+      "label": "weapon_14_another",
+      "original": "MACHINE GUN - AUG",
+      "translation": "METRALHADORA - AUG"
+    },
+    {
+      "index": 88,
+      "label": "weapon_15_another",
+      "original": "MACHINE GUN - G36",
+      "translation": "METRALHADORA - G36"
+    },
+    {
+      "index": 89,
+      "label": "weapon_18_another",
+      "original": "SHOTGUN - WINDHAM",
+      "translation": "ESCOPETA - WINDHAM"
+    },
+    {
+      "index": 90,
+      "label": "weapon_19_another",
+      "original": "SHOTGUN - M3",
+      "translation": "ESCOPETA - M3"
+    },
+    {
+      "index": 91,
+      "label": "weapon_20_another",
+      "original": "SHOTGUN - HYDRA",
+      "translation": "ESCOPETA - HYDRA"
+    },
+    {
+      "index": 92,
+      "label": "weapon_23_another",
+      "original": "RIFLE - M40A1",
+      "translation": "RIFLE - M40A1"
+    },
+    {
+      "index": 93,
+      "label": "weapon_24_another",
+      "original": "RIFLE - PSG1",
+      "translation": "RIFLE - PSG1"
+    },
+    {
+      "index": 94,
+      "label": "weapon_27_another",
+      "original": "ROCKET LAUNCHER",
+      "translation": "LANÇA-FOGUETES"
+    },
+    {
+      "index": 95,
+      "label": "weapon_30_another",
+      "original": "KNIFE",
+      "translation": "FACA"
+    },
+    {
+      "index": 96,
+      "label": "weapon_31_another",
+      "original": "KNIFE",
+      "translation": "FACA"
+    },
+    {
+      "index": 97,
+      "label": "weapon_32_another",
+      "original": "HATCHET",
+      "translation": "MACHADINHA"
+    },
+    {
+      "index": 98,
+      "label": "weapon_33_another",
+      "original": "MACHETE",
+      "translation": "FACÃO"
+    },
+    {
+      "index": 99,
+      "label": "weapon_50_another",
+      "original": "HAND GRENADE",
+      "translation": "GRANADA DE MÃO"
+    },
+    {
+      "index": 100,
+      "label": "weapon_51_another",
+      "original": "SHOCK GRENADE",
+      "translation": "GRANADA DE CHOQUE"
+    },
+    {
+      "index": 101,
+      "label": "weapon_52_another",
+      "original": "B.O.W. DECOY",
+      "translation": "ISCA DE B.O.W."
+    },
+    {
+      "index": 102,
+      "label": "weapon_53_another",
+      "original": "PULSE GRENADE",
+      "translation": "GRANADA DE PULSO"
+    },
+    {
+      "index": 103,
+      "label": "weapon_63_another",
+      "original": "BMU-810 GENESIS",
+      "translation": "BMU-810 GENESIS"
+    },
+    {
+      "index": 104,
+      "label": "weapon_70_another",
+      "original": "PALE RIDER",
+      "translation": "PALE RIDER"
+    },
+    {
+      "index": 105,
+      "label": "weapon_71_another",
+      "original": "HIGH ROLLER",
+      "translation": "HIGH ROLLER"
+    },
+    {
+      "index": 106,
+      "label": "weapon_72_another",
+      "original": "DRAKE",
+      "translation": "DRAKE"
+    },
+    {
+      "index": 107,
+      "label": "weapon_73_another",
+      "original": "MURAMASA",
+      "translation": "MURAMASA"
+    },
+    {
+      "index": 108,
+      "label": "weapon_74_another",
+      "original": "SAMURAI EDGE",
+      "translation": "SAMURAI EDGE"
+    },
+    {
+      "index": 109,
+      "label": "weapon_75_another",
+      "original": "INFINITE ROCKET LAUNCHER",
+      "translation": "LANÇA-FOGUETES INFINITO"
+    },
+    {
+      "index": 110,
+      "label": "weapon_76_another",
+      "original": "MINIGUN",
+      "translation": "MINIGUN"
+    },
+    {
+      "index": 111,
+      "label": "weapon_27_txt",
+      "original": "A powerful rocket launcher.\r\nThe fire once and throw away type.",
+      "translation": "Um lança-foguetes poderoso.\r\nDo tipo descartável de disparo único."
+    },
+    {
+      "index": 112,
+      "label": "weapon_30_txt",
+      "original": "A multi-purpose knife with\r\ntitanium coating.",
+      "translation": "Uma faca multiuso com\r\nrevestimento de titânio."
+    },
+    {
+      "index": 113,
+      "label": "weapon_31_txt",
+      "original": "Standard BSAA survival knife.",
+      "translation": "Faca de sobrevivência padrão da BSAA."
+    },
+    {
+      "index": 114,
+      "label": "weapon_32_txt",
+      "original": "A small and uniquely shaped work\r\nhatchet used for general hacking.",
+      "translation": "Uma pequena machadinha de formato\r\núnico usada para cortes em geral."
+    },
+    {
+      "index": 115,
+      "label": "weapon_33_txt",
+      "original": "A dagger with a unique curved shape.",
+      "translation": "Uma adaga com formato curvo\r\ncaracterístico."
+    },
+    {
+      "index": 116,
+      "label": "weapon_50_txt",
+      "original": "A destructive hand-thrown explosive.\r\nWorks well on clusters of enemies.",
+      "translation": "Um explosivo destrutivo de arremesso.\r\nEficaz contra grupos de inimigos."
+    },
+    {
+      "index": 117,
+      "label": "weapon_51_txt",
+      "original": "A hand grenade that releases\r\na high-voltage electric shock.",
+      "translation": "Uma granada de mão que libera\r\numa descarga elétrica de alta voltagem."
+    },
+    {
+      "index": 118,
+      "label": "weapon_52_txt",
+      "original": "A timer based explosive that attracts\r\ncreatures by using high frequencies.",
+      "translation": "Um explosivo temporizado que atrai\r\ncriaturas usando altas frequências."
+    },
+    {
+      "index": 119,
+      "label": "weapon_53_txt",
+      "original": "Delivers a powerful high frequency\r\npulse, causing temporary paralysis.",
+      "translation": "Libera um poderoso pulso de alta\r\nfrequência, causando paralisia temporária."
+    },
+    {
+      "index": 120,
+      "label": "weapon_63_txt",
+      "original": "Analyzes viruses and creates\r\nvaccines. Can also find hidden items.",
+      "translation": "Analisa vírus e cria vacinas.\r\nTambém pode encontrar itens ocultos."
+    },
+    {
+      "index": 121,
+      "label": "weapon_75_txt",
+      "original": "Fires powerful rockets and never\r\nneeds to be reloaded.",
+      "translation": "Dispara foguetes poderosos e nunca\r\nprecisa ser recarregado."
+    },
+    {
+      "index": 122,
+      "label": "item_00",
+      "original": "Green Herb",
+      "translation": "Erva Verde"
+    },
+    {
+      "index": 123,
+      "label": "item_10",
+      "original": "Handgun Ammo",
+      "translation": "Munição de Pistola"
+    },
+    {
+      "index": 124,
+      "label": "item_11",
+      "original": "Magnum Ammo",
+      "translation": "Munição de Magnum"
+    },
+    {
+      "index": 125,
+      "label": "item_12",
+      "original": "Machine Gun Ammo",
+      "translation": "Munição de Metralhadora"
+    },
+    {
+      "index": 126,
+      "label": "item_13",
+      "original": "Shotgun Shells",
+      "translation": "Cartuchos de Escopeta"
+    },
+    {
+      "index": 127,
+      "label": "item_14",
+      "original": "Rifle Ammo",
+      "translation": "Munição de Rifle"
+    },
+    {
+      "index": 128,
+      "label": "item_32",
+      "original": "Upper Interior Map",
+      "translation": "Mapa do Interior Superior"
+    },
+    {
+      "index": 129,
+      "label": "item_33",
+      "original": "Lower Interior Map",
+      "translation": "Mapa do Interior Inferior"
+    },
+    {
+      "index": 130,
+      "label": "item_34",
+      "original": "Laboratory Map",
+      "translation": "Mapa do Laboratório"
+    },
+    {
+      "index": 131,
+      "label": "item_35",
+      "original": "Ship Interior Map",
+      "translation": "Mapa do Interior do Navio"
+    },
+    {
+      "index": 132,
+      "label": "item_50",
+      "original": "Custom Parts",
+      "translation": "Peças Personalizadas"
+    },
+    {
+      "index": 133,
+      "label": "item_52",
+      "original": "Illegal Custom Parts",
+      "translation": "Peças Personalizadas Ilegais"
+    },
+    {
+      "index": 134,
+      "label": "item_53",
+      "original": "Weapon Case",
+      "translation": "Maleta de Arma"
+    },
+    {
+      "index": 135,
+      "label": "item_54",
+      "original": "Handgun Ammo Case",
+      "translation": "Maleta de Munição de Pistola"
+    },
+    {
+      "index": 136,
+      "label": "item_55",
+      "original": "Magnum Ammo Case",
+      "translation": "Maleta de Munição de Magnum"
+    },
+    {
+      "index": 137,
+      "label": "item_56",
+      "original": "Machine Gun Ammo Case",
+      "translation": "Maleta de Munição de Metralhadora"
+    },
+    {
+      "index": 138,
+      "label": "item_57",
+      "original": "Shotgun Ammo Case",
+      "translation": "Maleta de Munição de Escopeta"
+    },
+    {
+      "index": 139,
+      "label": "item_58",
+      "original": "Rifle Ammo Case",
+      "translation": "Maleta de Munição de Rifle"
+    },
+    {
+      "index": 140,
+      "label": "item_00_txt",
+      "original": "A ground down medicinal plant.\r\nRelieves fatigue and heals wounds.",
+      "translation": "Uma planta medicinal moída.\r\nAlivia a fadiga e cura ferimentos."
+    },
+    {
+      "index": 141,
+      "label": "item_10_txt",
+      "original": "Ammo for Handgun.",
+      "translation": "Munição para Pistola."
+    },
+    {
+      "index": 142,
+      "label": "item_11_txt",
+      "original": "Ammo for Magnum.",
+      "translation": "Munição para Magnum."
+    },
+    {
+      "index": 143,
+      "label": "item_12_txt",
+      "original": "Ammo for Submachine Gun and\r\nAssault Rifle.",
+      "translation": "Munição para Submetralhadora e\r\nRifle de Assalto."
+    },
+    {
+      "index": 144,
+      "label": "item_13_txt",
+      "original": "Ammo for Shotgun.",
+      "translation": "Munição para Escopeta."
+    },
+    {
+      "index": 145,
+      "label": "item_14_txt",
+      "original": "Ammo for Rifle.",
+      "translation": "Munição para Rifle."
+    },
+    {
+      "index": 146,
+      "label": "item_32_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 147,
+      "label": "item_33_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 148,
+      "label": "item_34_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 149,
+      "label": "item_35_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 150,
+      "label": "item_50_txt",
+      "original": "Case containing parts for\r\nfirearm customization.",
+      "translation": "Maleta contendo peças para\r\npersonalização de armas de fogo."
+    },
+    {
+      "index": 151,
+      "label": "item_52_txt",
+      "original": "Rare case containing strong\r\nparts for firearm customization.",
+      "translation": "Maleta rara contendo peças fortes para\r\npersonalização de armas de fogo."
+    },
+    {
+      "index": 152,
+      "label": "item_53_txt",
+      "original": "A case for firearms.",
+      "translation": "Uma maleta para armas de fogo."
+    },
+    {
+      "index": 153,
+      "label": "key_item_00",
+      "original": "Crew Quarters Area Key",
+      "translation": "Chave da Área da Tripulação"
+    },
+    {
+      "index": 154,
+      "label": "key_item_01",
+      "original": "Screwdriver",
+      "translation": "Chave de Fenda"
+    },
+    {
+      "index": 155,
+      "label": "key_item_02",
+      "original": "Helm Key",
+      "translation": "Chave do Timão"
+    },
+    {
+      "index": 156,
+      "label": "key_item_03",
+      "original": "Lifebuoy Key",
+      "translation": "Chave da Boia Salva-Vidas"
+    },
+    {
+      "index": 157,
+      "label": "key_item_04",
+      "original": "Iron Anchor Key",
+      "translation": "Chave da Âncora de Ferro"
+    },
+    {
+      "index": 158,
+      "label": "key_item_05",
+      "original": "Lift Key",
+      "translation": "Chave do Elevador"
+    },
+    {
+      "index": 159,
+      "label": "key_item_08",
+      "original": "Coin",
+      "translation": "Ficha"
+    },
+    {
+      "index": 160,
+      "label": "key_item_11",
+      "original": "Restart Key",
+      "translation": "Chave de Reinício"
+    },
+    {
+      "index": 161,
+      "label": "key_item_12",
+      "original": "Security Token",
+      "translation": "Token de Segurança"
+    },
+    {
+      "index": 162,
+      "label": "key_item_13",
+      "original": "Pipe",
+      "translation": "Cano"
+    },
+    {
+      "index": 163,
+      "label": "key_item_14",
+      "original": "Veltro Key Card",
+      "translation": "Cartão-Chave da Veltro"
+    },
+    {
+      "index": 164,
+      "label": "key_item_21",
+      "original": "USB Flash Drive",
+      "translation": "Pen Drive USB"
+    },
+    {
+      "index": 165,
+      "label": "key_item_23",
+      "original": "Tourniquet",
+      "translation": "Torniquete"
+    },
+    {
+      "index": 166,
+      "label": "key_item_24",
+      "original": "Cog",
+      "translation": "Engrenagem"
+    },
+    {
+      "index": 167,
+      "label": "key_item_26",
+      "original": "Crest",
+      "translation": "Brasão"
+    },
+    {
+      "index": 168,
+      "label": "key_item_29",
+      "original": "Trident Key",
+      "translation": "Chave do Tridente"
+    },
+    {
+      "index": 169,
+      "label": "key_item_30",
+      "original": "Play Manual",
+      "translation": "Manual de Jogo"
+    },
+    {
+      "index": 170,
+      "label": "key_item_31",
+      "original": "Genesis Manual",
+      "translation": "Manual do Genesis"
+    },
+    {
+      "index": 171,
+      "label": "key_item_32",
+      "original": "Bundle of Coins",
+      "translation": "Maço de Fichas"
+    },
+    {
+      "index": 172,
+      "label": "key_item_70",
+      "original": "Voice Recorder",
+      "translation": "Gravador de Voz"
+    },
+    {
+      "index": 173,
+      "label": "key_item_71",
+      "original": "Norman's PDA",
+      "translation": "PDA de Norman"
+    },
+    {
+      "index": 174,
+      "label": "key_item_72",
+      "original": "Infiltration Equipment",
+      "translation": "Equipamento de Infiltração"
+    },
+    {
+      "index": 175,
+      "label": "key_item_73",
+      "original": "Flight Plan",
+      "translation": "Plano de Voo"
+    },
+    {
+      "index": 176,
+      "label": "key_item_74",
+      "original": "Old Key",
+      "translation": "Chave Antiga"
+    },
+    {
+      "index": 177,
+      "label": "key_item_75",
+      "original": "Touch Control Manual",
+      "translation": "Manual da Tela Tátil"
+    },
+    {
+      "index": 178,
+      "label": "key_item_76",
+      "original": "Authentication Code",
+      "translation": "Código de Autenticação"
+    },
+    {
+      "index": 179,
+      "label": "key_item_77",
+      "original": "Prototype Vaccine",
+      "translation": "Vacina Protótipo"
+    },
+    {
+      "index": 180,
+      "label": "key_item_00_txt",
+      "original": "Key used in the crew quarters area.",
+      "translation": "Chave usada na área da tripulação."
+    },
+    {
+      "index": 181,
+      "label": "key_item_01_txt",
+      "original": "A Phillips-head screwdriver.",
+      "translation": "Uma chave Phillips."
+    },
+    {
+      "index": 182,
+      "label": "key_item_02_txt",
+      "original": "Key with a helm shaped ornament\r\nattached.",
+      "translation": "Chave com um ornamento em\r\nformato de timão."
+    },
+    {
+      "index": 183,
+      "label": "key_item_03_txt",
+      "original": "Key with a lifebuoy shaped ornament\r\nattached.",
+      "translation": "Chave com um ornamento em\r\nformato de boia salva-vidas."
+    },
+    {
+      "index": 184,
+      "label": "key_item_04_txt",
+      "original": "Key with an anchor shaped ornament\r\nattached.",
+      "translation": "Chave com um ornamento em\r\nformato de âncora."
+    },
+    {
+      "index": 185,
+      "label": "key_item_05_txt",
+      "original": "Starter key for a freight lift.",
+      "translation": "Chave de partida para um elevador de carga."
+    },
+    {
+      "index": 186,
+      "label": "key_item_08_txt",
+      "original": "Coin used in a casino.",
+      "translation": "Ficha usada em um cassino."
+    },
+    {
+      "index": 187,
+      "label": "key_item_11_txt",
+      "original": "Key for restarting the power.",
+      "translation": "Chave para reiniciar a energia."
+    },
+    {
+      "index": 188,
+      "label": "key_item_12_txt",
+      "original": "A USB dongle needed for computer\r\nauthentication.",
+      "translation": "Um dongle USB necessário para\r\nautenticação no computador."
+    },
+    {
+      "index": 189,
+      "label": "key_item_13_txt",
+      "original": "Stainless steel pipe.",
+      "translation": "Cano de aço inoxidável."
+    },
+    {
+      "index": 190,
+      "label": "key_item_14_txt",
+      "original": "A key card terrorists were using.",
+      "translation": "Um cartão-chave que os terroristas usavam."
+    },
+    {
+      "index": 191,
+      "label": "key_item_21_txt",
+      "original": "A 4 gigabyte flash drive.",
+      "translation": "Um pen drive de 4 gigabytes."
+    },
+    {
+      "index": 192,
+      "label": "key_item_23_txt",
+      "original": "Tourniquet used for first-aid\r\ntreatment on external wounds.",
+      "translation": "Torniquete usado em primeiros socorros\r\npara ferimentos externos."
+    },
+    {
+      "index": 193,
+      "label": "key_item_24_txt",
+      "original": "A gear with a wide diameter.",
+      "translation": "Uma engrenagem de grande diâmetro."
+    },
+    {
+      "index": 194,
+      "label": "key_item_26_txt",
+      "original": "A beautiful sailboat relief shield\r\ndecoration.",
+      "translation": "Um belo escudo decorativo com\r\nrelevo de um veleiro."
+    },
+    {
+      "index": 195,
+      "label": "key_item_29_txt",
+      "original": "Key with a three-pronged spear shaped\r\nornament attached.",
+      "translation": "Chave com um ornamento em formato\r\nde lança de três pontas."
+    },
+    {
+      "index": 196,
+      "label": "key_item_30_txt",
+      "original": "Basic manual for the game.",
+      "translation": "Manual básico do jogo."
+    },
+    {
+      "index": 197,
+      "label": "key_item_31_txt",
+      "original": "Genesis operation manual.",
+      "translation": "Manual de operação do Genesis."
+    },
+    {
+      "index": 198,
+      "label": "key_item_32_txt",
+      "original": "A large amount of coins used in\r\na casino.",
+      "translation": "Uma grande quantidade de fichas\r\nusadas em um cassino."
+    },
+    {
+      "index": 199,
+      "label": "key_item_70_txt",
+      "original": "A recorder that a FBC operative\r\nwas carrying.",
+      "translation": "Um gravador que um agente da FBC\r\nestava carregando."
+    },
+    {
+      "index": 200,
+      "label": "key_item_71_txt",
+      "original": "A PDA containing video evidence.",
+      "translation": "Um PDA contendo evidências em vídeo."
+    },
+    {
+      "index": 201,
+      "label": "key_item_72_txt",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 202,
+      "label": "key_item_73_txt",
+      "original": "The flight plan for a cargo plane.",
+      "translation": "O plano de voo de um avião cargueiro."
+    },
+    {
+      "index": 203,
+      "label": "key_item_74_txt",
+      "original": "Key for opening a golden lock.\r\nBreaks after one use.",
+      "translation": "Chave para abrir uma fechadura dourada.\r\nQuebra após um único uso."
+    },
+    {
+      "index": 204,
+      "label": "key_item_75_txt",
+      "original": "Touch Screen manual",
+      "translation": "Manual da Tela Tátil"
+    },
+    {
+      "index": 205,
+      "label": "key_item_76_txt",
+      "original": "USB flash drive containing passcode\r\nfor laboratory security system.",
+      "translation": "Pen drive USB contendo a senha para\r\no sistema de segurança do laboratório."
+    },
+    {
+      "index": 206,
+      "label": "key_item_77_txt",
+      "original": "The vaccine for the T-Abyss virus.\r\nRequires special equipment to use.",
+      "translation": "A vacina para o vírus T-Abyss.\r\nRequer equipamento especial para uso."
+    },
+    {
+      "index": 207,
+      "label": "WeaponGet01",
+      "original": "Picked up <COL 00FF00FF><WEAP 0></COL>.",
+      "translation": "Pegou <COL 00FF00FF><WEAP 0></COL>."
+    },
+    {
+      "index": 208,
+      "label": "WeaponGet02",
+      "original": "Picked up <COL 00FF00FF><WEAP> <LV><NUM></COL>.",
+      "translation": "Pegou <COL 00FF00FF><WEAP> <LV><NUM></COL>."
+    },
+    {
+      "index": 209,
+      "label": "PartsGet01",
+      "original": "Picked up\r\nCustom Parts <COL 00FF00FF><PART></COL>.",
+      "translation": "Pegou\r\nPeças Personalizadas <COL 00FF00FF><PART></COL>."
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "file": "ep11_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "b2_022_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1b2000 VE>This place won't last much longer.",
+      "translation": "<TKST><FROM JESSICA><VOIC 1b2000 VE>Este lugar não vai durar muito mais."
+    },
+    {
+      "index": 2,
+      "label": "b2_022_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 1b2010 VE>Right. We should get \r\nto the command room.",
+      "translation": "<TKED><FROM PARKER><VOIC 1b2010 VE>Certo. Temos que ir\r\npara a sala de comando."
+    },
+    {
+      "index": 3,
+      "label": "b2_028_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1b2040 VE>Commissioner Lansdale was right.",
+      "translation": "<TKST><FROM JESSICA><VOIC 1b2040 VE>O Comissário Lansdale tinha razão."
+    },
+    {
+      "index": 4,
+      "label": "b2_028_0_01",
+      "original": "<FROM PARKER><VOIC 1b2050 VE>Yeah, the boss has pushed for an \r\nexpansion of the FBC's purview.<PAGE>\r\n<FROM PARKER><VOIC 1b2051 VE> This is just the kind of thing \r\nhe was warning the world about.",
+      "translation": "<FROM PARKER><VOIC 1b2050 VE>É, o chefe pressionou pela\r\nexpansão da jurisdição da FBC.<PAGE>\r\n<FROM PARKER><VOIC 1b2051 VE>É exatamente contra esse tipo de coisa\r\nque ele vinha alertando o mundo."
+    },
+    {
+      "index": 5,
+      "label": "b2_028_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "b2_028_0_03",
+      "original": "<FROM JESSICA><VOIC 1b2060 VE>And this incident will bring \r\nthe crisis to the limelight. <PAGE>\r\n<FROM JESSICA><VOIC 1b2061 VE>It could be good PR, really.",
+      "translation": "<FROM JESSICA><VOIC 1b2060 VE>E esse incidente vai colocar\r\na crise sob os holofotes.<PAGE>\r\n<FROM JESSICA><VOIC 1b2061 VE>Pode até ser uma boa publicidade, na verdade."
+    },
+    {
+      "index": 7,
+      "label": "b2_028_0_04",
+      "original": "<TKED><FROM PARKER><VOIC 1b2070 VE>Yeah. Maybe the international community \r\nwill finally get the message.<PAGE>\r\n<FROM PARKER><VOIC 1b2071 VE> The FBC has a lot of growing to do.",
+      "translation": "<TKED><FROM PARKER><VOIC 1b2070 VE>É. Talvez a comunidade internacional\r\nfinalmente entenda o recado.<PAGE>\r\n<FROM PARKER><VOIC 1b2071 VE>A FBC ainda tem muito o que crescer."
+    },
+    {
+      "index": 8,
+      "label": "b2_030_0_00",
+      "original": "<TKED><FROM RAYMOND><NVIC 1b2080 VE>",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "b2_030_0_01",
+      "original": "<TKST><FROM RAYMOND><VOIC 1b2090 VE>",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "b2_030_0_02",
+      "original": "<FROM RAYMOND><VOIC 1b20a0 VE>Damn!",
+      "translation": "<FROM RAYMOND><VOIC 1b20a0 VE>Droga!"
+    },
+    {
+      "index": 11,
+      "label": "b2_030_0_03",
+      "original": "<FROM RAYMOND><VOIC 1b20b0 VE>Damn these things...!",
+      "translation": "<FROM RAYMOND><VOIC 1b20b0 VE>Malditas criaturas...!"
+    },
+    {
+      "index": 12,
+      "label": "b2_038_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "b2_038_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "b2_038_1_00",
+      "original": "<TKST><FROM PARKER><VOIC 1b2190 VE>Raymond!",
+      "translation": "<TKST><FROM PARKER><VOIC 1b2190 VE>Raymond!"
+    },
+    {
+      "index": 15,
+      "label": "b2_038_1_01",
+      "original": "<FROM PARKER><VOIC 1b2110 VE>Jessica, help him!",
+      "translation": "<FROM PARKER><VOIC 1b2110 VE>Jessica, ajude ele!"
+    },
+    {
+      "index": 16,
+      "label": "b2_038_1_02",
+      "original": "<TKED><FROM JESSICA><VOIC 1b2120 VE>Roger.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b2120 VE>Entendido."
+    },
+    {
+      "index": 17,
+      "label": "dummy_02_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1b2130 VE>There's no end to these things.",
+      "translation": "<TKST><FROM JESSICA><VOIC 1b2130 VE>Essas coisas não têm fim!"
+    },
+    {
+      "index": 18,
+      "label": "dummy_02_01",
+      "original": "<TKED><FROM PARKER><VOIC 1b2140 VE>If we want to help the Cadet, \r\nwe have to get rid of them.",
+      "translation": "<TKED><FROM PARKER><VOIC 1b2140 VE>Se quisermos ajudar o Cadete,\r\ntemos que acabar com elas."
+    },
+    {
+      "index": 19,
+      "label": "dummy_03_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1b2150 VE>I think that's the last of them.",
+      "translation": "<TKST><FROM JESSICA><VOIC 1b2150 VE>Acho que era o último."
+    },
+    {
+      "index": 20,
+      "label": "dummy_03_01",
+      "original": "<FROM JESSICA><VOIC 1b2160 VE>Hey, Cadet! Are you OK?",
+      "translation": "<FROM JESSICA><VOIC 1b2160 VE>Ei, Cadete! Você está bem?"
+    },
+    {
+      "index": 21,
+      "label": "dummy_03_02",
+      "original": "<FROM RAYMOND><VOIC 1b2170 VE>It's okay. I'll be fine...",
+      "translation": "<FROM RAYMOND><VOIC 1b2170 VE>Está tudo bem. Vou ficar bem..."
+    },
+    {
+      "index": 22,
+      "label": "dummy_03_03",
+      "original": "<TKED><FROM JESSICA><VOIC 1b2180 VE>You're hurt bad. \r\nDon't try to act tough.<PAGE>\r\n<FROM JESSICA><VOIC 1b2181 VE>All right, somebody lend \r\nhim a shoulder. Parker?",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b2180 VE>Você está bem ferido.\r\nNão tente bancar o durão.<PAGE>\r\n<FROM JESSICA><VOIC 1b2181 VE>Certo, alguém dê um apoio\r\npara ele. Parker?"
+    },
+    {
+      "index": 23,
+      "label": "dummy_03_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "b2_03c_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1b21a0 VE>HQ has told you to leave.",
+      "translation": "<TKST><FROM PARKER><VOIC 1b21a0 VE>O QG mandou você recuar."
+    },
+    {
+      "index": 25,
+      "label": "b2_03c_0_01",
+      "original": "<FROM RAYMOND><VOIC 1b21b0 VE>...But I can still...fight...",
+      "translation": "<FROM RAYMOND><VOIC 1b21b0 VE>...Mas eu ainda posso... lutar..."
+    },
+    {
+      "index": 26,
+      "label": "b2_03c_0_02",
+      "original": "<TKED><FROM PARKER><VOIC 1b21c0 VE>You are not convincing me. \r\nC'mon, grab on.",
+      "translation": "<TKED><FROM PARKER><VOIC 1b21c0 VE>Você não me convence.\r\nVamos, apoie-se em mim."
+    },
+    {
+      "index": 27,
+      "label": "b2_048_0_00",
+      "original": "<TKST><FROM RAYMOND><VOIC 1b2200 VE>We can't pull out yet. \r\nThere are civilians out there. <PAGE>\r\n<FROM RAYMOND><VOIC 1b2201 VE>We have to do something...",
+      "translation": "<TKST><FROM RAYMOND><VOIC 1b2200 VE>Não podemos recuar ainda.\r\nHá civis lá fora.<PAGE>\r\n<FROM RAYMOND><VOIC 1b2201 VE>Temos que fazer alguma coisa..."
+    },
+    {
+      "index": 28,
+      "label": "b2_048_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 1b2210 VE>We're heavily outnumbered...\r\nWe have to regroup.",
+      "translation": "<TKED><FROM PARKER><VOIC 1b2210 VE>Estamos em grande desvantagem...\r\nPrecisamos nos reagrupar."
+    },
+    {
+      "index": 29,
+      "label": "b2_04c_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1b2220 VE>Damn, more of them!",
+      "translation": "<TKST><FROM PARKER><VOIC 1b2220 VE>Droga, mais deles!"
+    },
+    {
+      "index": 30,
+      "label": "b2_04c_0_01",
+      "original": "<FROM RAYMOND><VOIC 1b2230 VE>It's alright... I can buy you \r\nsome time... Go on without me.",
+      "translation": "<FROM RAYMOND><VOIC 1b2230 VE>Tudo bem... Eu posso ganhar\r\num pouco de tempo... Vão sem mim."
+    },
+    {
+      "index": 31,
+      "label": "b2_04c_0_02",
+      "original": "<TKED><FROM PARKER><VOIC 1b2240 VE>You're too young to play hero. Earn some\r\nstripes before you get yourself killed.",
+      "translation": "<TKED><FROM PARKER><VOIC 1b2240 VE>Você é jovem demais para bancar o herói.\r\nConquiste suas divisas antes de se matar."
+    },
+    {
+      "index": 32,
+      "label": "b2_050_0_00",
+      "original": "<TKST><FROM RAYMOND><VOIC 1b2250 VE>How did they pull this off \r\nwith just a few dozen men...<PAGE>\r\n<FROM RAYMOND><VOIC 1b2251 VE>Who armed them? And the B.O.W.s...",
+      "translation": "<TKST><FROM RAYMOND><VOIC 1b2250 VE>Como eles conseguiram fazer isso\r\ncom apenas algumas dúzias de homens...<PAGE>\r\n<FROM RAYMOND><VOIC 1b2251 VE>Quem os armou? E as B.O.W.s..."
+    },
+    {
+      "index": 33,
+      "label": "b2_050_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 34,
+      "label": "b2_050_0_02",
+      "original": "<TKED><FROM RAYMOND><VOIC 1b2270 VE>These terrorists...must be \r\nbrought to justice... Blast it!",
+      "translation": "<TKED><FROM RAYMOND><VOIC 1b2270 VE>Esses terroristas... precisam ser\r\nlevados à justiça... Droga!"
+    },
+    {
+      "index": 35,
+      "label": "b2_054_0_00",
+      "original": "<TKST><FROM RAYMOND><VOIC 1b2280 VE>",
+      "translation": ""
+    },
+    {
+      "index": 36,
+      "label": "b2_054_0_01",
+      "original": "<FROM PARKER><VOIC 1b22a0 VE>Not good. Your losing blood.",
+      "translation": "<FROM PARKER><VOIC 1b22a0 VE>Nada bom. Você está perdendo sangue."
+    },
+    {
+      "index": 37,
+      "label": "b2_054_0_02",
+      "original": "<TKED><FROM JESSICA><VOIC 1b21d0 VE>It's too dangerous to move him. \r\nHe needs immediate first aid.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b21d0 VE>É perigoso demais movê-lo.\r\nEle precisa de primeiros socorros já."
+    },
+    {
+      "index": 38,
+      "label": "b2_058_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "b2_058_0_01",
+      "original": "<FROM JESSICA><VOIC 1b22c0 VE>The med unit's on the fourth floor. We \r\nmight find something to bandage him up.",
+      "translation": "<FROM JESSICA><VOIC 1b22c0 VE>A enfermaria fica no quarto andar. Talvez\r\na gente ache algo para enfaixá-lo."
+    },
+    {
+      "index": 40,
+      "label": "b2_058_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "b2_058_0_03",
+      "original": "<FROM PARKER><VOIC 1b22e0 VE>We'll be back, Cadet. \r\nDon't go anywhere.",
+      "translation": "<FROM PARKER><VOIC 1b22e0 VE>Já voltamos, Cadete.\r\nNão saia daqui."
+    },
+    {
+      "index": 42,
+      "label": "b2_058_0_04",
+      "original": "<TKED><FROM JESSICA><VOIC 1b22f0 VE>Everything will OK. Alright, \r\nlet's go, Parker.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b22f0 VE>Tudo vai ficar bem. Certo,\r\nvamos lá, Parker."
+    },
+    {
+      "index": 43,
+      "label": "b2_05f_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1b2310 VE>So, Parker, it's nothing new, but...<PAGE>\r\n<FROM JESSICA><VOIC 1b2311 VE>Aren't you a little hard on the new guy?",
+      "translation": "<TKST><FROM JESSICA><VOIC 1b2310 VE>Então, Parker, não é novidade, mas...<PAGE>\r\n<FROM JESSICA><VOIC 1b2311 VE>Você não é um pouco duro com o novato?"
+    },
+    {
+      "index": 44,
+      "label": "b2_05f_0_01",
+      "original": "<FROM PARKER><VOIC 1b2320 VE>You mean Raymond? <PAGE>\r\n<FROM PARKER><VOIC 1b2321 VE>The only way those guys will grow up \r\nis with a little towel-snapping.",
+      "translation": "<FROM PARKER><VOIC 1b2320 VE>Quer dizer o Raymond?<PAGE>\r\n<FROM PARKER><VOIC 1b2321 VE>O único jeito desses caras amadurecerem\r\né levando um pouco de pressão."
+    },
+    {
+      "index": 45,
+      "label": "b2_05f_0_02",
+      "original": "<TKED><FROM JESSICA><VOIC 1b2330 VE>OK, fine. Guys and \r\nyour little games...",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b2330 VE>Certo, tá bom. Os homens e\r\nsuas brincadeirinhas..."
+    },
+    {
+      "index": 46,
+      "label": "b2_062_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1b2340 VE>Damn, this is endless!",
+      "translation": "<TKST><FROM PARKER><VOIC 1b2340 VE>Droga, isso não acaba!"
+    },
+    {
+      "index": 47,
+      "label": "b2_062_0_01",
+      "original": "<TKED><FROM JESSICA><VOIC 1b2350 VE>This is serious. They'll take \r\nthe command room in no time.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b2350 VE>Isso é sério. Eles vão tomar\r\na sala de comando num instante."
+    },
+    {
+      "index": 48,
+      "label": "b2_064_0_00",
+      "original": "<FROM PARKER><VOIC 1b2360 VE>Here we are. Just what I needed.",
+      "translation": "<FROM PARKER><VOIC 1b2360 VE>Chegamos. Era disso que eu precisava."
+    },
+    {
+      "index": 49,
+      "label": "b2_064_1_00",
+      "original": "<FROM JESSICA><VOIC 1b2370 VE>This should do for the meantime.",
+      "translation": "<FROM JESSICA><VOIC 1b2370 VE>Isso deve servir por enquanto."
+    },
+    {
+      "index": 50,
+      "label": "b2_06a_0_00",
+      "original": "<TKST><FROM RAYMOND TRANSCEIVER><VOIC 1b2380 VE>God... More Hunters...! If you \r\ncan hear me, get back here now!",
+      "translation": "<TKST><FROM RAYMOND TRANSCEIVER><VOIC 1b2380 VE>Meu Deus... Mais Hunters...! Se vocês\r\nestão me ouvindo, voltem para cá agora!"
+    },
+    {
+      "index": 51,
+      "label": "b2_06a_0_01",
+      "original": "<TKED><FROM JESSICA><VOIC 1b2390 VE>Raymond's in trouble! \r\nWe have to go back!",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b2390 VE>Raymond está em apuros!\r\nTemos que voltar!"
+    },
+    {
+      "index": 52,
+      "label": "b2_074_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1b23d0 VE>They just kept coming...!",
+      "translation": "<TKST><FROM PARKER><VOIC 1b23d0 VE>Eles não paravam de vir...!"
+    },
+    {
+      "index": 53,
+      "label": "b2_074_0_01",
+      "original": "<FROM RAYMOND><VOIC 1b23e0 VE>I'm fine, but they might --",
+      "translation": "<FROM RAYMOND><VOIC 1b23e0 VE>Estou bem, mas eles podem --"
+    },
+    {
+      "index": 54,
+      "label": "b2_074_1_00",
+      "original": "<FROM PARKER><VOIC 1b23f0 VE>Hey, you held out good there.",
+      "translation": "<FROM PARKER><VOIC 1b23f0 VE>Ei, você segurou as pontas muito bem."
+    },
+    {
+      "index": 55,
+      "label": "b2_074_1_01",
+      "original": "<TKED><FROM JESSICA><VOIC 1b2400 VE>Just leave the fighting to us. \r\nWe'll show you how it's done.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b2400 VE>Deixe a luta com a gente.\r\nVamos te mostrar como se faz."
+    },
+    {
+      "index": 56,
+      "label": "b2_128_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 57,
+      "label": "b2_077_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1b2410 VE>All right. Safe and sound.",
+      "translation": "<TKST><FROM PARKER><VOIC 1b2410 VE>Tudo bem. São e salvo."
+    },
+    {
+      "index": 58,
+      "label": "b2_077_0_01",
+      "original": "<TKED><FROM JESSICA><VOIC 1b2420 VE>Now we can take care \r\nof our little Cadet.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b2420 VE>Agora podemos cuidar\r\ndo nosso pequeno Cadete."
+    },
+    {
+      "index": 59,
+      "label": "b2_082_1_00",
+      "original": "<FROM PARKER><VOIC 1b2430 VE>Jessica, what's taking you? Hurry up.",
+      "translation": "<FROM PARKER><VOIC 1b2430 VE>Jessica, por que está demorando? Anda logo."
+    },
+    {
+      "index": 60,
+      "label": "b2_082_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 61,
+      "label": "dummy_14_00",
+      "original": "<FROM PARKER><VOIC 1b2540 VE>Where are you, Cadet?",
+      "translation": "<FROM PARKER><VOIC 1b2540 VE>Onde você está, Cadete?"
+    },
+    {
+      "index": 62,
+      "label": "dummy_14_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 63,
+      "label": "b2_085_0_00",
+      "original": "<TKST><FROM RAYMOND><VOIC 1b2470 VE>Something is off.",
+      "translation": "<TKST><FROM RAYMOND><VOIC 1b2470 VE>Tem algo estranho."
+    },
+    {
+      "index": 64,
+      "label": "b2_085_0_01",
+      "original": "<FROM PARKER><VOIC 1b2480 VE>What now?",
+      "translation": "<FROM PARKER><VOIC 1b2480 VE>O que foi agora?"
+    },
+    {
+      "index": 65,
+      "label": "b2_085_0_02",
+      "original": "<FROM RAYMOND><VOIC 1b2490 VE>Think about it. <PAGE>\r\n<FROM RAYMOND><VOIC 1b2491 VE>The delivery and dispatchment \r\nof these B.O.W.s. It's too professional.",
+      "translation": "<FROM RAYMOND><VOIC 1b2490 VE>Pense bem.<PAGE>\r\n<FROM RAYMOND><VOIC 1b2491 VE>O transporte e o envio\r\ndessas B.O.W.s. É profissional demais."
+    },
+    {
+      "index": 66,
+      "label": "b2_085_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "b2_085_0_04",
+      "original": "<FROM RAYMOND><VOIC 1b24b0 VE>And how did they manage to evade \r\nthe FBC's vast intelligence network? <PAGE>\r\n<FROM RAYMOND><VOIC 1b24b1 VE>It just doesn't add up.<PAGE>\r\n<FROM RAYMOND><VOIC 1b24b2 VE>Unless, somebody wanted \r\nthis to happen...",
+      "translation": "<FROM RAYMOND><VOIC 1b24b0 VE>E como eles conseguiram escapar da\r\nvasta rede de inteligência da FBC?<PAGE>\r\n<FROM RAYMOND><VOIC 1b24b1 VE>Simplesmente não faz sentido.<PAGE>\r\n<FROM RAYMOND><VOIC 1b24b2 VE>A menos que alguém quisesse\r\nque isso acontecesse..."
+    },
+    {
+      "index": 68,
+      "label": "b2_085_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "b2_085_0_06",
+      "original": "<FROM PARKER><VOIC 1b24c0 VE>Cadet, you're stepping \r\nout of bounds!",
+      "translation": "<FROM PARKER><VOIC 1b24c0 VE>Cadete, você está passando\r\ndos limites!"
+    },
+    {
+      "index": 70,
+      "label": "b2_085_0_07",
+      "original": "<FROM RAYMOND><VOIC 1b24d0 VE>",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "b2_085_0_08",
+      "original": "<FROM PARKER><VOIC 1b24e0 VE>We're not here to investigate this \r\nthing. We're here to resolve it.",
+      "translation": "<FROM PARKER><VOIC 1b24e0 VE>Não estamos aqui para investigar\r\nisso. Estamos aqui para resolver."
+    },
+    {
+      "index": 72,
+      "label": "b2_085_0_09",
+      "original": "<TKED><FROM RAYMOND><VOIC 1b24f0 VE>...But everything \r\nI've said...it's sound...",
+      "translation": "<TKED><FROM RAYMOND><VOIC 1b24f0 VE>...Mas tudo o que eu\r\ndisse... faz sentido..."
+    },
+    {
+      "index": 73,
+      "label": "b2_085_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 74,
+      "label": "b2_085_0_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 75,
+      "label": "b2_088_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1b2560 VE>For the love of God. \r\nThere's Hunters everywhere!",
+      "translation": "<TKST><FROM JESSICA><VOIC 1b2560 VE>Pelo amor de Deus.\r\nHá Hunters por toda parte!"
+    },
+    {
+      "index": 76,
+      "label": "b2_088_0_01",
+      "original": "<FROM PARKER><VOIC 1b2570 VE>The command room's close by. \r\nJust keep our Cadet alive.",
+      "translation": "<FROM PARKER><VOIC 1b2570 VE>A sala de comando é logo ali.\r\nApenas mantenha o Cadete vivo."
+    },
+    {
+      "index": 77,
+      "label": "b2_088_0_02",
+      "original": "<TKED><FROM JESSICA><VOIC 1b2580 VE>I know you're hurt, \r\nbut try to keep up, Cadet!",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b2580 VE>Sei que está ferido,\r\nmas tente acompanhar, Cadete!"
+    },
+    {
+      "index": 78,
+      "label": "b2_088_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "dummy_06_00",
+      "original": "<FROM PARKER><VOIC 1b25a0 VE>That's the wrong way, Parker.",
+      "translation": "<FROM PARKER><VOIC 1b25a0 VE>É o caminho errado, Parker."
+    },
+    {
+      "index": 80,
+      "label": "dummy_06_01",
+      "original": "<FROM JESSICA><VOIC 1b25b0 VE>Are you trying to \r\nleave me behind or what!?",
+      "translation": "<FROM JESSICA><VOIC 1b25b0 VE>Está tentando me deixar\r\npara trás ou o quê?!"
+    },
+    {
+      "index": 81,
+      "label": "dummy_07_00",
+      "original": "<FROM JESSICA><VOIC 1b25c0 VE>Looks like Raymond got through.",
+      "translation": "<FROM JESSICA><VOIC 1b25c0 VE>Parece que Raymond conseguiu passar."
+    },
+    {
+      "index": 82,
+      "label": "dummy_07_01",
+      "original": "<FROM PARKER><VOIC 1b25d0 VE>And that's the last of \r\nthe Hunters. Let's go.",
+      "translation": "<FROM PARKER><VOIC 1b25d0 VE>E esse era o último dos\r\nHunters. Vamos nessa."
+    },
+    {
+      "index": 83,
+      "label": "b2_08e_0_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1b25f0 VE>That should be the last of the Hunters.",
+      "translation": "<TKST><FROM JESSICA><VOIC 1b25f0 VE>Esse deve ser o último dos Hunters."
+    },
+    {
+      "index": 84,
+      "label": "b2_08e_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 1b2600 VE>I would hope so. \r\nLet's hit the command room.",
+      "translation": "<TKED><FROM PARKER><VOIC 1b2600 VE>Espero que sim.\r\nVamos para a sala de comando."
+    },
+    {
+      "index": 85,
+      "label": "dummy_08_00",
+      "original": "<FROM JESSICA><VOIC 1b2610 VE>You're not thinking of leaving me \r\nhere with this mess, are you?",
+      "translation": "<FROM JESSICA><VOIC 1b2610 VE>Você não está pensando em me deixar\r\naqui com essa bagunça, está?"
+    },
+    {
+      "index": 86,
+      "label": "",
+      "original": "I've gotta get to the command room.",
+      "translation": "Tenho que chegar à sala de comando."
+    },
+    {
+      "index": 87,
+      "label": "dummy_10_00",
+      "original": "<FROM JESSICA><VOIC 1b2450 VE>The fourth floor's this way!",
+      "translation": "<FROM JESSICA><VOIC 1b2450 VE>O quarto andar é por aqui!"
+    },
+    {
+      "index": 88,
+      "label": "dummy_11_00",
+      "original": "<FROM JESSICA><VOIC 1b2460 VE>The med unit should be down here...",
+      "translation": "<FROM JESSICA><VOIC 1b2460 VE>A enfermaria deve ficar aqui embaixo..."
+    },
+    {
+      "index": 89,
+      "label": "",
+      "original": "I can't leave Jessica...",
+      "translation": "Não posso deixar a Jessica para trás..."
+    },
+    {
+      "index": 90,
+      "label": "dummy_01_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1b2020 VE>There's Hunters here too!",
+      "translation": "<TKST><FROM JESSICA><VOIC 1b2020 VE>Há Hunters aqui também!"
+    },
+    {
+      "index": 91,
+      "label": "dummy_01_01",
+      "original": "<TKED><FROM PARKER><VOIC 1b2030 VE>We have to hurry or HQ is done for!",
+      "translation": "<TKED><FROM PARKER><VOIC 1b2030 VE>Temos que nos apressar ou o QG já era!"
+    },
+    {
+      "index": 92,
+      "label": "dummy_04_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 93,
+      "label": "dummy_04_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "dummy_04_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 95,
+      "label": "b2_058_0_05",
+      "original": "<FROM JESSICA><VOIC 1b2300 VE>This way.",
+      "translation": "<FROM JESSICA><VOIC 1b2300 VE>Por aqui."
+    },
+    {
+      "index": 96,
+      "label": "dummy_05_00",
+      "original": "<TKST><FROM PARKER><VOIC 1b23a0 VE>I knew that rookie would \r\nbe a pain in the ass.",
+      "translation": "<TKST><FROM PARKER><VOIC 1b23a0 VE>Eu sabia que aquele novato\r\nia dar trabalho."
+    },
+    {
+      "index": 97,
+      "label": "dummy_05_01",
+      "original": "<TKED><FROM JESSICA><VOIC 1b23b0 VE>Don't take it out on him. \r\nIt's not his fault.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b23b0 VE>Não desconte nele.\r\nNão é culpa dele."
+    },
+    {
+      "index": 98,
+      "label": "b2_06d_0_00",
+      "original": "<TKST><FROM RAYMOND TRANSCEIVER><VOIC 1b23c0 VE>Damn. I'm surrounded! \r\nI don't know if I can--",
+      "translation": "<TKST><FROM RAYMOND TRANSCEIVER><VOIC 1b23c0 VE>Droga. Estou cercado!\r\nNão sei se consigo--"
+    },
+    {
+      "index": 99,
+      "label": "dummy_07_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 100,
+      "label": "dummy_09_00",
+      "original": "<FROM JESSICA><VOIC 1b20c0 VE>Where you going? The command \r\nroom's not that way.",
+      "translation": "<FROM JESSICA><VOIC 1b20c0 VE>Onde está indo? A sala de\r\ncomando não fica para lá."
+    },
+    {
+      "index": 101,
+      "label": "dummy_09_01",
+      "original": "<FROM JESSICA><VOIC 1b20d0 VE>Where the hell are you going!? \r\nThis is no time for games!",
+      "translation": "<FROM JESSICA><VOIC 1b20d0 VE>Onde diabos você está indo?!\r\nNão é hora para brincadeiras!"
+    },
+    {
+      "index": 102,
+      "label": "dummy_09_02",
+      "original": "<FROM JESSICA><VOIC 1b20e0 VE>And where do you think you're \r\ngoing? Just stick with me, OK?",
+      "translation": "<FROM JESSICA><VOIC 1b20e0 VE>E onde você pensa que está\r\nindo? Fique comigo, OK?"
+    },
+    {
+      "index": 103,
+      "label": "dummy_09_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "b2_06d_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 1b2290 VE>Listen to me, Cadet. \r\nYou are not going to die!<PAGE>\r\n<FROM PARKER><VOIC 1b2291 VE>I order you to stay alive! \r\nWe are coming!",
+      "translation": "<TKED><FROM PARKER><VOIC 1b2290 VE>Escute, Cadete.\r\nVocê não vai morrer!<PAGE>\r\n<FROM PARKER><VOIC 1b2291 VE>Eu ordeno que continue vivo!\r\nEstamos chegando!"
+    },
+    {
+      "index": 105,
+      "label": "dummy_12_00",
+      "original": "<FROM RAYMOND><VOIC 1b2260 VE>Shit... I'm no use to anyone...",
+      "translation": "<FROM RAYMOND><VOIC 1b2260 VE>Merda... Não sirvo para nada..."
+    },
+    {
+      "index": 106,
+      "label": "dummy_13_00",
+      "original": "<TKST><FROM JESSICA><VOIC 1b22b0 VE>Think you can move, Cadet?",
+      "translation": "<TKST><FROM JESSICA><VOIC 1b22b0 VE>Acha que consegue se mexer, Cadete?"
+    },
+    {
+      "index": 107,
+      "label": "dummy_13_01",
+      "original": "<TKED><FROM JESSICA><VOIC 1b22d0 VE>I can fend off anything \r\nthat comes our way.",
+      "translation": "<TKED><FROM JESSICA><VOIC 1b22d0 VE>Eu dou conta de qualquer coisa\r\nque vier pelo caminho."
+    },
+    {
+      "index": 108,
+      "label": "dummy_15_00",
+      "original": "<TKST><FROM PARKER><VOIC 1b2620 VE>We'll take care of this. Cadet, \r\nyou find shelter in the command room.",
+      "translation": "<TKST><FROM PARKER><VOIC 1b2620 VE>Nós cuidamos disso. Cadete,\r\nabrigue-se na sala de comando."
+    },
+    {
+      "index": 109,
+      "label": "dummy_15_01",
+      "original": "<TKED><FROM RAYMOND><VOIC 1b2630 VE>Yes, sir. I'm on my way.",
+      "translation": "<TKED><FROM RAYMOND><VOIC 1b2630 VE>Sim, senhor. Estou indo."
+    },
+    {
+      "index": 110,
+      "label": "dummy_16_00",
+      "original": "<FROM JESSICA><VOIC 1b2590 VE>He hasn't made it yet. \r\nGive him some cover!",
+      "translation": "<FROM JESSICA><VOIC 1b2590 VE>Ele ainda não chegou lá.\r\nDê cobertura a ele!"
+    },
+    {
+      "index": 111,
+      "label": "dummy_17_00",
+      "original": "I can't let Raymond force himself\r\nover this.",
+      "translation": "Não posso deixar o Raymond se esforçar\r\ndemais com isso."
+    },
+    {
+      "index": 112,
+      "label": "dummy_18_00",
+      "original": "<TKST><FROM PARKER><VOIC 1b21e0 VE>We should be OK here.",
+      "translation": "<TKST><FROM PARKER><VOIC 1b21e0 VE>Devemos ficar seguros aqui."
+    },
+    {
+      "index": 113,
+      "label": "dummy_18_01",
+      "original": "<FROM RAYMOND><VOIC 1b21f0 VE>",
+      "translation": ""
+    }
+  ]
+}

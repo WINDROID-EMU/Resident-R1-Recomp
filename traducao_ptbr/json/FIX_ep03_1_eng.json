@@ -1,0 +1,71 @@
+{
+  "file": "FIX_ep03_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "31_020_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 2,
+      "label": "31_020_0_01",
+      "original": "Still hurting, Cadet?",
+      "translation": "Ainda machucado, cadete?"
+    },
+    {
+      "index": 3,
+      "label": "31_020_0_02",
+      "original": "No... I can still fight.",
+      "translation": "Não... Ainda posso lutar."
+    },
+    {
+      "index": 4,
+      "label": "31_020_0_03",
+      "original": "That's the spirit.",
+      "translation": "Esse é o espírito."
+    },
+    {
+      "index": 5,
+      "label": "31_020_0_04",
+      "original": "It's over... This city is finished.",
+      "translation": "Acabou... Esta cidade está perdida."
+    },
+    {
+      "index": 6,
+      "label": "31_080_0_00",
+      "original": "It's triggered a chain reaction.",
+      "translation": "Desencadeou uma reação em cadeia."
+    },
+    {
+      "index": 7,
+      "label": "31_080_0_04",
+      "original": "Look, the city.",
+      "translation": "Olhe, a cidade."
+    },
+    {
+      "index": 8,
+      "label": "31_080_0_01",
+      "original": "The city's so bright...",
+      "translation": "A cidade está tão brilhante..."
+    },
+    {
+      "index": 9,
+      "label": "31_080_0_02",
+      "original": "And Terragrigia is...no more.",
+      "translation": "E Terragrigia... já era."
+    },
+    {
+      "index": 10,
+      "label": "31_080_0_03",
+      "original": "We came to help, but did nothing...",
+      "translation": "Viemos ajudar, mas não fizemos nada..."
+    }
+  ]
+}

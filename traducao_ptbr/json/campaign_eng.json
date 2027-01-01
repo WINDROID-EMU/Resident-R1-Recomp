@@ -1,0 +1,341 @@
+{
+  "file": "campaign_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "episode_01",
+      "original": "Episode 1",
+      "translation": "Episódio 1"
+    },
+    {
+      "index": 1,
+      "label": "episode_02",
+      "original": "Episode 2",
+      "translation": "Episódio 2"
+    },
+    {
+      "index": 2,
+      "label": "episode_03",
+      "original": "Episode 3",
+      "translation": "Episódio 3"
+    },
+    {
+      "index": 3,
+      "label": "episode_04",
+      "original": "Episode 4",
+      "translation": "Episódio 4"
+    },
+    {
+      "index": 4,
+      "label": "episode_05",
+      "original": "Episode 5",
+      "translation": "Episódio 5"
+    },
+    {
+      "index": 5,
+      "label": "episode_06",
+      "original": "Episode 6",
+      "translation": "Episódio 6"
+    },
+    {
+      "index": 6,
+      "label": "episode_07",
+      "original": "Episode 7",
+      "translation": "Episódio 7"
+    },
+    {
+      "index": 7,
+      "label": "episode_08",
+      "original": "Episode 8",
+      "translation": "Episódio 8"
+    },
+    {
+      "index": 8,
+      "label": "episode_09",
+      "original": "Episode 9",
+      "translation": "Episódio 9"
+    },
+    {
+      "index": 9,
+      "label": "episode_10",
+      "original": "Episode 10",
+      "translation": "Episódio 10"
+    },
+    {
+      "index": 10,
+      "label": "episode_11",
+      "original": "Episode 11",
+      "translation": "Episódio 11"
+    },
+    {
+      "index": 11,
+      "label": "episode_12",
+      "original": "Episode 12",
+      "translation": "Episódio 12"
+    },
+    {
+      "index": 12,
+      "label": "episode_TGS",
+      "original": "Trial Version",
+      "translation": "Versão de Teste"
+    },
+    {
+      "index": 13,
+      "label": "episode_title_01",
+      "original": "Into the Depths",
+      "translation": "Nas Profundezas"
+    },
+    {
+      "index": 14,
+      "label": "episode_title_02",
+      "original": "Double Mystery",
+      "translation": "Mistério Duplo"
+    },
+    {
+      "index": 15,
+      "label": "episode_title_03",
+      "original": "Ghosts of Veltro",
+      "translation": "Fantasmas da Veltro"
+    },
+    {
+      "index": 16,
+      "label": "episode_title_04",
+      "original": "A Nightmare Revisited",
+      "translation": "Pesadelo Revisitado"
+    },
+    {
+      "index": 17,
+      "label": "episode_title_05",
+      "original": "Secrets Uncovered",
+      "translation": "Segredos Revelados"
+    },
+    {
+      "index": 18,
+      "label": "episode_title_06",
+      "original": "Cat and Mouse",
+      "translation": "Gato e Rato"
+    },
+    {
+      "index": 19,
+      "label": "episode_title_07",
+      "original": "The Regia Solis",
+      "translation": "O Regia Solis"
+    },
+    {
+      "index": 20,
+      "label": "episode_title_08",
+      "original": "All on the Line",
+      "translation": "Tudo em Jogo"
+    },
+    {
+      "index": 21,
+      "label": "episode_title_09",
+      "original": "No Exit",
+      "translation": "Sem Saída"
+    },
+    {
+      "index": 22,
+      "label": "episode_title_10",
+      "original": "Tangled Webs",
+      "translation": "Teias Emaranhadas"
+    },
+    {
+      "index": 23,
+      "label": "episode_title_11",
+      "original": "Revelations",
+      "translation": "Revelações"
+    },
+    {
+      "index": 24,
+      "label": "episode_title_12",
+      "original": "The Queen Is Dead",
+      "translation": "A Rainha Está Morta"
+    },
+    {
+      "index": 25,
+      "label": "episode_title_TGS",
+      "original": "The Ghost Ship",
+      "translation": "O Navio Fantasma"
+    },
+    {
+      "index": 26,
+      "label": "episode_la_divina_commedia_01",
+      "original": "Through me the way is to the city dolent;\r\nThrough me the way is to eternal dole;\r\nThrough me the way among the people lost.",
+      "translation": "Por mim se vai à cidade dolente;\r\nPor mim se vai à eterna dor;\r\nPor mim se vai entre a gente perdida."
+    },
+    {
+      "index": 27,
+      "label": "episode_la_divina_commedia_02",
+      "original": "Through every city shall Veltro hunt her,\r\nUntil he hath driven her back to Hell,\r\nThere from whence envy first released her.",
+      "translation": "Por toda cidade a Veltro a caçará,\r\nAté que a tenha lançado de volta ao Inferno,\r\nDe onde a inveja primeiro a soltou."
+    },
+    {
+      "index": 28,
+      "label": "episode_la_divina_commedia_03",
+      "original": "Be silent, thou accursed wolf;\r\nConsume within thyself with thine own rage.\r\nNot causeless is this journey to the abyss.",
+      "translation": "Cala-te, lobo maldito;\r\nConsome-te por dentro com tua própria fúria.\r\nNão é sem causa esta jornada ao abismo."
+    },
+    {
+      "index": 29,
+      "label": "episode_la_divina_commedia_04",
+      "original": "Solve for me that knot,\r\nWhich has entangled my conceptions here.\r\nIt seems you can see, if I hear rightly,\r\nBeforehand whatsoe'er time brings with it.",
+      "translation": "Desata-me este nó,\r\nQue aqui emaranhou minhas concepções.\r\nParece que vês, se bem ouço,\r\nDe antemão tudo o que o tempo traz consigo."
+    },
+    {
+      "index": 30,
+      "label": "episode_la_divina_commedia_05",
+      "original": "O me, Agnello, how thou changest!\r\nBehold, thou now art neither two nor one.",
+      "translation": "Ó meu Agnello, como te transformas!\r\nEis que já não és nem dois nem um."
+    },
+    {
+      "index": 31,
+      "label": "episode_la_divina_commedia_06",
+      "original": "Indeed he lives, and thus alone\r\nMe it behoves to show him the dark valley;\r\nNecessity, and not delight, impels us.",
+      "translation": "Em verdade ele vive, e assim sozinho\r\nCumpre-me mostrar-lhe o vale sombrio;\r\nA necessidade, e não o deleite, nos impele."
+    },
+    {
+      "index": 32,
+      "label": "episode_la_divina_commedia_07",
+      "original": "Aye to that truth with a face of falsehood,\r\nA man should close his lips until shut,\r\nBecause without his fault it causes shame.",
+      "translation": "Sempre à verdade que tem face de mentira,\r\nDeve o homem fechar os lábios enquanto puder,\r\nPois sem culpa sua ela causa vergonha."
+    },
+    {
+      "index": 33,
+      "label": "episode_la_divina_commedia_08",
+      "original": "Tow'rds the reins, countenance was turned,\r\nAnd backward it behoved them to advance,\r\nAs to look forward had been taken from them.",
+      "translation": "Para os rins o rosto estava voltado,\r\nE para trás cumpria-lhes avançar,\r\nPois o olhar para a frente lhes fora tirado."
+    },
+    {
+      "index": 34,
+      "label": "episode_la_divina_commedia_09",
+      "original": "But if my words be seed that may bear fruit\r\nOf infamy to the traitor whom I gnaw,\r\nSpeaking and weeping shalt thou see.",
+      "translation": "Mas se minhas palavras forem semente que dê fruto\r\nDe infâmia ao traidor que eu roo,\r\nFalando e chorando hás de ver."
+    },
+    {
+      "index": 35,
+      "label": "episode_la_divina_commedia_10",
+      "original": "Because two natures never front to front\r\nHas he transmuted, so that both the forms\r\nTo interchange their matter ready were.",
+      "translation": "Porque duas naturezas nunca frente a frente\r\nEle transmutou, de modo que ambas as formas\r\nEstivessem prontas a trocar sua matéria."
+    },
+    {
+      "index": 36,
+      "label": "episode_la_divina_commedia_11",
+      "original": "For who repents not cannot be absolved,\r\nNor can one both repent and will at once,\r\nBecause of contradiction which consents not.",
+      "translation": "Pois quem não se arrepende não pode ser absolvido,\r\nNem pode alguém arrepender-se e querer ao mesmo tempo,\r\nPela contradição que não o consente."
+    },
+    {
+      "index": 37,
+      "label": "episode_la_divina_commedia_12",
+      "original": "But night is reascending, and 'tis time\r\nThat we depart, for we have seen the whole.",
+      "translation": "Mas a noite torna a subir, e já é hora\r\nDe partirmos, pois vimos tudo."
+    },
+    {
+      "index": 38,
+      "label": "quote_la_divina_commedia_01",
+      "original": "La Divina Commedia Inferno, Canto III",
+      "translation": "A Divina Comédia: Inferno, Canto III"
+    },
+    {
+      "index": 39,
+      "label": "quote_la_divina_commedia_02",
+      "original": "La Divina Commedia Inferno, Canto I",
+      "translation": "A Divina Comédia: Inferno, Canto I"
+    },
+    {
+      "index": 40,
+      "label": "quote_la_divina_commedia_03",
+      "original": "La Divina Commedia Inferno, Canto VII",
+      "translation": "A Divina Comédia: Inferno, Canto VII"
+    },
+    {
+      "index": 41,
+      "label": "quote_la_divina_commedia_04",
+      "original": "La Divina Commedia Inferno, Canto X",
+      "translation": "A Divina Comédia: Inferno, Canto X"
+    },
+    {
+      "index": 42,
+      "label": "quote_la_divina_commedia_05",
+      "original": "La Divina Commedia Inferno, Canto XXV",
+      "translation": "A Divina Comédia: Inferno, Canto XXV"
+    },
+    {
+      "index": 43,
+      "label": "quote_la_divina_commedia_06",
+      "original": "La Divina Commedia Inferno, Canto XII",
+      "translation": "A Divina Comédia: Inferno, Canto XII"
+    },
+    {
+      "index": 44,
+      "label": "quote_la_divina_commedia_07",
+      "original": "La Divina Commedia Inferno, Canto XVI",
+      "translation": "A Divina Comédia: Inferno, Canto XVI"
+    },
+    {
+      "index": 45,
+      "label": "quote_la_divina_commedia_08",
+      "original": "La Divina Commedia Inferno, Canto XX",
+      "translation": "A Divina Comédia: Inferno, Canto XX"
+    },
+    {
+      "index": 46,
+      "label": "quote_la_divina_commedia_09",
+      "original": "La Divina Commedia Inferno, Canto XXXIII",
+      "translation": "A Divina Comédia: Inferno, Canto XXXIII"
+    },
+    {
+      "index": 47,
+      "label": "quote_la_divina_commedia_10",
+      "original": "La Divina Commedia Inferno, Canto XXV",
+      "translation": "A Divina Comédia: Inferno, Canto XXV"
+    },
+    {
+      "index": 48,
+      "label": "quote_la_divina_commedia_11",
+      "original": "La Divina Commedia Inferno, Canto XXVII",
+      "translation": "A Divina Comédia: Inferno, Canto XXVII"
+    },
+    {
+      "index": 49,
+      "label": "quote_la_divina_commedia_12",
+      "original": "La Divina Commedia Inferno, Canto XXXIV",
+      "translation": "A Divina Comédia: Inferno, Canto XXXIV"
+    },
+    {
+      "index": 50,
+      "label": "episode_current_time_ep16_1",
+      "original": "8:32 P.M.\r\nGuest Cabin\r\nJill",
+      "translation": "20:32\r\nCabine de Hóspedes\r\nJill"
+    },
+    {
+      "index": 51,
+      "label": "episode_current_time_ep16_2",
+      "original": "1:20 A.M.\r\nBilge Store Room\r\nParker",
+      "translation": "01:20\r\nDepósito do Porão\r\nParker"
+    },
+    {
+      "index": 52,
+      "label": "episode_end_00",
+      "original": "END",
+      "translation": "FIM"
+    },
+    {
+      "index": 53,
+      "label": "episode_end_result_00",
+      "original": "Result ",
+      "translation": "Resultado "
+    },
+    {
+      "index": 54,
+      "label": "opening_dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "previously_on_biohazard_dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

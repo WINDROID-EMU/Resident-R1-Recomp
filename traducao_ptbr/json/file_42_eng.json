@@ -1,0 +1,131 @@
+{
+  "file": "file_42_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_42",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_42_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Steam Pipe Maintenance Report",
+      "translation": "\r\n\r\n\r\n<CNTR>Relatório de Manutenção dos Tubos"
+    },
+    {
+      "index": 2,
+      "label": "file_42_1_txt",
+      "original": "To All Maintenance Staff\r\n\r\nOne of the covers came off of the pipes\r\nin the bilge passageway, and now there's\r\nsteam pouring out of it.\r\n\r\nThe steam is scalding, so you'll have\r\nto do a little workaround to get by it.",
+      "translation": "A toda a equipe de manutenção\r\n\r\nUma das tampas dos canos no corredor\r\ndo porão se soltou e agora está\r\nvazando vapor.\r\n\r\nO vapor é escaldante, então será\r\npreciso dar um jeito para passar."
+    },
+    {
+      "index": 3,
+      "label": "file_42_2_txt",
+      "original": "In the engine room there are two levers.\r\n\r\nUse the levers to match the needle\r\non the meter to the proper letters.\r\nThis will stop the steam from spilling\r\nout of the pipe.\r\n",
+      "translation": "Na sala de máquinas há duas alavancas.\r\n\r\nUse as alavancas para alinhar o\r\nponteiro do medidor às letras certas.\r\nIsso impedirá que o vapor vaze pelo\r\ncano.\r\n"
+    },
+    {
+      "index": 4,
+      "label": "file_42_3_txt",
+      "original": "The letters and corresponding locations\r\nare as follows:\r\n\r\nA: Maintenance Room\r\nB: Engine room, upper level\r\nC: Engine room, lower level\r\n\r\n",
+      "translation": "As letras e os locais correspondentes\r\nsão os seguintes:\r\n\r\nA: Sala de Manutenção\r\nB: Sala de máquinas, nível superior\r\nC: Sala de máquinas, nível inferior\r\n\r\n"
+    },
+    {
+      "index": 5,
+      "label": "file_42_4_txt",
+      "original": "Remember if you stop the steam from\r\nleaking in one area, it will leak out of\r\nanother.\r\n\r\nKeep this in mind when adjusting the\r\nneedle and using the relevant areas.\r\n",
+      "translation": "Lembre-se: se parar o vazamento de\r\nvapor em uma área, ele vazará em outra.\r\n\r\nTenha isso em mente ao ajustar o\r\nponteiro e usar as áreas relevantes.\r\n"
+    },
+    {
+      "index": 6,
+      "label": "file_42_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_42_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_42_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_42_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_42_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_42_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_42_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_42_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_42_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_42_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_42_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_42_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_42_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_42_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_42_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

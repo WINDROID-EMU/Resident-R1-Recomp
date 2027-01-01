@@ -1,0 +1,131 @@
+{
+  "file": "file_07_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_07_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Discarded Message",
+      "translation": "\r\n\r\n\r\n<CNTR>Mensagem Descartada"
+    },
+    {
+      "index": 2,
+      "label": "file_07_1_txt",
+      "original": "Oh, God, please help me.\r\nThis can't be happening. Don't leave me\r\nto die in this hell. I'm trapped here!\r\nThere're monsters here! Real ones!\r\nEveryone's dead or dying...\r\nThere are no survivors...\r\nShit, we're all going to die!\r\n",
+      "translation": "Oh, Deus, por favor, me ajude.\r\nIsso não pode estar acontecendo.\r\nNão me deixem morrer neste inferno.\r\nEstou preso aqui! Há monstros aqui!\r\nMonstros de verdade! Todos estão\r\nmortos ou morrendo...\r\nNão há sobreviventes...\r\nMerda, vamos todos morrer!\r\n"
+    },
+    {
+      "index": 3,
+      "label": "file_07_2_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "file_07_3_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "file_07_4_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "file_07_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_07_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_07_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_07_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_07_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_07_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_07_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_07_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_07_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_07_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_07_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_07_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_07_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_07_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_07_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

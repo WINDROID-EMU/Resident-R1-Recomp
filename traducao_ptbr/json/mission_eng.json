@@ -1,0 +1,1109 @@
+{
+  "file": "mission_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "mission_title_a_01",
+      "original": "Chapter 1",
+      "translation": "Capítulo 1"
+    },
+    {
+      "index": 1,
+      "label": "mission_title_a_02",
+      "original": "Chapter 2",
+      "translation": "Capítulo 2"
+    },
+    {
+      "index": 2,
+      "label": "mission_title_a_03",
+      "original": "Chapter 3",
+      "translation": "Capítulo 3"
+    },
+    {
+      "index": 3,
+      "label": "mission_title_a_04",
+      "original": "Final Chapter",
+      "translation": "Capítulo Final"
+    },
+    {
+      "index": 4,
+      "label": "mission_title_a_05",
+      "original": "<VCDF 1> Cleared",
+      "translation": "<VCDF 1> Concluído"
+    },
+    {
+      "index": 5,
+      "label": "mission_title_a_06",
+      "original": "<VCDF 2> Cleared",
+      "translation": "<VCDF 2> Concluído"
+    },
+    {
+      "index": 6,
+      "label": "mission_title_a_07",
+      "original": "<VCDF 3> Cleared",
+      "translation": "<VCDF 3> Concluído"
+    },
+    {
+      "index": 7,
+      "label": "mission_title_a_08",
+      "original": "Aloof Challenger",
+      "translation": "Desafiante Solitário"
+    },
+    {
+      "index": 8,
+      "label": "mission_title_a_09",
+      "original": "Secret Sign 1",
+      "translation": "Marca Secreta 1"
+    },
+    {
+      "index": 9,
+      "label": "mission_title_a_10",
+      "original": "Secret Sign 15",
+      "translation": "Marca Secreta 15"
+    },
+    {
+      "index": 10,
+      "label": "mission_title_a_11",
+      "original": "Secret Sign 30",
+      "translation": "Marca Secreta 30"
+    },
+    {
+      "index": 11,
+      "label": "mission_title_a_12",
+      "original": "Dodge Master",
+      "translation": "Mestre da Esquiva"
+    },
+    {
+      "index": 12,
+      "label": "mission_title_a_13",
+      "original": "Angry Fist",
+      "translation": "Punho Furioso"
+    },
+    {
+      "index": 13,
+      "label": "mission_title_a_14",
+      "original": "Researcher",
+      "translation": "Pesquisador"
+    },
+    {
+      "index": 14,
+      "label": "mission_title_a_15",
+      "original": "B.O.W. Hunter",
+      "translation": "Caçador de B.O.W."
+    },
+    {
+      "index": 15,
+      "label": "mission_title_a_16",
+      "original": "<VDIF 1> Cleared",
+      "translation": "<VDIF 1> Concluído"
+    },
+    {
+      "index": 16,
+      "label": "mission_title_a_17",
+      "original": "<VDIF 2> Cleared",
+      "translation": "<VDIF 2> Concluído"
+    },
+    {
+      "index": 17,
+      "label": "mission_title_a_18",
+      "original": "<VDIF 3> Cleared",
+      "translation": "<VDIF 3> Concluído"
+    },
+    {
+      "index": 18,
+      "label": "mission_title_a_19",
+      "original": "<VDIF 1>: All Cleared, S Rank",
+      "translation": "<VDIF 1>: Tudo Concluído, Rank S"
+    },
+    {
+      "index": 19,
+      "label": "mission_title_a_20",
+      "original": "<VDIF 2>: All Cleared, S Rank",
+      "translation": "<VDIF 2>: Tudo Concluído, Rank S"
+    },
+    {
+      "index": 20,
+      "label": "mission_title_a_21",
+      "original": "<VDIF 3>: All Cleared, S Rank",
+      "translation": "<VDIF 3>: Tudo Concluído, Rank S"
+    },
+    {
+      "index": 21,
+      "label": "mission_title_a_22",
+      "original": "Ghost Ship 100% Cleared",
+      "translation": "Navio Fantasma 100% Concluído"
+    },
+    {
+      "index": 22,
+      "label": "mission_title_a_23",
+      "original": "Level 5",
+      "translation": "Nível 5"
+    },
+    {
+      "index": 23,
+      "label": "mission_title_a_24",
+      "original": "Level 10",
+      "translation": "Nível 10"
+    },
+    {
+      "index": 24,
+      "label": "mission_title_a_25",
+      "original": "Level 20",
+      "translation": "Nível 20"
+    },
+    {
+      "index": 25,
+      "label": "mission_title_a_26",
+      "original": "Level 30",
+      "translation": "Nível 30"
+    },
+    {
+      "index": 26,
+      "label": "mission_title_a_27",
+      "original": "Level 40",
+      "translation": "Nível 40"
+    },
+    {
+      "index": 27,
+      "label": "mission_title_a_28",
+      "original": "Level 50",
+      "translation": "Nível 50"
+    },
+    {
+      "index": 28,
+      "label": "mission_title_a_29",
+      "original": "Legendary Weapon",
+      "translation": "Arma Lendária"
+    },
+    {
+      "index": 29,
+      "label": "mission_title_a_30",
+      "original": "Legendary Raider",
+      "translation": "Incursor Lendário"
+    },
+    {
+      "index": 30,
+      "label": "mission_title_a_31",
+      "original": "50 Missions",
+      "translation": "50 Missões"
+    },
+    {
+      "index": 31,
+      "label": "mission_title_a_32",
+      "original": "100 Missions",
+      "translation": "100 Missões"
+    },
+    {
+      "index": 32,
+      "label": "mission_title_a_33",
+      "original": "200 Missions",
+      "translation": "200 Missões"
+    },
+    {
+      "index": 33,
+      "label": "mission_title_a_34",
+      "original": "500 Missions",
+      "translation": "500 Missões"
+    },
+    {
+      "index": 34,
+      "label": "mission_title_a_35",
+      "original": "1000 Missions",
+      "translation": "1000 Missões"
+    },
+    {
+      "index": 35,
+      "label": "mission_title_b_01",
+      "original": "Supplies from <USER> <LV><NUM>",
+      "translation": "Suprimentos de <USER> <LV><NUM>"
+    },
+    {
+      "index": 36,
+      "label": "mission_title_c_01",
+      "original": "WANTED: <USER> <LV><NUM>",
+      "translation": "PROCURADO: <USER> <LV><NUM>"
+    },
+    {
+      "index": 37,
+      "label": "mission_title_d_01",
+      "original": "Defeat Ooze",
+      "translation": "Derrote Ooze"
+    },
+    {
+      "index": 38,
+      "label": "mission_title_d_02",
+      "original": "Defeat Infected Rachael",
+      "translation": "Derrote Rachael Infectada"
+    },
+    {
+      "index": 39,
+      "label": "mission_title_d_03",
+      "original": "Defeat Sea Creeper",
+      "translation": "Derrote Sea Creeper"
+    },
+    {
+      "index": 40,
+      "label": "mission_title_d_04",
+      "original": "Defeat Fenrir",
+      "translation": "Derrote Fenrir"
+    },
+    {
+      "index": 41,
+      "label": "mission_title_d_05",
+      "original": "Defeat Ghiozzo",
+      "translation": "Derrote Ghiozzo"
+    },
+    {
+      "index": 42,
+      "label": "mission_title_d_06",
+      "original": "Defeat Hunter",
+      "translation": "Derrote Hunter"
+    },
+    {
+      "index": 43,
+      "label": "mission_title_d_07",
+      "original": "Defeat Farfarello",
+      "translation": "Derrote Farfarello"
+    },
+    {
+      "index": 44,
+      "label": "mission_title_d_08",
+      "original": "Defeat Scarmiglione",
+      "translation": "Derrote Scarmiglione"
+    },
+    {
+      "index": 45,
+      "label": "mission_title_d_09",
+      "original": "Defeat Globster",
+      "translation": "Derrote Globster"
+    },
+    {
+      "index": 46,
+      "label": "mission_title_d_10",
+      "original": "Defeat Skagdead",
+      "translation": "Derrote Skagdead"
+    },
+    {
+      "index": 47,
+      "label": "mission_title_d_11",
+      "original": "Defeat Draghignazzo",
+      "translation": "Derrote Draghignazzo"
+    },
+    {
+      "index": 48,
+      "label": "mission_title_d_12",
+      "original": "Defeat Final Form Abyss",
+      "translation": "Derrote Abyss Forma Final"
+    },
+    {
+      "index": 49,
+      "label": "mission_title_d_13",
+      "original": "Defeat Dark Ooze",
+      "translation": "Derrote Dark Ooze"
+    },
+    {
+      "index": 50,
+      "label": "mission_title_d_14",
+      "original": "Defeat Baby Draghignazzo",
+      "translation": "Derrote Bebê Draghignazzo"
+    },
+    {
+      "index": 51,
+      "label": "mission_title_e_01",
+      "original": "Infection: T-Virus",
+      "translation": "Infecção: T-Vírus"
+    },
+    {
+      "index": 52,
+      "label": "mission_title_e_02",
+      "original": "Infection: G-Virus",
+      "translation": "Infecção: G-Vírus"
+    },
+    {
+      "index": 53,
+      "label": "mission_title_e_03",
+      "original": "Infection: T-Veronica",
+      "translation": "Infecção: T-Veronica"
+    },
+    {
+      "index": 54,
+      "label": "mission_title_e_04",
+      "original": "Infection: T-Abyss virus",
+      "translation": "Infecção: Vírus t-Abyss"
+    },
+    {
+      "index": 55,
+      "label": "mission_title_e_05",
+      "original": "Infection: Progenitor",
+      "translation": "Infecção: Progenitor"
+    },
+    {
+      "index": 56,
+      "label": "mission_memo_a_01",
+      "original": "Clear Episodes 1 - 3",
+      "translation": "Conclua os Episódios 1 - 3"
+    },
+    {
+      "index": 57,
+      "label": "mission_memo_a_02",
+      "original": "Clear Episodes 4 - 6",
+      "translation": "Conclua os Episódios 4 - 6"
+    },
+    {
+      "index": 58,
+      "label": "mission_memo_a_03",
+      "original": "Clear Episodes 7 - 9",
+      "translation": "Conclua os Episódios 7 - 9"
+    },
+    {
+      "index": 59,
+      "label": "mission_memo_a_04",
+      "original": "Clear Episodes 10 - 12",
+      "translation": "Conclua os Episódios 10 - 12"
+    },
+    {
+      "index": 60,
+      "label": "mission_memo_a_05",
+      "original": "Clear <VCDF 1> difficulty or higher",
+      "translation": "Conclua na dificuldade <VCDF 1> ou superior"
+    },
+    {
+      "index": 61,
+      "label": "mission_memo_a_06",
+      "original": "Clear <VCDF 2> difficulty or higher",
+      "translation": "Conclua na dificuldade <VCDF 2> ou superior"
+    },
+    {
+      "index": 62,
+      "label": "mission_memo_a_07",
+      "original": "Clear <VCDF 3> difficulty",
+      "translation": "Conclua na dificuldade <VCDF 3>"
+    },
+    {
+      "index": 63,
+      "label": "mission_memo_a_08",
+      "original": "Clear <VCDF 1> difficulty or higher\r\nwithout using herbs or the\r\nInfinite Rocket Launcher\r\n",
+      "translation": "Conclua na dificuldade <VCDF 1> ou\r\nsuperior sem usar ervas ou o\r\nLança-Foguetes Infinito\r\n"
+    },
+    {
+      "index": 64,
+      "label": "mission_memo_a_09",
+      "original": "Scan 1 hidden hand print",
+      "translation": "Escaneie 1 marca de mão oculta"
+    },
+    {
+      "index": 65,
+      "label": "mission_memo_a_10",
+      "original": "Scan 15 hidden hand prints",
+      "translation": "Escaneie 15 marcas de mão ocultas"
+    },
+    {
+      "index": 66,
+      "label": "mission_memo_a_11",
+      "original": "Scan 30 hidden hand prints",
+      "translation": "Escaneie 30 marcas de mão ocultas"
+    },
+    {
+      "index": 67,
+      "label": "mission_memo_a_12",
+      "original": "Dodge 20 times",
+      "translation": "Esquive 20 vezes"
+    },
+    {
+      "index": 68,
+      "label": "mission_memo_a_13",
+      "original": "Land 10 fully charged physical attacks",
+      "translation": "Acerte 10 ataques físicos carregados"
+    },
+    {
+      "index": 69,
+      "label": "mission_memo_a_14",
+      "original": "Scan all enemies",
+      "translation": "Escaneie todos os inimigos"
+    },
+    {
+      "index": 70,
+      "label": "mission_memo_a_15",
+      "original": "Defeat 150 enemies",
+      "translation": "Derrote 150 inimigos"
+    },
+    {
+      "index": 71,
+      "label": "mission_memo_a_16",
+      "original": "Clear all stages in Raid mode on <VDIF 1>",
+      "translation": "Conclua todas as fases do Modo Raid no <VDIF 1>"
+    },
+    {
+      "index": 72,
+      "label": "mission_memo_a_17",
+      "original": "Clear all stages in Raid mode on <VDIF 2>",
+      "translation": "Conclua todas as fases do Modo Raid no <VDIF 2>"
+    },
+    {
+      "index": 73,
+      "label": "mission_memo_a_18",
+      "original": "Clear all stages in Raid mode on <VDIF 3>",
+      "translation": "Conclua todas as fases do Modo Raid no <VDIF 3>"
+    },
+    {
+      "index": 74,
+      "label": "mission_memo_a_19",
+      "original": "Clear all stages in Raid mode on <VDIF 1>,\r\nS Rank",
+      "translation": "Conclua todas as fases do Modo Raid no\r\n<VDIF 1> com Rank S"
+    },
+    {
+      "index": 75,
+      "label": "mission_memo_a_20",
+      "original": "Clear all stages in Raid mode on <VDIF 2>,\r\nS Rank",
+      "translation": "Conclua todas as fases do Modo Raid no\r\n<VDIF 2> com Rank S"
+    },
+    {
+      "index": 76,
+      "label": "mission_memo_a_21",
+      "original": "Clear all stages in Raid mode on <VDIF 3>,\r\nS Rank",
+      "translation": "Conclua todas as fases do Modo Raid no\r\n<VDIF 3> com Rank S"
+    },
+    {
+      "index": 77,
+      "label": "mission_memo_a_22",
+      "original": "Find the real goal area in the ship",
+      "translation": "Encontre a área final real no navio"
+    },
+    {
+      "index": 78,
+      "label": "mission_memo_a_23",
+      "original": "Reach player level 5",
+      "translation": "Alcance o nível de jogador 5"
+    },
+    {
+      "index": 79,
+      "label": "mission_memo_a_24",
+      "original": "Reach player level 10",
+      "translation": "Alcance o nível de jogador 10"
+    },
+    {
+      "index": 80,
+      "label": "mission_memo_a_25",
+      "original": "Reach player level 20",
+      "translation": "Alcance o nível de jogador 20"
+    },
+    {
+      "index": 81,
+      "label": "mission_memo_a_26",
+      "original": "Reach player level 30",
+      "translation": "Alcance o nível de jogador 30"
+    },
+    {
+      "index": 82,
+      "label": "mission_memo_a_27",
+      "original": "Reach player level 40",
+      "translation": "Alcance o nível de jogador 40"
+    },
+    {
+      "index": 83,
+      "label": "mission_memo_a_28",
+      "original": "Reach player level 50",
+      "translation": "Alcance o nível de jogador 50"
+    },
+    {
+      "index": 84,
+      "label": "mission_memo_a_29",
+      "original": "Obtain a super rare weapon",
+      "translation": "Obtenha uma arma super-rara"
+    },
+    {
+      "index": 85,
+      "label": "mission_memo_a_30",
+      "original": "Obtain all super rare weapons",
+      "translation": "Obtenha todas as armas super-raras"
+    },
+    {
+      "index": 86,
+      "label": "mission_memo_a_31",
+      "original": "Complete 50 missions",
+      "translation": "Complete 50 missões"
+    },
+    {
+      "index": 87,
+      "label": "mission_memo_a_32",
+      "original": "Complete 100 missions",
+      "translation": "Complete 100 missões"
+    },
+    {
+      "index": 88,
+      "label": "mission_memo_a_33",
+      "original": "Complete 200 missions",
+      "translation": "Complete 200 missões"
+    },
+    {
+      "index": 89,
+      "label": "mission_memo_a_34",
+      "original": "Complete 500 missions",
+      "translation": "Complete 500 missões"
+    },
+    {
+      "index": 90,
+      "label": "mission_memo_a_35",
+      "original": "Complete 1000 missions",
+      "translation": "Complete 1000 missões"
+    },
+    {
+      "index": 91,
+      "label": "mission_memo_b_01",
+      "original": "I'm sending you these supplies\r\nin hopes that you're still alive.",
+      "translation": "Estou enviando estes suprimentos na\r\nesperança de que ainda esteja vivo."
+    },
+    {
+      "index": 92,
+      "label": "mission_memo_b_02",
+      "original": "It's been a while since our\r\ncommunications cut out. I hope\r\nthis reaches you. If you're still alive,\r\nplease get back to me.",
+      "translation": "Faz tempo que nossas comunicações\r\ncaíram. Espero que isto chegue a você.\r\nSe ainda estiver vivo, por favor,\r\nresponda."
+    },
+    {
+      "index": 93,
+      "label": "mission_memo_b_03",
+      "original": "Supplies\r\n\r\nThese supplies will help you complete\r\nyour mission.",
+      "translation": "Suprimentos\r\n\r\nEstes suprimentos vão ajudar você a\r\nconcluir sua missão."
+    },
+    {
+      "index": 94,
+      "label": "mission_memo_b_04",
+      "original": "Hey, partner, you still alive?\r\nI'm up to my neck in uglies.\r\nThese are just some leftovers,\r\nbut I hope they come in handy.\r\nLet's have a drink when this is over!",
+      "translation": "Ei, parceiro, ainda está vivo?\r\nEstou cercado de monstros até o pescoço.\r\nSão só algumas sobras, mas espero que\r\najudem. Vamos beber quando isso acabar!"
+    },
+    {
+      "index": 95,
+      "label": "mission_memo_c_01",
+      "original": "If by any chance you find me turning\r\ninto one of those things, please put\r\nme out of my misery.\r\nI'm in <STAG> (<DIFF>).",
+      "translation": "Se por acaso me vir transformando em\r\numa dessas coisas, por favor, acabe com\r\no meu sofrimento.\r\nEstou em <STAG> (<DIFF>)."
+    },
+    {
+      "index": 96,
+      "label": "mission_memo_c_02",
+      "original": "I'm the only one left and all I have is\r\none 9mm round. If someone sees this,\r\nplease come to <STAG> (<DIFF>).",
+      "translation": "Só restei eu e tudo o que tenho é uma\r\nbala 9mm. Se alguém vir isto, por\r\nfavor, venha até <STAG> (<DIFF>)."
+    },
+    {
+      "index": 97,
+      "label": "mission_memo_c_03",
+      "original": "Agh... It... It hurts.\r\nI can't stop...scratching...\r\nSomeone please...help\r\n...<DIFF>...\r\n           ...<STAG>...",
+      "translation": "Agh... Dói... Dói muito.\r\nNão consigo parar de... me coçar...\r\nAlguém, por favor... ajude\r\n...<DIFF>...\r\n           ...<STAG>..."
+    },
+    {
+      "index": 98,
+      "label": "mission_memo_c_04",
+      "original": "I'm in <STAG> (<DIFF>).\r\nEveryone's dead. It's over.\r\nThey're everywhere... I can hear\r\ntheir footsteps and\r\n(It ends mid-sentence.)",
+      "translation": "Estou em <STAG> (<DIFF>).\r\nEstão todos mortos. Acabou.\r\nEstão por toda parte... Consigo ouvir\r\nos passos deles e\r\n(Termina no meio da frase.)"
+    },
+    {
+      "index": 99,
+      "label": "mission_memo_d_01",
+      "original": "Once human, living corpses...\r\nDefeat 20 of them.",
+      "translation": "Outrora humanos, cadáveres vivos...\r\nDerrote 20 deles."
+    },
+    {
+      "index": 100,
+      "label": "mission_memo_d_02",
+      "original": "An FBC agent who was infected.\r\nPut her out of her misery.",
+      "translation": "Uma agente da FBC que foi infectada.\r\nAcabe com o sofrimento dela."
+    },
+    {
+      "index": 101,
+      "label": "mission_memo_d_03",
+      "original": "Repulsive shadows in the water.\r\nDefeat 5 of them.",
+      "translation": "Sombras repulsivas na água.\r\nDerrote 5 delas."
+    },
+    {
+      "index": 102,
+      "label": "mission_memo_d_04",
+      "original": "Biological weapons based on wolves.\r\nDefeat 20 of them.",
+      "translation": "Armas biológicas baseadas em lobos.\r\nDerrote 20 delas."
+    },
+    {
+      "index": 103,
+      "label": "mission_memo_d_05",
+      "original": "Ugly and deformed giant fish.\r\nDefeat 15 of them.",
+      "translation": "Peixes gigantes feios e deformados.\r\nDerrote 15 deles."
+    },
+    {
+      "index": 104,
+      "label": "mission_memo_d_06",
+      "original": "Mass produced reptilian B.O.W.s.\r\nDefeat 20 of them.",
+      "translation": "B.O.W.s reptilianas produzidas em massa.\r\nDerrote 20 delas."
+    },
+    {
+      "index": 105,
+      "label": "mission_memo_d_07",
+      "original": "You won't be able to find these\r\ncreatures with your eyes. But if you have\r\nthe skill, you should be able to take\r\ndown 5 of them.",
+      "translation": "Você não conseguirá ver essas criaturas\r\na olho nu. Mas se tiver habilidade,\r\ndeverá conseguir abater 5 delas."
+    },
+    {
+      "index": 106,
+      "label": "mission_memo_d_08",
+      "original": "An evil creation with a lance and shield.\r\nDefeat 10 of them.",
+      "translation": "Uma criação maligna com lança e escudo.\r\nDerrote 10 delas."
+    },
+    {
+      "index": 107,
+      "label": "mission_memo_d_09",
+      "original": "An ugly chunk of meat from the beach.\r\nDefeat 10 of them.",
+      "translation": "Um pedaço feio de carne da praia.\r\nDerrote 10 deles."
+    },
+    {
+      "index": 108,
+      "label": "mission_memo_d_10",
+      "original": "A giant bulge of rotten flesh.\r\nExpect to be split in two if you\r\nare caught. Just make sure\r\nto kill 5 of them before you are.",
+      "translation": "Uma massa gigante de carne podre.\r\nEspere ser partido ao meio se for pego.\r\nApenas garanta matar 5 deles antes que\r\nisso aconteça."
+    },
+    {
+      "index": 109,
+      "label": "mission_memo_d_11",
+      "original": "A giant, disfigured creature with a shell\r\nthat can deflect bullets. Kill 5 of them.",
+      "translation": "Uma criatura gigante e desfigurada com\r\numa carapaça que desvia balas.\r\nMate 5 delas."
+    },
+    {
+      "index": 110,
+      "label": "mission_memo_d_12",
+      "original": "King of the abyss who can control\r\npowerful phantoms.\r\nTake him out.",
+      "translation": "Rei do abismo capaz de controlar\r\nfantasmas poderosos.\r\nAcabe com ele."
+    },
+    {
+      "index": 111,
+      "label": "mission_memo_d_13",
+      "original": "A strange meat doll who wears robes\r\nof darkness. Take down 10 of them.",
+      "translation": "Uma estranha marionete de carne que\r\nveste mantos de escuridão.\r\nAbata 10 delas."
+    },
+    {
+      "index": 112,
+      "label": "mission_memo_d_14",
+      "original": "The youngling of a giant shelled\r\ncreature. Small but dangerous.\r\nKill 5 of them.",
+      "translation": "O filhote de uma criatura gigante\r\nencouraçada. Pequeno, mas perigoso.\r\nMate 5 deles."
+    },
+    {
+      "index": 113,
+      "label": "mission_memo_e_01",
+      "original": "StreetPass with 10 people.",
+      "translation": "Faça StreetPass com 10 pessoas."
+    },
+    {
+      "index": 114,
+      "label": "mission_memo_e_02",
+      "original": "StreetPass with 20 people who have\r\nan \"Infection\" mission.",
+      "translation": "Faça StreetPass com 20 pessoas que\r\ntenham uma missão de \"Infecção\"."
+    },
+    {
+      "index": 115,
+      "label": "mission_memo_e_03",
+      "original": "StreetPass with 8 people who\r\nhave the same mission.",
+      "translation": "Faça StreetPass com 8 pessoas que\r\ntenham a mesma missão."
+    },
+    {
+      "index": 116,
+      "label": "mission_memo_e_04",
+      "original": "StreetPass with 10 people who have\r\nan \"Infection\" mission.",
+      "translation": "Faça StreetPass com 10 pessoas que\r\ntenham uma missão de \"Infecção\"."
+    },
+    {
+      "index": 117,
+      "label": "mission_memo_e_05",
+      "original": "StreetPass with 4 people who\r\nhave the same mission.",
+      "translation": "Faça StreetPass com 4 pessoas que\r\ntenham a mesma missão."
+    },
+    {
+      "index": 118,
+      "label": "mission_reward_a_01",
+      "original": "<COL 00FF00FF>Raid Mode Stages 1 to 7 unlocked",
+      "translation": "<COL 00FF00FF>Fases 1 a 7 do Modo Raid desbloqueadas"
+    },
+    {
+      "index": 119,
+      "label": "mission_reward_a_02",
+      "original": "<COL 00FF00FF>Raid Mode Stages 8 to 12 unlocked\r\nNew outfit",
+      "translation": "<COL 00FF00FF>Fases 8 a 12 do Modo Raid desbloqueadas\r\nNovo traje"
+    },
+    {
+      "index": 120,
+      "label": "mission_reward_a_03",
+      "original": "<COL 00FF00FF>Raid Mode Stages 13 to 17 unlocked",
+      "translation": "<COL 00FF00FF>Fases 13 a 17 do Modo Raid desbloqueadas"
+    },
+    {
+      "index": 121,
+      "label": "mission_reward_a_04",
+      "original": "<COL 00FF00FF>Raid Mode Stages 18 to 20 and Bonus Stage\r\n<VCDF 3> difficulty unlocked",
+      "translation": "<COL 00FF00FF>Fases 18 a 20 do Modo Raid e Fase Bônus\r\nDificuldade <VCDF 3> desbloqueada"
+    },
+    {
+      "index": 122,
+      "label": "mission_reward_a_05",
+      "original": "<COL 00FF00FF>Custom Parts <VPRT 99>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF>Peças Personalizadas <VPRT 99>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 123,
+      "label": "mission_reward_a_06",
+      "original": "<COL 00FF00FF><VWPN 20>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF><VWPN 20>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 124,
+      "label": "mission_reward_a_07",
+      "original": "<COL 00FF00FF><VWPN 75>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF><VWPN 75>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 125,
+      "label": "mission_reward_a_08",
+      "original": "<COL 00FF00FF>Custom Parts <VPRT 74>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF>Peças Personalizadas <VPRT 74>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 126,
+      "label": "mission_reward_a_09",
+      "original": "<COL 00FF00FF><VITM 0>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF><VITM 0>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 127,
+      "label": "mission_reward_a_10",
+      "original": "<COL 00FF00FF><VWPN 24>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF><VWPN 24>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 128,
+      "label": "mission_reward_a_11",
+      "original": "<COL 00FF00FF><VWPN 4>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF><VWPN 4>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 129,
+      "label": "mission_reward_a_12",
+      "original": "<COL 00FF00FF>Custom Parts <VPRT 30>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF>Peças Personalizadas <VPRT 30>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 130,
+      "label": "mission_reward_a_13",
+      "original": "<COL 00FF00FF>Custom Parts <VPRT 21>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF>Peças Personalizadas <VPRT 21>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 131,
+      "label": "mission_reward_a_14",
+      "original": "<COL 00FF00FF>Custom Parts <VPRT 76>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF>Peças Personalizadas <VPRT 76>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 132,
+      "label": "mission_reward_a_15",
+      "original": "<COL 00FF00FF><VWPN 6>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF><VWPN 6>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 133,
+      "label": "mission_reward_a_16",
+      "original": "<COL 00FF00FF>Raid Mode <VDIF 2> difficulty unlocked\r\nNew outfit",
+      "translation": "<COL 00FF00FF>Dificuldade <VDIF 2> do Modo Raid\r\ndesbloqueada\r\nNovo traje"
+    },
+    {
+      "index": 134,
+      "label": "mission_reward_a_17",
+      "original": "<COL 00FF00FF>Raid Mode <VDIF 3> difficulty unlocked\r\nNew outfit",
+      "translation": "<COL 00FF00FF>Dificuldade <VDIF 3> do Modo Raid\r\ndesbloqueada\r\nNovo traje"
+    },
+    {
+      "index": 135,
+      "label": "mission_reward_a_18",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 136,
+      "label": "mission_reward_a_19",
+      "original": "<COL 00FF00FF>Honor - Color 1",
+      "translation": "<COL 00FF00FF>Honra - Cor 1"
+    },
+    {
+      "index": 137,
+      "label": "mission_reward_a_20",
+      "original": "<COL 00FF00FF>Honor - Color 2",
+      "translation": "<COL 00FF00FF>Honra - Cor 2"
+    },
+    {
+      "index": 138,
+      "label": "mission_reward_a_21",
+      "original": "<COL 00FF00FF>Honor - Color 3",
+      "translation": "<COL 00FF00FF>Honra - Cor 3"
+    },
+    {
+      "index": 139,
+      "label": "mission_reward_a_22",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 140,
+      "label": "mission_reward_a_23",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 141,
+      "label": "mission_reward_a_24",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 142,
+      "label": "mission_reward_a_25",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 143,
+      "label": "mission_reward_a_26",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 144,
+      "label": "mission_reward_a_27",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 145,
+      "label": "mission_reward_a_28",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 146,
+      "label": "mission_reward_a_29",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 147,
+      "label": "mission_reward_a_30",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 148,
+      "label": "mission_reward_a_31",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 149,
+      "label": "mission_reward_a_32",
+      "original": "<COL 00FF00FF>New outfit",
+      "translation": "<COL 00FF00FF>Novo traje"
+    },
+    {
+      "index": 150,
+      "label": "mission_reward_a_33",
+      "original": "<COL 00FF00FF>100000 <BP>",
+      "translation": "<COL 00FF00FF>100000 <BP>"
+    },
+    {
+      "index": 151,
+      "label": "mission_reward_a_34",
+      "original": "<COL 00FF00FF>Random Weapon Lineup +1",
+      "translation": "<COL 00FF00FF>Seleção de Armas Aleatórias +1"
+    },
+    {
+      "index": 152,
+      "label": "mission_reward_a_35",
+      "original": "<COL 00FF00FF>Random Parts Lineup +1",
+      "translation": "<COL 00FF00FF>Seleção de Peças Aleatórias +1"
+    },
+    {
+      "index": 153,
+      "label": "mission_reward_b_common",
+      "original": "<COL 00FF00FF><ITEM> x <NUM>",
+      "translation": "<COL 00FF00FF><ITEM> x <NUM>"
+    },
+    {
+      "index": 154,
+      "label": "mission_reward_b_common_1",
+      "original": "<COL 00FF00FF><WEAP> x <NUM>",
+      "translation": "<COL 00FF00FF><WEAP> x <NUM>"
+    },
+    {
+      "index": 155,
+      "label": "mission_reward_weapon",
+      "original": "<COL 00FF00FF><WEAP> <LV><NUM>",
+      "translation": ""
+    },
+    {
+      "index": 156,
+      "label": "mission_reward_P90",
+      "original": "<COL 00FF00FF><VWPN 13>\r\n(For campaign use)",
+      "translation": "<COL 00FF00FF><VWPN 13>\r\n(Para uso na campanha)"
+    },
+    {
+      "index": 157,
+      "label": "mission_reward_parts",
+      "original": "<COL 00FF00FF>Custom Parts <PART>",
+      "translation": "<COL 00FF00FF>Peças Personalizadas <PART>"
+    },
+    {
+      "index": 158,
+      "label": "mission_reward_d_01",
+      "original": "<COL 00FF00FF>10000 <BP>",
+      "translation": "<COL 00FF00FF>10000 <BP>"
+    },
+    {
+      "index": 159,
+      "label": "mission_reward_d_02",
+      "original": "<COL 00FF00FF>10000 <BP>",
+      "translation": "<COL 00FF00FF>10000 <BP>"
+    },
+    {
+      "index": 160,
+      "label": "mission_reward_d_03",
+      "original": "<COL 00FF00FF>10000 <BP>",
+      "translation": "<COL 00FF00FF>10000 <BP>"
+    },
+    {
+      "index": 161,
+      "label": "mission_reward_d_04",
+      "original": "<COL 00FF00FF>10000 <BP>",
+      "translation": "<COL 00FF00FF>10000 <BP>"
+    },
+    {
+      "index": 162,
+      "label": "mission_reward_d_05",
+      "original": "<COL 00FF00FF>10000 <BP>",
+      "translation": "<COL 00FF00FF>10000 <BP>"
+    },
+    {
+      "index": 163,
+      "label": "mission_reward_d_06",
+      "original": "<COL 00FF00FF>20000 <BP>",
+      "translation": "<COL 00FF00FF>20000 <BP>"
+    },
+    {
+      "index": 164,
+      "label": "mission_reward_d_07",
+      "original": "<COL 00FF00FF>25000 <BP>",
+      "translation": "<COL 00FF00FF>25000 <BP>"
+    },
+    {
+      "index": 165,
+      "label": "mission_reward_d_08",
+      "original": "<COL 00FF00FF>30000 <BP>",
+      "translation": "<COL 00FF00FF>30000 <BP>"
+    },
+    {
+      "index": 166,
+      "label": "mission_reward_d_09",
+      "original": "<COL 00FF00FF>10000 <BP>",
+      "translation": "<COL 00FF00FF>10000 <BP>"
+    },
+    {
+      "index": 167,
+      "label": "mission_reward_d_10",
+      "original": "<COL 00FF00FF>35000 <BP>",
+      "translation": "<COL 00FF00FF>35000 <BP>"
+    },
+    {
+      "index": 168,
+      "label": "mission_reward_d_11",
+      "original": "<COL 00FF00FF>40000 <BP>",
+      "translation": "<COL 00FF00FF>40000 <BP>"
+    },
+    {
+      "index": 169,
+      "label": "mission_reward_d_12",
+      "original": "<COL 00FF00FF>40000 <BP>",
+      "translation": "<COL 00FF00FF>40000 <BP>"
+    },
+    {
+      "index": 170,
+      "label": "mission_reward_d_13",
+      "original": "<COL 00FF00FF>10000 <BP>",
+      "translation": "<COL 00FF00FF>10000 <BP>"
+    },
+    {
+      "index": 171,
+      "label": "mission_reward_d_14",
+      "original": "<COL 00FF00FF>30000 <BP>",
+      "translation": "<COL 00FF00FF>30000 <BP>"
+    },
+    {
+      "index": 172,
+      "label": "confirm_streetpass_01",
+      "original": "StreetPass Total:",
+      "translation": "Total do StreetPass:"
+    },
+    {
+      "index": 173,
+      "label": "confirm_streetpass_02",
+      "original": "Added Missions:",
+      "translation": "Missões Adicionadas:"
+    },
+    {
+      "index": 174,
+      "label": "error_weapon_over",
+      "original": "Storage is full.\r\nPlease get rid of any\r\nunnecessary weapons.",
+      "translation": "O armazenamento está cheio.\r\nDescarte quaisquer armas\r\ndesnecessárias."
+    },
+    {
+      "index": 175,
+      "label": "error_parts_over",
+      "original": "Storage is full.\r\nPlease get rid of any\r\nunnecessary parts.",
+      "translation": "O armazenamento está cheio.\r\nDescarte quaisquer peças\r\ndesnecessárias."
+    },
+    {
+      "index": 176,
+      "label": "error_item_over",
+      "original": "Cannot continue.\r\nYou are already carrying the\r\nmaximum amount.",
+      "translation": "Não é possível continuar.\r\nVocê já está carregando a\r\nquantidade máxima."
+    },
+    {
+      "index": 177,
+      "label": "error_item_over_2_2",
+      "original": "Cannot continue.\r\nYou must retrieve your weapons\r\nfirst.",
+      "translation": "Não é possível continuar.\r\nVocê precisa recuperar suas armas\r\nprimeiro."
+    },
+    {
+      "index": 178,
+      "label": "error_mission_over",
+      "original": "Cannot continue.\r\nYou already have the maximum\r\nnumber of missions allowed.",
+      "translation": "Não é possível continuar.\r\nVocê já possui o número máximo\r\nde missões permitido."
+    },
+    {
+      "index": 179,
+      "label": "mission_delete",
+      "original": "Mission will be deleted.\r\nContinue?",
+      "translation": "A missão será excluída.\r\nContinuar?"
+    },
+    {
+      "index": 180,
+      "label": "mission_tutorial",
+      "original": "You can manage missions here. You will\r\nget a reward for meeting all mission\r\nrequirements.\r\nYou can also receive missions via\r\nStreetPass.",
+      "translation": "Você pode gerenciar missões aqui.\r\nVocê ganhará uma recompensa ao cumprir\r\ntodos os requisitos da missão.\r\nTambém é possível receber missões via\r\nStreetPass."
+    },
+    {
+      "index": 181,
+      "label": "defeat_tutorial",
+      "original": "<CNTR><COL 00FF00FF>You got a Mop-Up Mission!</COL>\r\nYou will earn an enemy mop-up mission\r\nevery time you clear a stage.\r\nSee MISSIONS to confirm the details.",
+      "translation": "<CNTR><COL 00FF00FF>Você recebeu uma Missão de Limpeza!</COL>\r\nVocê ganhará uma missão de limpeza de\r\ninimigos sempre que concluir uma fase.\r\nVeja MISSÕES para confirmar os detalhes."
+    },
+    {
+      "index": 182,
+      "label": "mission_comp_no",
+      "original": "Cleared:",
+      "translation": "Concluídas:"
+    },
+    {
+      "index": 183,
+      "label": "mission_done",
+      "original": "Award unlocked!",
+      "translation": "Prêmio desbloqueado!"
+    }
+  ]
+}

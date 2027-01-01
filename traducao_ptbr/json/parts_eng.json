@@ -1,0 +1,1865 @@
+{
+  "file": "parts_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "parts_name_000",
+      "original": "Damage 1",
+      "translation": "Dano 1"
+    },
+    {
+      "index": 1,
+      "label": "parts_name_001",
+      "original": "Damage 2",
+      "translation": "Dano 2"
+    },
+    {
+      "index": 2,
+      "label": "parts_name_002",
+      "original": "Damage 3",
+      "translation": "Dano 3"
+    },
+    {
+      "index": 3,
+      "label": "parts_name_003",
+      "original": "Damage 4",
+      "translation": "Dano 4"
+    },
+    {
+      "index": 4,
+      "label": "parts_name_004",
+      "original": "Damage 5",
+      "translation": "Dano 5"
+    },
+    {
+      "index": 5,
+      "label": "parts_name_005",
+      "original": "Damage 6",
+      "translation": "Dano 6"
+    },
+    {
+      "index": 6,
+      "label": "parts_name_006",
+      "original": "Damage 7",
+      "translation": "Dano 7"
+    },
+    {
+      "index": 7,
+      "label": "parts_name_007",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "parts_name_008",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "parts_name_009",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "parts_name_010",
+      "original": "Fire Rate 1",
+      "translation": "Cadência 1"
+    },
+    {
+      "index": 11,
+      "label": "parts_name_011",
+      "original": "Fire Rate 2",
+      "translation": "Cadência 2"
+    },
+    {
+      "index": 12,
+      "label": "parts_name_012",
+      "original": "Fire Rate 3",
+      "translation": "Cadência 3"
+    },
+    {
+      "index": 13,
+      "label": "parts_name_013",
+      "original": "Fire Rate 4",
+      "translation": "Cadência 4"
+    },
+    {
+      "index": 14,
+      "label": "parts_name_014",
+      "original": "Fire Rate 5",
+      "translation": "Cadência 5"
+    },
+    {
+      "index": 15,
+      "label": "parts_name_015",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "parts_name_016",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "parts_name_017",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "parts_name_018",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "parts_name_019",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "parts_name_020",
+      "original": "Long Magazine 1",
+      "translation": "Carregador Longo 1"
+    },
+    {
+      "index": 21,
+      "label": "parts_name_021",
+      "original": "Long Magazine 2",
+      "translation": "Carregador Longo 2"
+    },
+    {
+      "index": 22,
+      "label": "parts_name_022",
+      "original": "Long Magazine 3",
+      "translation": "Carregador Longo 3"
+    },
+    {
+      "index": 23,
+      "label": "parts_name_023",
+      "original": "Long Magazine 4",
+      "translation": "Carregador Longo 4"
+    },
+    {
+      "index": 24,
+      "label": "parts_name_024",
+      "original": "Long Magazine 5",
+      "translation": "Carregador Longo 5"
+    },
+    {
+      "index": 25,
+      "label": "parts_name_025",
+      "original": "Long Magazine 6",
+      "translation": "Carregador Longo 6"
+    },
+    {
+      "index": 26,
+      "label": "parts_name_026",
+      "original": "Long Magazine 7",
+      "translation": "Carregador Longo 7"
+    },
+    {
+      "index": 27,
+      "label": "parts_name_027",
+      "original": "Long Magazine 8",
+      "translation": "Carregador Longo 8"
+    },
+    {
+      "index": 28,
+      "label": "parts_name_028",
+      "original": "Long Magazine 9",
+      "translation": "Carregador Longo 9"
+    },
+    {
+      "index": 29,
+      "label": "parts_name_029",
+      "original": "Long Magazine 10",
+      "translation": "Carregador Longo 10"
+    },
+    {
+      "index": 30,
+      "label": "parts_name_030",
+      "original": "Bind 1",
+      "translation": "Imobilização 1"
+    },
+    {
+      "index": 31,
+      "label": "parts_name_031",
+      "original": "Bind 2",
+      "translation": "Imobilização 2"
+    },
+    {
+      "index": 32,
+      "label": "parts_name_032",
+      "original": "Bind 3",
+      "translation": "Imobilização 3"
+    },
+    {
+      "index": 33,
+      "label": "parts_name_033",
+      "original": "Bind 4",
+      "translation": "Imobilização 4"
+    },
+    {
+      "index": 34,
+      "label": "parts_name_034",
+      "original": "Bind 5",
+      "translation": "Imobilização 5"
+    },
+    {
+      "index": 35,
+      "label": "parts_name_035",
+      "original": "Daze 1",
+      "translation": "Atordoamento 1"
+    },
+    {
+      "index": 36,
+      "label": "parts_name_036",
+      "original": "Daze 2",
+      "translation": "Atordoamento 2"
+    },
+    {
+      "index": 37,
+      "label": "parts_name_037",
+      "original": "Daze 3",
+      "translation": "Atordoamento 3"
+    },
+    {
+      "index": 38,
+      "label": "parts_name_038",
+      "original": "Daze 4",
+      "translation": "Atordoamento 4"
+    },
+    {
+      "index": 39,
+      "label": "parts_name_039",
+      "original": "Daze 5",
+      "translation": "Atordoamento 5"
+    },
+    {
+      "index": 40,
+      "label": "parts_name_040",
+      "original": "Enrage 1",
+      "translation": "Fúria 1"
+    },
+    {
+      "index": 41,
+      "label": "parts_name_041",
+      "original": "Enrage 2",
+      "translation": "Fúria 2"
+    },
+    {
+      "index": 42,
+      "label": "parts_name_042",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "parts_name_043",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 44,
+      "label": "parts_name_044",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "parts_name_045",
+      "original": "Cloak 1",
+      "translation": "Furtividade 1"
+    },
+    {
+      "index": 46,
+      "label": "parts_name_046",
+      "original": "Cloak 2",
+      "translation": "Furtividade 2"
+    },
+    {
+      "index": 47,
+      "label": "parts_name_047",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "parts_name_048",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "parts_name_049",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "parts_name_050",
+      "original": "Piercing 1",
+      "translation": "Perfuração 1"
+    },
+    {
+      "index": 51,
+      "label": "parts_name_051",
+      "original": "Piercing 2",
+      "translation": "Perfuração 2"
+    },
+    {
+      "index": 52,
+      "label": "parts_name_052",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "parts_name_053",
+      "original": "Critical 1",
+      "translation": "Crítico 1"
+    },
+    {
+      "index": 54,
+      "label": "parts_name_054",
+      "original": "Critical 2",
+      "translation": "Crítico 2"
+    },
+    {
+      "index": 55,
+      "label": "parts_name_055",
+      "original": "Critical 3",
+      "translation": "Crítico 3"
+    },
+    {
+      "index": 56,
+      "label": "parts_name_056",
+      "original": "Critical 4",
+      "translation": "Crítico 4"
+    },
+    {
+      "index": 57,
+      "label": "parts_name_057",
+      "original": "Critical 5",
+      "translation": "Crítico 5"
+    },
+    {
+      "index": 58,
+      "label": "parts_name_058",
+      "original": "Burst 2",
+      "translation": "Rajada 2"
+    },
+    {
+      "index": 59,
+      "label": "parts_name_059",
+      "original": "Burst 3",
+      "translation": "Rajada 3"
+    },
+    {
+      "index": 60,
+      "label": "parts_name_060",
+      "original": "Burst 4",
+      "translation": "Rajada 4"
+    },
+    {
+      "index": 61,
+      "label": "parts_name_061",
+      "original": "Burst 5",
+      "translation": "Rajada 5"
+    },
+    {
+      "index": 62,
+      "label": "parts_name_062",
+      "original": "Full Burst",
+      "translation": "Rajada Total"
+    },
+    {
+      "index": 63,
+      "label": "parts_name_063",
+      "original": "Easy Hit 1",
+      "translation": "Mira Ampla 1"
+    },
+    {
+      "index": 64,
+      "label": "parts_name_064",
+      "original": "Easy Hit 2",
+      "translation": "Mira Ampla 2"
+    },
+    {
+      "index": 65,
+      "label": "parts_name_065",
+      "original": "Easy Hit 3",
+      "translation": "Mira Ampla 3"
+    },
+    {
+      "index": 66,
+      "label": "parts_name_066",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "parts_name_067",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "parts_name_068",
+      "original": "Grenade Launcher",
+      "translation": "Lançador de Granadas"
+    },
+    {
+      "index": 69,
+      "label": "parts_name_069",
+      "original": "Cornucopia 1",
+      "translation": "Cornucópia 1"
+    },
+    {
+      "index": 70,
+      "label": "parts_name_070",
+      "original": "Cornucopia 2",
+      "translation": "Cornucópia 2"
+    },
+    {
+      "index": 71,
+      "label": "parts_name_071",
+      "original": "Cornucopia 3",
+      "translation": "Cornucópia 3"
+    },
+    {
+      "index": 72,
+      "label": "parts_name_072",
+      "original": "Cornucopia 4",
+      "translation": "Cornucópia 4"
+    },
+    {
+      "index": 73,
+      "label": "parts_name_073",
+      "original": "Cornucopia 5",
+      "translation": "Cornucópia 5"
+    },
+    {
+      "index": 74,
+      "label": "parts_name_074",
+      "original": "Auto Loader",
+      "translation": "Recarga Automática"
+    },
+    {
+      "index": 75,
+      "label": "parts_name_075",
+      "original": "Edge Runner 1",
+      "translation": "No Limite 1"
+    },
+    {
+      "index": 76,
+      "label": "parts_name_076",
+      "original": "Edge Runner 2",
+      "translation": "No Limite 2"
+    },
+    {
+      "index": 77,
+      "label": "parts_name_077",
+      "original": "Edge Runner 3",
+      "translation": "No Limite 3"
+    },
+    {
+      "index": 78,
+      "label": "parts_name_078",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "parts_name_079",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 80,
+      "label": "parts_name_080",
+      "original": "Infighter 1",
+      "translation": "Curta Distância 1"
+    },
+    {
+      "index": 81,
+      "label": "parts_name_081",
+      "original": "Infighter 2",
+      "translation": "Curta Distância 2"
+    },
+    {
+      "index": 82,
+      "label": "parts_name_082",
+      "original": "Infighter 3",
+      "translation": "Curta Distância 3"
+    },
+    {
+      "index": 83,
+      "label": "parts_name_083",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 84,
+      "label": "parts_name_084",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 85,
+      "label": "parts_name_085",
+      "original": "Outrange 1",
+      "translation": "Longa Distância 1"
+    },
+    {
+      "index": 86,
+      "label": "parts_name_086",
+      "original": "Outrange 2",
+      "translation": "Longa Distância 2"
+    },
+    {
+      "index": 87,
+      "label": "parts_name_087",
+      "original": "Outrange 3",
+      "translation": "Longa Distância 3"
+    },
+    {
+      "index": 88,
+      "label": "parts_name_088",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 89,
+      "label": "parts_name_089",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 90,
+      "label": "parts_name_090",
+      "original": "Gluttony",
+      "translation": "Gula"
+    },
+    {
+      "index": 91,
+      "label": "parts_name_091",
+      "original": "Narrow 1",
+      "translation": "Estreito 1"
+    },
+    {
+      "index": 92,
+      "label": "parts_name_092",
+      "original": "Narrow 2",
+      "translation": "Estreito 2"
+    },
+    {
+      "index": 93,
+      "label": "parts_name_093",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "parts_name_094",
+      "original": "Wide 1",
+      "translation": "Amplo 1"
+    },
+    {
+      "index": 95,
+      "label": "parts_name_095",
+      "original": "Wide 2",
+      "translation": "Amplo 2"
+    },
+    {
+      "index": 96,
+      "label": "parts_name_096",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 97,
+      "label": "parts_name_097",
+      "original": "Charge Shot 1",
+      "translation": "Disparo Carregado 1"
+    },
+    {
+      "index": 98,
+      "label": "parts_name_098",
+      "original": "Charge Shot 2",
+      "translation": "Disparo Carregado 2"
+    },
+    {
+      "index": 99,
+      "label": "parts_name_099",
+      "original": "Charge Shot 3",
+      "translation": "Disparo Carregado 3"
+    },
+    {
+      "index": 100,
+      "label": "parts_name_100",
+      "original": "Charge Shot 4",
+      "translation": "Disparo Carregado 4"
+    },
+    {
+      "index": 101,
+      "label": "parts_name_101",
+      "original": "Burst 1",
+      "translation": "Rajada 1"
+    },
+    {
+      "index": 102,
+      "label": "parts_name_102",
+      "original": "Burst 6",
+      "translation": "Rajada 6"
+    },
+    {
+      "index": 103,
+      "label": "parts_shortmemo_000",
+      "original": "Damage +<NUM>%",
+      "translation": "Dano +<NUM>%"
+    },
+    {
+      "index": 104,
+      "label": "parts_shortmemo_001",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 105,
+      "label": "parts_shortmemo_002",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 106,
+      "label": "parts_shortmemo_003",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 107,
+      "label": "parts_shortmemo_004",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 108,
+      "label": "parts_shortmemo_005",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 109,
+      "label": "parts_shortmemo_006",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 110,
+      "label": "parts_shortmemo_007",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 111,
+      "label": "parts_shortmemo_008",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 112,
+      "label": "parts_shortmemo_009",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 113,
+      "label": "parts_shortmemo_010",
+      "original": "Firing Rate +<NUM>%",
+      "translation": "Cadência de Tiro +<NUM>%"
+    },
+    {
+      "index": 114,
+      "label": "parts_shortmemo_011",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 115,
+      "label": "parts_shortmemo_012",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 116,
+      "label": "parts_shortmemo_013",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 117,
+      "label": "parts_shortmemo_014",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 118,
+      "label": "parts_shortmemo_015",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 119,
+      "label": "parts_shortmemo_016",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 120,
+      "label": "parts_shortmemo_017",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 121,
+      "label": "parts_shortmemo_018",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 122,
+      "label": "parts_shortmemo_019",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 123,
+      "label": "parts_shortmemo_020",
+      "original": "Load Capacity +<NUM>%",
+      "translation": "Capacidade +<NUM>%"
+    },
+    {
+      "index": 124,
+      "label": "parts_shortmemo_021",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 125,
+      "label": "parts_shortmemo_022",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 126,
+      "label": "parts_shortmemo_023",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 127,
+      "label": "parts_shortmemo_024",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 128,
+      "label": "parts_shortmemo_025",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 129,
+      "label": "parts_shortmemo_026",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 130,
+      "label": "parts_shortmemo_027",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 131,
+      "label": "parts_shortmemo_028",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 132,
+      "label": "parts_shortmemo_029",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 133,
+      "label": "parts_shortmemo_030",
+      "original": "Stopping Power +<NUM>%",
+      "translation": "Poder de Parada +<NUM>%"
+    },
+    {
+      "index": 134,
+      "label": "parts_shortmemo_031",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 135,
+      "label": "parts_shortmemo_032",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 136,
+      "label": "parts_shortmemo_033",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 137,
+      "label": "parts_shortmemo_034",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 138,
+      "label": "parts_shortmemo_035",
+      "original": "Daze +<NUM>%",
+      "translation": "Atordoamento +<NUM>%"
+    },
+    {
+      "index": 139,
+      "label": "parts_shortmemo_036",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 140,
+      "label": "parts_shortmemo_037",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 141,
+      "label": "parts_shortmemo_038",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 142,
+      "label": "parts_shortmemo_039",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 143,
+      "label": "parts_shortmemo_040",
+      "original": "Aggression +<NUM>%",
+      "translation": "Agressividade +<NUM>%"
+    },
+    {
+      "index": 144,
+      "label": "parts_shortmemo_041",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 145,
+      "label": "parts_shortmemo_042",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 146,
+      "label": "parts_shortmemo_043",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 147,
+      "label": "parts_shortmemo_044",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 148,
+      "label": "parts_shortmemo_045",
+      "original": "Aggression <NUM>%",
+      "translation": "Agressividade <NUM>%"
+    },
+    {
+      "index": 149,
+      "label": "parts_shortmemo_046",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 150,
+      "label": "parts_shortmemo_047",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 151,
+      "label": "parts_shortmemo_048",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 152,
+      "label": "parts_shortmemo_049",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 153,
+      "label": "parts_shortmemo_050",
+      "original": "Piercing +<NUM>",
+      "translation": "Perfuração +<NUM>"
+    },
+    {
+      "index": 154,
+      "label": "parts_shortmemo_051",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 155,
+      "label": "parts_shortmemo_052",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 156,
+      "label": "parts_shortmemo_053",
+      "original": "Critical +<NUM>%",
+      "translation": "Crítico +<NUM>%"
+    },
+    {
+      "index": 157,
+      "label": "parts_shortmemo_054",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 158,
+      "label": "parts_shortmemo_055",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 159,
+      "label": "parts_shortmemo_056",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 160,
+      "label": "parts_shortmemo_057",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 161,
+      "label": "parts_shortmemo_058",
+      "original": "2-Shot Burst",
+      "translation": "Rajada de 2 Tiros"
+    },
+    {
+      "index": 162,
+      "label": "parts_shortmemo_059",
+      "original": "3-Shot Burst",
+      "translation": "Rajada de 3 Tiros"
+    },
+    {
+      "index": 163,
+      "label": "parts_shortmemo_060",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 164,
+      "label": "parts_shortmemo_061",
+      "original": "5-Shot Burst",
+      "translation": "Rajada de 5 Tiros"
+    },
+    {
+      "index": 165,
+      "label": "parts_shortmemo_062",
+      "original": "Full Burst",
+      "translation": "Rajada Total"
+    },
+    {
+      "index": 166,
+      "label": "parts_shortmemo_063",
+      "original": "Hit Zone +<NUM>%",
+      "translation": "Área de Acerto +<NUM>%"
+    },
+    {
+      "index": 167,
+      "label": "parts_shortmemo_064",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 168,
+      "label": "parts_shortmemo_065",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 169,
+      "label": "parts_shortmemo_066",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 170,
+      "label": "parts_shortmemo_067",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 171,
+      "label": "parts_shortmemo_068",
+      "original": "Grenade Launcher",
+      "translation": "Lançador de Granadas"
+    },
+    {
+      "index": 172,
+      "label": "parts_shortmemo_069",
+      "original": "Ammo Recovery (<NUM>)",
+      "translation": "Recuperação de Munição (<NUM>)"
+    },
+    {
+      "index": 173,
+      "label": "parts_shortmemo_070",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 174,
+      "label": "parts_shortmemo_071",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 175,
+      "label": "parts_shortmemo_072",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 176,
+      "label": "parts_shortmemo_073",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 177,
+      "label": "parts_shortmemo_074",
+      "original": "Reload Not Needed",
+      "translation": "Dispensa Recarga"
+    },
+    {
+      "index": 178,
+      "label": "parts_shortmemo_075",
+      "original": "Revenge +<NUM>%",
+      "translation": "Vingança +<NUM>%"
+    },
+    {
+      "index": 179,
+      "label": "parts_shortmemo_076",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 180,
+      "label": "parts_shortmemo_077",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 181,
+      "label": "parts_shortmemo_078",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 182,
+      "label": "parts_shortmemo_079",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 183,
+      "label": "parts_shortmemo_080",
+      "original": "Close Hit +<NUM>%",
+      "translation": "Acerto Próximo +<NUM>%"
+    },
+    {
+      "index": 184,
+      "label": "parts_shortmemo_081",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 185,
+      "label": "parts_shortmemo_082",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 186,
+      "label": "parts_shortmemo_083",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 187,
+      "label": "parts_shortmemo_084",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 188,
+      "label": "parts_shortmemo_085",
+      "original": "Distant Hit +<NUM>%",
+      "translation": "Acerto Distante +<NUM>%"
+    },
+    {
+      "index": 189,
+      "label": "parts_shortmemo_086",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 190,
+      "label": "parts_shortmemo_087",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 191,
+      "label": "parts_shortmemo_088",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 192,
+      "label": "parts_shortmemo_089",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 193,
+      "label": "parts_shortmemo_090",
+      "original": "All Ammo Available",
+      "translation": "Toda Munição Disponível"
+    },
+    {
+      "index": 194,
+      "label": "parts_shortmemo_091",
+      "original": "Scatter <NUM>°",
+      "translation": "Dispersão <NUM>°"
+    },
+    {
+      "index": 195,
+      "label": "parts_shortmemo_092",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 196,
+      "label": "parts_shortmemo_093",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 197,
+      "label": "parts_shortmemo_094",
+      "original": "Scatter +<NUM>°",
+      "translation": "Dispersão +<NUM>°"
+    },
+    {
+      "index": 198,
+      "label": "parts_shortmemo_095",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 199,
+      "label": "parts_shortmemo_096",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 200,
+      "label": "parts_shortmemo_097",
+      "original": "Charge Shot",
+      "translation": "Disparo Carregado"
+    },
+    {
+      "index": 201,
+      "label": "parts_shortmemo_098",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 202,
+      "label": "parts_shortmemo_099",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 203,
+      "label": "parts_shortmemo_100",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 204,
+      "label": "parts_shortmemo_101",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 205,
+      "label": "parts_longmemo_000",
+      "original": "Ups firepower by <NUM>%.",
+      "translation": "Aumenta o poder de fogo em <NUM>%."
+    },
+    {
+      "index": 206,
+      "label": "parts_longmemo_001",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 207,
+      "label": "parts_longmemo_002",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 208,
+      "label": "parts_longmemo_003",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 209,
+      "label": "parts_longmemo_004",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 210,
+      "label": "parts_longmemo_005",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 211,
+      "label": "parts_longmemo_006",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 212,
+      "label": "parts_longmemo_007",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 213,
+      "label": "parts_longmemo_008",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 214,
+      "label": "parts_longmemo_009",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 215,
+      "label": "parts_longmemo_010",
+      "original": "Ups firing rate by <NUM>%.",
+      "translation": "Aumenta a cadência de tiro em <NUM>%."
+    },
+    {
+      "index": 216,
+      "label": "parts_longmemo_011",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 217,
+      "label": "parts_longmemo_012",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 218,
+      "label": "parts_longmemo_013",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 219,
+      "label": "parts_longmemo_014",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 220,
+      "label": "parts_longmemo_015",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 221,
+      "label": "parts_longmemo_016",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 222,
+      "label": "parts_longmemo_017",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 223,
+      "label": "parts_longmemo_018",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 224,
+      "label": "parts_longmemo_019",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 225,
+      "label": "parts_longmemo_020",
+      "original": "Ups capacity by <NUM>%.",
+      "translation": "Aumenta a capacidade em <NUM>%."
+    },
+    {
+      "index": 226,
+      "label": "parts_longmemo_021",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 227,
+      "label": "parts_longmemo_022",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 228,
+      "label": "parts_longmemo_023",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 229,
+      "label": "parts_longmemo_024",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 230,
+      "label": "parts_longmemo_025",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 231,
+      "label": "parts_longmemo_026",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 232,
+      "label": "parts_longmemo_027",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 233,
+      "label": "parts_longmemo_028",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 234,
+      "label": "parts_longmemo_029",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 235,
+      "label": "parts_longmemo_030",
+      "original": "Ups stopping power by <NUM>%.",
+      "translation": "Aumenta o poder de parada em <NUM>%."
+    },
+    {
+      "index": 236,
+      "label": "parts_longmemo_031",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 237,
+      "label": "parts_longmemo_032",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 238,
+      "label": "parts_longmemo_033",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 239,
+      "label": "parts_longmemo_034",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 240,
+      "label": "parts_longmemo_035",
+      "original": "Ups power to put enemy\r\ninto a daze by <NUM>%.",
+      "translation": "Aumenta em <NUM>% a chance de\r\natordoar o inimigo."
+    },
+    {
+      "index": 241,
+      "label": "parts_longmemo_036",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 242,
+      "label": "parts_longmemo_037",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 243,
+      "label": "parts_longmemo_038",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 244,
+      "label": "parts_longmemo_039",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 245,
+      "label": "parts_longmemo_040",
+      "original": "Raises the degree of how\r\nmuch aggression an enemy\r\nwill feel towards you when\r\nyou attack it by <NUM>%.",
+      "translation": "Aumenta em <NUM>% o nível de\r\nagressividade que o inimigo\r\nsentirá contra você ao atacá-lo."
+    },
+    {
+      "index": 246,
+      "label": "parts_longmemo_041",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 247,
+      "label": "parts_longmemo_042",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 248,
+      "label": "parts_longmemo_043",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 249,
+      "label": "parts_longmemo_044",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 250,
+      "label": "parts_longmemo_045",
+      "original": "Lowers the degree of how\r\nmuch aggression an enemy\r\nwill feel towards you when\r\nyou attack it by <NUM>%.",
+      "translation": "Reduz em <NUM>% o nível de\r\nagressividade que o inimigo\r\nsentirá contra você ao atacá-lo."
+    },
+    {
+      "index": 251,
+      "label": "parts_longmemo_046",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 252,
+      "label": "parts_longmemo_047",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 253,
+      "label": "parts_longmemo_048",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 254,
+      "label": "parts_longmemo_049",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 255,
+      "label": "parts_longmemo_050",
+      "original": "Ups piercing power by <NUM>.",
+      "translation": "Aumenta o poder de perfuração em <NUM>."
+    },
+    {
+      "index": 256,
+      "label": "parts_longmemo_051",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 257,
+      "label": "parts_longmemo_052",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 258,
+      "label": "parts_longmemo_053",
+      "original": "Ups critical hit rate\r\nby <NUM>%.",
+      "translation": "Aumenta a taxa de acerto crítico\r\nem <NUM>%."
+    },
+    {
+      "index": 259,
+      "label": "parts_longmemo_054",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 260,
+      "label": "parts_longmemo_055",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 261,
+      "label": "parts_longmemo_056",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 262,
+      "label": "parts_longmemo_057",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 263,
+      "label": "parts_longmemo_058",
+      "original": "Fires <NUM> consecutive shots\r\nwith one trigger pull.",
+      "translation": "Dispara <NUM> tiros consecutivos\r\ncom um único aperto no gatilho."
+    },
+    {
+      "index": 264,
+      "label": "parts_longmemo_059",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 265,
+      "label": "parts_longmemo_060",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 266,
+      "label": "parts_longmemo_061",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 267,
+      "label": "parts_longmemo_062",
+      "original": "Fires all remaining ammo\r\nconsecutively with one\r\ntrigger pull.",
+      "translation": "Dispara toda a munição restante\r\nconsecutivamente com um único\r\naperto no gatilho."
+    },
+    {
+      "index": 268,
+      "label": "parts_longmemo_063",
+      "original": "Widens the area where\r\nshots will hit by <NUM>%.",
+      "translation": "Amplia a área onde os tiros\r\nacertam o alvo em <NUM>%."
+    },
+    {
+      "index": 269,
+      "label": "parts_longmemo_064",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 270,
+      "label": "parts_longmemo_065",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 271,
+      "label": "parts_longmemo_066",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 272,
+      "label": "parts_longmemo_067",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 273,
+      "label": "parts_longmemo_068",
+      "original": "Throwing grenades while\r\naiming will allow you to\r\nthrow them in line with\r\nyour aim.",
+      "translation": "Ao arremessar granadas enquanto\r\nmira, elas seguirão exatamente\r\na linha da sua mira."
+    },
+    {
+      "index": 274,
+      "label": "parts_longmemo_069",
+      "original": "Restores your ammo by\r\n<NUM> every 30 seconds.",
+      "translation": "Restaura sua munição em <NUM>\r\na cada 30 segundos."
+    },
+    {
+      "index": 275,
+      "label": "parts_longmemo_070",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 276,
+      "label": "parts_longmemo_071",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 277,
+      "label": "parts_longmemo_072",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 278,
+      "label": "parts_longmemo_073",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 279,
+      "label": "parts_longmemo_074",
+      "original": "Fire your weapon without\r\nreloading.",
+      "translation": "Dispare sua arma sem precisar\r\nrecarregar."
+    },
+    {
+      "index": 280,
+      "label": "parts_longmemo_075",
+      "original": "Firepower goes up as your\r\nhealth goes down.\r\nMaximum change is <NUM>%.",
+      "translation": "O poder de fogo aumenta conforme\r\nsua saúde diminui.\r\nAumento máximo de <NUM>%."
+    },
+    {
+      "index": 281,
+      "label": "parts_longmemo_076",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 282,
+      "label": "parts_longmemo_077",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 283,
+      "label": "parts_longmemo_078",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 284,
+      "label": "parts_longmemo_079",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 285,
+      "label": "parts_longmemo_080",
+      "original": "Firepower goes up as your\r\ndistance from the target\r\ncloses in under 4 meters.\r\nMaximum change is <NUM>%.",
+      "translation": "O poder de fogo aumenta quando\r\na distância até o alvo for menor\r\nque 4 metros.\r\nAumento máximo de <NUM>%."
+    },
+    {
+      "index": 286,
+      "label": "parts_longmemo_081",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 287,
+      "label": "parts_longmemo_082",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 288,
+      "label": "parts_longmemo_083",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 289,
+      "label": "parts_longmemo_084",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 290,
+      "label": "parts_longmemo_085",
+      "original": "Firepower goes up as your\r\ndistance from the target\r\nexceeds 4 meters.\r\nMaximum change is <NUM>%.",
+      "translation": "O poder de fogo aumenta quando\r\na distância até o alvo for maior\r\nque 4 metros.\r\nAumento máximo de <NUM>%."
+    },
+    {
+      "index": 291,
+      "label": "parts_longmemo_086",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 292,
+      "label": "parts_longmemo_087",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 293,
+      "label": "parts_longmemo_088",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 294,
+      "label": "parts_longmemo_089",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 295,
+      "label": "parts_longmemo_090",
+      "original": "Ammo in your inventory\r\nwill be used when ammo\r\nin weapon is depleted.",
+      "translation": "A munição do seu inventário será\r\nusada quando a munição da arma\r\nacabar."
+    },
+    {
+      "index": 296,
+      "label": "parts_longmemo_091",
+      "original": "Shotgun's scatter range\r\nbecomes narrower by <NUM>°.",
+      "translation": "A dispersão da espingarda fica\r\nmais estreita em <NUM>°."
+    },
+    {
+      "index": 297,
+      "label": "parts_longmemo_092",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 298,
+      "label": "parts_longmemo_093",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 299,
+      "label": "parts_longmemo_094",
+      "original": "Shotgun's scatter range\r\nbecomes wider by <NUM>°.",
+      "translation": "A dispersão da espingarda fica\r\nmais ampla em <NUM>°."
+    },
+    {
+      "index": 300,
+      "label": "parts_longmemo_095",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 301,
+      "label": "parts_longmemo_096",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 302,
+      "label": "parts_longmemo_097",
+      "original": "You can perform a charge\r\nshot by holding down the\r\nfire button.\r\nCharge time is short.",
+      "translation": "Você pode fazer um disparo\r\ncarregado segurando o botão de\r\ntiro. Tempo de carga curto."
+    },
+    {
+      "index": 303,
+      "label": "parts_longmemo_098",
+      "original": "You can perform a charge\r\nshot by holding down the\r\nfire button.\r\nCharge time is long, but\r\nfirepower goes up.",
+      "translation": "Você pode fazer um disparo\r\ncarregado segurando o botão de\r\ntiro. Tempo de carga longo, mas\r\no poder de fogo aumenta."
+    },
+    {
+      "index": 304,
+      "label": "parts_longmemo_099",
+      "original": "You can perform a charge\r\nshot by holding down the\r\nfire button.\r\nCharge time is short.",
+      "translation": "Você pode fazer um disparo\r\ncarregado segurando o botão de\r\ntiro. Tempo de carga curto."
+    },
+    {
+      "index": 305,
+      "label": "parts_longmemo_100",
+      "original": "You can perform a charge\r\nshot by holding down the\r\nfire button.\r\nCharge time is long, but\r\nfirepower goes up.",
+      "translation": "Você pode fazer um disparo\r\ncarregado segurando o botão de\r\ntiro. Tempo de carga longo, mas\r\no poder de fogo aumenta."
+    },
+    {
+      "index": 306,
+      "label": "parts_longmemo_101",
+      "original": "You can perform a charge\r\nshot by holding down the\r\nfire button.",
+      "translation": "Você pode fazer um disparo\r\ncarregado segurando o botão de\r\ntiro."
+    },
+    {
+      "index": 307,
+      "label": "parts_longmemo_102",
+      "original": "You can perform a charge\r\nshot by holding down the\r\nfire button.",
+      "translation": "Você pode fazer um disparo\r\ncarregado segurando o botão de\r\ntiro."
+    },
+    {
+      "index": 308,
+      "label": "parts_longmemo_103",
+      "original": "You can perform a charge\r\nshot by holding down the\r\nfire button.\r\nCharge time is long, but\r\nfirepower goes up.",
+      "translation": "Você pode fazer um disparo\r\ncarregado segurando o botão de\r\ntiro. Tempo de carga longo, mas\r\no poder de fogo aumenta."
+    },
+    {
+      "index": 309,
+      "label": "parts_longmemo_104",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    }
+  ]
+}

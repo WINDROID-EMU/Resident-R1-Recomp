@@ -1,0 +1,431 @@
+{
+  "file": "ep08_3_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "dummy_07_00",
+      "original": "<TKST><FROM JILL><VOIC 183000 VE>So this was all Raymond's doing?",
+      "translation": "<TKST><FROM JILL><VOIC 183000 VE>Então tudo isso foi obra do Raymond?"
+    },
+    {
+      "index": 2,
+      "label": "dummy_07_01",
+      "original": "<TKED><FROM CHRIS><VOIC 183010 VE>No, I think we've only \r\nheard half of the story. <PAGE>\r\n<FROM CHRIS><VOIC 183011 VE>There's a lot about this mission \r\nthat doesn't make sense yet.",
+      "translation": "<TKED><FROM CHRIS><VOIC 183010 VE>Não, acho que só ouvimos\r\nmetade da história.<PAGE>\r\n<FROM CHRIS><VOIC 183011 VE>Ainda há muita coisa nessa missão\r\nque não faz sentido."
+    },
+    {
+      "index": 3,
+      "label": "83_028_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "83_028_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "83_028_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "83_028_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "83_028_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "83_028_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "83_028_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "83_028_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "83_028_0_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "0_01",
+      "original": "<TKST><FROM CHRIS><VOIC 183030 VE>Jill, try using this.",
+      "translation": "<TKST><FROM CHRIS><VOIC 183030 VE>Jill, tente usar isto."
+    },
+    {
+      "index": 13,
+      "label": "0_02",
+      "original": "<TKED><FROM CHRIS><VOIC 183040 VE>I found that key on the Semiramis. <PAGE>\r\n<FROM CHRIS><VOIC 183041 VE>If the ships are exactly the same, \r\nthen the lab should be this way.",
+      "translation": "<TKED><FROM CHRIS><VOIC 183040 VE>Achei essa chave no Semiramis.<PAGE>\r\n<FROM CHRIS><VOIC 183041 VE>Se os navios são idênticos,\r\no laboratório deve ser por aqui."
+    },
+    {
+      "index": 14,
+      "label": "83_050_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "83_050_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "83_061_0_00",
+      "original": "<VOIC 1830d0 VE>Please enter the sterilization\r\nroom one at a time.",
+      "translation": "<VOIC 1830d0 VE>Por favor, entrem na sala de\r\nesterilização um de cada vez."
+    },
+    {
+      "index": 17,
+      "label": "83_062_0_00",
+      "original": "<VOIC 1830a0 VE>Now sterilizing. Please wait.",
+      "translation": "<VOIC 1830a0 VE>Esterilizando agora. Aguarde."
+    },
+    {
+      "index": 18,
+      "label": "83_064_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "83_064_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "83_0a0_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "83_0a0_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "83_0a0_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "83_0a0_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "83_0a8_0_00",
+      "original": "<TKST><FROM JILL><VOIC 1831c0 VE>Why try to hide these \r\nfacilities on a cruise ship?",
+      "translation": "<TKST><FROM JILL><VOIC 1831c0 VE>Por que tentar esconder essas\r\ninstalações num navio de cruzeiro?"
+    },
+    {
+      "index": 25,
+      "label": "83_0a8_0_01",
+      "original": "<FROM CHRIS><VOIC 1831d0 VE>It makes a good cover. \r\nWho would ever suspect it?",
+      "translation": "<FROM CHRIS><VOIC 1831d0 VE>É um ótimo disfarce.\r\nQuem jamais suspeitaria?"
+    },
+    {
+      "index": 26,
+      "label": "83_058_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "83_102_0_00",
+      "original": "There's a security lock. It looks\r\nlike a fingerprint recognition system.",
+      "translation": "Há uma trava de segurança. Parece\r\num sistema de reconhecimento digital."
+    },
+    {
+      "index": 28,
+      "label": "83_102_0_01",
+      "original": "That should do it.",
+      "translation": "Isso deve resolver."
+    },
+    {
+      "index": 29,
+      "label": "83_068_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "83_108_0_00",
+      "original": "That's some serious damage.",
+      "translation": "O dano aqui é bem grave."
+    },
+    {
+      "index": 31,
+      "label": "83_054_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "83_058_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 33,
+      "label": "83_103_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 34,
+      "label": "83_104_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 35,
+      "label": "83_107_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 36,
+      "label": "83_100_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 37,
+      "label": "83_10a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "83_10b_0_00",
+      "original": "It won't open.",
+      "translation": "Não abre."
+    },
+    {
+      "index": 39,
+      "label": "83_10c_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "83_0a0_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "2_00",
+      "original": "<FROM CHRIS><VOIC 183050 VE>Hurry. We can cut through the \r\nbilge to get to the lab.",
+      "translation": "<FROM CHRIS><VOIC 183050 VE>Depressa. Podemos cortar caminho\r\npelo porão até o laboratório."
+    },
+    {
+      "index": 44,
+      "label": "3_00",
+      "original": "There's a lock on the door.",
+      "translation": "Há uma trava na porta."
+    },
+    {
+      "index": 45,
+      "label": "4_00",
+      "original": "<FROM CHRIS><VOIC 183160 VE>Jill, not that way. \r\nWe gotta find the lab.",
+      "translation": "<FROM CHRIS><VOIC 183160 VE>Jill, por aí não.\r\nTemos que achar o laboratório."
+    },
+    {
+      "index": 46,
+      "label": "5_00",
+      "original": "<FROM CHRIS><VOIC 183080 VE>The lab's just up ahead.",
+      "translation": "<FROM CHRIS><VOIC 183080 VE>O laboratório fica logo à frente."
+    },
+    {
+      "index": 47,
+      "label": "6_00",
+      "original": "<FROM CHRIS><VOIC 183140 VE>Jill, where are you going? \r\nWe have to go this way.",
+      "translation": "<FROM CHRIS><VOIC 183140 VE>Jill, onde você está indo?\r\nTemos que ir por aqui."
+    },
+    {
+      "index": 48,
+      "label": "83_064_0_00",
+      "original": "<FROM CHRIS><VOIC 183100 VE>What the!?",
+      "translation": "<FROM CHRIS><VOIC 183100 VE>Que diabos?!"
+    },
+    {
+      "index": 49,
+      "label": "dummy_05_00",
+      "original": "<FROM JILL><VOIC 183060 VE>Careful. The water is \r\ninfested with infected.",
+      "translation": "<FROM JILL><VOIC 183060 VE>Cuidado. A água está\r\ninfestada de infectados."
+    },
+    {
+      "index": 50,
+      "label": "dummy_06_00",
+      "original": "<FROM CHRIS><VOIC 1831b0 VE>Jill, I need you in this fight!",
+      "translation": "<FROM CHRIS><VOIC 1831b0 VE>Jill, preciso de você nessa luta!"
+    },
+    {
+      "index": 51,
+      "label": "dummy_05_01",
+      "original": "<FROM CHRIS><VOIC 183070 VE>Roger that.",
+      "translation": "<FROM CHRIS><VOIC 183070 VE>Entendido."
+    },
+    {
+      "index": 52,
+      "label": "dummy_01_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "dummy_01_01",
+      "original": "<FROM CHRIS><VOIC 183110 VE>Jill! Jill!",
+      "translation": "<FROM CHRIS><VOIC 183110 VE>Jill! Jill!"
+    },
+    {
+      "index": 54,
+      "label": "dummy_01_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "dummy_01_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "dummy_01_04",
+      "original": "<FROM CHRIS><VOIC 183150 VE>Jill, I'm coming for you!",
+      "translation": "<FROM CHRIS><VOIC 183150 VE>Jill, estou indo atrás de você!"
+    },
+    {
+      "index": 57,
+      "label": "dummy_01_05",
+      "original": "<FROM CHRIS><VOIC 183170 VE>I'm coming through!",
+      "translation": "<FROM CHRIS><VOIC 183170 VE>Estou passando!"
+    },
+    {
+      "index": 58,
+      "label": "dummy_01_06",
+      "original": "<FROM CHRIS><VOIC 183180 VE>Jill!",
+      "translation": "<FROM CHRIS><VOIC 183180 VE>Jill!"
+    },
+    {
+      "index": 59,
+      "label": "dummy_01_07",
+      "original": "<FROM JILL><VOIC 183190 VE>It's OK, I'm fine.",
+      "translation": "<FROM JILL><VOIC 183190 VE>Tudo bem, estou inteira."
+    },
+    {
+      "index": 60,
+      "label": "dummy_01_08",
+      "original": "<FROM CHRIS><VOIC 183500 VE>Good. You had me worried there.",
+      "translation": "<FROM CHRIS><VOIC 183500 VE>Ótimo. Você me deixou preocupado."
+    },
+    {
+      "index": 61,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 62,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 63,
+      "label": "dummy_08_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "dummy_08_01",
+      "original": "<VOIC 1830e0 VE>Emergency! Emergency!",
+      "translation": "<VOIC 1830e0 VE>Emergência! Emergência!"
+    },
+    {
+      "index": 65,
+      "label": "dummy_08_02",
+      "original": "<VOIC 1830f0 VE>Disposal has been terminated. \r\nPlease wait for the gates to open.",
+      "translation": "<VOIC 1830f0 VE>Descarte encerrado.\r\nAguarde a abertura dos portões."
+    },
+    {
+      "index": 66,
+      "label": "83_0a8_0_02",
+      "original": "<TKED><FROM JILL><VOIC 1831e0 VE>Good point. I hope we can find \r\nout what the hell's going on.",
+      "translation": "<TKED><FROM JILL><VOIC 1831e0 VE>Tem razão. Espero que possamos\r\ndescobrir que diabos está havendo."
+    },
+    {
+      "index": 67,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "",
+      "original": "<VOIC 183090 VE>Registering fingerprint.",
+      "translation": "<VOIC 183090 VE>Registrando impressão digital."
+    },
+    {
+      "index": 69,
+      "label": "",
+      "original": "<VOIC 183500 VE>Registration incomplete. \r\nPlease try again.",
+      "translation": "<VOIC 183500 VE>Registro incompleto.\r\nPor favor, tente novamente."
+    },
+    {
+      "index": 70,
+      "label": "",
+      "original": "<VOIC 1830c0 VE>Fingerprint registration complete.",
+      "translation": "<VOIC 1830c0 VE>Registro de impressão digital concluído."
+    }
+  ]
+}

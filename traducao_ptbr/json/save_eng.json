@@ -1,0 +1,197 @@
+{
+  "file": "save_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "save_txt_01",
+      "original": "Delete existing save data\r\nand create new save data?",
+      "translation": "Excluir os dados salvos existentes\r\ne criar novos dados salvos?"
+    },
+    {
+      "index": 2,
+      "label": "save_txt_02",
+      "original": "Are you sure you want to \r\ncontinue without saving?",
+      "translation": "Tem certeza de que deseja\r\ncontinuar sem salvar?"
+    },
+    {
+      "index": 3,
+      "label": "save_txt_03",
+      "original": "Save data cannot be read\r\nbecause it has been corrupted.",
+      "translation": "Os dados salvos não podem ser lidos\r\nporque estão corrompidos."
+    },
+    {
+      "index": 4,
+      "label": "save_txt_04",
+      "original": "Saving data.\r\nPlease do not remove the\r\nGame Card.",
+      "translation": "Salvando dados.\r\nPor favor, não remova o\r\nCartão de Jogo."
+    },
+    {
+      "index": 5,
+      "label": "save_txt_05",
+      "original": "Failed to save game.\r\nPlease turn the system off and\r\ninsert the Game Card again.",
+      "translation": "Falha ao salvar o jogo.\r\nDesligue o console e insira\r\no Cartão de Jogo novamente."
+    },
+    {
+      "index": 6,
+      "label": "save_txt_06",
+      "original": "Overwrite save data?",
+      "translation": "Sobrescrever os dados salvos?"
+    },
+    {
+      "index": 7,
+      "label": "save_txt_07",
+      "original": "Data has been loaded.",
+      "translation": "Os dados foram carregados."
+    },
+    {
+      "index": 8,
+      "label": "save_txt_08",
+      "original": "Are you sure you want to\r\ndelete save data?",
+      "translation": "Tem certeza de que deseja\r\nexcluir os dados salvos?"
+    },
+    {
+      "index": 9,
+      "label": "save_txt_09",
+      "original": "Data deleted.",
+      "translation": "Dados excluídos."
+    },
+    {
+      "index": 10,
+      "label": "save_txt_10",
+      "original": "Are you sure you want to\r\noverwrite save data?",
+      "translation": "Tem certeza de que deseja\r\nsobrescrever os dados salvos?"
+    },
+    {
+      "index": 11,
+      "label": "save_txt_11",
+      "original": "Data copied.",
+      "translation": "Dados copiados."
+    },
+    {
+      "index": 12,
+      "label": "save_txt_12",
+      "original": "Copy save data?",
+      "translation": "Copiar os dados salvos?"
+    },
+    {
+      "index": 13,
+      "label": "save_txt_13",
+      "original": "Deleting data.",
+      "translation": "Excluindo dados."
+    },
+    {
+      "index": 14,
+      "label": "save_txt_14",
+      "original": "Save complete.",
+      "translation": "Salvamento concluído."
+    },
+    {
+      "index": 15,
+      "label": "save_txt_15",
+      "original": "Loading data...",
+      "translation": "Carregando dados..."
+    },
+    {
+      "index": 16,
+      "label": "save_txt_16",
+      "original": "Save data is corrupt.\r\nCannot access.",
+      "translation": "Os dados salvos estão corrompidos.\r\nNão é possível acessar."
+    },
+    {
+      "index": 17,
+      "label": "save_txt_17",
+      "original": "Delete existing save data,\r\nand create new save data?",
+      "translation": "Excluir os dados salvos existentes\r\ne criar novos dados salvos?"
+    },
+    {
+      "index": 18,
+      "label": "save_txt_20",
+      "original": "Overwrite save data\r\nand quit game?",
+      "translation": "Sobrescrever os dados salvos\r\ne sair do jogo?"
+    },
+    {
+      "index": 19,
+      "label": "save_txt_21",
+      "original": "Quit game without saving?",
+      "translation": "Sair do jogo sem salvar?"
+    },
+    {
+      "index": 20,
+      "label": "save_txt_27",
+      "original": "Corrupt save data will be deleted\r\nand new save data will be created.",
+      "translation": "Os dados salvos corrompidos serão\r\nexcluídos e novos dados serão criados."
+    },
+    {
+      "index": 21,
+      "label": "save_txt_28",
+      "original": "All save data will be deleted\r\nand new save data will be created.",
+      "translation": "Todos os dados salvos serão excluídos\r\ne novos dados salvos serão criados."
+    },
+    {
+      "index": 22,
+      "label": "save_txt_29",
+      "original": "Could not find save data.\r\nNew save data will be created.",
+      "translation": "Não foi possível encontrar dados salvos.\r\nNovos dados salvos serão criados."
+    },
+    {
+      "index": 23,
+      "label": "save_txt_30",
+      "original": "Corrupt save data will now be deleted.",
+      "translation": "Os dados salvos corrompidos serão\r\nexcluídos agora."
+    },
+    {
+      "index": 24,
+      "label": "save_txt_31",
+      "original": "All save data will now be deleted.",
+      "translation": "Todos os dados salvos serão\r\nexcluídos agora."
+    },
+    {
+      "index": 25,
+      "label": "save_txt_18",
+      "original": "Activate StreetPass using this data?",
+      "translation": "Ativar o StreetPass usando estes dados?"
+    },
+    {
+      "index": 26,
+      "label": "save_txt_19",
+      "original": "StreetPass has been activated with\r\nthis data.",
+      "translation": "O StreetPass foi ativado com\r\nestes dados."
+    },
+    {
+      "index": 27,
+      "label": "save_txt_26",
+      "original": "Regarding the use of StreetPass",
+      "translation": "Sobre o uso do StreetPass"
+    },
+    {
+      "index": 28,
+      "label": "save_txt_22",
+      "original": "To use this feature, you must accept \r\nthe terms of the Nintendo 3DS Service\r\nUser Agreement and Privacy Policy.\r\nIn System Settings, select Internet \r\nSettings ⇒ Other Information ⇒\r\nUser Agreement and agree to the terms.",
+      "translation": "Para usar este recurso, você deve aceitar\r\nos termos do Contrato de Usuário dos\r\nServiços Nintendo 3DS e a Política de\r\nPrivacidade. Em Configuração do Console,\r\nselecione Configuração da Internet ⇒\r\nOutras Informações ⇒ Contrato de Usuário."
+    },
+    {
+      "index": 29,
+      "label": "save_txt_23",
+      "original": "To register this title for\r\nuse with StreetPass, go to\r\nStreetPass Management in\r\nthe System Settings and\r\ndeactivate another title.",
+      "translation": "Para registrar este título para uso\r\ncom o StreetPass, acesse o Gerenciamento\r\ndo StreetPass na Configuração do Console\r\ne desative outro título."
+    },
+    {
+      "index": 30,
+      "label": "save_txt_24",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "save_txt_25",
+      "original": "This software cannot be\r\nregistered for use with StreetPass\r\nbecause StreetPass is restricted\r\nby Parental Controls.",
+      "translation": "Este software não pode ser\r\nregistrado para uso com o StreetPass\r\nporque o StreetPass está restrito\r\npelo Controle dos Pais."
+    }
+  ]
+}

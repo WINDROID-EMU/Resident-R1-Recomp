@@ -1,0 +1,131 @@
+{
+  "file": "file_34_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_34",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_34_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Infection Log for Queen Zenobia\r\n\r\nResearcher: Ryan\r\nID: 503321",
+      "translation": "\r\n\r\n\r\n<CNTR>Registro de Infecção do Queen Zenobia\r\n\r\nPesquisador: Ryan\r\nID: 503321"
+    },
+    {
+      "index": 2,
+      "label": "file_34_1_txt",
+      "original": "2004\r\n\r\nAfter the final note was played in the\r\ntragedy known as the Terragrigia Panic,\r\nwe seized the ship and began to carry\r\nout our mission quickly and secretly.\r\n\r\n",
+      "translation": "2004\r\n\r\nApós a última nota da tragédia\r\nconhecida como Pânico de Terragrigia,\r\ntomamos o navio e começamos a cumprir\r\nnossa missão com rapidez e sigilo.\r\n\r\n"
+    },
+    {
+      "index": 3,
+      "label": "file_34_2_txt",
+      "original": "The Regia Solis destroyed the city.\r\nNow this ship is the only place where\r\nwe can observe the spread and mutation\r\nof the T-Abyss along with ancillary\r\nresearch. This is the perfect\r\nenvironment to conduct research, and\r\nwe must make the most of it.\r\n",
+      "translation": "O Regia Solis destruiu a cidade.\r\nAgora este navio é o único lugar onde\r\npodemos observar a propagação e mutação\r\ndo t-Abyss, além de pesquisas auxiliares.\r\nEste é o ambiente perfeito para conduzir\r\npesquisas e devemos aproveitá-lo.\r\n"
+    },
+    {
+      "index": 4,
+      "label": "file_34_3_txt",
+      "original": "The only setback is the hosts infected\r\nwith the T-Abyss virus. This will make\r\nresearch very difficult for us. It will\r\nnot last long as a place of research and\r\nscience before the entire place is\r\noverwhelmed with creatures. We must\r\nact quickly.\r\n",
+      "translation": "O único contratempo são os hospedeiros\r\ninfectados com o vírus t-Abyss. Isso\r\ntornará nossa pesquisa muito difícil.\r\nNão durará muito como local de ciência\r\nantes que tudo seja tomado por\r\ncriaturas. Precisamos agir rápido.\r\n"
+    },
+    {
+      "index": 5,
+      "label": "file_34_4_txt",
+      "original": "2005\r\n\r\nOur research on the virus has proceeded\r\nrather smoothly, and we were able to\r\ndevelop a proper vaccine. With all our\r\ngoals accomplished, there is no longer\r\nany need for this ship. We have decided\r\nto abandon it.",
+      "translation": "2005\r\n\r\nNossa pesquisa sobre o vírus avançou\r\nbem e conseguimos desenvolver uma vacina\r\nadequadamente. Com todas as metas\r\ncumpridas, não há mais necessidade deste\r\nnavio. Decidimos abandoná-lo."
+    },
+    {
+      "index": 6,
+      "label": "file_34_5_txt",
+      "original": "A few members of our team did not\r\nsurvive long enough to see this moment,\r\nbut that is the cost of doing research.\r\n\r\nWhen we told Lansdale about our\r\nbreakthrough with the vaccine, he showed\r\nuncharacteristic felicity.",
+      "translation": "Alguns membros de nossa equipe não\r\nsobreviveram para ver este momento,\r\nmas esse é o preço da pesquisa.\r\n\r\nQuando contamos a Lansdale sobre o\r\navanço com a vacina, ele demonstrou\r\numa alegria incomum."
+    },
+    {
+      "index": 7,
+      "label": "file_34_6_txt",
+      "original": "(There is something scribbled in after\r\nan area where pages are torn out.)",
+      "translation": "(Há algo rabiscado após uma parte onde\r\npáginas foram arrancadas.)"
+    },
+    {
+      "index": 8,
+      "label": "file_34_7_txt",
+      "original": "As soon as the research data was sent,\r\nthe doors to the facility were shut\r\nand the B.O.W.s awakened from\r\ntheir cryogenic sleep.",
+      "translation": "Assim que os dados da pesquisa foram\r\nenviados, as portas da instalação se\r\nfecharam e as B.O.W.s despertaram do\r\nsono criogênico."
+    },
+    {
+      "index": 9,
+      "label": "file_34_8_txt",
+      "original": "I don't understand how I could have\r\nmissed seeing that Veltro wasn't the\r\nonly disposable pawn in all of this...\r\nAlmost funny, really.",
+      "translation": "Não entendo como não percebi que a\r\nVeltro não era o único peão descartável\r\nnisso tudo...\r\nQuase engraçado, na verdade."
+    },
+    {
+      "index": 10,
+      "label": "file_34_9_txt",
+      "original": "I see now that it was he who arranged\r\nfor all these things to come to pass.\r\nHe gave the terrorists the T-Abyss\r\nvirus, which led to the Terragrigia\r\nPanic. That gave us lots of valuable\r\ndata on infection, which led to the\r\neventual development of the vaccine.",
+      "translation": "Vejo agora que foi ele quem armou para\r\nque tudo isso acontecesse.\r\nEle deu o vírus t-Abyss aos terroristas,\r\no que levou ao Pânico de Terragrigia.\r\nIsso nos deu muitos dados valiosos de\r\ninfecção, levando à criação da vacina."
+    },
+    {
+      "index": 11,
+      "label": "file_34_10_txt",
+      "original": "And thanks to his position of authority,\r\nhe used the Regia Solis to eradicate\r\nthe virus, the terrorists, and all the\r\nfools in that city. Any traces or links\r\nto us vanished with it. The end result,\r\nhowever, is that the world is now afraid\r\nof the virus, and the FBC's charter has\r\nbeen strengthened and expanded.",
+      "translation": "E graças à sua posição de autoridade,\r\nele usou o Regia Solis para erradicar\r\no vírus, os terroristas e todos os\r\ntolos daquela cidade. Qualquer rastro\r\nou ligação conosco sumiu com ela. Porém,\r\no mundo agora teme o vírus e o mandato\r\nda FBC foi fortalecido e ampliado."
+    },
+    {
+      "index": 12,
+      "label": "file_34_11_txt",
+      "original": "I am awestruck with the degree\r\nof perfection with which Lansdale\r\norchestrated all these events.\r\nThis is one for the history books\r\nto be sure.",
+      "translation": "Estou pasmo com o grau de perfeição\r\ncom que Lansdale orquestrou todos esses\r\neventos. Isso certamente entrará para\r\nos livros de história."
+    },
+    {
+      "index": 13,
+      "label": "file_34_12_txt",
+      "original": "Hopefully, the demand for this vaccine\r\nwill bring the rest of us the accolades\r\nand riches we so justly deserve.\r\n\r\n(The rest of the scribble is illegible.)",
+      "translation": "Com sorte, a demanda por essa vacina\r\ntrará ao resto de nós as glórias e\r\nriquezas que tão justamente merecemos.\r\n\r\n(O resto do rabisco está ilegível.)"
+    },
+    {
+      "index": 14,
+      "label": "file_34_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_34_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_34_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_34_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_34_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_34_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_34_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

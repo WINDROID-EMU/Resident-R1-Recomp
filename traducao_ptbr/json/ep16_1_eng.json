@@ -1,0 +1,269 @@
+{
+  "file": "ep16_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "0_00",
+      "original": "<FROM PARKER TRANSCEIVER><VOIC 1e1000 VE>Jill?",
+      "translation": "<FROM PARKER TRANSCEIVER><VOIC 1e1000 VE>Jill?"
+    },
+    {
+      "index": 2,
+      "label": "0_01",
+      "original": "<FROM JILL><VOIC 1e1010 VE>Parker!",
+      "translation": "<FROM JILL><VOIC 1e1010 VE>Parker!"
+    },
+    {
+      "index": 3,
+      "label": "0_02",
+      "original": "<FROM PARKER TRANSCEIVER><VOIC 1e1020 VE>Where are you?",
+      "translation": "<FROM PARKER TRANSCEIVER><VOIC 1e1020 VE>Onde você está?"
+    },
+    {
+      "index": 4,
+      "label": "0_03",
+      "original": "<FROM JILL><VOIC 1e1030 VE>I don't know. The room feels...familiar.\r\nIt looks like I'm in a mansion...",
+      "translation": "<FROM JILL><VOIC 1e1030 VE>Não sei. A sala parece... familiar.\r\nParece que estou em uma mansão..."
+    },
+    {
+      "index": 5,
+      "label": "0_04",
+      "original": "<FROM PARKER TRANSCEIVER><VOIC 1e1040 VE>Um, alright...but we gotta regroup. Head\r\nfor the bridge.",
+      "translation": "<FROM PARKER TRANSCEIVER><VOIC 1e1040 VE>Hum, certo... mas temos que nos reagrupar.\r\nVá para a ponte de comando."
+    },
+    {
+      "index": 6,
+      "label": "0_05",
+      "original": "<FROM JILL><VOIC 1e1050 VE>Yeah, no problem.",
+      "translation": "<FROM JILL><VOIC 1e1050 VE>Certo, sem problemas."
+    },
+    {
+      "index": 7,
+      "label": "1_00",
+      "original": "<FROM JILL><TO PARKER><VOIC 1e1060 VE>Parker!",
+      "translation": "<FROM JILL><TO PARKER><VOIC 1e1060 VE>Parker!"
+    },
+    {
+      "index": 8,
+      "label": "1_01",
+      "original": "<FROM PARKER><TO JILL><VOIC 1e1070 VE>Jill! Are you OK?",
+      "translation": "<FROM PARKER><TO JILL><VOIC 1e1070 VE>Jill! Você está bem?"
+    },
+    {
+      "index": 9,
+      "label": "1_02",
+      "original": "<FROM JILL><VOIC 1e1080 VE>I'm fine, but something's not right\r\nhere. We need to contact HQ.",
+      "translation": "<FROM JILL><VOIC 1e1080 VE>Estou bem, mas algo não está certo\r\naqui. Precisamos contatar o QG."
+    },
+    {
+      "index": 10,
+      "label": "1_03",
+      "original": "<FROM PARKER><VOIC 1e1090 VE>OK, then the bridge is our best bet.\r\nCome on.",
+      "translation": "<FROM PARKER><VOIC 1e1090 VE>Certo, então a ponte é nossa melhor chance.\r\nVamos."
+    },
+    {
+      "index": 11,
+      "label": "2_00",
+      "original": "<FROM JILL><VOIC 1e10a0 VE>It's all destroyed. We can't contact HQ.",
+      "translation": "<FROM JILL><VOIC 1e10a0 VE>Está tudo destruído. Não dá para contatar o QG."
+    },
+    {
+      "index": 12,
+      "label": "2_01",
+      "original": "<FROM JILL><VOIC 1e10a1 VE>And with the rudder out,\r\nwe're completely adrift.",
+      "translation": "<FROM JILL><VOIC 1e10a1 VE>E com o leme danificado,\r\nestamos completamente à deriva."
+    },
+    {
+      "index": 13,
+      "label": "5_00",
+      "original": "<ICON PAD_CUP>  Equip <COL 00FF00FF>scanner</COL>",
+      "translation": "<ICON PAD_CUP>  Equipar <COL 00FF00FF>scanner</COL>"
+    },
+    {
+      "index": 14,
+      "label": "5_01",
+      "original": "Hold <ICON PAD_R> <ICON PLUS> <ICON PAD_Y>  Scan",
+      "translation": "Segure <ICON PAD_R> <ICON PLUS> <ICON PAD_Y>  Escanear"
+    },
+    {
+      "index": 15,
+      "label": "5_02",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "5_03",
+      "original": "Use the Touch Screen.",
+      "translation": "Use a Tela Tátil."
+    },
+    {
+      "index": 17,
+      "label": "5_04",
+      "original": "<VOIC 000506 15><PAGE>\r\n<WAIT VE>It doesn't seem to want to open.",
+      "translation": "<VOIC 000506 15><PAGE>\r\n<WAIT VE>Parece que não quer abrir."
+    },
+    {
+      "index": 18,
+      "label": "5_05",
+      "original": "<ICON PAD_X> Throw",
+      "translation": "<ICON PAD_X> Arremessar"
+    },
+    {
+      "index": 19,
+      "label": "5_06",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "5_07",
+      "original": "I can use the <COL 00FF00FF>screwdriver</COL> to open this.",
+      "translation": "Posso usar a <COL 00FF00FF>chave de fenda</COL> para abrir isso."
+    },
+    {
+      "index": 21,
+      "label": "5_08",
+      "original": "It's filled with dirty water...\r\nThere might be something inside.",
+      "translation": "Está cheia de água suja...\r\nPode haver algo lá dentro."
+    },
+    {
+      "index": 22,
+      "label": "5_09",
+      "original": "It doesn't look like there's anything\r\nelse in there.",
+      "translation": "Não parece haver mais nada\r\naí dentro."
+    },
+    {
+      "index": 23,
+      "label": "5_0a",
+      "original": "There's dried blood on it.",
+      "translation": "Há sangue seco nisso."
+    },
+    {
+      "index": 24,
+      "label": "5_0b",
+      "original": "What am I doing here?",
+      "translation": "O que estou fazendo aqui?"
+    },
+    {
+      "index": 25,
+      "label": "5_0c",
+      "original": "Nothing of use here...",
+      "translation": "Nada de útil aqui..."
+    },
+    {
+      "index": 26,
+      "label": "5_0d",
+      "original": "I wonder what this thing is for?\r\nIt's <COL 00FF00FF>screwed</COL> in pretty tight.",
+      "translation": "Para que será que serve isso?\r\nEstá bem <COL 00FF00FF>aparafusado</COL>."
+    },
+    {
+      "index": 27,
+      "label": "5_0e",
+      "original": "It was sucking his blood.",
+      "translation": "Estava sugando o sangue dele."
+    },
+    {
+      "index": 28,
+      "label": "5_0f",
+      "original": "<VOIC 000506 15><PAGE>\r\n<WAIT VE>There's a lock on the door.",
+      "translation": "<VOIC 000506 15><PAGE>\r\n<WAIT VE>Há uma tranca na porta."
+    },
+    {
+      "index": 29,
+      "label": "5_10",
+      "original": "It's broken. Someone else did this.",
+      "translation": "Está quebrado. Alguém fez isso."
+    },
+    {
+      "index": 30,
+      "label": "5_11",
+      "original": "A padlock is on the ground.",
+      "translation": "Há um cadeado no chão."
+    },
+    {
+      "index": 31,
+      "label": "5_12",
+      "original": "Looks like it's been broken for a while.\r\nNo time for touch-ups, though.",
+      "translation": "Parece que está quebrado há algum tempo.\r\nMas não há tempo para retoques."
+    },
+    {
+      "index": 32,
+      "label": "5_13",
+      "original": "Thank you for playing",
+      "translation": "Obrigado por jogar"
+    },
+    {
+      "index": 33,
+      "label": "5_14",
+      "original": "<VOIC 000506 15><PAGE>\r\n<WAIT VE>Can't get it to open.\r\nFeels like it's stuck on something.",
+      "translation": "<VOIC 000506 15><PAGE>\r\n<WAIT VE>Não consigo abrir.\r\nParece preso em alguma coisa."
+    },
+    {
+      "index": 34,
+      "label": "5_15",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    },
+    {
+      "index": 35,
+      "label": "5_16",
+      "original": "Drain the tub?",
+      "translation": "Esvaziar a banheira?"
+    },
+    {
+      "index": 36,
+      "label": "5_17",
+      "original": "<ICON NO_ICON>Yes",
+      "translation": "<ICON NO_ICON>Sim"
+    },
+    {
+      "index": 37,
+      "label": "5_18",
+      "original": "<ICON OK_ARROW>Yes",
+      "translation": "<ICON OK_ARROW>Sim"
+    },
+    {
+      "index": 38,
+      "label": "5_19",
+      "original": "<ICON NO_ICON>No",
+      "translation": "<ICON NO_ICON>Não"
+    },
+    {
+      "index": 39,
+      "label": "5_1a",
+      "original": "<ICON OK_ARROW>No",
+      "translation": "<ICON OK_ARROW>Não"
+    },
+    {
+      "index": 40,
+      "label": "5_1b",
+      "original": "<ICON PAD_AUP> <ICON PLUS> <ICON PAD_B>  Run",
+      "translation": "<ICON PAD_AUP> <ICON PLUS> <ICON PAD_B>  Correr"
+    },
+    {
+      "index": 41,
+      "label": "5_1c",
+      "original": "<ICON PAD_R> <ICON PLUS> <ICON PAD_Y>  Fire",
+      "translation": "<ICON PAD_R> <ICON PLUS> <ICON PAD_Y>  Atirar"
+    },
+    {
+      "index": 42,
+      "label": "5_1d",
+      "original": "<ICON PAD_CLR>  Swap weapon",
+      "translation": "<ICON PAD_CLR>  Trocar arma"
+    },
+    {
+      "index": 43,
+      "label": "5_1e",
+      "original": "<VOIC 000507 15><PAGE>\r\n<WAIT VE>It doesn't seem to want to open.",
+      "translation": "<VOIC 000507 15><PAGE>\r\n<WAIT VE>Parece que não quer abrir."
+    }
+  ]
+}

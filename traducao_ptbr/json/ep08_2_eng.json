@@ -1,0 +1,149 @@
+{
+  "file": "ep08_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "82_024_0_00",
+      "original": "<FROM JESSICA><VOIC 182000 VE>God, these tentacles are so annoying! <PAGE>\r\n<FROM JESSICA><VOIC 182001 VE>Why didn't we use the helicopter \r\nfor this one, Chris!?",
+      "translation": "<FROM JESSICA><VOIC 182000 VE>Nossa, esses tentáculos são tão irritantes!<PAGE>\r\n<FROM JESSICA><VOIC 182001 VE>Por que não usamos o helicóptero\r\ndessa vez, Chris?!"
+    },
+    {
+      "index": 2,
+      "label": "82_024_0_01",
+      "original": "<FROM CHRIS><VOIC 182010 VE>Because the satellite's laser \r\nfried out all the electronics.",
+      "translation": "<FROM CHRIS><VOIC 182010 VE>Porque o laser do satélite\r\nfritou todos os eletrônicos."
+    },
+    {
+      "index": 3,
+      "label": "82_024_0_02",
+      "original": "<FROM JESSICA><VOIC 182020 VE>Yeah...it's worse than a blackout!",
+      "translation": "<FROM JESSICA><VOIC 182020 VE>É... isso é pior que um apagão!"
+    },
+    {
+      "index": 4,
+      "label": "82_080_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "82_080_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "82_088_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "82_088_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "82_090_0_00",
+      "original": "<FROM JESSICA><VOIC 182070 VE>How many of these things are there!",
+      "translation": "<FROM JESSICA><VOIC 182070 VE>Quantas dessas coisas existem?!"
+    },
+    {
+      "index": 9,
+      "label": "82_090_0_01",
+      "original": "<FROM CHRIS><VOIC 182080 VE>Keep your aim sharp. \r\nThey're not letting up.",
+      "translation": "<FROM CHRIS><VOIC 182080 VE>Mantenha a mira firme.\r\nEles não dão trégua."
+    },
+    {
+      "index": 10,
+      "label": "82_098_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "82_098_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "82_0a0_0_00",
+      "original": "<FROM CHRIS><VOIC 1820b0 VE>We're going around. Hang on!",
+      "translation": "<FROM CHRIS><VOIC 1820b0 VE>Vamos dar a volta. Segure-se!"
+    },
+    {
+      "index": 13,
+      "label": "82_0a0_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "82_0a8_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "82_0a8_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "82_0b0_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "82_0b0_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "82_0b8_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "82_0b8_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "82_0b8_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "82_0b8_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "82_0b8_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "82_0c0_0_00",
+      "original": "<FROM CHRIS><VOIC 182160 VE>We need a good spot to \r\nboard the Zenobia.",
+      "translation": "<FROM CHRIS><VOIC 182160 VE>Precisamos de um bom lugar\r\npara abordar o Zenobia."
+    }
+  ]
+}

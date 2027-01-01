@@ -1,0 +1,689 @@
+{
+  "file": "ep02_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "22_020_0_00",
+      "original": "<TKST><FROM PARKER TRANSCEIVER><VOIC 122000 VE>Jill?",
+      "translation": "<TKST><FROM PARKER TRANSCEIVER><VOIC 122000 VE>Jill?"
+    },
+    {
+      "index": 1,
+      "label": "22_020_0_01",
+      "original": "<FROM JILL><VOIC 122010 VE>Parker!",
+      "translation": "<FROM JILL><VOIC 122010 VE>Parker!"
+    },
+    {
+      "index": 2,
+      "label": "22_020_0_02",
+      "original": "<FROM PARKER TRANSCEIVER><VOIC 122020 VE>Where are you?",
+      "translation": "<FROM PARKER TRANSCEIVER><VOIC 122020 VE>Onde você está?"
+    },
+    {
+      "index": 3,
+      "label": "22_020_0_03",
+      "original": "<FROM JILL><VOIC 122030 VE>I don't know. A room I think. \r\nSomewhere on the ship.",
+      "translation": "<FROM JILL><VOIC 122030 VE>Não sei. Numa sala, eu acho.\r\nEm algum lugar do navio."
+    },
+    {
+      "index": 4,
+      "label": "22_020_0_04",
+      "original": "<FROM PARKER TRANSCEIVER><VOIC 122040 VE>Dammit, bastard \r\ntook all my weapons.",
+      "translation": "<FROM PARKER TRANSCEIVER><VOIC 122040 VE>Droga, aquele desgraçado\r\nlevou todas as minhas armas."
+    },
+    {
+      "index": 5,
+      "label": "22_020_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "22_020_0_06",
+      "original": "<FROM JILL><VOIC 122050 VE>Can you reach HQ?",
+      "translation": "<FROM JILL><VOIC 122050 VE>Consegue falar com o QG?"
+    },
+    {
+      "index": 7,
+      "label": "22_020_0_07",
+      "original": "<TKED><FROM PARKER TRANSCEIVER><VOIC 122060 VE>No, comms are out it seems. \r\nWe should regroup.",
+      "translation": "<TKED><FROM PARKER TRANSCEIVER><VOIC 122060 VE>Não, parece que estamos sem sinal.\r\nPrecisamos nos reagrupar."
+    },
+    {
+      "index": 8,
+      "label": "22_020_0_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "22_020_0_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "22_020_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "22_020_0_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "22_021_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "22_021_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "22_021_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "22_021_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "22_022_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "22_022_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "22_022_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "22_022_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "22_028_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "22_028_0_01",
+      "original": "<TRST><FROM PARKER TRANSCEIVER><VOIC 122120 VE>Jill, you can't fight without a weapon.<PAGE>\r\n<TRED><FROM PARKER TRANSCEIVER><VOIC 122130 VE>Just do your best to dodge.",
+      "translation": "<TRST><FROM PARKER TRANSCEIVER><VOIC 122120 VE>Jill, não dá para lutar sem arma.<PAGE>\r\n<TRED><FROM PARKER TRANSCEIVER><VOIC 122130 VE>Faça o possível para se esquivar."
+    },
+    {
+      "index": 22,
+      "label": "22_030_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "22_030_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "22_110_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "22_111_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "dummy_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "dummy_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "22_048_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "22_048_0_01",
+      "original": "<TKST><FROM PARKER><VOIC 1221c0 VE>Jill! Are you OK?",
+      "translation": "<TKST><FROM PARKER><VOIC 1221c0 VE>Jill! Você está bem?"
+    },
+    {
+      "index": 30,
+      "label": "22_048_0_02",
+      "original": "<FROM JILL><VOIC 1221d0 VE>I'm fine, but the ship's \r\ncrawling with B.O.W.s.",
+      "translation": "<FROM JILL><VOIC 1221d0 VE>Estou bem, mas o navio está\r\ninfestado de B.O.W.s."
+    },
+    {
+      "index": 31,
+      "label": "dummy_10",
+      "original": "<FROM PARKER><VOIC 122380 VE>Wait, there are more creatures\r\nthis way.",
+      "translation": "<FROM PARKER><VOIC 122380 VE>Espere, há mais criaturas\r\npor aqui."
+    },
+    {
+      "index": 32,
+      "label": "dummy_0d",
+      "original": "<TKST><FROM PARKER><VOIC 122381 VE>I found this though. \r\nThink we can use it?",
+      "translation": "<TKST><FROM PARKER><VOIC 122381 VE>Mas encontrei isto.\r\nAcha que dá para usar?"
+    },
+    {
+      "index": 33,
+      "label": "dummy_0e",
+      "original": "<TKED><FROM JILL><VOIC 122390 VE>Yeah, it just might do the trick.",
+      "translation": "<TKED><FROM JILL><VOIC 122390 VE>Sim, pode servir perfeitamente."
+    },
+    {
+      "index": 34,
+      "label": "22_04b_0_00",
+      "original": "<FROM PARKER><VOIC 1221e0 VE>OK, we're going to need our weapons.<PAGE>\r\n<FROM PARKER><VOIC 1221e1 VE>I think I saw them on my way here,\r\nbut I couldn't reach them.",
+      "translation": "<FROM PARKER><VOIC 1221e0 VE>Certo, vamos precisar das nossas armas.<PAGE>\r\n<FROM PARKER><VOIC 1221e1 VE>Acho que as vi no caminho para cá,\r\nmas não consegui alcançá-las."
+    },
+    {
+      "index": 35,
+      "label": "22_04b_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 1221e2 VE>We should be OK as long as we work\r\ntogether.",
+      "translation": "<TKED><FROM PARKER><VOIC 1221e2 VE>Vamos ficar bem se trabalharmos\r\njuntos."
+    },
+    {
+      "index": 36,
+      "label": "22_112_0_00",
+      "original": "<FROM JILL><VOIC 122240 VE>I wish I had my weapons.",
+      "translation": "<FROM JILL><VOIC 122240 VE>Queria estar com as minhas armas."
+    },
+    {
+      "index": 37,
+      "label": "22_112_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "dummy_01_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "22_050_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "22_058_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "22_058_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "22_064_0_00",
+      "original": "<TKST><FROM JILL><VOIC 1222a0 VE>We got our equipment. Now what?",
+      "translation": "<TKST><FROM JILL><VOIC 1222a0 VE>Pegamos nosso equipamento. E agora?"
+    },
+    {
+      "index": 43,
+      "label": "22_064_0_01",
+      "original": "<FROM JILL><VOIC 1222b0 VE>Now we contact HQ and tell them \r\nwhat the hell is going on.",
+      "translation": "<FROM JILL><VOIC 1222b0 VE>Agora contatamos o QG e contamos\r\no que diabos está acontecendo."
+    },
+    {
+      "index": 44,
+      "label": "22_064_0_02",
+      "original": "<TKED><FROM JILL><VOIC 1222c0 VE>We should be able to do that \r\nfrom the bridge. Let' go.",
+      "translation": "<TKED><FROM JILL><VOIC 1222c0 VE>Devemos conseguir fazer isso\r\nda ponte de comando. Vamos."
+    },
+    {
+      "index": 45,
+      "label": "22_068_0_00",
+      "original": "<FROM PARKER><VOIC 1222d0 VE>Dammit, these things are\r\nhiding everywhere.",
+      "translation": "<FROM PARKER><VOIC 1222d0 VE>Droga, essas coisas estão\r\nse escondendo em todo lugar."
+    },
+    {
+      "index": 46,
+      "label": "22_068_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 47,
+      "label": "22_126_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "22_127_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "22_078_0_00",
+      "original": "<FROM JILL><VOIC 122310 VE>I'm at the bridge!",
+      "translation": "<FROM JILL><VOIC 122310 VE>Estou na ponte!"
+    },
+    {
+      "index": 50,
+      "label": "22_078_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "22_128_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "22_128_0_01",
+      "original": "<TKST><FROM JILL><VOIC 122340 VE>We can't change our course.\r\nWe're completely adrift.",
+      "translation": "<TKST><FROM JILL><VOIC 122340 VE>Não podemos mudar o curso.\r\nEstamos completamente à deriva."
+    },
+    {
+      "index": 53,
+      "label": "22_128_0_02",
+      "original": "<TKED><FROM PARKER><VOIC 122350 VE>This is recent.\r\nThe perpetrator can't be far.",
+      "translation": "<TKED><FROM PARKER><VOIC 122350 VE>Isso é recente.\r\nO responsável não pode estar longe."
+    },
+    {
+      "index": 54,
+      "label": "dummy_02_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "22_115_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "22_116_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 57,
+      "label": "22_116_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 58,
+      "label": "22_111_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 59,
+      "label": "22_12b_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 60,
+      "label": "22_068_1_00",
+      "original": "Someone's been here...",
+      "translation": "Alguém esteve aqui..."
+    },
+    {
+      "index": 61,
+      "label": "22_106_0_00",
+      "original": "It's filled with dirty water.\r\nThere might be something at the bottom.",
+      "translation": "Está cheia de água suja.\r\nPode haver algo no fundo."
+    },
+    {
+      "index": 62,
+      "label": "22_106_1_00",
+      "original": "It's rusted.",
+      "translation": "Está enferrujado."
+    },
+    {
+      "index": 63,
+      "label": "22_107_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "22_10a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 65,
+      "label": "22_11a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 66,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "dummy_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "dummy_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "22_100_0_00",
+      "original": "Where am I?",
+      "translation": "Onde eu estou?"
+    },
+    {
+      "index": 70,
+      "label": "22_101_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "22_102_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 72,
+      "label": "22_103_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 73,
+      "label": "22_104_0_00",
+      "original": "What's this?\r\nIt's <COL 00FF00FF>screwed</COL> in pretty tight.",
+      "translation": "O que é isso?\r\nEstá <COL 00FF00FF>parafusado</COL> bem firme."
+    },
+    {
+      "index": 74,
+      "label": "22_105_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 75,
+      "label": "22_108_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 76,
+      "label": "22_109_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 77,
+      "label": "22_10b_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 78,
+      "label": "22_10c_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "22_10d_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 80,
+      "label": "22_10e_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 81,
+      "label": "22_10e_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "22_10f_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 83,
+      "label": "22_117_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 84,
+      "label": "22_118_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 85,
+      "label": "22_119_0_00",
+      "original": "Another body...\r\nIt's mangled pretty bad.",
+      "translation": "Outro corpo...\r\nEstá bem mutilado."
+    },
+    {
+      "index": 86,
+      "label": "22_11b_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 87,
+      "label": "22_11c_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 88,
+      "label": "22_11d_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 89,
+      "label": "22_11e_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 90,
+      "label": "22_12a_0_00",
+      "original": "<NVIC 000506 5><PAGE>\r\n<WAIT VE>It won't open.\r\nI think it's locked.",
+      "translation": "<NVIC 000506 5><PAGE>\r\n<WAIT VE>Não abre.\r\nAcho que está trancada."
+    },
+    {
+      "index": 91,
+      "label": "dummy_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 92,
+      "label": "dummy_0f",
+      "original": "<FROM PARKER><VOIC 1223a0 VE>The weapons I found are \r\njust up ahead. Hurry.",
+      "translation": "<FROM PARKER><VOIC 1223a0 VE>As armas que achei estão\r\nlogo ali na frente. Depressa."
+    },
+    {
+      "index": 93,
+      "label": "0_00",
+      "original": "Communications are down.",
+      "translation": "As comunicações estão fora do ar."
+    },
+    {
+      "index": 94,
+      "label": "1_00",
+      "original": "<FROM PARKER><VOIC 122200 VE>By the way, what's the deal with that \r\nguy in the gas mask? What's his game?",
+      "translation": "<FROM PARKER><VOIC 122200 VE>Aliás, qual é a daquele cara\r\nde máscara de gás? Qual é o jogo dele?"
+    },
+    {
+      "index": 95,
+      "label": "2_00",
+      "original": "<FROM PARKER><VOIC 122210 VE>This is the room I was stuck in.",
+      "translation": "<FROM PARKER><VOIC 122210 VE>Esta é a sala onde eu estava preso."
+    },
+    {
+      "index": 96,
+      "label": "2_01",
+      "original": "<FROM PARKER><VOIC 122230 VE>Jill, I found our weapons. \r\nThey're in here.",
+      "translation": "<FROM PARKER><VOIC 122230 VE>Jill, achei nossas armas.\r\nEstão aqui dentro."
+    },
+    {
+      "index": 97,
+      "label": "3_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 98,
+      "label": "3_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 99,
+      "label": "22_068_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 100,
+      "label": "22_068_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 101,
+      "label": "4_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 102,
+      "label": "4_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 103,
+      "label": "5_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "5_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 105,
+      "label": "dummy_06",
+      "original": "Drain the tub?",
+      "translation": "Esvaziar a banheira?"
+    },
+    {
+      "index": 106,
+      "label": "dummy_07",
+      "original": "<ICON NO_ICON>Yes",
+      "translation": "<ICON NO_ICON>Sim"
+    },
+    {
+      "index": 107,
+      "label": "dummy_08",
+      "original": "<ICON OK_ARROW>Yes",
+      "translation": "<ICON OK_ARROW>Sim"
+    },
+    {
+      "index": 108,
+      "label": "dummy_09",
+      "original": "<ICON NO_ICON>No",
+      "translation": "<ICON NO_ICON>Não"
+    },
+    {
+      "index": 109,
+      "label": "dummy_0a",
+      "original": "<ICON OK_ARROW>No",
+      "translation": "<ICON OK_ARROW>Não"
+    },
+    {
+      "index": 110,
+      "label": "5_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 111,
+      "label": "dummy_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 112,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 113,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "file": "file_19_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_19",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_19_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Safety Procedures",
+      "translation": "\r\n\r\n\r\n<CNTR>Procedimentos de Segurança"
+    },
+    {
+      "index": 2,
+      "label": "file_19_1_txt",
+      "original": "Because this vessel was involved in a\r\nprior accident, safety standards that\r\ngo beyond those outlined in the \r\nMaritime Safety Act have been\r\nintroduced.\r\n\r\nAll crew must read and study this manual\r\nto be prepared to act in case of an",
+      "translation": "Como esta embarcação esteve envolvida\r\nem um acidente anterior, normas de\r\nsegurança além das previstas na Lei de\r\nSegurança Marítima foram adotadas.\r\n\r\nToda a tripulação deve ler e estudar\r\neste manual para saber como agir em"
+    },
+    {
+      "index": 3,
+      "label": "file_19_2_txt",
+      "original": "emergency.\r\n\r\n1. The Queen Zenobia has two unique\r\npower generators.\r\n\r\nIf the main power generator should fail,\r\nthe back-up generator in the bilge will\r\ncompensate for its loss and supply",
+      "translation": "caso de emergência.\r\n\r\n1. O Queen Zenobia possui dois geradores\r\nde energia exclusivos.\r\n\r\nSe o gerador principal falhar, o\r\ngerador reserva no porão compensará a\r\nperda e fornecerá energia operacional"
+    },
+    {
+      "index": 4,
+      "label": "file_19_3_txt",
+      "original": "the entire ship with operating power.\r\n\r\n2. This ship contains vertical and\r\nhorizontal bulkheads that automatically\r\ndivert water in case of flooding. \r\n\r\nIn the event of an emergency, the\r\nbulkheads can be operated by the",
+      "translation": "a todo o navio.\r\n\r\n2. Este navio possui anteparas\r\nverticais e horizontais que desviam a\r\nágua automaticamente em caso de\r\ninundação.\r\n\r\nEm caso de emergência, as anteparas"
+    },
+    {
+      "index": 5,
+      "label": "file_19_4_txt",
+      "original": "control system in the bilge.\r\nThis system will continue to operate\r\neven after sustaining minimal damage.\r\n\r\n\r\n\r\n\r\n",
+      "translation": "podem ser operadas pelo sistema de\r\ncontrole no porão.\r\nEsse sistema continuará funcionando\r\nmesmo após sofrer danos mínimos.\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "index": 6,
+      "label": "file_19_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_19_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_19_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_19_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_19_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_19_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_19_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_19_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_19_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_19_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_19_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_19_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_19_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_19_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_19_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

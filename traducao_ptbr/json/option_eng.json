@@ -1,0 +1,863 @@
+{
+  "file": "option_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "options_top",
+      "original": "OPTIONS",
+      "translation": "OPÇÕES"
+    },
+    {
+      "index": 1,
+      "label": "contoroller_settings",
+      "original": "CONTROLS",
+      "translation": "CONTROLES"
+    },
+    {
+      "index": 2,
+      "label": "game_setting",
+      "original": "GAME SETTINGS",
+      "translation": "CONFIGURAÇÕES DE JOGO"
+    },
+    {
+      "index": 3,
+      "label": "audio_setting",
+      "original": "AUDIO",
+      "translation": "ÁUDIO"
+    },
+    {
+      "index": 4,
+      "label": "language_settings",
+      "original": "LANGUAGE",
+      "translation": "IDIOMA"
+    },
+    {
+      "index": 5,
+      "label": "default",
+      "original": "DEFAULT",
+      "translation": "PADRÃO"
+    },
+    {
+      "index": 6,
+      "label": "contoroller_settings_txt_01",
+      "original": "Change controls.",
+      "translation": "Altera os controles."
+    },
+    {
+      "index": 7,
+      "label": "game_setting_txt_01",
+      "original": "Change game settings.",
+      "translation": "Altera as configurações do jogo."
+    },
+    {
+      "index": 8,
+      "label": "audio_setting_txt_01",
+      "original": "Change sound settings.",
+      "translation": "Altera as configurações de som."
+    },
+    {
+      "index": 9,
+      "label": "language_settings_txt_01",
+      "original": "Change languages.",
+      "translation": "Altera os idiomas."
+    },
+    {
+      "index": 10,
+      "label": "default_txt_01",
+      "original": "Restore all default settings.",
+      "translation": "Restaura todas as configurações padrão."
+    },
+    {
+      "index": 11,
+      "label": "Op_pg_1",
+      "original": "Pg 1",
+      "translation": "Pág. 1"
+    },
+    {
+      "index": 12,
+      "label": "Op_pg_2",
+      "original": "Pg 2",
+      "translation": "Pág. 2"
+    },
+    {
+      "index": 13,
+      "label": "Op_pg_3",
+      "original": "Pg 3",
+      "translation": "Pág. 3"
+    },
+    {
+      "index": 14,
+      "label": "contoroller_settings_menu_04",
+      "original": "CONTROL TYPE",
+      "translation": "TIPO DE CONTROLE"
+    },
+    {
+      "index": 15,
+      "label": "contoroller_settings_menu_04_01",
+      "original": "TYPE A",
+      "translation": "TIPO A"
+    },
+    {
+      "index": 16,
+      "label": "contoroller_settings_menu_04_02",
+      "original": "TYPE B",
+      "translation": "TIPO B"
+    },
+    {
+      "index": 17,
+      "label": "contoroller_settings_menu_04_03",
+      "original": "TYPE C",
+      "translation": "TIPO C"
+    },
+    {
+      "index": 18,
+      "label": "title_type_d",
+      "original": "TYPE D",
+      "translation": "TIPO D"
+    },
+    {
+      "index": 19,
+      "label": "contoroller_settings_menu_04_txt_01",
+      "original": "Change control type.",
+      "translation": "Altera o tipo de controle."
+    },
+    {
+      "index": 20,
+      "label": "contoroller_settings_menu_04_type_a",
+      "original": "Basic controls.",
+      "translation": "Controles básicos."
+    },
+    {
+      "index": 21,
+      "label": "contoroller_settings_menu_04_type_b",
+      "original": "<ICON PAD_ANALOG> can be used to stride.",
+      "translation": "Use <ICON PAD_ANALOG> para andar lateralmente."
+    },
+    {
+      "index": 22,
+      "label": "contoroller_settings_menu_04_type_c",
+      "original": "<ICON PAD_A>, <ICON PAD_B>, <ICON PAD_X>, and <ICON PAD_Y> control the camera.",
+      "translation": "<ICON PAD_A>, <ICON PAD_B>, <ICON PAD_X> e <ICON PAD_Y> controlam a câmera."
+    },
+    {
+      "index": 23,
+      "label": "info_type_d",
+      "original": "Controls for the Circle Pad Pro.",
+      "translation": "Controles para o Circle Pad Pro."
+    },
+    {
+      "index": 24,
+      "label": "contoroller_settings_menu_01",
+      "original": "AIMING PERSPECTIVE",
+      "translation": "PERSPECTIVA DE MIRA"
+    },
+    {
+      "index": 25,
+      "label": "contoroller_settings_menu_01_01",
+      "original": "FIRST PERSON",
+      "translation": "PRIMEIRA PESSOA"
+    },
+    {
+      "index": 26,
+      "label": "contoroller_settings_menu_01_02",
+      "original": "THIRD PERSON",
+      "translation": "TERCEIRA PESSOA"
+    },
+    {
+      "index": 27,
+      "label": "contoroller_settings_menu_01_txt_01",
+      "original": "Choose camera perspective for aiming.",
+      "translation": "Escolha a perspectiva da câmera ao mirar."
+    },
+    {
+      "index": 28,
+      "label": "contoroller_settings_menu_02",
+      "original": "AIMING CONTROLS",
+      "translation": "CONTROLES DE MIRA"
+    },
+    {
+      "index": 29,
+      "label": "contoroller_settings_menu_02_01",
+      "original": "DEFAULT",
+      "translation": "PADRÃO"
+    },
+    {
+      "index": 30,
+      "label": "contoroller_settings_menu_02_02",
+      "original": "INVERT Y-AXIS",
+      "translation": "INVERTER EIXO Y"
+    },
+    {
+      "index": 31,
+      "label": "contoroller_settings_menu_02_03",
+      "original": "INVERT X-AXIS",
+      "translation": "INVERTER EIXO X"
+    },
+    {
+      "index": 32,
+      "label": "contoroller_settings_menu_02_04",
+      "original": "INVERT X + Y",
+      "translation": "INVERTER X + Y"
+    },
+    {
+      "index": 33,
+      "label": "contoroller_settings_menu_02_05",
+      "original": "GYRO SENSOR",
+      "translation": "GIROSCÓPIO"
+    },
+    {
+      "index": 34,
+      "label": "contoroller_settings_menu_02_txt_01",
+      "original": "Adjust aiming controls.",
+      "translation": "Ajusta os controles de mira."
+    },
+    {
+      "index": 35,
+      "label": "contoroller_settings_menu_03",
+      "original": "AIMING SPEED",
+      "translation": "VELOCIDADE DA MIRA"
+    },
+    {
+      "index": 36,
+      "label": "contoroller_settings_menu_03_01",
+      "original": "VERY SLOW",
+      "translation": "MUITO LENTA"
+    },
+    {
+      "index": 37,
+      "label": "contoroller_settings_menu_03_02",
+      "original": "SLOW",
+      "translation": "LENTA"
+    },
+    {
+      "index": 38,
+      "label": "contoroller_settings_menu_03_03",
+      "original": "DEFAULT",
+      "translation": "PADRÃO"
+    },
+    {
+      "index": 39,
+      "label": "contoroller_settings_menu_03_04",
+      "original": "FAST",
+      "translation": "RÁPIDA"
+    },
+    {
+      "index": 40,
+      "label": "contoroller_settings_menu_03_05",
+      "original": "VERY FAST",
+      "translation": "MUITO RÁPIDA"
+    },
+    {
+      "index": 41,
+      "label": "contoroller_settings_menu_03_txt_01",
+      "original": "Adjust aiming speed.",
+      "translation": "Ajusta a velocidade da mira."
+    },
+    {
+      "index": 42,
+      "label": "contoroller_settings_menu_05",
+      "original": "CAMERA CONTROLS",
+      "translation": "CONTROLES DA CÂMERA"
+    },
+    {
+      "index": 43,
+      "label": "contoroller_settings_menu_05_txt",
+      "original": "Adjust normal camera controls.",
+      "translation": "Ajusta os controles normais da câmera."
+    },
+    {
+      "index": 44,
+      "label": "contoroller_settings_menu_06",
+      "original": "SWIMMING CONTROLS",
+      "translation": "CONTROLES DE NADO"
+    },
+    {
+      "index": 45,
+      "label": "contoroller_settings_menu_06_txt",
+      "original": "Adjust swimming camera controls.",
+      "translation": "Ajusta os controles da câmera ao nadar."
+    },
+    {
+      "index": 46,
+      "label": "contoroller_settings_menu_04_13",
+      "original": "<ICON PAD_X> Details",
+      "translation": "<ICON PAD_X> Detalhes"
+    },
+    {
+      "index": 47,
+      "label": "contoroller_settings_menu_04_18",
+      "original": "<ICON PAD_B> Close",
+      "translation": "<ICON PAD_B> Fechar"
+    },
+    {
+      "index": 48,
+      "label": "circlepad_menu",
+      "original": "CIRCLE PAD PRO CALIBRATION",
+      "translation": "CALIBRAGEM DO CIRCLE PAD PRO"
+    },
+    {
+      "index": 49,
+      "label": "circlepad_item_01",
+      "original": "<ICON PAD_A> CALIBRATION",
+      "translation": "<ICON PAD_A> CALIBRAR"
+    },
+    {
+      "index": 50,
+      "label": "circlepad_info",
+      "original": "Calibrate the <ICON PAD_ANALOG_R>.",
+      "translation": "Calibra o <ICON PAD_ANALOG_R>."
+    },
+    {
+      "index": 51,
+      "label": "game_setting_menu_01",
+      "original": "AUTOSAVE",
+      "translation": "SALVAMENTO AUTOMÁTICO"
+    },
+    {
+      "index": 52,
+      "label": "game_setting_menu_01_01",
+      "original": "ON",
+      "translation": "LIGADO"
+    },
+    {
+      "index": 53,
+      "label": "game_setting_menu_01_02",
+      "original": "OFF",
+      "translation": "DESLIGADO"
+    },
+    {
+      "index": 54,
+      "label": "game_setting_menu_01_txt_01",
+      "original": "Turn autosave on or off.",
+      "translation": "Liga ou desliga o salvamento automático."
+    },
+    {
+      "index": 55,
+      "label": "game_setting_menu_02",
+      "original": "LASER SIGHT COLOR",
+      "translation": "COR DA MIRA LASER"
+    },
+    {
+      "index": 56,
+      "label": "game_setting_menu_02_01",
+      "original": "RED",
+      "translation": "VERMELHA"
+    },
+    {
+      "index": 57,
+      "label": "game_setting_menu_02_02",
+      "original": "GREEN",
+      "translation": "VERDE"
+    },
+    {
+      "index": 58,
+      "label": "game_setting_menu_02_03",
+      "original": "BLUE",
+      "translation": "AZUL"
+    },
+    {
+      "index": 59,
+      "label": "game_setting_menu_02_04",
+      "original": "WHITE",
+      "translation": "BRANCA"
+    },
+    {
+      "index": 60,
+      "label": "game_setting_menu_02_txt_01",
+      "original": "Change the color of the laser sight.",
+      "translation": "Altera a cor da mira laser."
+    },
+    {
+      "index": 61,
+      "label": "tutorial_view",
+      "original": "DISPLAY TUTORIAL",
+      "translation": "EXIBIR TUTORIAL"
+    },
+    {
+      "index": 62,
+      "label": "tutorial_view_txt_01",
+      "original": "Turn tutorial on or off.",
+      "translation": "Liga ou desliga o tutorial."
+    },
+    {
+      "index": 63,
+      "label": "game_setting_menu_03",
+      "original": "DISPLAY SUBTITLES",
+      "translation": "EXIBIR LEGENDAS"
+    },
+    {
+      "index": 64,
+      "label": "game_setting_menu_01_txt_02",
+      "original": "Turn subtitles on or off.",
+      "translation": "Liga ou desliga as legendas."
+    },
+    {
+      "index": 65,
+      "label": "3d_depth_title",
+      "original": "ENHANCE 3D DEPTH SLIDER",
+      "translation": "INTENSIDADE DO EFEITO 3D"
+    },
+    {
+      "index": 66,
+      "label": "3d_depth_info",
+      "original": "Adjust the 3D effect.",
+      "translation": "Ajusta o efeito 3D."
+    },
+    {
+      "index": 67,
+      "label": "3d_depth_01",
+      "original": "NORMAL",
+      "translation": "NORMAL"
+    },
+    {
+      "index": 68,
+      "label": "3d_depth_02",
+      "original": "STRONG",
+      "translation": "FORTE"
+    },
+    {
+      "index": 69,
+      "label": "3d_depth_03",
+      "original": "VERY STRONG",
+      "translation": "MUITO FORTE"
+    },
+    {
+      "index": 70,
+      "label": "audio_setting_menu_01",
+      "original": "BGM VOLUME",
+      "translation": "VOLUME DA MÚSICA"
+    },
+    {
+      "index": 71,
+      "label": "audio_setting_menu_01_txt_01",
+      "original": "Adjust the music volume.",
+      "translation": "Ajusta o volume da música."
+    },
+    {
+      "index": 72,
+      "label": "audio_setting_menu_02",
+      "original": "SFX VOLUME",
+      "translation": "VOLUME DOS EFEITOS"
+    },
+    {
+      "index": 73,
+      "label": "audio_setting_menu_02_txt_01",
+      "original": "Adjust the sound FX volume.",
+      "translation": "Ajusta o volume dos efeitos sonoros."
+    },
+    {
+      "index": 74,
+      "label": "audio_setting_menu_03",
+      "original": "VOICE VOLUME",
+      "translation": "VOLUME DAS VOZES"
+    },
+    {
+      "index": 75,
+      "label": "audio_setting_menu_03_txt_01",
+      "original": "Adjust volume of the voices.",
+      "translation": "Ajusta o volume das vozes."
+    },
+    {
+      "index": 76,
+      "label": "language_setting_menu_01",
+      "original": "DISPLAY",
+      "translation": "TEXTO"
+    },
+    {
+      "index": 77,
+      "label": "language_setting_menu_01_txt",
+      "original": "Choose the display language.",
+      "translation": "Escolha o idioma de exibição."
+    },
+    {
+      "index": 78,
+      "label": "language_setting_menu_02",
+      "original": "VOICE",
+      "translation": "VOZ"
+    },
+    {
+      "index": 79,
+      "label": "language_setting_menu_02_txt",
+      "original": "Choose the voice language.",
+      "translation": "Escolha o idioma das vozes."
+    },
+    {
+      "index": 80,
+      "label": "language_setting_menu_select1",
+      "original": "JAPANESE",
+      "translation": "JAPONÊS"
+    },
+    {
+      "index": 81,
+      "label": "language_setting_menu_select2",
+      "original": "ENGLISH",
+      "translation": "INGLÊS"
+    },
+    {
+      "index": 82,
+      "label": "language_setting_menu_select3",
+      "original": "FRANÇAIS",
+      "translation": "FRANÇAIS"
+    },
+    {
+      "index": 83,
+      "label": "language_setting_menu_select4",
+      "original": "DEUTSCH",
+      "translation": "DEUTSCH"
+    },
+    {
+      "index": 84,
+      "label": "language_setting_menu_select5",
+      "original": "ITALIANO",
+      "translation": "ITALIANO"
+    },
+    {
+      "index": 85,
+      "label": "language_setting_menu_select6",
+      "original": "ESPAÑOL",
+      "translation": "ESPAÑOL"
+    },
+    {
+      "index": 86,
+      "label": "default_menu_01",
+      "original": "Restore default settings?",
+      "translation": "Restaurar as configurações padrão?"
+    },
+    {
+      "index": 87,
+      "label": "contoroller_settings_menu_04_04",
+      "original": "Walk",
+      "translation": "Andar"
+    },
+    {
+      "index": 88,
+      "label": "contoroller_settings_menu_04_05",
+      "original": "Run",
+      "translation": "Correr"
+    },
+    {
+      "index": 89,
+      "label": "contoroller_settings_menu_04_17",
+      "original": "Walk / Run",
+      "translation": "Andar / Correr"
+    },
+    {
+      "index": 90,
+      "label": "contoroller_settings_menu_04_11",
+      "original": "Rotate",
+      "translation": "Girar"
+    },
+    {
+      "index": 91,
+      "label": "contoroller_settings_menu_04_06",
+      "original": "Strafe",
+      "translation": "Passo lateral"
+    },
+    {
+      "index": 92,
+      "label": "contoroller_settings_menu_04_12",
+      "original": "Quick turn",
+      "translation": "Giro rápido"
+    },
+    {
+      "index": 93,
+      "label": "contoroller_settings_menu_04_22",
+      "original": "Use herb",
+      "translation": "Usar erva"
+    },
+    {
+      "index": 94,
+      "label": "contoroller_settings_menu_04_19",
+      "original": "Ready / Aim weapon",
+      "translation": "Preparar / Mirar arma"
+    },
+    {
+      "index": 95,
+      "label": "contoroller_settings_menu_04_08",
+      "original": "Fire",
+      "translation": "Atirar"
+    },
+    {
+      "index": 96,
+      "label": "contoroller_settings_menu_04_09",
+      "original": "Reload",
+      "translation": "Recarregar"
+    },
+    {
+      "index": 97,
+      "label": "contoroller_settings_menu_04_15",
+      "original": "Use subweapon",
+      "translation": "Usar arma secundária"
+    },
+    {
+      "index": 98,
+      "label": "contoroller_settings_menu_04_23",
+      "original": "Swap weapon",
+      "translation": "Trocar arma"
+    },
+    {
+      "index": 99,
+      "label": "con_01",
+      "original": "<ICON PAD_ANALOG>",
+      "translation": ""
+    },
+    {
+      "index": 100,
+      "label": "con_02",
+      "original": "<ICON PAD_AUP>",
+      "translation": ""
+    },
+    {
+      "index": 101,
+      "label": "con_03",
+      "original": "<ICON PAD_ALR>",
+      "translation": ""
+    },
+    {
+      "index": 102,
+      "label": "con_04",
+      "original": "<ICON PAD_AUP> <ICON PLUS> <ICON PAD_B>",
+      "translation": ""
+    },
+    {
+      "index": 103,
+      "label": "con_05",
+      "original": "<ICON PAD_L> <ICON PLUS> <ICON PAD_ANALOG>",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "con_06",
+      "original": "<ICON PAD_R> <ICON PLUS> <ICON PAD_L> <ICON PLUS> <ICON PAD_ANALOG>",
+      "translation": ""
+    },
+    {
+      "index": 105,
+      "label": "con_07",
+      "original": "<ICON PAD_B> <ICON PLUS> <ICON PAD_ALR>",
+      "translation": ""
+    },
+    {
+      "index": 106,
+      "label": "con_08",
+      "original": "<ICON PAD_R> <ICON PLUS> <ICON PAD_Y>",
+      "translation": ""
+    },
+    {
+      "index": 107,
+      "label": "con_09",
+      "original": "<ICON PAD_R> <ICON PLUS> <ICON PAD_B>",
+      "translation": ""
+    },
+    {
+      "index": 108,
+      "label": "con_10",
+      "original": "<ICON PAD_L> <ICON PLUS> <ICON PAD_R>",
+      "translation": ""
+    },
+    {
+      "index": 109,
+      "label": "con_11",
+      "original": "<ICON PAD_A><ICON PAD_B><ICON PAD_X><ICON PAD_Y>",
+      "translation": ""
+    },
+    {
+      "index": 110,
+      "label": "con_12",
+      "original": "<ICON PAD_CLEFT>",
+      "translation": ""
+    },
+    {
+      "index": 111,
+      "label": "con_13",
+      "original": "<ICON PAD_CLR>",
+      "translation": ""
+    },
+    {
+      "index": 112,
+      "label": "con_14",
+      "original": "<ICON PAD_R>",
+      "translation": ""
+    },
+    {
+      "index": 113,
+      "label": "con_15",
+      "original": "<ICON PAD_ADOWN>",
+      "translation": ""
+    },
+    {
+      "index": 114,
+      "label": "con_16",
+      "original": "<ICON PAD_ADOWN> <ICON PLUS> <ICON PAD_B>",
+      "translation": ""
+    },
+    {
+      "index": 115,
+      "label": "con_17",
+      "original": "<ICON PAD_R> <ICON PLUS> <ICON PAD_ANALOG>",
+      "translation": ""
+    },
+    {
+      "index": 116,
+      "label": "con_18",
+      "original": "<ICON PAD_CUP>",
+      "translation": ""
+    },
+    {
+      "index": 117,
+      "label": "con_19",
+      "original": "<ICON PAD_X>",
+      "translation": ""
+    },
+    {
+      "index": 118,
+      "label": "con_20",
+      "original": "<ICON PAD_R> <ICON PLUS> <ICON PAD_X>",
+      "translation": ""
+    },
+    {
+      "index": 119,
+      "label": "con_21",
+      "original": "<ICON PAD_A>",
+      "translation": ""
+    },
+    {
+      "index": 120,
+      "label": "con_22",
+      "original": "<ICON PAD_CRIGHT>",
+      "translation": ""
+    },
+    {
+      "index": 121,
+      "label": "con_23",
+      "original": "<ICON PAD_CDOWN>",
+      "translation": ""
+    },
+    {
+      "index": 122,
+      "label": "con_24",
+      "original": "<ICON PAD_A><ICON PAD_Y>",
+      "translation": ""
+    },
+    {
+      "index": 123,
+      "label": "con_25",
+      "original": "<ICON PAD_L> <ICON PLUS> <ICON PAD_A><ICON PAD_B><ICON PAD_X><ICON PAD_Y>",
+      "translation": ""
+    },
+    {
+      "index": 124,
+      "label": "con_26",
+      "original": "<ICON PAD_ANALOG_R>",
+      "translation": ""
+    },
+    {
+      "index": 125,
+      "label": "con_27",
+      "original": "<ICON PAD_B>",
+      "translation": ""
+    },
+    {
+      "index": 126,
+      "label": "con_28",
+      "original": "<ICON PAD_ZL>",
+      "translation": ""
+    },
+    {
+      "index": 127,
+      "label": "con_29",
+      "original": "<ICON PAD_ZL> <ICON PLUS> <ICON PAD_ZR>",
+      "translation": ""
+    },
+    {
+      "index": 128,
+      "label": "con_30",
+      "original": "<ICON PAD_Y>",
+      "translation": ""
+    },
+    {
+      "index": 129,
+      "label": "E3_Lording_01",
+      "original": "Ready weapon",
+      "translation": "Preparar arma"
+    },
+    {
+      "index": 130,
+      "label": "E3_Lording_02",
+      "original": "Swap weapon",
+      "translation": "Trocar arma"
+    },
+    {
+      "index": 131,
+      "label": "E3_Lording_03",
+      "original": "Touch: Swap weapon",
+      "translation": "Toque: Trocar arma"
+    },
+    {
+      "index": 132,
+      "label": "E3_Lording_04",
+      "original": "Slide: Look around",
+      "translation": "Deslizar: Olhar ao redor"
+    },
+    {
+      "index": 133,
+      "label": "circlepad_menu_02",
+      "original": "CIRCLE PAD PRO SETTINGS",
+      "translation": "CONFIGURAÇÕES DO CIRCLE PAD PRO"
+    },
+    {
+      "index": 134,
+      "label": "circlepad_item_02",
+      "original": "USE",
+      "translation": "USAR"
+    },
+    {
+      "index": 135,
+      "label": "circlepad_item_03",
+      "original": "DON'T USE",
+      "translation": "NÃO USAR"
+    },
+    {
+      "index": 136,
+      "label": "circlepad_info_02",
+      "original": "Set the Circle Pad Pro.",
+      "translation": "Configura o Circle Pad Pro."
+    },
+    {
+      "index": 137,
+      "label": "circlepad_guide_01",
+      "original": "Checking Circle Pad Pro accessory. If it\r\nreturns to standby mode, press <ICON PAD_ZL> or <ICON PAD_ZR>.",
+      "translation": "Verificando o acessório Circle Pad Pro.\r\nSe ele voltar ao modo de espera,\r\npressione <ICON PAD_ZL> ou <ICON PAD_ZR>."
+    },
+    {
+      "index": 138,
+      "label": "circlepad_guide_02",
+      "original": "Circle Pad Pro accessory has been\r\nrecognized. Controls will be set to\r\nType D.",
+      "translation": "O acessório Circle Pad Pro foi\r\nreconhecido. Os controles serão\r\ndefinidos para o Tipo D."
+    },
+    {
+      "index": 139,
+      "label": "circlepad_guide_03",
+      "original": "The Circle Pad Pro accessory's battery\r\nis low on power. You should replace it.\r\nYou can turn the Circle Pad Pro ON\r\nor OFF in the Control Settings under\r\nOptions.",
+      "translation": "A bateria do Circle Pad Pro está\r\nfraca. É recomendável substituí-la.\r\nVocê pode LIGAR ou DESLIGAR o\r\nCircle Pad Pro nas Configurações de\r\nControle em Opções."
+    },
+    {
+      "index": 140,
+      "label": "circlepad_guide_04",
+      "original": "Would you like to use the\r\nCircle Pad Pro?",
+      "translation": "Gostaria de usar o\r\nCircle Pad Pro?"
+    },
+    {
+      "index": 141,
+      "label": "circlepad_error_01",
+      "original": "Cannot detect the Circle Pad Pro.\r\nIt may not be attached properly or\r\nthe battery may be dead. Press\r\n<ICON PAD_ZL> or <ICON PAD_ZR> after attachment\r\nis checked again.",
+      "translation": "Não foi possível detectar o Circle Pad\r\nPro. Ele pode não estar encaixado\r\ncorretamente ou a bateria pode estar\r\ndescarregada. Pressione <ICON PAD_ZL> ou <ICON PAD_ZR>\r\napós verificar o encaixe novamente."
+    },
+    {
+      "index": 142,
+      "label": "circlepad_error_02",
+      "original": "Circle Pad Pro had been removed.\r\nPrevious control type will be restored.\r\nYou can turn the Circle Pad Pro ON\r\nor OFF in the Control Settings under\r\nOptions.",
+      "translation": "O Circle Pad Pro foi removido.\r\nO tipo de controle anterior será\r\nrestaurado. Você pode LIGAR ou\r\nDESLIGAR o Circle Pad Pro nas\r\nConfigurações de Controle em Opções."
+    }
+  ]
+}

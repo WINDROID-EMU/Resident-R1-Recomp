@@ -1,0 +1,335 @@
+{
+  "file": "ep05_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "52_012_0_00",
+      "original": "<TKST><FROM KEITH><VOIC 152010 VE>Feels like something's gonna jump out.",
+      "translation": "<TKST><FROM KEITH><VOIC 152010 VE>Parece que algo vai pular na nossa frente."
+    },
+    {
+      "index": 2,
+      "label": "52_012_0_01",
+      "original": "<FROM QUINT><VOIC 152020 VE>Watch your footsteps. \r\nWe need to stay quiet.",
+      "translation": "<FROM QUINT><VOIC 152020 VE>Cuidado onde pisa.\r\nPrecisamos ficar em silêncio."
+    },
+    {
+      "index": 3,
+      "label": "52_012_0_02",
+      "original": "<TKED><FROM KEITH><VOIC 152030 VE>...Yeah, I know.",
+      "translation": "<TKED><FROM KEITH><VOIC 152030 VE>...É, eu sei."
+    },
+    {
+      "index": 4,
+      "label": "dummy_00_00",
+      "original": "<TKST><FROM QUINT><VOIC 152040 VE>",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "dummy_00_01",
+      "original": "<FROM KEITH><VOIC 152050 VE>Shhh! Weren't you the one \r\nwho said to stay quiet?",
+      "translation": "<FROM KEITH><VOIC 152050 VE>Shhh! Não foi você quem\r\ndisse para ficar em silêncio?"
+    },
+    {
+      "index": 6,
+      "label": "dummy_00_02",
+      "original": "<FROM QUINT><VOIC 152060 VE>Well, even Homer sometimes \r\nnods off, you know?",
+      "translation": "<FROM QUINT><VOIC 152060 VE>Bem, até Homero cochila\r\nàs vezes, sabia?"
+    },
+    {
+      "index": 7,
+      "label": "dummy_00_03",
+      "original": "<TKED><FROM KEITH><VOIC 152070 VE>...That doesn't even make sense. \r\nCome on.",
+      "translation": "<TKED><FROM KEITH><VOIC 152070 VE>...Isso nem faz sentido.\r\nVamos."
+    },
+    {
+      "index": 8,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "dummy_01_00",
+      "original": "Judging from these scratch marks, these\r\ncreatures are around 10 feet tall.",
+      "translation": "A julgar por essas marcas de garras,\r\nessas criaturas têm uns 3 metros."
+    },
+    {
+      "index": 12,
+      "label": "52_020_0_00",
+      "original": "<TKST><FROM QUINT><VOIC 152080 VE>What movie is this: Snow all around;<PAGE>\r\n<FROM QUINT><VOIC 152081 VE>a lonely outpost... and a \r\ncreature attacking the staff.",
+      "translation": "<TKST><FROM QUINT><VOIC 152080 VE>Que filme é esse: neve por todo lado;<PAGE>\r\n<FROM QUINT><VOIC 152081 VE>um posto isolado... e uma\r\ncriatura atacando a equipe."
+    },
+    {
+      "index": 13,
+      "label": "52_020_0_01",
+      "original": "<TKED><FROM KEITH><VOIC 152090 VE>I said no movie talk.",
+      "translation": "<TKED><FROM KEITH><VOIC 152090 VE>Eu disse nada de papo de filme."
+    },
+    {
+      "index": 14,
+      "label": "52_020_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "52_020_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "52_026_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "12_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "52_101_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "52_101_1_00",
+      "original": "<TKST><FROM KEITH><VOIC 1520e0 VE>Hmm. We might be able to open up \r\nthat area that's been sealed off.",
+      "translation": "<TKST><FROM KEITH><VOIC 1520e0 VE>Hmm. Talvez dê para abrir\r\naquela área que foi selada."
+    },
+    {
+      "index": 20,
+      "label": "52_101_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "52_101_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "52_101_1_01",
+      "original": "<TKED><FROM KEITH><VOIC 1520f0 VE>Hmm? The security camera's \r\nhave got something.",
+      "translation": "<TKED><FROM KEITH><VOIC 1520f0 VE>Hmm? As câmeras de segurança\r\ncaptaram alguma coisa."
+    },
+    {
+      "index": 23,
+      "label": "52_101_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "dummy_02_00",
+      "original": "<TKST><FROM KEITH><VOIC 152100 VE>That's some shocking footage there.",
+      "translation": "<TKST><FROM KEITH><VOIC 152100 VE>Essa gravação é bem chocante."
+    },
+    {
+      "index": 25,
+      "label": "dummy_02_01",
+      "original": "<TKED><FROM QUINT><VOIC 152110 VE>One of the vics left it behind. \r\nWhat is it?",
+      "translation": "<TKED><FROM QUINT><VOIC 152110 VE>Uma das vítimas deixou para trás.\r\nO que é isso?"
+    },
+    {
+      "index": 26,
+      "label": "2_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "52_034_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "52_034_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "52_034_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "52_034_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 33,
+      "label": "52_036_0_00",
+      "original": "<TKST><FROM KEITH><VOIC 152130 VE>Hey!",
+      "translation": "<TKST><FROM KEITH><VOIC 152130 VE>Ei!"
+    },
+    {
+      "index": 34,
+      "label": "52_036_0_01",
+      "original": "<TKED><FROM QUINT><VOIC 152140 VE>This is the place from \r\nthe security feed!",
+      "translation": "<TKED><FROM QUINT><VOIC 152140 VE>Esse é o lugar das\r\ncâmeras de segurança!"
+    },
+    {
+      "index": 35,
+      "label": "52_036_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 36,
+      "label": "3_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 37,
+      "label": "3_00",
+      "original": "<FROM KEITH><VOIC 1521a0 VE>He dropped something when he \r\ngot killed. Where is it?",
+      "translation": "<FROM KEITH><VOIC 1521a0 VE>Ele deixou cair algo quando\r\nfoi morto. Onde está?"
+    },
+    {
+      "index": 38,
+      "label": "3_01",
+      "original": "<FROM QUINT><VOIC 1521b0 VE>Grinder, are you forgetting that \r\nI only use the best tech <PAGE>\r\n<FROM QUINT><VOIC 1521b1 VE>in a situation like this?",
+      "translation": "<FROM QUINT><VOIC 1521b0 VE>Grinder, está esquecendo que eu\r\nsó uso a melhor tecnologia<PAGE>\r\n<FROM QUINT><VOIC 1521b1 VE>numa situação como essa?"
+    },
+    {
+      "index": 39,
+      "label": "52_03b_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "4_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "4_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "52_03d_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "52_03e_0_00",
+      "original": "<FROM QUINT><VOIC 1521c0 VE>Where you off to, Grinder? We're \r\nsupposed to be investigating here.",
+      "translation": "<FROM QUINT><VOIC 1521c0 VE>Aonde você vai, Grinder? É aqui\r\nque devemos investigar."
+    },
+    {
+      "index": 44,
+      "label": "5_00",
+      "original": "It's <COL 00FF00FF>screwed</COL> tight.",
+      "translation": "Está bem <COL 00FF00FF>aparafusado</COL>."
+    },
+    {
+      "index": 45,
+      "label": "6_00",
+      "original": "<VOIC 000507 15><PAGE>\r\n<WAIT VE>It's locked.\r\nThere's gotta be a way to open it.",
+      "translation": "<VOIC 000507 15><PAGE>\r\n<WAIT VE>Está trancado.\r\nDeve haver um jeito de abrir."
+    },
+    {
+      "index": 46,
+      "label": "7_00",
+      "original": "<VOIC 000507 15><PAGE>\r\n<WAIT VE>It won't open.\r\nThere's a lock on it.",
+      "translation": "<VOIC 000507 15><PAGE>\r\n<WAIT VE>Não abre.\r\nTem uma trava nele."
+    },
+    {
+      "index": 47,
+      "label": "dummy_08_00",
+      "original": "<TKST><FROM KEITH><VOIC 052170 VE>Quint, pass me the screwdriver.",
+      "translation": "<TKST><FROM KEITH><VOIC 052170 VE>Quint, me passa a chave de fenda."
+    },
+    {
+      "index": 48,
+      "label": "dummy_08_01",
+      "original": "<FROM QUINT><VOIC 052180 VE>Sure, uh... Huh? Uh-oh.",
+      "translation": "<FROM QUINT><VOIC 052180 VE>Claro, é... Hã? Ah, não."
+    },
+    {
+      "index": 49,
+      "label": "dummy_08_02",
+      "original": "<FROM KEITH><VOIC 052190 VE>Please don't tell me you dropped it. \r\nOK, where is it?",
+      "translation": "<FROM KEITH><VOIC 052190 VE>Por favor, não diga que deixou cair.\r\nCerto, onde está?"
+    },
+    {
+      "index": 50,
+      "label": "dummy_09_00",
+      "original": "<TKST><FROM KEITH><VOIC 0521f0 VE>Here we are. You are such a \r\nklutz, you know that?",
+      "translation": "<TKST><FROM KEITH><VOIC 0521f0 VE>Aqui está. Você é muito\r\ndesastrado, sabia?"
+    },
+    {
+      "index": 51,
+      "label": "dummy_09_01",
+      "original": "<TKED><FROM QUINT><VOIC 052200 VE>Sorry, Grinder...",
+      "translation": "<TKED><FROM QUINT><VOIC 052200 VE>Desculpa, Grinder..."
+    },
+    {
+      "index": 52,
+      "label": "dummy_10_00",
+      "original": "<FROM QUINT><VOIC 0521d0 VE>I know I had it up until this point.",
+      "translation": "<FROM QUINT><VOIC 0521d0 VE>Sei que estava comigo até aqui."
+    },
+    {
+      "index": 53,
+      "label": "dummy_10_01",
+      "original": "<TKED><FROM KEITH><VOIC 0521e0 VE>Hold up. I bet you dropped \r\nit when you tripped.",
+      "translation": "<TKED><FROM KEITH><VOIC 0521e0 VE>Espera. Aposto que você deixou\r\ncair quando tropeçou."
+    },
+    {
+      "index": 54,
+      "label": "",
+      "original": "Where did he drop that screwdriver?\r\nTime to break out the Genesis.",
+      "translation": "Onde ele deixou cair aquela chave de fenda?\r\nHora de sacar o Genesis."
+    }
+  ]
+}

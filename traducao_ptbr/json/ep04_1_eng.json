@@ -1,0 +1,785 @@
+{
+  "file": "ep04_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "41_024_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 2,
+      "label": "41_024_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "41_028_0_00",
+      "original": "<TKST><FROM JILL><VOIC 1413e0 VE>Raymond!",
+      "translation": "<TKST><FROM JILL><VOIC 1413e0 VE>Raymond!"
+    },
+    {
+      "index": 7,
+      "label": "41_028_0_01",
+      "original": "<TKED><FROM RAYMOND><VOIC 141080 VE>Take it. You might need it. <PAGE>\r\n<FROM RAYMOND><VOIC 141081 VE>Like you said, turning on the \r\npower won't be easy.",
+      "translation": "<TKED><FROM RAYMOND><VOIC 141080 VE>Pegue. Você pode precisar.<PAGE>\r\n<FROM RAYMOND><VOIC 141081 VE>Como você disse, religar a\r\nenergia não vai ser fácil."
+    },
+    {
+      "index": 8,
+      "label": "41_028_0_02",
+      "original": "<FROM RAYMOND><VOIC 141090 VE>That key will get you through \r\nthe casino on the first floor. <PAGE>\r\n<FROM RAYMOND><VOIC 141091 VE>Then you'll find a lift \r\nto take you to the bilge.<PAGE>\r\n<FROM RAYMOND><VOIC 141092 VE>But tell me something first. You didn't \r\nsee any other FBC members here, did you?<PAGE>\r\n<FROM RAYMOND><VOIC 141093 VE>I can't reach my partner, Rachael. \r\nDamn it...<PAGE>\r\n<FROM RAYMOND><VOIC 141094 VE>I haven't heard from her \r\nsince she went to the bilge.",
+      "translation": "<FROM RAYMOND><VOIC 141090 VE>Essa chave vai te levar pelo\r\ncassino no primeiro andar.<PAGE>\r\n<FROM RAYMOND><VOIC 141091 VE>Lá você encontrará um elevador\r\nque leva até o porão.<PAGE>\r\n<FROM RAYMOND><VOIC 141092 VE>Mas me diga uma coisa antes. Você\r\nnão viu outros membros da FBC aqui, viu?<PAGE>\r\n<FROM RAYMOND><VOIC 141093 VE>Não consigo falar com minha parceira,\r\na Rachael. Droga...<PAGE>\r\n<FROM RAYMOND><VOIC 141094 VE>Não tenho notícias dela desde\r\nque ela foi para o porão."
+    },
+    {
+      "index": 9,
+      "label": "41_028_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "41_028_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "41_028_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "41_028_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "41_028_0_07",
+      "original": "<FROM RAYMOND><VOIC 1410c0 VE>I told you, the casino entranace \r\nis on the first-floor hall.",
+      "translation": "<FROM RAYMOND><VOIC 1410c0 VE>Eu já disse, a entrada do cassino\r\nfica no salão do primeiro andar."
+    },
+    {
+      "index": 14,
+      "label": "41_02e_0_00",
+      "original": "<TKST><FROM JILL><VOIC 141000 VE>Should we look for this Rachael woman?",
+      "translation": "<TKST><FROM JILL><VOIC 141000 VE>Devemos procurar essa tal de Rachael?"
+    },
+    {
+      "index": 15,
+      "label": "41_02e_1_00",
+      "original": "<TKED><FROM PARKER><VOIC 141010 VE>We can, but after we bring \r\nback the ship's power.",
+      "translation": "<TKED><FROM PARKER><VOIC 141010 VE>Podemos, mas só depois de\r\nrestaurarmos a energia do navio."
+    },
+    {
+      "index": 16,
+      "label": "41_030_0_00",
+      "original": "<TKST><FROM JILL><VOIC 1410d0 VE>Does this mean Veltro fooled \r\nthe FBC, too?",
+      "translation": "<TKST><FROM JILL><VOIC 1410d0 VE>Isso quer dizer que a Veltro\r\nenganou a FBC também?"
+    },
+    {
+      "index": 17,
+      "label": "41_030_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "41_030_0_02",
+      "original": "<TKED><FROM PARKER><VOIC 0410e0 VE>Don't know. Maybe they're just using \r\nwhoever they can.<PAGE>\r\n<FROM PARKER><VOIC 0410e1 VE>Right now we need to worry more \r\nabout getting this ship operational.",
+      "translation": "<TKED><FROM PARKER><VOIC 0410e0 VE>Não sei. Talvez eles estejam só\r\nusando quem conseguirem.<PAGE>\r\n<FROM PARKER><VOIC 0410e1 VE>Agora precisamos nos preocupar mais\r\nem fazer este navio funcionar."
+    },
+    {
+      "index": 19,
+      "label": "41_030_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "41_040_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "41_041_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "1_01",
+      "original": "<FROM PARKER><VOIC 141100 VE>It's a luxury ship. They \r\nhave things like casinos.",
+      "translation": "<FROM PARKER><VOIC 141100 VE>É um navio de luxo. Eles\r\ntêm coisas como cassinos."
+    },
+    {
+      "index": 24,
+      "label": "dummy_03_00",
+      "original": "<FROM JILL><VOIC 141050 VE>OK, it was around here...",
+      "translation": "<FROM JILL><VOIC 141050 VE>Certo, era por aqui..."
+    },
+    {
+      "index": 25,
+      "label": "41_04e_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "41_051_0_00",
+      "original": "<TKST><FROM JILL><VOIC 1412f0 VE>Oh, shit! You --!",
+      "translation": "<TKST><FROM JILL><VOIC 1412f0 VE>Ah, merda! Você --!"
+    },
+    {
+      "index": 27,
+      "label": "41_051_0_01",
+      "original": "<FROM PARKER TRANSCEIVER><VOIC 141300 VE>Jill, what' wrong!?",
+      "translation": "<FROM PARKER TRANSCEIVER><VOIC 141300 VE>Jill, o que houve!?"
+    },
+    {
+      "index": 28,
+      "label": "41_051_0_02",
+      "original": "<FROM JILL><VOIC 141310 VE>I found the target. But she's a zombie.",
+      "translation": "<FROM JILL><VOIC 141310 VE>Encontrei o alvo. Mas ela é um zumbi."
+    },
+    {
+      "index": 29,
+      "label": "41_051_0_03",
+      "original": "<TKED><FROM PARKER TRANSCEIVER><VOIC 141320 VE>Isn't that always the case...",
+      "translation": "<TKED><FROM PARKER TRANSCEIVER><VOIC 141320 VE>Não é sempre assim..."
+    },
+    {
+      "index": 30,
+      "label": "41_050_0_00",
+      "original": "<FROM PARKER><VOIC 141370 VE>Jill! Are you OK!?",
+      "translation": "<FROM PARKER><VOIC 141370 VE>Jill! Você está bem!?"
+    },
+    {
+      "index": 31,
+      "label": "41_050_0_01",
+      "original": "<FROM JILL><VOIC 141380 VE>Yeah, everything's fine.<WAIT 90>",
+      "translation": "<FROM JILL><VOIC 141380 VE>Sim, está tudo bem.<WAIT 90>"
+    },
+    {
+      "index": 32,
+      "label": "9_00",
+      "original": "<FROM JILL><VOIC 141330 VE>She got away! She's in the ducts!",
+      "translation": "<FROM JILL><VOIC 141330 VE>Ela escapou! Está nos dutos!"
+    },
+    {
+      "index": 33,
+      "label": "9_01",
+      "original": "<TKST><TRST><FROM PARKER TRANSCEIVER><VOIC 141340 VE>Go after her! She could have the key.<PAGE>\r\n<TRED><FROM PARKER TRANSCEIVER><VOIC 141341 VE>The ducts are all connected.",
+      "translation": "<TKST><TRST><FROM PARKER TRANSCEIVER><VOIC 141340 VE>Vá atrás dela! Ela pode estar com a chave.<PAGE>\r\n<TRED><FROM PARKER TRANSCEIVER><VOIC 141341 VE>Os dutos são todos interligados."
+    },
+    {
+      "index": 34,
+      "label": "9_02",
+      "original": "<FROM JILL><VOIC 141350 VE>OK, I'm on it.",
+      "translation": "<FROM JILL><VOIC 141350 VE>Certo, estou indo."
+    },
+    {
+      "index": 35,
+      "label": "9_03",
+      "original": "<TKED><FROM PARKER TRANSCEIVER><VOIC 141360 VE>I'll make my way to your position soon!",
+      "translation": "<TKED><FROM PARKER TRANSCEIVER><VOIC 141360 VE>Já estou indo até a sua posição!"
+    },
+    {
+      "index": 36,
+      "label": "b_00",
+      "original": "<FROM JILL><VOIC 141390 VE>I can't believe she turned so quickly! <PAGE>\r\n<FROM JILL><VOIC 141391 VE>This virus is more powerful \r\nthan I had thought!",
+      "translation": "<FROM JILL><VOIC 141390 VE>Não acredito que ela se transformou tão rápido!<PAGE>\r\n<FROM JILL><VOIC 141391 VE>Esse vírus é mais poderoso\r\ndo que eu pensava!"
+    },
+    {
+      "index": 37,
+      "label": "b_01",
+      "original": "<FROM PARKER><VOIC 1413a0 VE>Yeah, we'd better be extra careful around it!",
+      "translation": "<FROM PARKER><VOIC 1413a0 VE>É, é melhor termos cuidado redobrado!"
+    },
+    {
+      "index": 38,
+      "label": "c_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "c_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "d_00",
+      "original": "<FROM JILL><VOIC 1413d0 VE>So, it really was Rachael...",
+      "translation": "<FROM JILL><VOIC 1413d0 VE>Então, era mesmo a Rachael..."
+    },
+    {
+      "index": 41,
+      "label": "d_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "d_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "d_03",
+      "original": "<FROM PARKER><VOIC 1413f0 VE>Not the end I'd wish for.",
+      "translation": "<FROM PARKER><VOIC 1413f0 VE>Não é o fim que eu desejaria."
+    },
+    {
+      "index": 44,
+      "label": "e_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "e_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 46,
+      "label": "e_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 47,
+      "label": "41_05e_0_00",
+      "original": "<FROM JILL><VOIC 141430 VE>It worked!",
+      "translation": "<FROM JILL><VOIC 141430 VE>Funcionou!"
+    },
+    {
+      "index": 48,
+      "label": "41_05e_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "41_100_0_02",
+      "original": "The <COL 00FF00FF>key</COL> is missing.",
+      "translation": "Está faltando a <COL 00FF00FF>chave</COL>."
+    },
+    {
+      "index": 50,
+      "label": "41_102_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "41_103_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "41_103_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "41_104_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "41_104_0_01",
+      "original": "I need a <COL 00FF00FF>coin</COL> to play the slots.",
+      "translation": "Preciso de uma <COL 00FF00FF>ficha</COL> para jogar nos caça-níqueis."
+    },
+    {
+      "index": 55,
+      "label": "41_105_0_00",
+      "original": "The power's out.",
+      "translation": "Acabou a energia."
+    },
+    {
+      "index": 56,
+      "label": "41_105_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 57,
+      "label": "41_106_0_00",
+      "original": "I can use the breaker to restore power\r\nto the casino.",
+      "translation": "Posso usar o disjuntor para restaurar\r\na energia do cassino."
+    },
+    {
+      "index": 58,
+      "label": "41_107_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 59,
+      "label": "41_107_0_01",
+      "original": "Looks like I place the coins here.",
+      "translation": "Parece que coloco as fichas aqui."
+    },
+    {
+      "index": 60,
+      "label": "41_108_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 61,
+      "label": "41_05e_1_00",
+      "original": "Inserted <COL 00FF00FF>Lift Key</COL>.",
+      "translation": "Inseriu a <COL 00FF00FF>Chave do Elevador</COL>."
+    },
+    {
+      "index": 62,
+      "label": "2_00",
+      "original": "<FROM JILL><VOIC 141110 VE>Holy--!",
+      "translation": "<FROM JILL><VOIC 141110 VE>Puta--!"
+    },
+    {
+      "index": 63,
+      "label": "2_01",
+      "original": "<FROM PARKER><VOIC 141120 VE>Shit, it's been infected! Watch out!",
+      "translation": "<FROM PARKER><VOIC 141120 VE>Merda, foi infectado! Cuidado!"
+    },
+    {
+      "index": 64,
+      "label": "3_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 65,
+      "label": "3_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 66,
+      "label": "4_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "4_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "5_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "5_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 70,
+      "label": "5_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "6_00",
+      "original": "<TKST><FROM PARKER><VOIC 1411c0 VE>Oh, Christ. The key's gone.",
+      "translation": "<TKST><FROM PARKER><VOIC 1411c0 VE>Ah, droga. A chave sumiu."
+    },
+    {
+      "index": 72,
+      "label": "6_01",
+      "original": "<FROM JILL><VOIC 1411d0 VE>I'll look around for it.",
+      "translation": "<FROM JILL><VOIC 1411d0 VE>Vou procurar por aqui."
+    },
+    {
+      "index": 73,
+      "label": "6_02",
+      "original": "<FROM PARKER><VOIC 1411e0 VE>OK, I'll check around here, \r\nsee if it turns up.",
+      "translation": "<FROM PARKER><VOIC 1411e0 VE>Certo, vou checar por aqui,\r\nver se aparece."
+    },
+    {
+      "index": 74,
+      "label": "6_03",
+      "original": "<TKED><FROM JILL><VOIC 1411f0 VE>Radio me if you find it.",
+      "translation": "<TKED><FROM JILL><VOIC 1411f0 VE>Me chame pelo rádio se encontrar."
+    },
+    {
+      "index": 75,
+      "label": "6_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 76,
+      "label": "7_00",
+      "original": "<FROM JILL><VOIC 1412d0 VE>This is where I found that dummy of \r\nChris. Where is the real Chris?",
+      "translation": "<FROM JILL><VOIC 1412d0 VE>Foi aqui que encontrei aquele boneco\r\ndo Chris. Onde está o Chris verdadeiro?"
+    },
+    {
+      "index": 77,
+      "label": "7_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 78,
+      "label": "8_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "0_03",
+      "original": "This commumincation system has been\r\ndestroyed too.",
+      "translation": "Este sistema de comunicação também\r\nfoi destruído."
+    },
+    {
+      "index": 80,
+      "label": "f_00",
+      "original": "<FROM PARKER><VOIC 1412b0 VE>Here's the lift. Hope it still works.",
+      "translation": "<FROM PARKER><VOIC 1412b0 VE>Aqui está o elevador. Tomara que funcione."
+    },
+    {
+      "index": 81,
+      "label": "f_01",
+      "original": "<FROM PARKER><VOIC 1422c0 VE>Jill, the lift's this way.",
+      "translation": "<FROM PARKER><VOIC 1422c0 VE>Jill, o elevador é por aqui."
+    },
+    {
+      "index": 82,
+      "label": "12_00",
+      "original": "<TKST><FROM PARKER><VOIC 141200 VE>Jill, the key to start up \r\nthe lift is missing.",
+      "translation": "<TKST><FROM PARKER><VOIC 141200 VE>Jill, está faltando a chave para\r\nligar o elevador."
+    },
+    {
+      "index": 83,
+      "label": "12_01",
+      "original": "<FROM JILL><VOIC 141210 VE>Then we need to find it.",
+      "translation": "<FROM JILL><VOIC 141210 VE>Então precisamos encontrá-la."
+    },
+    {
+      "index": 84,
+      "label": "12_02",
+      "original": "<FROM PARKER><VOIC 141220 VE>OK, I'll check around here, \r\nsee if it turns up.",
+      "translation": "<FROM PARKER><VOIC 141220 VE>Certo, vou checar por aqui,\r\nver se aparece."
+    },
+    {
+      "index": 85,
+      "label": "12_03",
+      "original": "<TKED><FROM JILL><VOIC 141230 VE>Roger that. I'll look for it on my end.",
+      "translation": "<TKED><FROM JILL><VOIC 141230 VE>Entendido. Vou procurar do meu lado."
+    },
+    {
+      "index": 86,
+      "label": "13_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 87,
+      "label": "41_104_1_00",
+      "original": "Inserted <COL 00FF00FF>coin</COL>.",
+      "translation": "Inseriu uma <COL 00FF00FF>ficha</COL>."
+    },
+    {
+      "index": 88,
+      "label": "41_104_1_01",
+      "original": "You got 1 <COL 00FF00FF>coin</COL> back.",
+      "translation": "Você recebeu 1 <COL 00FF00FF>ficha</COL> de volta."
+    },
+    {
+      "index": 89,
+      "label": "41_105_0_02",
+      "original": "Press the button?",
+      "translation": "Pressionar o botão?"
+    },
+    {
+      "index": 90,
+      "label": "41_105_0_03",
+      "original": "<ICON NO_ICON>Yes",
+      "translation": "<ICON NO_ICON>Sim"
+    },
+    {
+      "index": 91,
+      "label": "41_105_0_04",
+      "original": "<ICON OK_ARROW>Yes",
+      "translation": "<ICON OK_ARROW>Sim"
+    },
+    {
+      "index": 92,
+      "label": "41_105_0_05",
+      "original": "<ICON NO_ICON>No",
+      "translation": "<ICON NO_ICON>Não"
+    },
+    {
+      "index": 93,
+      "label": "41_105_0_06",
+      "original": "<ICON OK_ARROW>No",
+      "translation": "<ICON OK_ARROW>Não"
+    },
+    {
+      "index": 94,
+      "label": "41_107_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 95,
+      "label": "13_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 96,
+      "label": "13_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 97,
+      "label": "13_03",
+      "original": "<TKST><TRST><FROM PARKER TRANSCEIVER><VOIC 141240 VE>Didn't Raymond say his \r\npartner was in the bilge?<PAGE>\r\n<TRED><FROM PARKER TRANSCEIVER><VOIC 141241 VE>That means Rachael or whoever has the \r\nkey. We just have to find her.",
+      "translation": "<TKST><TRST><FROM PARKER TRANSCEIVER><VOIC 141240 VE>O Raymond não disse que a\r\nparceira dele estava no porão?<PAGE>\r\n<TRED><FROM PARKER TRANSCEIVER><VOIC 141241 VE>Isso significa que a Rachael ou alguém está\r\ncom a chave. Só temos que encontrá-la."
+    },
+    {
+      "index": 98,
+      "label": "13_04",
+      "original": "<FROM JILL><VOIC 141250 VE>I think I might have \r\nan idea where she is...",
+      "translation": "<FROM JILL><VOIC 141250 VE>Acho que tenho uma ideia\r\nde onde ela está..."
+    },
+    {
+      "index": 99,
+      "label": "13_05",
+      "original": "<FROM PARKER TRANSCEIVER><VOIC 141260 VE>That corpse you ran into earlier?",
+      "translation": "<FROM PARKER TRANSCEIVER><VOIC 141260 VE>Aquele cadáver que você viu mais cedo?"
+    },
+    {
+      "index": 100,
+      "label": "13_06",
+      "original": "<TKED><FROM JILL><VOIC 141270 VE>Yeah, I just pray it wasn't her.",
+      "translation": "<TKED><FROM JILL><VOIC 141270 VE>Sim, só rezo para que não seja ela."
+    },
+    {
+      "index": 101,
+      "label": "14_00",
+      "original": "<FROM PARKER><VOIC 1412a0 VE>Find anything yet? I'm at a loss here.",
+      "translation": "<FROM PARKER><VOIC 1412a0 VE>Achou alguma coisa? Não faço ideia aqui."
+    },
+    {
+      "index": 102,
+      "label": "11_00",
+      "original": "It won't budge.\r\nThere's some kind of locking mechanism.",
+      "translation": "Não se mexe.\r\nHá algum tipo de mecanismo de trava."
+    },
+    {
+      "index": 103,
+      "label": "11_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "11_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 105,
+      "label": "11_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 106,
+      "label": "11_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 107,
+      "label": "11_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 108,
+      "label": "11_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 109,
+      "label": "16_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 110,
+      "label": "17_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 111,
+      "label": "17_01",
+      "original": "<NVIC 000507 5><PAGE>\r\n<WAIT VE>It's locked.",
+      "translation": "<NVIC 000507 5><PAGE>\r\n<WAIT VE>Está trancado."
+    },
+    {
+      "index": 112,
+      "label": "18_00",
+      "original": "<FROM JILL><VOIC 141460 VE>I saw these in the video...",
+      "translation": "<FROM JILL><VOIC 141460 VE>Eu vi isso no vídeo..."
+    },
+    {
+      "index": 113,
+      "label": "18_01",
+      "original": "<FROM PARKER><VOIC 141470 VE>A gift from our friend in the gas mask? \r\nI should thank him.",
+      "translation": "<FROM PARKER><VOIC 141470 VE>Um presente do nosso amigo de máscara de gás?\r\nEu devia agradecer a ele."
+    },
+    {
+      "index": 114,
+      "label": "19_00",
+      "original": "<FROM JILL><VOIC 141480 VE>Finally quieted down a little.",
+      "translation": "<FROM JILL><VOIC 141480 VE>Finalmente acalmou um pouco."
+    },
+    {
+      "index": 115,
+      "label": "19_01",
+      "original": "<FROM PARKER><VOIC 141490 VE>Jill, look. I see something.",
+      "translation": "<FROM PARKER><VOIC 141490 VE>Jill, olha. Estou vendo algo."
+    },
+    {
+      "index": 116,
+      "label": "1a_00",
+      "original": "<FROM PARKER><VOIC 141540 VE>Oh, you want another coin?",
+      "translation": "<FROM PARKER><VOIC 141540 VE>Ah, você quer outra ficha?"
+    },
+    {
+      "index": 117,
+      "label": "1b_00",
+      "original": "<TKST><FROM PARKER><VOIC 141560 VE>So I can get more coins with this?",
+      "translation": "<TKST><FROM PARKER><VOIC 141560 VE>Então posso conseguir mais fichas com isso?"
+    },
+    {
+      "index": 118,
+      "label": "1b_01",
+      "original": "<TKED><FROM PARKER><VOIC 141570 VE>I wish I had one of these at home.",
+      "translation": "<TKED><FROM PARKER><VOIC 141570 VE>Queria ter uma dessas em casa."
+    },
+    {
+      "index": 119,
+      "label": "1c_00",
+      "original": "<FROM PARKER><VOIC 141590 VE>Looks like this thing's got \r\na weight requirement.",
+      "translation": "<FROM PARKER><VOIC 141590 VE>Parece que isso aqui tem um\r\nrequisito de peso."
+    },
+    {
+      "index": 120,
+      "label": "1d_00",
+      "original": "<FROM PARKER><VOIC 141580 VE>Where are you going, Jill? We have to \r\nfinish checking out the casino.",
+      "translation": "<FROM PARKER><VOIC 141580 VE>Aonde você vai, Jill? Temos que\r\nterminar de checar o cassino."
+    },
+    {
+      "index": 121,
+      "label": "1e_00",
+      "original": "<FROM PARKER><VOIC 1415a0 VE>See if you can get more coins \r\nfrom the slot machines.",
+      "translation": "<FROM PARKER><VOIC 1415a0 VE>Veja se consegue mais fichas\r\nnos caça-níqueis."
+    },
+    {
+      "index": 122,
+      "label": "1f_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 123,
+      "label": "1f_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 124,
+      "label": "20_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 125,
+      "label": "21_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 126,
+      "label": "22_00",
+      "original": "<NVIC 00050c 5><PAGE>\r\n<WAIT VE>No response.",
+      "translation": "<NVIC 00050c 5><PAGE>\r\n<WAIT VE>Sem resposta."
+    },
+    {
+      "index": 127,
+      "label": "dummy_01_00",
+      "original": "<TKST><FROM PARKER><VOIC 141020 VE>Jill, look at this. \r\nThe whole ship's out of power.",
+      "translation": "<TKST><FROM PARKER><VOIC 141020 VE>Jill, olhe só para isso.\r\nO navio inteiro está sem energia."
+    },
+    {
+      "index": 128,
+      "label": "dummy_01_01",
+      "original": "<FROM PARKER><VOIC 141030 VE>The ship's running on emergency power,\r\nbut the comms system needs the main power.",
+      "translation": "<FROM PARKER><VOIC 141030 VE>O navio está na energia de emergência,\r\nmas as comunicações precisam da principal."
+    },
+    {
+      "index": 129,
+      "label": "dummy_01_02",
+      "original": "<TKED><FROM PARKER><VOIC 141040 VE>We need to bring the engine room \r\nback online, but that won't be easy.",
+      "translation": "<TKED><FROM PARKER><VOIC 141040 VE>Precisamos religar a sala de máquinas,\r\nmas não vai ser fácil."
+    }
+  ]
+}

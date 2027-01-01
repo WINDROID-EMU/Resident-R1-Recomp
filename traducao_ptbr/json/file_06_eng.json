@@ -1,0 +1,131 @@
+{
+  "file": "file_06_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_06_txt",
+      "original": "\"B.O.W. Decoy\"\r\nA grenade-type subweapon.\r\nOnce it hits the ground, it lets out\r\na unique sound that lures in\r\nsurrounding enemies and then\r\nexplodes, taking out everything\r\nin the vicinity.\r\nVery effective if used correctly.",
+      "translation": "\"Isca de B.O.W.\"\r\nUma arma secundária do tipo granada.\r\nAo atingir o chão, emite um som único\r\nque atrai os inimigos ao redor e depois\r\nexplode, eliminando tudo nas\r\nproximidades.\r\nMuito eficaz se usada corretamente."
+    },
+    {
+      "index": 2,
+      "label": "file_06_1_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "file_06_2_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "file_06_3_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "file_06_4_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "file_06_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_06_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_06_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_06_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_06_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_06_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_06_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_06_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_06_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_06_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_06_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_06_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_06_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_06_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_06_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

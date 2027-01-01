@@ -1,0 +1,131 @@
+{
+  "file": "file_21_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_21",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_21_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Mysterious Instructions",
+      "translation": "\r\n\r\n\r\n<CNTR>Instruções Misteriosas"
+    },
+    {
+      "index": 2,
+      "label": "file_21_1_txt",
+      "original": "(It looks like a message.)\r\n\r\nIt is essential that we carry out our\r\nmission as expeditiously as possible\r\nafter boarding the Queen Zenobia.\r\n\r\nOur two targets will be here soon, but\r\nthey must not compromise the mission.",
+      "translation": "(Parece ser uma mensagem.)\r\n\r\nÉ essencial executarmos nossa missão o\r\nmais rápido possível após embarcar no\r\nQueen Zenobia.\r\n\r\nNossos dois alvos chegarão logo, mas\r\neles não podem comprometer a missão."
+    },
+    {
+      "index": 3,
+      "label": "file_21_2_txt",
+      "original": "Take appropriate actions; don't\r\noverreact.\r\n\r\n1. Securing the Room\r\nFind the most accessible room in the\r\ncrew's quarters and secure it.\r\n\r\nIntel indicates there could be B.O.W.",
+      "translation": "Tome as medidas adequadas; não exagere.\r\n\r\n1. Protegendo o Quarto\r\nEncontre o quarto mais acessível nos\r\nalojamentos da tripulação e proteja-o.\r\n\r\nA inteligência indica que pode haver"
+    },
+    {
+      "index": 4,
+      "label": "file_21_3_txt",
+      "original": "activity on the ship. Act with extreme\r\ncaution at all times.\r\n\r\n2. Materials\r\nThe spy props you were given are meant\r\nto be used to sow confusion among our\r\ntargets. Follow the instructions for\r\nwhere to distribute them around the",
+      "translation": "atividade de B.O.W.s no navio. Aja com\r\nextrema cautela o tempo todo.\r\n\r\n2. Materiais\r\nOs itens de espionagem recebidos devem\r\nser usados para semear confusão entre\r\nnossos alvos. Siga as instruções sobre\r\nonde distribuí-los pelo quarto."
+    },
+    {
+      "index": 5,
+      "label": "file_21_4_txt",
+      "original": "room. After that, leave the room\r\nimmediately. (Do not leave any traces\r\nof your presence!)\r\n\r\nThe main point of this mission is to\r\nmislead the targets, so it must be\r\ncarried out quickly and stealthily.\r\n",
+      "translation": "Depois disso, saia do quarto\r\nimediatamente. (Não deixe rastros de\r\nsua presença!)\r\n\r\nO objetivo principal desta missão é\r\nenganar os alvos, portanto deve ser\r\nfeita de forma rápida e furtiva.\r\n"
+    },
+    {
+      "index": 6,
+      "label": "file_21_5_txt",
+      "original": "Do not let the targets see you. Do\r\nnot engage or fire upon them. Your\r\nprimary concern should be your\r\nconcealment. Leave everything else\r\nto me.\r\n\r\n\r\n",
+      "translation": "Não deixe que os alvos o vejam. Não\r\nentre em combate nem atire neles. Sua\r\nmaior preocupação deve ser manter-se\r\noculto. Deixe todo o resto comigo.\r\n\r\n\r\n"
+    },
+    {
+      "index": 7,
+      "label": "file_21_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_21_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_21_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_21_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_21_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_21_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_21_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_21_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_21_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_21_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_21_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_21_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_21_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_21_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

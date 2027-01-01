@@ -1,0 +1,131 @@
+{
+  "file": "file_35_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_35",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_35_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Malacoda Development Materials",
+      "translation": "\r\n\r\n\r\n<CNTR>Materiais de Desenvolvimento: Malacoda"
+    },
+    {
+      "index": 2,
+      "label": "file_35_1_txt",
+      "original": "The development of codename: Malacoda\r\nhappened by pure chance.\r\n\r\nWe were infecting various species of\r\nfish with the T-Abyss virus as part of\r\nour research into marine-based B.O.W.s.\r\nBy chance, one of the test subjects was\r\ncontaminated with parasites.",
+      "translation": "O desenvolvimento do codinome: Malacoda\r\naconteceu por puro acaso.\r\n\r\nEstávamos infectando várias espécies de\r\npeixes com o vírus t-Abyss como parte\r\nda pesquisa de B.O.W.s marinhas.\r\nPor acaso, uma das cobaias estava\r\ncontaminada com parasitas."
+    },
+    {
+      "index": 3,
+      "label": "file_35_2_txt",
+      "original": "The parasite is Gyrodactylus salaris,\r\na small monogenean ectoparasite. When\r\nT-Abyss is used to infect the host, it\r\nnot only affects the host, but the\r\nparasite as well. The unique mutations\r\nformed by the dual infections have\r\nallowed us to improve our overall\r\nB.O.W. development.",
+      "translation": "O parasita é Gyrodactylus salaris, um\r\npequeno ectoparasita monogenético.\r\nQuando o t-Abyss infecta o hospedeiro,\r\nnão afeta apenas ele, mas o parasita\r\ntambém. As mutações únicas formadas\r\npela dupla infecção melhoraram nosso\r\ndesenvolvimento geral de B.O.W.s."
+    },
+    {
+      "index": 4,
+      "label": "file_35_3_txt",
+      "original": "A larval Malacoda is only about 1 cm in\r\nlength. Because it is so small, it can\r\nbe used as a parasite to infect the host\r\nby secreting a liquid that contains the \r\nvirus. The parasite mutates inside the\r\nhost and matures rapidly. Perhaps the\r\nsynergistic effect of the T-Abyss\r\nand the secretion causes an increase",
+      "translation": "Uma larva de Malacoda tem apenas cerca\r\nde 1 cm de comprimento. Por ser tão\r\npequena, pode ser usada como parasita\r\npara infectar o hospedeiro secretando\r\num líquido com o vírus. O parasita\r\nmuta dentro do hospedeiro e amadurece\r\nrápido. Talvez o efeito sinérgico do"
+    },
+    {
+      "index": 5,
+      "label": "file_35_4_txt",
+      "original": "to the metabolism of the organism.\r\n\r\nThe size to which the Malacoda can\r\ndevelop is contingent upon the size of\r\nthe host. While clinical tests have yet\r\nto be carried out, if a whale were to be\r\nused as the host, there's no limit to\r\nthe size Malacoda could assume.",
+      "translation": "t-Abyss e da secreção acelere o\r\nmetabolismo do organismo.\r\n\r\nO tamanho que o Malacoda pode atingir\r\ndepende do tamanho do hospedeiro. Sem\r\ntestes clínicos ainda, se uma baleia\r\nfosse usada como hospedeira, não\r\nhaveria limite para o seu tamanho."
+    },
+    {
+      "index": 6,
+      "label": "file_35_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_35_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_35_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_35_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_35_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_35_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_35_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_35_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_35_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_35_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_35_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_35_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_35_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_35_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_35_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

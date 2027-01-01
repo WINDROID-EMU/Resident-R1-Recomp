@@ -1,0 +1,83 @@
+{
+  "file": "top_menu_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "title_mainmenu",
+      "original": "MAIN MENU",
+      "translation": "MENU PRINCIPAL"
+    },
+    {
+      "index": 1,
+      "label": "title_coopmode",
+      "original": "RAID MODE",
+      "translation": "MODO RAID"
+    },
+    {
+      "index": 2,
+      "label": "diff_name_c1",
+      "original": "CHASM",
+      "translation": "FENDA"
+    },
+    {
+      "index": 3,
+      "label": "diff_name_c2",
+      "original": "TRENCH",
+      "translation": "FOSSA"
+    },
+    {
+      "index": 4,
+      "label": "diff_name_c3",
+      "original": "ABYSS",
+      "translation": "ABISMO"
+    },
+    {
+      "index": 5,
+      "label": "title_data",
+      "original": "DATA",
+      "translation": "DADOS"
+    },
+    {
+      "index": 6,
+      "label": "title_diff",
+      "original": "DIFFICULTY",
+      "translation": "DIFICULDADE"
+    },
+    {
+      "index": 7,
+      "label": "title_setting",
+      "original": "SETTINGS",
+      "translation": "CONFIGURAÇÕES"
+    },
+    {
+      "index": 8,
+      "label": "title_session",
+      "original": "SESSION LIST",
+      "translation": "LISTA DE SESSÕES"
+    },
+    {
+      "index": 9,
+      "label": "title_lobby",
+      "original": "LOBBY",
+      "translation": "SAGUÃO"
+    },
+    {
+      "index": 10,
+      "label": "title_char",
+      "original": "CHARACTERS",
+      "translation": "PERSONAGENS"
+    },
+    {
+      "index": 11,
+      "label": "title_stage",
+      "original": "STAGES",
+      "translation": "FASES"
+    },
+    {
+      "index": 12,
+      "label": "title_session_src",
+      "original": "SESSION SEARCH",
+      "translation": "BUSCA DE SESSÃO"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "file": "file_22_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_22",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_22_txt",
+      "original": "\r\n\r\n\r\n<CNTR>(No clues as to who left this note.)",
+      "translation": "\r\n\r\n\r\n<CNTR>(Sem pistas de quem deixou este bilhete.)"
+    },
+    {
+      "index": 2,
+      "label": "file_22_1_txt",
+      "original": "I was forced on this mission. I had\r\nno desire to come here for a job that\r\ncould get me killed.  At any rate, stage\r\none is complete.\r\n\r\nI got the key for the freight lift.\r\nNow I can access the bilge.\r\n",
+      "translation": "Fui forçado a aceitar esta missão. Não\r\ntinha vontade nenhuma de vir para cá\r\nem um trabalho que pode me matar. Enfim,\r\na primeira etapa está concluída.\r\n\r\nConsegui a chave do elevador de carga.\r\nAgora posso acessar o porão.\r\n"
+    },
+    {
+      "index": 3,
+      "label": "file_22_2_txt",
+      "original": "This ship was used as the base of\r\noperations for the terrorist attack on\r\nTerragrigia one year ago. I found the\r\nUAV in the ship's foredeck that was\r\nused to disperse the virus.\r\n\r\nFinding the UAV was good; getting\r\nattacked out of nowhere by an ugly",
+      "translation": "Este navio foi usado como base de\r\noperações para o ataque terrorista em\r\nTerragrigia há um ano. Achei no convés\r\nde proa o VANT usado para dispersar\r\no vírus.\r\n\r\nAchar o VANT foi bom; ser atacado do\r\nnada por um monstro horrível foi péssimo."
+    },
+    {
+      "index": 4,
+      "label": "file_22_3_txt",
+      "original": "monster was bad. I knew this mission\r\nwould suck from the moment I took it.\r\n\r\nMy head feels like it's going to split\r\nopen. I lost an eye already. It's hard\r\nto see. I feel like crap.\r\n\r\nArms are starting to feel weird too.",
+      "translation": "Eu sabia que esta missão seria uma\r\ndroga desde que a aceitei.\r\n\r\nMinha cabeça parece que vai rachar.\r\nJá perdi um olho. É difícil enxergar.\r\nMe sinto um lixo.\r\n\r\nOs braços também estão estranhos."
+    },
+    {
+      "index": 5,
+      "label": "file_22_4_txt",
+      "original": "My right arm split into two.\r\n\r\nBlood all over my body, can see\r\nmy bones",
+      "translation": "Meu braço direito se dividiu em dois.\r\n\r\nSangue por todo o corpo, consigo ver\r\nmeus ossos"
+    },
+    {
+      "index": 6,
+      "label": "file_22_5_txt",
+      "original": "\r\n\r\n\r\n\r\nneed doctor bad",
+      "translation": "\r\n\r\n\r\n\r\npreciso muito de medico"
+    },
+    {
+      "index": 7,
+      "label": "file_22_6_txt",
+      "original": "\r\n\r\n\r\n(The writing is obscured by blood.)",
+      "translation": "\r\n\r\n\r\n(A escrita está encoberta por sangue.)"
+    },
+    {
+      "index": 8,
+      "label": "file_22_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_22_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_22_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_22_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_22_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_22_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_22_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_22_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_22_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_22_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_22_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_22_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_22_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

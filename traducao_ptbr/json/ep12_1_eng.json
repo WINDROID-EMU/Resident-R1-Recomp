@@ -1,0 +1,317 @@
+{
+  "file": "ep12_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "c1_026_0_00",
+      "original": "<FROM JILL><VOIC 1c1000 VE>It's rather quiet. \r\nLike time itself has stopped.",
+      "translation": "<FROM JILL><VOIC 1c1000 VE>Está bem silencioso.\r\nComo se o próprio tempo tivesse parado."
+    },
+    {
+      "index": 2,
+      "label": "c1_026_0_01",
+      "original": "<VOIC 1c1010 VE>Yeah. It sure is.",
+      "translation": "<VOIC 1c1010 VE>É. Com certeza está."
+    },
+    {
+      "index": 3,
+      "label": "c1_027_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "c1_027_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "c1_028_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "c1_035_0_00",
+      "original": "<TKST><FROM JILL><VOIC 1c1050 VE>The blobs we found on the beach...!? \r\nThey came from here!",
+      "translation": "<TKST><FROM JILL><VOIC 1c1050 VE>As criaturas na praia...?!\r\nElas vieram daqui!"
+    },
+    {
+      "index": 7,
+      "label": "c1_035_0_01",
+      "original": "<TKED><VOIC 1c1060 VE>That explains why Morgan cordoned\r\noff the area.",
+      "translation": "<TKED><VOIC 1c1060 VE>Isso explica por que Morgan\r\nisolou a área."
+    },
+    {
+      "index": 8,
+      "label": "c1_038_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "c1_03b_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "c1_03b_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "c1_03b_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "c1_03b_0_03",
+      "original": "<TKST><FROM JILL><VOIC 1c10b0 VE>Something's still alive!",
+      "translation": "<TKST><FROM JILL><VOIC 1c10b0 VE>Ainda tem algo vivo!"
+    },
+    {
+      "index": 13,
+      "label": "c1_03b_0_04",
+      "original": "<TKED><VOIC 1c10c0 VE>Careful! You won't be able to \r\nfight them off underwater.",
+      "translation": "<TKED><VOIC 1c10c0 VE>Cuidado! Você não vai conseguir\r\nenfrentá-los debaixo d'água."
+    },
+    {
+      "index": 14,
+      "label": "c1_03b_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "dummy_01_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "dummy_01_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "dummy_01_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "dummy_02_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "dummy_02_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "dummy_03_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "dummy_03_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "dummy_03_02",
+      "original": "<FROM JILL><VOIC 1c1150 VE>That was close.",
+      "translation": "<FROM JILL><VOIC 1c1150 VE>Essa foi por pouco."
+    },
+    {
+      "index": 23,
+      "label": "c1_100_0_00",
+      "original": "<FROM JILL><VOIC 1c1160 VE>I wonder if those corpses on \r\nthe beach were Veltro.",
+      "translation": "<FROM JILL><VOIC 1c1160 VE>Será que aqueles corpos na\r\npraia eram da Veltro?"
+    },
+    {
+      "index": 24,
+      "label": "dummy_04_00",
+      "original": "<TKST><VOIC 0c1170 VE>Jill, the door's open.",
+      "translation": "<TKST><VOIC 0c1170 VE>Jill, a porta abriu."
+    },
+    {
+      "index": 25,
+      "label": "dummy_04_01",
+      "original": "<TKED><FROM JILL><VOIC 0c1180 VE>OK, on my way back.",
+      "translation": "<TKED><FROM JILL><VOIC 0c1180 VE>Certo, estou voltando."
+    },
+    {
+      "index": 26,
+      "label": "dummy_05_00",
+      "original": "<VOIC 0c1190 VE>OK, let's move in.",
+      "translation": "<VOIC 0c1190 VE>Certo, vamos entrar."
+    },
+    {
+      "index": 27,
+      "label": "dummy_05_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "dummy_06_00",
+      "original": "<VOIC 0c11b0 VE>Wrong way, Jill. This way.",
+      "translation": "<VOIC 0c11b0 VE>Caminho errado, Jill. Por aqui."
+    },
+    {
+      "index": 29,
+      "label": "dummy_07_00",
+      "original": "There's a crack in the ship.",
+      "translation": "Há uma rachadura no navio."
+    },
+    {
+      "index": 30,
+      "label": "dummy_08_00",
+      "original": "The door's locked.",
+      "translation": "A porta está trancada."
+    },
+    {
+      "index": 31,
+      "label": "dummy_09_00",
+      "original": "<VOIC 0c10d0 VE>Hold on. I need just a little more time.",
+      "translation": "<VOIC 0c10d0 VE>Espere. Só preciso de mais um pouco de tempo."
+    },
+    {
+      "index": 32,
+      "label": "dummy_10_00",
+      "original": "It looks like it's dead.",
+      "translation": "Parece que está morto."
+    },
+    {
+      "index": 33,
+      "label": "dummy_11_00",
+      "original": "There we go.",
+      "translation": "Pronto."
+    },
+    {
+      "index": 34,
+      "label": "dummy_12_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 35,
+      "label": "dummy_13_00",
+      "original": "I think that's the switch over there.",
+      "translation": "Acho que o interruptor é ali."
+    },
+    {
+      "index": 36,
+      "label": "dummy_14_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 37,
+      "label": "dummy_15_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "dummy_21_00",
+      "original": "At least he died a human, more or less.",
+      "translation": "Pelo menos ele morreu como humano, mais ou menos."
+    },
+    {
+      "index": 39,
+      "label": "dummy_22_00",
+      "original": "I can see a ladder.",
+      "translation": "Consigo ver uma escada."
+    },
+    {
+      "index": 40,
+      "label": "dummy_16_00",
+      "original": "<TKST><VOIC 0c1040 VE>This door's got an electric lock on it.",
+      "translation": "<TKST><VOIC 0c1040 VE>Esta porta tem uma trava elétrica."
+    },
+    {
+      "index": 41,
+      "label": "dummy_16_01",
+      "original": "<FROM JILL><VOIC 0c1070 VE>I hope the emergency power still works.",
+      "translation": "<FROM JILL><VOIC 0c1070 VE>Espero que a energia de emergência ainda funcione."
+    },
+    {
+      "index": 42,
+      "label": "dummy_16_02",
+      "original": "<VOIC 0c1080 VE>The wires are all pulled apart. \r\nI'll fix them.",
+      "translation": "<VOIC 0c1080 VE>Os fios estão todos arrancados.\r\nVou consertá-los."
+    },
+    {
+      "index": 43,
+      "label": "dummy_16_03",
+      "original": "<TKED><FROM JILL><VOIC 0c1090 VE>OK. I'll see if \r\nI can get the power going.",
+      "translation": "<TKED><FROM JILL><VOIC 0c1090 VE>Certo. Vou ver se\r\nconsigo ligar a energia."
+    },
+    {
+      "index": 44,
+      "label": "dummy_17_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "dummy_18_00",
+      "original": "<TKST><FROM JILL><VOIC 0c10e0 VE>It's an electric lock. I hope the \r\nemergency power still works.",
+      "translation": "<TKST><FROM JILL><VOIC 0c10e0 VE>É uma trava elétrica. Espero que a\r\nenergia de emergência ainda funcione."
+    },
+    {
+      "index": 46,
+      "label": "dummy_18_01",
+      "original": "<VOIC 0c10f0 VE>The wires are all pulled apart. \r\nI'll fix them.",
+      "translation": "<VOIC 0c10f0 VE>Os fios estão todos arrancados.\r\nVou consertá-los."
+    },
+    {
+      "index": 47,
+      "label": "dummy_18_02",
+      "original": "<TKED><FROM JILL><VOIC 0c1100 VE>OK. I'll see if \r\nI can get the power going.",
+      "translation": "<TKED><FROM JILL><VOIC 0c1100 VE>Certo. Vou ver se\r\nconsigo ligar a energia."
+    },
+    {
+      "index": 48,
+      "label": "dummy_19_00",
+      "original": "<VOIC 0c10a0 VE>Jill, look at this.",
+      "translation": "<VOIC 0c10a0 VE>Jill, olhe para isso."
+    },
+    {
+      "index": 49,
+      "label": "dummy_20_00",
+      "original": "<VOIC 0c1020 VE>They died in mid-transformation.",
+      "translation": "<VOIC 0c1020 VE>Eles morreram no meio da transformação."
+    },
+    {
+      "index": 50,
+      "label": "dummy_20_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "dummy_23_00",
+      "original": "Looks like it's down for the count.",
+      "translation": "Parece que já era para ele."
+    }
+  ]
+}

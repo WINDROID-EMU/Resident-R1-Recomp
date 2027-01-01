@@ -1,0 +1,281 @@
+{
+  "file": "FIX_ep05_3_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "53_010_0_00",
+      "original": "OK. I understand the situation.",
+      "translation": "Certo. Entendi a situação."
+    },
+    {
+      "index": 2,
+      "label": "53_010_0_01",
+      "original": "The security token you found likely \r\nbelongs to",
+      "translation": "O token de segurança que vocês\r\nacharam provavelmente pertence"
+    },
+    {
+      "index": 3,
+      "label": "53_010_0_02",
+      "original": "the freighter that crashed.",
+      "translation": "ao cargueiro que caiu."
+    },
+    {
+      "index": 4,
+      "label": "53_010_0_03",
+      "original": "Boss, have you heard from Jill and \r\nParker yet?",
+      "translation": "Chefe, já teve notícias da Jill e\r\ndo Parker?"
+    },
+    {
+      "index": 5,
+      "label": "53_010_0_04",
+      "original": "No, not yet.",
+      "translation": "Não, ainda não."
+    },
+    {
+      "index": 6,
+      "label": "53_010_0_05",
+      "original": "They're investigation led them out to \r\nsea, but we've lost track of the ship.",
+      "translation": "A investigação os levou para o mar,\r\nmas perdemos o rastro do navio."
+    },
+    {
+      "index": 7,
+      "label": "53_010_0_06",
+      "original": "That doesn't sound good. I hope they're \r\nOK.",
+      "translation": "Isso não parece nada bom. Espero\r\nque eles estejam bem."
+    },
+    {
+      "index": 8,
+      "label": "53_010_0_07",
+      "original": "Yeah, me too. They've been out of\r\ncontact too long,",
+      "translation": "É, eu também. Eles estão sem\r\ncontato há tempo demais,"
+    },
+    {
+      "index": 9,
+      "label": "53_010_0_0c",
+      "original": "and I'm starting to get worried.",
+      "translation": "e estou começando a ficar\r\npreocupado."
+    },
+    {
+      "index": 10,
+      "label": "53_010_0_08",
+      "original": "Find a terminal at the crash site, ",
+      "translation": "Encontrem um terminal no local da\r\nqueda,"
+    },
+    {
+      "index": 11,
+      "label": "53_010_0_09",
+      "original": "and see what you can learn of Veltro's \r\nplans.",
+      "translation": "e vejam o que descobrem sobre os\r\nplanos da Veltro."
+    },
+    {
+      "index": 12,
+      "label": "53_010_0_0a",
+      "original": "The crash site's just up ahead. C'mon.",
+      "translation": "O local da queda é logo ali. Vamos."
+    },
+    {
+      "index": 13,
+      "label": "53_010_0_0b",
+      "original": "Wouldn't it be great Grinder if we find \r\nthe key to ending this whole mission!",
+      "translation": "Não seria ótimo, Grinder, se a gente\r\nachasse a chave para encerrar tudo?"
+    },
+    {
+      "index": 14,
+      "label": "53_090_0_00",
+      "original": "I can't find the call log. I'll \r\nhave to try something else.",
+      "translation": "Não acho o registro de chamadas.\r\nVou ter que tentar outra coisa."
+    },
+    {
+      "index": 15,
+      "label": "53_090_0_01",
+      "original": "No sweat. You're good with machines.",
+      "translation": "Sem problemas. Você é bom com\r\nmáquinas."
+    },
+    {
+      "index": 16,
+      "label": "53_090_0_1a",
+      "original": "The ladies on the other hand...",
+      "translation": "Já com as mulheres..."
+    },
+    {
+      "index": 17,
+      "label": "53_090_0_02",
+      "original": "Grinder!",
+      "translation": "Grinder!"
+    },
+    {
+      "index": 18,
+      "label": "53_090_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "53_090_0_04",
+      "original": "What's going on!?",
+      "translation": "O que está acontecendo!?"
+    },
+    {
+      "index": 20,
+      "label": "53_090_0_05",
+      "original": "We need to contact HQ A-sap!",
+      "translation": "Precisamos contatar o QG agora!"
+    },
+    {
+      "index": 21,
+      "label": "53_090_0_06",
+      "original": "HQ here. O'Brian speaking. What's--",
+      "translation": "Aqui é o QG. O'Brian falando.\r\nO que--"
+    },
+    {
+      "index": 22,
+      "label": "53_090_0_07",
+      "original": "This is Jackass. I got the coordinates \r\non the ship. I'm sending them now.",
+      "translation": "Aqui é o Jackass. Consegui as\r\ncoordenadas do navio. Vou enviar."
+    },
+    {
+      "index": 23,
+      "label": "53_090_0_08",
+      "original": "Good work. That's music to my ears.",
+      "translation": "Bom trabalho. Isso é música para os\r\nmeus ouvidos."
+    },
+    {
+      "index": 24,
+      "label": "53_090_0_09",
+      "original": "Chris here. I received the coordinates.",
+      "translation": "Aqui é o Chris. Recebi as\r\ncoordenadas."
+    },
+    {
+      "index": 25,
+      "label": "53_090_0_0a",
+      "original": "That's not far. We can be there \r\nin no time.",
+      "translation": "Não é longe. Chegamos lá em um\r\ninstante."
+    },
+    {
+      "index": 26,
+      "label": "53_090_0_0b",
+      "original": "O'Brian, we're on our way!",
+      "translation": "O'Brian, estamos a caminho!"
+    },
+    {
+      "index": 27,
+      "label": "53_090_0_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "53_090_0_0d",
+      "original": "Nice one, getting the coordinates like \r\nthat.",
+      "translation": "Mandou bem conseguindo as\r\ncoordenadas daquele jeito."
+    },
+    {
+      "index": 29,
+      "label": "53_090_0_0e",
+      "original": "Well, I could have calculated travel\r\ntime,last known route,",
+      "translation": "Bem, eu podia ter calculado o tempo\r\nde viagem e a última rota,"
+    },
+    {
+      "index": 30,
+      "label": "53_090_0_18",
+      "original": "but that would've taken too long.",
+      "translation": "mas isso levaria tempo demais."
+    },
+    {
+      "index": 31,
+      "label": "53_090_0_0f",
+      "original": "That's why I said \"Nice one.\"",
+      "translation": "Por isso eu disse \"Mandou bem\"."
+    },
+    {
+      "index": 32,
+      "label": "53_090_0_10",
+      "original": "You don't understand, I didn't \r\ncalculate anything.",
+      "translation": "Você não entendeu, eu não calculei\r\nnada."
+    },
+    {
+      "index": 33,
+      "label": "53_090_0_11",
+      "original": "We're not the only ones looking for \r\nthat ship.",
+      "translation": "Não somos os únicos procurando\r\naquele navio."
+    },
+    {
+      "index": 34,
+      "label": "53_090_0_12",
+      "original": "Wait, what are you talkin' about?",
+      "translation": "Espera, do que você está falando?"
+    },
+    {
+      "index": 35,
+      "label": "53_090_0_13",
+      "original": "You're saying Veltro ran from their own \r\nhideout, ",
+      "translation": "Está dizendo que a Veltro fugiu do\r\npróprio esconderijo,"
+    },
+    {
+      "index": 36,
+      "label": "53_090_0_14",
+      "original": "and now they're looking for their own \r\nship?",
+      "translation": "e agora está procurando o próprio\r\nnavio?"
+    },
+    {
+      "index": 37,
+      "label": "53_090_0_15",
+      "original": "That's what I'm saying. ",
+      "translation": "É exatamente isso."
+    },
+    {
+      "index": 38,
+      "label": "53_090_0_19",
+      "original": "But I have no idea if any of the info \r\nI gleaned is for real or not.",
+      "translation": "Mas não faço ideia se as informações\r\nque coletei são reais ou não."
+    },
+    {
+      "index": 39,
+      "label": "53_090_0_16",
+      "original": "Great. So we have no idea really who \r\nwe're up against?",
+      "translation": "Ótimo. Então não fazemos ideia de\r\nquem estamos enfrentando?"
+    },
+    {
+      "index": 40,
+      "label": "53_090_0_17",
+      "original": "Exactly. And that's a piece of the \r\npuzzle we really need.",
+      "translation": "Exato. E essa é uma peça do\r\nquebra-cabeça que precisamos muito."
+    },
+    {
+      "index": 41,
+      "label": "53_010_0_0e",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "53_010_0_0d",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "53_090_0_1b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 44,
+      "label": "53_090_0_1c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "53_090_0_1d",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

@@ -1,0 +1,965 @@
+{
+  "file": "shop_item_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "goods_name_000",
+      "original": "Body Armor 1",
+      "translation": "Colete Balístico 1"
+    },
+    {
+      "index": 1,
+      "label": "goods_name_001",
+      "original": "Body Armor 2",
+      "translation": "Colete Balístico 2"
+    },
+    {
+      "index": 2,
+      "label": "goods_name_002",
+      "original": "Body Armor 2-A",
+      "translation": "Colete Balístico 2-A"
+    },
+    {
+      "index": 3,
+      "label": "goods_name_003",
+      "original": "Body Armor 3",
+      "translation": "Colete Balístico 3"
+    },
+    {
+      "index": 4,
+      "label": "goods_name_004",
+      "original": "Body Armor 3-A",
+      "translation": "Colete Balístico 3-A"
+    },
+    {
+      "index": 5,
+      "label": "goods_name_005",
+      "original": "Body Armor 4",
+      "translation": "Colete Balístico 4"
+    },
+    {
+      "index": 6,
+      "label": "goods_name_006",
+      "original": "Body Armor 4-A",
+      "translation": "Colete Balístico 4-A"
+    },
+    {
+      "index": 7,
+      "label": "goods_name_007",
+      "original": "Body Armor 5",
+      "translation": "Colete Balístico 5"
+    },
+    {
+      "index": 8,
+      "label": "goods_name_008",
+      "original": "Body Armor 5-A",
+      "translation": "Colete Balístico 5-A"
+    },
+    {
+      "index": 9,
+      "label": "goods_name_009",
+      "original": "Body Armor 6",
+      "translation": "Colete Balístico 6"
+    },
+    {
+      "index": 10,
+      "label": "goods_name_010",
+      "original": "Handgun Ammo Bag 1",
+      "translation": "Bolsa de Munição (Pistola) 1"
+    },
+    {
+      "index": 11,
+      "label": "goods_name_011",
+      "original": "Handgun Ammo Bag 2",
+      "translation": "Bolsa de Munição (Pistola) 2"
+    },
+    {
+      "index": 12,
+      "label": "goods_name_012",
+      "original": "Handgun Ammo Bag 3",
+      "translation": "Bolsa de Munição (Pistola) 3"
+    },
+    {
+      "index": 13,
+      "label": "goods_name_013",
+      "original": "Handgun Ammo Bag 4",
+      "translation": "Bolsa de Munição (Pistola) 4"
+    },
+    {
+      "index": 14,
+      "label": "goods_name_014",
+      "original": "Handgun Ammo Bag 5",
+      "translation": "Bolsa de Munição (Pistola) 5"
+    },
+    {
+      "index": 15,
+      "label": "goods_name_015",
+      "original": "Shotgun Ammo Bag 1",
+      "translation": "Bolsa de Munição (Espingarda) 1"
+    },
+    {
+      "index": 16,
+      "label": "goods_name_016",
+      "original": "Shotgun Ammo Bag 2",
+      "translation": "Bolsa de Munição (Espingarda) 2"
+    },
+    {
+      "index": 17,
+      "label": "goods_name_017",
+      "original": "Shotgun Ammo Bag 3",
+      "translation": "Bolsa de Munição (Espingarda) 3"
+    },
+    {
+      "index": 18,
+      "label": "goods_name_018",
+      "original": "Shotgun Ammo Bag 4",
+      "translation": "Bolsa de Munição (Espingarda) 4"
+    },
+    {
+      "index": 19,
+      "label": "goods_name_019",
+      "original": "Shotgun Ammo Bag 5",
+      "translation": "Bolsa de Munição (Espingarda) 5"
+    },
+    {
+      "index": 20,
+      "label": "goods_name_020",
+      "original": "Machine Gun Ammo Bag 1",
+      "translation": "Bolsa de Munição (Metralhadora) 1"
+    },
+    {
+      "index": 21,
+      "label": "goods_name_021",
+      "original": "Machine Gun Ammo Bag 2",
+      "translation": "Bolsa de Munição (Metralhadora) 2"
+    },
+    {
+      "index": 22,
+      "label": "goods_name_022",
+      "original": "Machine Gun Ammo Bag 3",
+      "translation": "Bolsa de Munição (Metralhadora) 3"
+    },
+    {
+      "index": 23,
+      "label": "goods_name_023",
+      "original": "Machine Gun Ammo Bag 4",
+      "translation": "Bolsa de Munição (Metralhadora) 4"
+    },
+    {
+      "index": 24,
+      "label": "goods_name_024",
+      "original": "Machine Gun Ammo Bag 5",
+      "translation": "Bolsa de Munição (Metralhadora) 5"
+    },
+    {
+      "index": 25,
+      "label": "goods_name_025",
+      "original": "Rifle Ammo Bag 1",
+      "translation": "Bolsa de Munição (Rifle) 1"
+    },
+    {
+      "index": 26,
+      "label": "goods_name_026",
+      "original": "Rifle Ammo Bag 2",
+      "translation": "Bolsa de Munição (Rifle) 2"
+    },
+    {
+      "index": 27,
+      "label": "goods_name_027",
+      "original": "Rifle Ammo Bag 3",
+      "translation": "Bolsa de Munição (Rifle) 3"
+    },
+    {
+      "index": 28,
+      "label": "goods_name_028",
+      "original": "Rifle Ammo Bag 4",
+      "translation": "Bolsa de Munição (Rifle) 4"
+    },
+    {
+      "index": 29,
+      "label": "goods_name_029",
+      "original": "Rifle Ammo Bag 5",
+      "translation": "Bolsa de Munição (Rifle) 5"
+    },
+    {
+      "index": 30,
+      "label": "goods_name_030",
+      "original": "Magnum Ammo Bag 1",
+      "translation": "Bolsa de Munição (Magnum) 1"
+    },
+    {
+      "index": 31,
+      "label": "goods_name_031",
+      "original": "Magnum Ammo Bag 2",
+      "translation": "Bolsa de Munição (Magnum) 2"
+    },
+    {
+      "index": 32,
+      "label": "goods_name_032",
+      "original": "Magnum Ammo Bag 3",
+      "translation": "Bolsa de Munição (Magnum) 3"
+    },
+    {
+      "index": 33,
+      "label": "goods_name_033",
+      "original": "Magnum Ammo Bag 4",
+      "translation": "Bolsa de Munição (Magnum) 4"
+    },
+    {
+      "index": 34,
+      "label": "goods_name_034",
+      "original": "Magnum Ammo Bag 5",
+      "translation": "Bolsa de Munição (Magnum) 5"
+    },
+    {
+      "index": 35,
+      "label": "goods_name_035",
+      "original": "Grenade Holder 1",
+      "translation": "Porta-Granadas 1"
+    },
+    {
+      "index": 36,
+      "label": "goods_name_036",
+      "original": "Grenade Holder 2",
+      "translation": "Porta-Granadas 2"
+    },
+    {
+      "index": 37,
+      "label": "goods_name_037",
+      "original": "Grenade Holder 3",
+      "translation": "Porta-Granadas 3"
+    },
+    {
+      "index": 38,
+      "label": "goods_name_038",
+      "original": "Grenade Holder 4",
+      "translation": "Porta-Granadas 4"
+    },
+    {
+      "index": 39,
+      "label": "goods_name_039",
+      "original": "Grenade Holder 5",
+      "translation": "Porta-Granadas 5"
+    },
+    {
+      "index": 40,
+      "label": "goods_name_040",
+      "original": "Decoy Holder 1",
+      "translation": "Porta-Iscas 1"
+    },
+    {
+      "index": 41,
+      "label": "goods_name_041",
+      "original": "Decoy Holder 2",
+      "translation": "Porta-Iscas 2"
+    },
+    {
+      "index": 42,
+      "label": "goods_name_042",
+      "original": "Decoy Holder 3",
+      "translation": "Porta-Iscas 3"
+    },
+    {
+      "index": 43,
+      "label": "goods_name_043",
+      "original": "Decoy Holder 4",
+      "translation": "Porta-Iscas 4"
+    },
+    {
+      "index": 44,
+      "label": "goods_name_044",
+      "original": "Decoy Holder 5",
+      "translation": "Porta-Iscas 5"
+    },
+    {
+      "index": 45,
+      "label": "goods_name_045",
+      "original": "Shock Grenade Holder 1",
+      "translation": "Porta-Granadas de Choque 1"
+    },
+    {
+      "index": 46,
+      "label": "goods_name_046",
+      "original": "Shock Grenade Holder 2",
+      "translation": "Porta-Granadas de Choque 2"
+    },
+    {
+      "index": 47,
+      "label": "goods_name_047",
+      "original": "Shock Grenade Holder 3",
+      "translation": "Porta-Granadas de Choque 3"
+    },
+    {
+      "index": 48,
+      "label": "goods_name_048",
+      "original": "Shock Grenade Holder 4",
+      "translation": "Porta-Granadas de Choque 4"
+    },
+    {
+      "index": 49,
+      "label": "goods_name_049",
+      "original": "Shock Grenade Holder 5",
+      "translation": "Porta-Granadas de Choque 5"
+    },
+    {
+      "index": 50,
+      "label": "goods_name_050",
+      "original": "Pulse Grenade Holder 1",
+      "translation": "Porta-Granadas de Pulso 1"
+    },
+    {
+      "index": 51,
+      "label": "goods_name_051",
+      "original": "Pulse Grenade Holder 2",
+      "translation": "Porta-Granadas de Pulso 2"
+    },
+    {
+      "index": 52,
+      "label": "goods_name_052",
+      "original": "Pulse Grenade Holder 3",
+      "translation": "Porta-Granadas de Pulso 3"
+    },
+    {
+      "index": 53,
+      "label": "goods_name_053",
+      "original": "Pulse Grenade Holder 4",
+      "translation": "Porta-Granadas de Pulso 4"
+    },
+    {
+      "index": 54,
+      "label": "goods_name_054",
+      "original": "Pulse Grenade Holder 5",
+      "translation": "Porta-Granadas de Pulso 5"
+    },
+    {
+      "index": 55,
+      "label": "goods_name_055",
+      "original": "Herb Case 1",
+      "translation": "Estojo de Ervas 1"
+    },
+    {
+      "index": 56,
+      "label": "goods_name_056",
+      "original": "Herb Case 2",
+      "translation": "Estojo de Ervas 2"
+    },
+    {
+      "index": 57,
+      "label": "goods_name_057",
+      "original": "Herb Case 3",
+      "translation": "Estojo de Ervas 3"
+    },
+    {
+      "index": 58,
+      "label": "goods_name_058",
+      "original": "Herb Case 4",
+      "translation": "Estojo de Ervas 4"
+    },
+    {
+      "index": 59,
+      "label": "goods_name_059",
+      "original": "Herb Case 5",
+      "translation": "Estojo de Ervas 5"
+    },
+    {
+      "index": 60,
+      "label": "goods_name_060",
+      "original": "Additional Storage 1",
+      "translation": "Espaço Adicional 1"
+    },
+    {
+      "index": 61,
+      "label": "goods_name_061",
+      "original": "Additional Storage 2",
+      "translation": "Espaço Adicional 2"
+    },
+    {
+      "index": 62,
+      "label": "goods_name_062",
+      "original": "Additional Storage 3",
+      "translation": "Espaço Adicional 3"
+    },
+    {
+      "index": 63,
+      "label": "goods_name_063",
+      "original": "Additional Storage 4",
+      "translation": "Espaço Adicional 4"
+    },
+    {
+      "index": 64,
+      "label": "goods_name_064",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 65,
+      "label": "goods_name_065",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 66,
+      "label": "goods_name_066",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "goods_name_067",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "goods_name_068",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "goods_name_069",
+      "original": "Fully charged handgun",
+      "translation": "Munição máxima (Pistola)"
+    },
+    {
+      "index": 70,
+      "label": "goods_name_070",
+      "original": "Fully charged shotgun",
+      "translation": "Munição máxima (Espingarda)"
+    },
+    {
+      "index": 71,
+      "label": "goods_name_071",
+      "original": "Fully charged M gun",
+      "translation": "Munição máxima (Metralhadora)"
+    },
+    {
+      "index": 72,
+      "label": "goods_name_072",
+      "original": "Fully charged rifle",
+      "translation": "Munição máxima (Rifle)"
+    },
+    {
+      "index": 73,
+      "label": "goods_name_073",
+      "original": "Fully charged magnum",
+      "translation": "Munição máxima (Magnum)"
+    },
+    {
+      "index": 74,
+      "label": "goods_name_074",
+      "original": "Fully charged grenade",
+      "translation": "Carga máxima (Granada)"
+    },
+    {
+      "index": 75,
+      "label": "goods_name_075",
+      "original": "Fully charged decoy",
+      "translation": "Carga máxima (Isca)"
+    },
+    {
+      "index": 76,
+      "label": "goods_name_076",
+      "original": "Fully charged S grenade",
+      "translation": "Carga máxima (Granada de Choque)"
+    },
+    {
+      "index": 77,
+      "label": "goods_name_077",
+      "original": "Fully charged P grenade",
+      "translation": "Carga máxima (Granada de Pulso)"
+    },
+    {
+      "index": 78,
+      "label": "goods_name_078",
+      "original": "Fully charged herb",
+      "translation": "Carga máxima (Erva)"
+    },
+    {
+      "index": 79,
+      "label": "goods_name_079",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 80,
+      "label": "goods_memo_000",
+      "original": "Reduces damage by <NUM>%.",
+      "translation": "Reduz o dano recebido em <NUM>%."
+    },
+    {
+      "index": 81,
+      "label": "goods_memo_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "goods_memo_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 83,
+      "label": "goods_memo_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 84,
+      "label": "goods_memo_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 85,
+      "label": "goods_memo_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 86,
+      "label": "goods_memo_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 87,
+      "label": "goods_memo_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 88,
+      "label": "goods_memo_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 89,
+      "label": "goods_memo_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 90,
+      "label": "goods_memo_10",
+      "original": "Ups <VITM 10> capacity\r\nby <NUM>%.",
+      "translation": "Aumenta a capacidade de\r\n<VITM 10> em <NUM>%."
+    },
+    {
+      "index": 91,
+      "label": "goods_memo_11",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 92,
+      "label": "goods_memo_12",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 93,
+      "label": "goods_memo_13",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "goods_memo_14",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 95,
+      "label": "goods_memo_15",
+      "original": "Ups Shotgun Shell capacity\r\nby <NUM>%.",
+      "translation": "Aumenta a capacidade de\r\nCartuchos de Espingarda em <NUM>%."
+    },
+    {
+      "index": 96,
+      "label": "goods_memo_16",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 97,
+      "label": "goods_memo_17",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 98,
+      "label": "goods_memo_18",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 99,
+      "label": "goods_memo_19",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 100,
+      "label": "goods_memo_20",
+      "original": "Ups <VITM 12> capacity\r\nby <NUM>%.",
+      "translation": "Aumenta a capacidade de\r\n<VITM 12> em <NUM>%."
+    },
+    {
+      "index": 101,
+      "label": "goods_memo_21",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 102,
+      "label": "goods_memo_22",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 103,
+      "label": "goods_memo_23",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "goods_memo_24",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 105,
+      "label": "goods_memo_25",
+      "original": "Ups <VITM 14> capacity\r\nby <NUM>%.",
+      "translation": "Aumenta a capacidade de\r\n<VITM 14> em <NUM>%."
+    },
+    {
+      "index": 106,
+      "label": "goods_memo_26",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 107,
+      "label": "goods_memo_27",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 108,
+      "label": "goods_memo_28",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 109,
+      "label": "goods_memo_29",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 110,
+      "label": "goods_memo_30",
+      "original": "Ups <VITM 11> capacity\r\nby <NUM>%.",
+      "translation": "Aumenta a capacidade de\r\n<VITM 11> em <NUM>%."
+    },
+    {
+      "index": 111,
+      "label": "goods_memo_31",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 112,
+      "label": "goods_memo_32",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 113,
+      "label": "goods_memo_33",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 114,
+      "label": "goods_memo_34",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 115,
+      "label": "goods_memo_35",
+      "original": "Ups <VWPN 50> capacity\r\nby <NUM>%.",
+      "translation": "Aumenta a capacidade de\r\n<VWPN 50> em <NUM>%."
+    },
+    {
+      "index": 116,
+      "label": "goods_memo_36",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 117,
+      "label": "goods_memo_37",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 118,
+      "label": "goods_memo_38",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 119,
+      "label": "goods_memo_39",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 120,
+      "label": "goods_memo_40",
+      "original": "Ups <VWPN 52> capacity\r\nby <NUM>%.",
+      "translation": "Aumenta a capacidade de\r\n<VWPN 52> em <NUM>%."
+    },
+    {
+      "index": 121,
+      "label": "goods_memo_41",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 122,
+      "label": "goods_memo_42",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 123,
+      "label": "goods_memo_43",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 124,
+      "label": "goods_memo_44",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 125,
+      "label": "goods_memo_45",
+      "original": "Ups <VWPN 51> capacity\r\nby <NUM>%.",
+      "translation": "Aumenta a capacidade de\r\n<VWPN 51> em <NUM>%."
+    },
+    {
+      "index": 126,
+      "label": "goods_memo_46",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 127,
+      "label": "goods_memo_47",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 128,
+      "label": "goods_memo_48",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 129,
+      "label": "goods_memo_49",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 130,
+      "label": "goods_memo_50",
+      "original": "Ups <VWPN 53> capacity\r\nby <NUM>%.",
+      "translation": "Aumenta a capacidade de\r\n<VWPN 53> em <NUM>%."
+    },
+    {
+      "index": 131,
+      "label": "goods_memo_51",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 132,
+      "label": "goods_memo_52",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 133,
+      "label": "goods_memo_53",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 134,
+      "label": "goods_memo_54",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 135,
+      "label": "goods_memo_55",
+      "original": "Ups <VITM 0> capacity\r\nby <NUM>%.",
+      "translation": "Aumenta a capacidade de\r\n<VITM 0> em <NUM>%."
+    },
+    {
+      "index": 136,
+      "label": "goods_memo_56",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 137,
+      "label": "goods_memo_57",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 138,
+      "label": "goods_memo_58",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 139,
+      "label": "goods_memo_59",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 140,
+      "label": "goods_memo_60",
+      "original": "Sets weapon storage grid\r\nto 6x3 (18).\r\n(Default 6x2)",
+      "translation": "Define a grade de armas\r\npara 6x3 (18).\r\n(Padrão 6x2)"
+    },
+    {
+      "index": 141,
+      "label": "goods_memo_61",
+      "original": "Sets weapon storage grid\r\nto 6x4 (24).",
+      "translation": "Define a grade de armas\r\npara 6x4 (24)."
+    },
+    {
+      "index": 142,
+      "label": "goods_memo_62",
+      "original": "Sets weapon storage grid\r\nto 6x5 (30).",
+      "translation": "Define a grade de armas\r\npara 6x5 (30)."
+    },
+    {
+      "index": 143,
+      "label": "goods_memo_63",
+      "original": "Sets weapon storage grid\r\nto 6x6 (36).",
+      "translation": "Define a grade de armas\r\npara 6x6 (36)."
+    },
+    {
+      "index": 144,
+      "label": "goods_memo_64",
+      "original": "Replenishes <NUM> rounds of\r\n<VITM 10>.",
+      "translation": "Reabastece <NUM> unidades de\r\n<VITM 10>."
+    },
+    {
+      "index": 145,
+      "label": "goods_memo_65",
+      "original": "Replenishes <NUM> rounds of\r\n<VITM 13>.",
+      "translation": "Reabastece <NUM> unidades de\r\n<VITM 13>."
+    },
+    {
+      "index": 146,
+      "label": "goods_memo_66",
+      "original": "Replenishes <NUM> rounds of\r\n<VITM 12>.",
+      "translation": "Reabastece <NUM> unidades de\r\n<VITM 12>."
+    },
+    {
+      "index": 147,
+      "label": "goods_memo_67",
+      "original": "Replenishes <NUM> rounds of\r\n<VITM 14>.",
+      "translation": "Reabastece <NUM> unidades de\r\n<VITM 14>."
+    },
+    {
+      "index": 148,
+      "label": "goods_memo_68",
+      "original": "Replenishes <NUM> rounds of\r\n<VITM 11>.",
+      "translation": "Reabastece <NUM> unidades de\r\n<VITM 11>."
+    },
+    {
+      "index": 149,
+      "label": "goods_memo_69",
+      "original": "Fully replenishes\r\n<VITM 10>.",
+      "translation": "Reabastece totalmente\r\n<VITM 10>."
+    },
+    {
+      "index": 150,
+      "label": "goods_memo_70",
+      "original": "Fully replenishes\r\n<VITM 13>.",
+      "translation": "Reabastece totalmente\r\n<VITM 13>."
+    },
+    {
+      "index": 151,
+      "label": "goods_memo_71",
+      "original": "Fully replenishes\r\n<VITM 12>.",
+      "translation": "Reabastece totalmente\r\n<VITM 12>."
+    },
+    {
+      "index": 152,
+      "label": "goods_memo_72",
+      "original": "Fully replenishes\r\n<VITM 14>.",
+      "translation": "Reabastece totalmente\r\n<VITM 14>."
+    },
+    {
+      "index": 153,
+      "label": "goods_memo_73",
+      "original": "Fully replenishes\r\n<VITM 11>.",
+      "translation": "Reabastece totalmente\r\n<VITM 11>."
+    },
+    {
+      "index": 154,
+      "label": "goods_memo_74",
+      "original": "Fully replenishes\r\n<VWPN 50>s.",
+      "translation": "Reabastece totalmente\r\n<VWPN 50>s."
+    },
+    {
+      "index": 155,
+      "label": "goods_memo_75",
+      "original": "Fully replenishes\r\n<VWPN 52>s.",
+      "translation": "Reabastece totalmente\r\n<VWPN 52>s."
+    },
+    {
+      "index": 156,
+      "label": "goods_memo_76",
+      "original": "Fully replenishes\r\n<VWPN 51>s.",
+      "translation": "Reabastece totalmente\r\n<VWPN 51>s."
+    },
+    {
+      "index": 157,
+      "label": "goods_memo_77",
+      "original": "Fully replenishes\r\n<VWPN 53>s.",
+      "translation": "Reabastece totalmente\r\n<VWPN 53>s."
+    },
+    {
+      "index": 158,
+      "label": "goods_memo_78",
+      "original": "Fully replenishes\r\n<VITM 0>s.",
+      "translation": "Reabastece totalmente\r\n<VITM 0>s."
+    },
+    {
+      "index": 159,
+      "label": "goods_memo_79",
+      "original": "<COL FF3EC6FF>",
+      "translation": ""
+    }
+  ]
+}

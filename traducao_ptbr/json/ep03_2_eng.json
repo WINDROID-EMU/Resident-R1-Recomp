@@ -1,0 +1,407 @@
+{
+  "file": "ep03_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "32_020_0_00",
+      "original": "<TKST><FROM JILL><VOIC 132000 VE>So the FBC is on this ship, too.  \r\nWhat's going on here?",
+      "translation": "<TKST><FROM JILL><VOIC 132000 VE>Então a FBC também está neste navio.\r\nO que está acontecendo aqui?"
+    },
+    {
+      "index": 2,
+      "label": "32_020_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 132010 VE>We're operating with out any intel. <PAGE>\r\n<FROM PARKER><VOIC 132011 VE>We need to search this ship for \r\nanswers. Not that I relish the idea.",
+      "translation": "<TKED><FROM PARKER><VOIC 132010 VE>Estamos operando sem nenhuma informação.<PAGE>\r\n<FROM PARKER><VOIC 132011 VE>Precisamos vasculhar este navio atrás\r\nde respostas. Não que eu goste da ideia."
+    },
+    {
+      "index": 3,
+      "label": "32_020_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "32_020_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "32_12c_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "32_12c_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "32_12c_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "32_12c_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "32_023_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "32_023_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "32_129_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "32_129_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "32_129_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "32_129_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "32_024_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1320d0 VE>There's monsters hiding \r\nbehind every corner.",
+      "translation": "<TKST><FROM PARKER><VOIC 1320d0 VE>Há monstros escondidos\r\nem cada esquina."
+    },
+    {
+      "index": 16,
+      "label": "32_024_0_01",
+      "original": "<TKED><FROM JILL><VOIC 1320e0 VE>And we have yet to find one survivor.",
+      "translation": "<TKED><FROM JILL><VOIC 1320e0 VE>E ainda não encontramos nenhum sobrevivente."
+    },
+    {
+      "index": 17,
+      "label": "32_031_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "32_031_1_00",
+      "original": "<FROM PARKER><VOIC 132100 VE>Now this is what I call a cruise ship. \r\nIt's like an opera house in here.",
+      "translation": "<FROM PARKER><VOIC 132100 VE>Isso sim é um navio de cruzeiro.\r\nParece uma casa de ópera aqui dentro."
+    },
+    {
+      "index": 19,
+      "label": "32_034_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 132110 VE>Alright, we got to find Raymond.",
+      "translation": "<TKST><FROM PARKER><VOIC 132110 VE>Certo, temos que encontrar o Raymond."
+    },
+    {
+      "index": 20,
+      "label": "32_034_0_01",
+      "original": "<FROM JILL><VOIC 132120 VE>How do you know him?",
+      "translation": "<FROM JILL><VOIC 132120 VE>Como você conhece ele?"
+    },
+    {
+      "index": 21,
+      "label": "32_034_0_02",
+      "original": "<TKED><FROM PARKER><VOIC 132130 VE>I used to work with him. \r\nLet's leave it at that.",
+      "translation": "<TKED><FROM PARKER><VOIC 132130 VE>Eu trabalhava com ele.\r\nVamos deixar por isso mesmo."
+    },
+    {
+      "index": 22,
+      "label": "32_02c_0_00",
+      "original": "<TKST><FROM JILL><VOIC 132140 VE>What the--!?",
+      "translation": "<TKST><FROM JILL><VOIC 132140 VE>Que diabos--!?"
+    },
+    {
+      "index": 23,
+      "label": "32_02c_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 132150 VE>Careful, he looks stronger \r\nthan the others!",
+      "translation": "<TKED><FROM PARKER><VOIC 132150 VE>Cuidado, ele parece mais forte\r\nque os outros!"
+    },
+    {
+      "index": 24,
+      "label": "32_02e_0_00",
+      "original": "<TKST><FROM JILL><VOIC 132160 VE>Oh, no. I think this creature might \r\nbe the Comms Officer.",
+      "translation": "<TKST><FROM JILL><VOIC 132160 VE>Ah, não. Acho que essa criatura pode\r\nser o Oficial de Comunicações."
+    },
+    {
+      "index": 25,
+      "label": "32_02e_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 132170 VE>I think you're right! He's not in any \r\ncondition to communicate with anyone.",
+      "translation": "<TKED><FROM PARKER><VOIC 132170 VE>Acho que tem razão! Ele não está em\r\ncondições de se comunicar com ninguém."
+    },
+    {
+      "index": 26,
+      "label": "32_02f_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1321a0 VE>Is that the key to the \r\nemergency communication room?",
+      "translation": "<TKST><FROM PARKER><VOIC 1321a0 VE>Essa é a chave da sala de\r\ncomunicações de emergência?"
+    },
+    {
+      "index": 27,
+      "label": "32_148_0_00",
+      "original": "There's an eerie voice coming from\r\nthe other side of the door.",
+      "translation": "Há uma voz sinistramente estranha\r\nvindo do outro lado da porta."
+    },
+    {
+      "index": 28,
+      "label": "32_0a0_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "32_0a0_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "32_0a0_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "32_0a0_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "32_0a0_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 33,
+      "label": "32_023_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 34,
+      "label": "32_020_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 35,
+      "label": "32_020_0_05",
+      "original": "<FROM PARKER><VOIC 132020 VE>Jill, where are you going? We \r\nhaven't investigated anything yet.",
+      "translation": "<FROM PARKER><VOIC 132020 VE>Jill, aonde você vai? Ainda\r\nnão investigamos nada."
+    },
+    {
+      "index": 36,
+      "label": "2_00",
+      "original": "<FROM PARKER><VOIC 132220 VE>I think he dropped something.",
+      "translation": "<FROM PARKER><VOIC 132220 VE>Acho que ele deixou cair algo."
+    },
+    {
+      "index": 37,
+      "label": "0_00",
+      "original": "<TKST><FROM PARKER><VOIC 132180 VE>Persistent son of a bitch!",
+      "translation": "<TKST><FROM PARKER><VOIC 132180 VE>Filho da puta insistente!"
+    },
+    {
+      "index": 38,
+      "label": "0_01",
+      "original": "<TKED><FROM PARKER><VOIC 132190 VE>All these mutated  freaks are \r\na real pain in the ass!",
+      "translation": "<TKED><FROM PARKER><VOIC 132190 VE>Essas aberrações mutantes são\r\num verdadeiro pé no saco!"
+    },
+    {
+      "index": 39,
+      "label": "3_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "3_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "32_02f_0_01",
+      "original": "<TKED><FROM PARKER><VOIC 1321b0 VE>Yeah, let's leave this \r\nmonster-infested hellhole.",
+      "translation": "<TKED><FROM PARKER><VOIC 1321b0 VE>É, vamos sair logo desse\r\ninferno infestado de monstros."
+    },
+    {
+      "index": 42,
+      "label": "1_00",
+      "original": "<TKST><FROM JILL><VOIC 1321c0 VE>I hope the equipment in \r\nthat room will work.",
+      "translation": "<TKST><FROM JILL><VOIC 1321c0 VE>Espero que o equipamento naquela\r\nsala funcione."
+    },
+    {
+      "index": 43,
+      "label": "1_01",
+      "original": "<TKED><FROM PARKER><VOIC 1321d0 VE>Don't jinx us now, Jill. \r\nYou bad predictions tend to come true.",
+      "translation": "<TKED><FROM PARKER><VOIC 1321d0 VE>Não agoura agora, Jill. Suas\r\nprevisões ruins costumam se realizar."
+    },
+    {
+      "index": 44,
+      "label": "32_023_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "32_023_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 46,
+      "label": "32_023_1_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 47,
+      "label": "32_023_1_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "32_023_1_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "32_023_1_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "32_023_1_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "dummy_01_00",
+      "original": "<FROM PARKER><VOIC 1320a0 VE>Jill, someone posted a note here.",
+      "translation": "<FROM PARKER><VOIC 1320a0 VE>Jill, alguém deixou um bilhete aqui."
+    },
+    {
+      "index": 52,
+      "label": "dummy_02_00",
+      "original": "<TKST><FROM PARKER><VOIC 1320b0 VE>The promenade deck is \r\nnext to the hall. Let's go.",
+      "translation": "<TKST><FROM PARKER><VOIC 1320b0 VE>O convés de passeio fica ao\r\nlado do salão. Vamos lá."
+    },
+    {
+      "index": 53,
+      "label": "dummy_02_01",
+      "original": "<TKED><FROM PARKER><VOIC 1320c0 VE>We should be able to \r\nfind the key we need.",
+      "translation": "<TKED><FROM PARKER><VOIC 1320c0 VE>Devemos conseguir encontrar\r\na chave de que precisamos."
+    },
+    {
+      "index": 54,
+      "label": "dummy_03_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "dummy_03_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "dummy_05_00",
+      "original": "<FROM PARKER><VOIC 132240 VE>Looks like we found \r\nthe promenade deck.",
+      "translation": "<FROM PARKER><VOIC 132240 VE>Parece que encontramos o\r\nconvés de passeio."
+    },
+    {
+      "index": 57,
+      "label": "dummy_06_00",
+      "original": "<FROM JILL><VOIC 132030 VE>We should find an emergency communication \r\nroom if we go through the hall.",
+      "translation": "<FROM JILL><VOIC 132030 VE>Devemos encontrar uma sala de comunicações\r\nde emergência se formos pelo salão."
+    },
+    {
+      "index": 58,
+      "label": "dummy_07_00",
+      "original": "<FROM PARKER><VOIC 132050 VE>We should go to the emergency \r\ncommunication room, maybe try to contact HQ.",
+      "translation": "<FROM PARKER><VOIC 132050 VE>Devemos ir à sala de comunicações de\r\nemergência e tentar contatar o QG."
+    },
+    {
+      "index": 59,
+      "label": "dummy_08_00",
+      "original": "<FROM PARKER><VOIC 132060 VE>Hold on, Jill. \r\nThere's a map of the ship here.",
+      "translation": "<FROM PARKER><VOIC 132060 VE>Espera, Jill.\r\nTem um mapa do navio aqui."
+    },
+    {
+      "index": 60,
+      "label": "dummy_09_00",
+      "original": "<FROM PARKER><VOIC 132070 VE>So, where is this emergency \r\ncommunication room?",
+      "translation": "<FROM PARKER><VOIC 132070 VE>Então, onde fica essa sala de\r\ncomunicações de emergência?"
+    },
+    {
+      "index": 61,
+      "label": "dummy_10_00",
+      "original": "<FROM PARKER><VOIC 132090 VE>Something this big's gotta have \r\na comms room somewhere, right?",
+      "translation": "<FROM PARKER><VOIC 132090 VE>Algo desse tamanho tem que ter uma\r\nsala de comunicações em algum lugar, né?"
+    },
+    {
+      "index": 62,
+      "label": "dummy_04_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 63,
+      "label": "dummy_04_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "3_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 65,
+      "label": "dummy_11_00",
+      "original": "<TKST><FROM PARKER><VOIC 1320f0 VE>You want to head toward \r\nthe promenade deck?",
+      "translation": "<TKST><FROM PARKER><VOIC 1320f0 VE>Quer seguir em direção ao\r\nconvés de passeio?"
+    },
+    {
+      "index": 66,
+      "label": "dummy_11_01",
+      "original": "<TKED><FROM PARKER><VOIC 132230 VE>We'll be able to get the \r\nkey we need pretty easily.",
+      "translation": "<TKED><FROM PARKER><VOIC 132230 VE>Vamos conseguir a chave de que\r\nprecisamos bem facilmente."
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "file": "FIX_ep08_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "82_020_0_00",
+      "original": "OK, see you soon. Chris out.",
+      "translation": "Certo, até logo. Chris desligando."
+    },
+    {
+      "index": 2,
+      "label": "82_020_0_01",
+      "original": "That's it. The Queen Zenobia.",
+      "translation": "É ele. O Queen Zenobia."
+    },
+    {
+      "index": 3,
+      "label": "82_020_0_02",
+      "original": "Oh, jeez. More like what's left of her.",
+      "translation": "Nossa. Ou o que sobrou dele."
+    },
+    {
+      "index": 4,
+      "label": "82_020_0_03",
+      "original": "Stay sharp. There's something out there.",
+      "translation": "Fique atenta. Tem algo lá fora."
+    },
+    {
+      "index": 5,
+      "label": "82_020_0_04",
+      "original": "We're approaching the Queen Zenobia\r\nnow. Rendezvous at the ship's hall.",
+      "translation": "Estamos chegando ao Queen Zenobia.\r\nPonto de encontro no salão do navio."
+    },
+    {
+      "index": 6,
+      "label": "82_020_0_05",
+      "original": "Roger. We'll be waiting.",
+      "translation": "Entendido. Estaremos esperando."
+    },
+    {
+      "index": 7,
+      "label": "82_050_0_00",
+      "original": "We can board from here. Jessica, \r\nwe have a promise to keep. Let's go.",
+      "translation": "Podemos embarcar daqui. Jessica,\r\ntemos uma promessa a cumprir. Vamos."
+    },
+    {
+      "index": 8,
+      "label": "82_050_0_01",
+      "original": "Great. A cruise, just the two of us.\r\nOnly the whole thing is sinking!",
+      "translation": "Ótimo. Um cruzeiro só nós dois.\r\nSó que o navio inteiro está afundando!"
+    },
+    {
+      "index": 9,
+      "label": "82_060_0_00",
+      "original": "Friendly BSAA patrons. You stopped the\r\nRegia Solis.",
+      "translation": "Amigáveis agentes da BSAA. Vocês\r\npararam o Regia Solis."
+    },
+    {
+      "index": 10,
+      "label": "82_060_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "82_060_0_01",
+      "original": "Everything about the Queen Zenobia and\r\nthe secrets she keeps!",
+      "translation": "Tudo sobre o Queen Zenobia e os\r\nsegredos que ele guarda!"
+    },
+    {
+      "index": 12,
+      "label": "82_060_0_02",
+      "original": "Now I will reveal what I know.",
+      "translation": "Agora revelarei o que eu sei."
+    },
+    {
+      "index": 13,
+      "label": "82_068_0_00",
+      "original": "What secrets?",
+      "translation": "Que segredos?"
+    },
+    {
+      "index": 14,
+      "label": "82_068_0_01",
+      "original": "Consider this:",
+      "translation": "Pense nisso:"
+    },
+    {
+      "index": 15,
+      "label": "82_068_0_02",
+      "original": "First, why did it take till now to find\r\nthe Queen Zenobia?",
+      "translation": "Primeiro, por que demorou tanto até\r\nencontrarem o Queen Zenobia?"
+    },
+    {
+      "index": 16,
+      "label": "82_068_0_03",
+      "original": "How was it able to float around the \r\nMediterranean undetected? ",
+      "translation": "Como ele pôde vagar pelo\r\nMediterrâneo sem ser detectado?"
+    },
+    {
+      "index": 17,
+      "label": "82_068_0_04",
+      "original": "It wasn't magic.",
+      "translation": "Não foi mágica."
+    },
+    {
+      "index": 18,
+      "label": "82_068_0_05",
+      "original": "Second,",
+      "translation": "Segundo,"
+    },
+    {
+      "index": 19,
+      "label": "82_068_0_0b",
+      "original": "why did all traces of Veltro vanish\r\nafter the Terragrigia Panic?",
+      "translation": "por que todos os rastros da Veltro\r\nsumiram após o Pânico de Terragrigia?"
+    },
+    {
+      "index": 20,
+      "label": "82_068_0_06",
+      "original": "Why don't you tell us, huh?",
+      "translation": "Por que não nos conta, hein?"
+    },
+    {
+      "index": 21,
+      "label": "82_068_0_07",
+      "original": "...And third...",
+      "translation": "...E terceiro..."
+    },
+    {
+      "index": 22,
+      "label": "82_068_0_08",
+      "original": "Why is someone trying to use \r\nthe Regia Solis to destroy the Zenobia?",
+      "translation": "Por que alguém tentou usar o Regia\r\nSolis para destruir o Zenobia?"
+    },
+    {
+      "index": 23,
+      "label": "82_068_0_09",
+      "original": "The answers to those questions will lead\r\nyou to an inconvenient truth. ",
+      "translation": "As respostas a essas perguntas levarão\r\na uma verdade inconveniente."
+    },
+    {
+      "index": 24,
+      "label": "82_068_0_0a",
+      "original": "You were to have found it, and that--",
+      "translation": "Vocês deviam encontrá-la, e isso--"
+    },
+    {
+      "index": 25,
+      "label": "82_070_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "82_070_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "82_070_0_02",
+      "original": "Don't you dare die...",
+      "translation": "Não ouse morrer..."
+    },
+    {
+      "index": 28,
+      "label": "82_070_0_0a",
+      "original": "Damn! ",
+      "translation": "Droga!"
+    },
+    {
+      "index": 29,
+      "label": "82_070_0_03",
+      "original": "Raymond?",
+      "translation": "Raymond?"
+    },
+    {
+      "index": 30,
+      "label": "82_070_0_04",
+      "original": "Jessica! Why did you fire?",
+      "translation": "Jessica! Por que você atirou?"
+    },
+    {
+      "index": 31,
+      "label": "82_070_0_05",
+      "original": "To protect our people?\r\nIsn't that our job? ",
+      "translation": "Para proteger nosso pessoal?\r\nNão é esse o nosso trabalho?"
+    },
+    {
+      "index": 32,
+      "label": "82_070_0_06",
+      "original": "What, why...?",
+      "translation": "O quê, por quê...?"
+    },
+    {
+      "index": 33,
+      "label": "82_070_0_0b",
+      "original": "Why play the part of Veltro?",
+      "translation": "Por que fingir ser da Veltro?"
+    },
+    {
+      "index": 34,
+      "label": "82_070_0_07",
+      "original": "What do you mean?",
+      "translation": "Como assim?"
+    },
+    {
+      "index": 35,
+      "label": "82_070_0_08",
+      "original": "Find the last queen...",
+      "translation": "Encontrem a última rainha..."
+    },
+    {
+      "index": 36,
+      "label": "82_070_0_09",
+      "original": "Find the truth about Terragrigia...",
+      "translation": "Descubram a verdade sobre\r\nTerragrigia..."
+    },
+    {
+      "index": 37,
+      "label": "82_068_0_0e",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "82_068_0_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "82_068_0_0d",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "82_050_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

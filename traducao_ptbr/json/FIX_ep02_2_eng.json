@@ -1,0 +1,65 @@
+{
+  "file": "FIX_ep02_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "22_010_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "22_010_0_01",
+      "original": "What!? Where...?",
+      "translation": "O quê!? Onde...?"
+    },
+    {
+      "index": 2,
+      "label": "22_080_0_00",
+      "original": "Don't tell me that was the tugboat...",
+      "translation": "Não me diga que era o rebocador..."
+    },
+    {
+      "index": 3,
+      "label": "22_080_0_01",
+      "original": "Shit, we'll be stuck here!",
+      "translation": "Merda, vamos ficar presos aqui!"
+    },
+    {
+      "index": 4,
+      "label": "22_080_0_02",
+      "original": "Jill!",
+      "translation": "Jill!"
+    },
+    {
+      "index": 5,
+      "label": "22_080_0_03",
+      "original": "Freeze. Drop the weapon.",
+      "translation": "Parado. Largue a arma."
+    },
+    {
+      "index": 6,
+      "label": "22_080_0_04",
+      "original": "Drop yours, Parker.",
+      "translation": "Largue a sua, Parker."
+    },
+    {
+      "index": 7,
+      "label": "22_080_0_05",
+      "original": "Who the hell are you?",
+      "translation": "Quem diabos é você?"
+    },
+    {
+      "index": 8,
+      "label": "22_080_0_06",
+      "original": "He-he...",
+      "translation": "He-he..."
+    },
+    {
+      "index": 9,
+      "label": "22_080_0_07",
+      "original": "Parker!",
+      "translation": "Parker!"
+    }
+  ]
+}

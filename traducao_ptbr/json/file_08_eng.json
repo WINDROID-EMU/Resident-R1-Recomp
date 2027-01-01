@@ -1,0 +1,131 @@
+{
+  "file": "file_08_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_08_0_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Note Found in Room 303",
+      "translation": "\r\n\r\n\r\n<CNTR>Bilhete Encontrado no Quarto 303"
+    },
+    {
+      "index": 2,
+      "label": "file_08_1_txt",
+      "original": "What the hell is going on!?\r\nMonsters are crawling all over the ship!\r\nThey're tearing it to pieces.\r\n\r\nI've never seen monsters like this.\r\nTheir movements are stiff, stilted, but\r\nit's all over if they get a hold of you.\r\n",
+      "translation": "Que diabos está acontecendo!?\r\nHá monstros rastejando por todo o\r\nnavio! Estão despedaçando tudo.\r\n\r\nNunca vi monstros assim antes.\r\nOs movimentos deles são rígidos,\r\ndesajeitados, mas é o fim se\r\npegarem você.\r\n"
+    },
+    {
+      "index": 3,
+      "label": "file_08_2_txt",
+      "original": "Those piece-of-shit monsters ate my\r\nfriend Hasan. Bastards.\r\n\r\nI used my gun to frighten them off,\r\ngiving me time to get the hell out of\r\nthere. The bullet went straight through\r\nits arm, thank God. These monsters have\r\nbones like an old woman.",
+      "translation": "Esses monstros malditos devoraram meu\r\namigo Hasan. Desgraçados.\r\n\r\nUsei minha arma para espantá-los,\r\ndando tempo para dar o fora dali.\r\nA bala atravessou o braço dele, graças\r\na Deus. Esses monstros têm ossos\r\nfrágeis como os de uma velha."
+    },
+    {
+      "index": 4,
+      "label": "file_08_3_txt",
+      "original": "There's nowhere left to run now.\r\nDamn monster twisted my leg good.\r\n\r\nHell... I've run out of ammo, too.\r\nGod only knows how I'm going to\r\nsurvive this.\r\n\r\n",
+      "translation": "Não há mais para onde correr agora.\r\nUm maldito monstro torceu minha perna\r\nfeio.\r\n\r\nDroga... Fiquei sem munição também.\r\nSó Deus sabe como vou sobreviver\r\na isso.\r\n\r\n"
+    },
+    {
+      "index": 5,
+      "label": "file_08_4_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "file_08_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_08_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_08_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_08_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_08_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_08_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_08_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_08_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_08_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_08_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_08_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_08_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_08_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_08_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_08_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

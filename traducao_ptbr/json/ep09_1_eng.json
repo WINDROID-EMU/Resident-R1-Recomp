@@ -1,0 +1,473 @@
+{
+  "file": "ep09_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "91_034_0_00",
+      "original": "<TKST><FROM KEITH><VOIC 191000 VE>Alright, let's find that computer.",
+      "translation": "<TKST><FROM KEITH><VOIC 191000 VE>Beleza, vamos achar esse computador."
+    },
+    {
+      "index": 2,
+      "label": "91_034_0_01",
+      "original": "<FROM QUINT><VOIC 191010 VE>There's an area we haven't \r\nexplored over here.",
+      "translation": "<FROM QUINT><VOIC 191010 VE>Tem uma área que ainda não\r\nexploramos por aqui."
+    },
+    {
+      "index": 3,
+      "label": "91_035_0_00",
+      "original": "<TKST><FROM KEITH><VOIC 191020 VE>It's a B.O.W.! I knew Veltro was involved!",
+      "translation": "<TKST><FROM KEITH><VOIC 191020 VE>É uma B.O.W.! Eu sabia que a Veltro estava envolvida!"
+    },
+    {
+      "index": 4,
+      "label": "91_035_0_01",
+      "original": "<FROM QUINT><VOIC 191030 VE>Thing is, they haven't been the whole time.",
+      "translation": "<FROM QUINT><VOIC 191030 VE>A questão é que eles não estiveram o tempo todo."
+    },
+    {
+      "index": 5,
+      "label": "91_035_0_02",
+      "original": "<TKED><FROM KEITH><VOIC 191040 VE>What!? Who cares! \r\nJust shoot, God damn it!",
+      "translation": "<TKED><FROM KEITH><VOIC 191040 VE>O quê?! Quem se importa!\r\nSó atira, droga!"
+    },
+    {
+      "index": 6,
+      "label": "91_034_0_02",
+      "original": "<TKED><FROM QUINT><VOIC 191011 VE>My only hope is that it has a \r\nhigh-powered CPU. That would be tits.",
+      "translation": "<TKED><FROM QUINT><VOIC 191011 VE>Minha única esperança é que tenha uma\r\nCPU potente. Isso seria demais."
+    },
+    {
+      "index": 7,
+      "label": "91_037_0_00",
+      "original": "<FROM QUINT><VOIC 191060 VE>There's someone they didn't want \r\naround if Veltro came back.<PAGE>\r\n<FROM QUINT><VOIC 191061 VE>So they had to shake this up... <PAGE>\r\n<WAIT 30><PAGE>\r\n<FROM QUINT><VOIC 191062 VE>Nope, now's not the time \r\nfor conspiracy theories.",
+      "translation": "<FROM QUINT><VOIC 191060 VE>Tem alguém que eles não queriam por\r\nperto se a Veltro voltasse.<PAGE>\r\n<FROM QUINT><VOIC 191061 VE>Então tiveram que agitar tudo...<PAGE>\r\n<WAIT 30><PAGE>\r\n<FROM QUINT><VOIC 191062 VE>Não, agora não é hora\r\npara teorias da conspiração."
+    },
+    {
+      "index": 8,
+      "label": "91_050_0_00",
+      "original": "<TKST><FROM QUINT><VOIC 191070 VE>Hrm! Is that a...real, \r\nin-the-flesh MB-28!? <PAGE>\r\n<FROM QUINT><VOIC 191071 VE>Grinder, it's what I always wanted!",
+      "translation": "<TKST><FROM QUINT><VOIC 191070 VE>Hm! Isso é um... MB-28 de verdade,\r\nem carne e osso?!<PAGE>\r\n<FROM QUINT><VOIC 191071 VE>Grinder, é tudo que eu sempre quis!"
+    },
+    {
+      "index": 9,
+      "label": "91_050_0_01",
+      "original": "<TKED><FROM KEITH><VOIC 191080 VE>You take to gadgets like a fly to \r\nhorse shit. It's just a computer.",
+      "translation": "<TKED><FROM KEITH><VOIC 191080 VE>Você vai pra cima de bugigangas feito\r\nmosca. É só um computador."
+    },
+    {
+      "index": 10,
+      "label": "0_00",
+      "original": "<TKST><FROM QUINT><VOIC 191090 VE>OK, down to brass tacks.<PAGE>\r\n<WAIT 30><PAGE>\r\n<FROM QUINT><VOIC 191091 VE>Uh, whatthehell? Nothing's happening...",
+      "translation": "<TKST><FROM QUINT><VOIC 191090 VE>Certo, vamos ao que interessa.<PAGE>\r\n<WAIT 30><PAGE>\r\n<FROM QUINT><VOIC 191091 VE>Ué, que diabos? Não tá acontecendo nada..."
+    },
+    {
+      "index": 11,
+      "label": "0_01",
+      "original": "<FROM KEITH><VOIC 1910a0 VE>What did you do, Quint!?",
+      "translation": "<FROM KEITH><VOIC 1910a0 VE>O que você fez, Quint?!"
+    },
+    {
+      "index": 12,
+      "label": "0_02",
+      "original": "<FROM QUINT><VOIC 1910b0 VE>It's not me! I need more power. \r\nThe MB-28's a real gas guzzler.<PAGE>\r\n<WAIT 30><PAGE>\r\n<FROM QUINT><VOIC 1910b2 VE>There's gotta be generator \r\naround here. I need it!",
+      "translation": "<FROM QUINT><VOIC 1910b0 VE>Não fui eu! Preciso de mais energia.\r\nO MB-28 bebe energia demais.<PAGE>\r\n<WAIT 30><PAGE>\r\n<FROM QUINT><VOIC 1910b2 VE>Deve ter um gerador\r\npor aqui. Eu preciso dele!"
+    },
+    {
+      "index": 13,
+      "label": "0_03",
+      "original": "<TKED><FROM KEITH><VOIC 1910c0 VE>OK. You stay here and spend \r\nquality time with your girlfriend.",
+      "translation": "<TKED><FROM KEITH><VOIC 1910c0 VE>Beleza. Fica aí e aproveita\r\num tempo a sós com a sua namorada."
+    },
+    {
+      "index": 14,
+      "label": "1_00",
+      "original": "<FROM QUINT><VOIC 1910d0 VE>Where you going, Grinder?",
+      "translation": "<FROM QUINT><VOIC 1910d0 VE>Aonde você vai, Grinder?"
+    },
+    {
+      "index": 15,
+      "label": "1_01",
+      "original": "<FROM QUINT><VOIC 1910e0 VE>Hey, come back! The enemy is over \r\nhere! You listening, Grinder!?",
+      "translation": "<FROM QUINT><VOIC 1910e0 VE>Ei, volta aqui! O inimigo tá bem\r\naqui! Tá me ouvindo, Grinder?!"
+    },
+    {
+      "index": 16,
+      "label": "2_00",
+      "original": "<FROM KEITH><VOIC 1910f0 VE>Here we go. I hope this \r\nrusty piece of crap works.",
+      "translation": "<FROM KEITH><VOIC 1910f0 VE>Lá vamos nós. Espero que essa\r\nporcaria enferrujada funcione."
+    },
+    {
+      "index": 17,
+      "label": "3_00",
+      "original": "<TKST><FROM QUINT><VOIC 191100 VE>There's not enough power \r\nto fully charge the MB-28.",
+      "translation": "<TKST><FROM QUINT><VOIC 191100 VE>Não há energia suficiente para\r\ncarregar totalmente o MB-28."
+    },
+    {
+      "index": 18,
+      "label": "3_01",
+      "original": "<TKED><FROM QUINT><VOIC 191110 VE>Are there any other generators?",
+      "translation": "<TKED><FROM QUINT><VOIC 191110 VE>Tem algum outro gerador?"
+    },
+    {
+      "index": 19,
+      "label": "4_00",
+      "original": "<TKST><FROM QUINT><VOIC 191120 VE>Alright! Full power. \r\nInitiate analysis.",
+      "translation": "<TKST><FROM QUINT><VOIC 191120 VE>Beleza! Energia total.\r\nIniciar análise."
+    },
+    {
+      "index": 20,
+      "label": "4_01",
+      "original": "<WAIT 90><PAGE>\r\n<FROM KEITH><VOIC 191130 VE>So, you get anything?",
+      "translation": "<WAIT 90><PAGE>\r\n<FROM KEITH><VOIC 191130 VE>E aí, conseguiu alguma coisa?"
+    },
+    {
+      "index": 21,
+      "label": "4_02",
+      "original": "<TKED><FROM QUINT><VOIC 191140 VE>No. I gotta get through the layers of \r\nencryption on this thing first.<PAGE>\r\n<FROM QUINT><VOIC 191141 VE>But that should only take a few \r\nminutes with me and my baby MB-28.",
+      "translation": "<TKED><FROM QUINT><VOIC 191140 VE>Não. Preciso passar pelas camadas de\r\ncriptografia desta coisa primeiro.<PAGE>\r\n<FROM QUINT><VOIC 191141 VE>Mas isso só deve levar alguns\r\nminutos comigo e meu bebê MB-28."
+    },
+    {
+      "index": 22,
+      "label": "5_00",
+      "original": "<TKST><FROM KEITH><VOIC 191150 VE>Whoa! We got company!",
+      "translation": "<TKST><FROM KEITH><VOIC 191150 VE>Opa! Temos visita!"
+    },
+    {
+      "index": 23,
+      "label": "5_02",
+      "original": "<FROM QUINT><VOIC 191170 VE>Uh, Grinder!",
+      "translation": "<FROM QUINT><VOIC 191170 VE>Ah, Grinder!"
+    },
+    {
+      "index": 24,
+      "label": "5_03",
+      "original": "<TKED><FROM KEITH><VOIC 191180 VE>I'm on it. Leave these guys to me!",
+      "translation": "<TKED><FROM KEITH><VOIC 191180 VE>Deixa comigo. Cuido desses caras!"
+    },
+    {
+      "index": 25,
+      "label": "6_00",
+      "original": "<TKST><FROM KEITH><VOIC 191190 VE>Shit! I think they've been \r\nafter us the whole time.",
+      "translation": "<TKST><FROM KEITH><VOIC 191190 VE>Merda! Acho que eles estavam\r\natrás da gente o tempo todo."
+    },
+    {
+      "index": 26,
+      "label": "6_01",
+      "original": "<FROM QUINT><VOIC 1911a0 VE>I don't think the FBC \r\nliked my unauthorized access.",
+      "translation": "<FROM QUINT><VOIC 1911a0 VE>Acho que a FBC não gostou\r\ndo meu acesso não autorizado."
+    },
+    {
+      "index": 27,
+      "label": "6_02",
+      "original": "<FROM KEITH><VOIC 1911b0 VE>The FBC!? What are you talking about?",
+      "translation": "<FROM KEITH><VOIC 1911b0 VE>A FBC?! Do que você está falando?"
+    },
+    {
+      "index": 28,
+      "label": "6_03",
+      "original": "<TKED><FROM QUINT><VOIC 1911c0 VE>I'm hacking into their secret servers.<PAGE>\r\n<FROM QUINT><VOIC 1911c1 VE>I found them by chance when we \r\ninvestigated the crash, <PAGE>\r\n<FROM QUINT><VOIC 1911c2 VE>but this attack proves they're involved.<PAGE>\r\n<FROM QUINT><VOIC 1911c3 VE>I'm telling the truth here. You gotta \r\ngive me time to get the whole enchilada!",
+      "translation": "<TKED><FROM QUINT><VOIC 1911c0 VE>Estou invadindo os servidores secretos deles.<PAGE>\r\n<FROM QUINT><VOIC 1911c1 VE>Achei por acaso quando\r\ninvestigamos a queda,<PAGE>\r\n<FROM QUINT><VOIC 1911c2 VE>mas esse ataque prova que estão envolvidos.<PAGE>\r\n<FROM QUINT><VOIC 1911c3 VE>É sério. Você precisa me dar\r\ntempo pra pegar o pacote completo!"
+    },
+    {
+      "index": 29,
+      "label": "7_00",
+      "original": "<TKST><FROM KEITH><VOIC 1911d0 VE>How much longer!?",
+      "translation": "<TKST><FROM KEITH><VOIC 1911d0 VE>Quanto tempo ainda falta?!"
+    },
+    {
+      "index": 30,
+      "label": "7_01",
+      "original": "<FROM QUINT><VOIC 1911e0 VE>Let's see... Only, \r\num, 28 percent finished.",
+      "translation": "<FROM QUINT><VOIC 1911e0 VE>Vamos ver... Só, hã,\r\n28 por cento concluído."
+    },
+    {
+      "index": 31,
+      "label": "7_02",
+      "original": "<TKED><FROM KEITH><VOIC 1911f0 VE>Your girlfriend is the slowest! \r\nYou know that, Quint!",
+      "translation": "<TKED><FROM KEITH><VOIC 1911f0 VE>A sua namorada é muito lenta!\r\nVocê sabe disso, Quint!"
+    },
+    {
+      "index": 32,
+      "label": "8_00",
+      "original": "<TKST><FROM QUINT><VOIC 191200 VE>Oh, no! Nononononono!",
+      "translation": "<TKST><FROM QUINT><VOIC 191200 VE>Ah, não! Nãonãonãonão!"
+    },
+    {
+      "index": 33,
+      "label": "8_01",
+      "original": "<FROM KEITH><VOIC 191210 VE>What now!?",
+      "translation": "<FROM KEITH><VOIC 191210 VE>O que foi agora?!"
+    },
+    {
+      "index": 34,
+      "label": "8_02",
+      "original": "<FROM QUINT><VOIC 191220 VE>The buffering is dropping like a stone! \r\nI think one of the gennies is out.",
+      "translation": "<FROM QUINT><VOIC 191220 VE>O buffer tá caindo feito pedra!\r\nAcho que um dos geradores apagou."
+    },
+    {
+      "index": 35,
+      "label": "8_03",
+      "original": "<TKED><FROM KEITH><VOIC 191230 VE>This blows! Wait here, I'll go fix it.",
+      "translation": "<TKED><FROM KEITH><VOIC 191230 VE>Que saco! Espera aqui, vou consertar."
+    },
+    {
+      "index": 36,
+      "label": "9_00",
+      "original": "<TKST><FROM KEITH><VOIC 191240 VE>Quint, did that do it? You good now?",
+      "translation": "<TKST><FROM KEITH><VOIC 191240 VE>Quint, resolveu? Tudo certo aí?"
+    },
+    {
+      "index": 37,
+      "label": "9_01",
+      "original": "<TKED><FROM QUINT><VOIC 191250 VE>Yeah, all good! Thanks.",
+      "translation": "<TKED><FROM QUINT><VOIC 191250 VE>Sim, tudo certo! Valeu."
+    },
+    {
+      "index": 38,
+      "label": "a_00",
+      "original": "<TKST><FROM QUINT><VOIC 191260 VE>We're at 54 percent!",
+      "translation": "<TKST><FROM QUINT><VOIC 191260 VE>Estamos em 54 por cento!"
+    },
+    {
+      "index": 39,
+      "label": "a_01",
+      "original": "<TKED><FROM KEITH><VOIC 191270 VE>OK, we're in it win it now.",
+      "translation": "<TKED><FROM KEITH><VOIC 191270 VE>Beleza, agora vamos pra cima."
+    },
+    {
+      "index": 40,
+      "label": "b_00",
+      "original": "<TKST><FROM QUINT><VOIC 191290 VE>A lot of enemies today.",
+      "translation": "<TKST><FROM QUINT><VOIC 191290 VE>Muitos inimigos hoje."
+    },
+    {
+      "index": 41,
+      "label": "b_01",
+      "original": "<FROM KEITH><VOIC 1912a0 VE>Thanks for the report, Captain Obvious!",
+      "translation": "<FROM KEITH><VOIC 1912a0 VE>Valeu pelo relatório, Capitão Óbvio!"
+    },
+    {
+      "index": 42,
+      "label": "b_02",
+      "original": "<FROM QUINT><VOIC 1912b0 VE>They must have been alerted when \r\nI tried to hack my way in. <PAGE>\r\n<FROM QUINT><VOIC 1912b1 VE>You gotta hold them off!",
+      "translation": "<FROM QUINT><VOIC 1912b0 VE>Devem ter sido alertados quando\r\ntentei invadir o sistema.<PAGE>\r\n<FROM QUINT><VOIC 1912b1 VE>Você precisa segurá-los!"
+    },
+    {
+      "index": 43,
+      "label": "b_03",
+      "original": "<TKED><FROM KEITH><VOIC 1912c0 VE>I will, but you're \r\ngonna owe me big time.",
+      "translation": "<TKED><FROM KEITH><VOIC 1912c0 VE>Eu seguro, mas você vai\r\nficar me devendo uma grande."
+    },
+    {
+      "index": 44,
+      "label": "c_00",
+      "original": "<TKST><FROM KEITH><VOIC 1912d0 VE>How much longer!? \r\nYou don't know how much this blows!",
+      "translation": "<TKST><FROM KEITH><VOIC 1912d0 VE>Quanto tempo ainda falta?!\r\nVocê não faz ideia de como isso é um saco!"
+    },
+    {
+      "index": 45,
+      "label": "c_01",
+      "original": "<TKED><FROM QUINT><VOIC 1912e0 VE>Just passed 80 percent! Almost there!",
+      "translation": "<TKED><FROM QUINT><VOIC 1912e0 VE>Acabou de passar de 80 por cento! Quase lá!"
+    },
+    {
+      "index": 46,
+      "label": "d_00",
+      "original": "<TKST><FROM KEITH><VOIC 1912f0 VE>It's another invisible monster! \r\nWatch out, er, um, be careful!",
+      "translation": "<TKST><FROM KEITH><VOIC 1912f0 VE>É outro monstro invisível!\r\nOlha só, digo, hã, cuidado!"
+    },
+    {
+      "index": 47,
+      "label": "d_01",
+      "original": "<TKED><FROM KEITH><VOIC 191300 VE>Shit. This is enough \r\nto make a grown man cry.",
+      "translation": "<TKED><FROM KEITH><VOIC 191300 VE>Merda. Isso é de fazer\r\num homem crescido chorar."
+    },
+    {
+      "index": 48,
+      "label": "e_00",
+      "original": "<TKST><FROM KEITH><VOIC 191310 VE>It's done! 100 percent, baby!",
+      "translation": "<TKST><FROM KEITH><VOIC 191310 VE>Terminou! 100 por cento, bebê!"
+    },
+    {
+      "index": 49,
+      "label": "e_01",
+      "original": "<FROM KEITH><VOIC 191320 VE>FINALLY. \r\nBut we still got hostiles to deal with.",
+      "translation": "<FROM KEITH><VOIC 191320 VE>FINALMENTE.\r\nMas ainda temos hostis pra lidar."
+    },
+    {
+      "index": 50,
+      "label": "e_02",
+      "original": "<FROM KEITH><VOIC 191330 VE>Right. Don't let \r\nthem get this data. Good luck.",
+      "translation": "<FROM KEITH><VOIC 191330 VE>Certo. Não deixe que eles\r\npeguem esses dados. Boa sorte."
+    },
+    {
+      "index": 51,
+      "label": "e_03",
+      "original": "<TKED><FROM KEITH><VOIC 191340 VE>Thanks. I'll kill some for you.<PAGE>\r\n<FROM KEITH><VOIC 191341 VE>And keep that genie in \r\nthe bottle until I come back.",
+      "translation": "<TKED><FROM KEITH><VOIC 191340 VE>Valeu. Vou matar alguns pra você.<PAGE>\r\n<FROM KEITH><VOIC 191341 VE>E mantenha esse gênio dentro\r\nda garrafa até eu voltar."
+    },
+    {
+      "index": 52,
+      "label": "f_00",
+      "original": "<FROM KEITH><VOIC 191350 VE>You're not done yet? What's taking you?",
+      "translation": "<FROM KEITH><VOIC 191350 VE>Ainda não terminou? Por que tá demorando?"
+    },
+    {
+      "index": 53,
+      "label": "10_00",
+      "original": "<TKST><FROM KEITH><VOIC 191360 VE>OK, I think it's safe to have a \r\nlook at this data now. Ready?",
+      "translation": "<TKST><FROM KEITH><VOIC 191360 VE>Certo, acho que já é seguro dar\r\numa olhada nesses dados. Pronto?"
+    },
+    {
+      "index": 54,
+      "label": "10_01",
+      "original": "<TKED><FROM KEITH><VOIC 191370 VE>Hold your horses. \r\nI'll be there in a sec.",
+      "translation": "<TKED><FROM KEITH><VOIC 191370 VE>Segura a onda.\r\nChego aí num segundo."
+    },
+    {
+      "index": 55,
+      "label": "11_00",
+      "original": "<TKST><FROM KEITH><VOIC 191380 VE>It's done! 100 percent, baby!",
+      "translation": "<TKST><FROM KEITH><VOIC 191380 VE>Terminou! 100 por cento, bebê!"
+    },
+    {
+      "index": 56,
+      "label": "11_01",
+      "original": "<FROM KEITH><VOIC 191390 VE>FINALLY. That took forever!",
+      "translation": "<FROM KEITH><VOIC 191390 VE>FINALMENTE. Levou uma eternidade!"
+    },
+    {
+      "index": 57,
+      "label": "11_02",
+      "original": "<FROM KEITH><VOIC 1913a0 VE>OK, I think it's safe to \r\nhave a look at this data now. Ready?",
+      "translation": "<FROM KEITH><VOIC 1913a0 VE>Certo, acho que já é seguro dar\r\numa olhada nesses dados. Pronto?"
+    },
+    {
+      "index": 58,
+      "label": "11_03",
+      "original": "<TKED><FROM KEITH><VOIC 1913b0 VE>Hold your horses. \r\nI'll be there in a sec.",
+      "translation": "<TKED><FROM KEITH><VOIC 1913b0 VE>Segura a onda.\r\nChego aí num segundo."
+    },
+    {
+      "index": 59,
+      "label": "12_00",
+      "original": "<FROM QUINT><VOIC 1913c0 VE>There's more over here...",
+      "translation": "<FROM QUINT><VOIC 1913c0 VE>Tem mais por aqui..."
+    },
+    {
+      "index": 60,
+      "label": "12_01",
+      "original": "<FROM QUINT><VOIC 1913d0 VE>I can't analyze data and shoot bad guys!",
+      "translation": "<FROM QUINT><VOIC 1913d0 VE>Não dá pra analisar dados e atirar nos vilões!"
+    },
+    {
+      "index": 61,
+      "label": "12_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 62,
+      "label": "12_03",
+      "original": "<FROM QUINT><VOIC 1913f0 VE>Grinder! I could use some back-up here!",
+      "translation": "<FROM QUINT><VOIC 1913f0 VE>Grinder! Preciso de reforços aqui!"
+    },
+    {
+      "index": 63,
+      "label": "12_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "12_05",
+      "original": "<FROM QUINT><VOIC 191410 VE>Hey, Grinder! Aren't you supposed \r\nto be killing baddies for me?",
+      "translation": "<FROM QUINT><VOIC 191410 VE>Ei, Grinder! Você não devia\r\nestar matando os monstros pra mim?"
+    },
+    {
+      "index": 65,
+      "label": "13_00",
+      "original": "This doesn't tell me anything about\r\nthe location of the terminal.",
+      "translation": "Isso não me diz nada sobre\r\na localização do terminal."
+    },
+    {
+      "index": 66,
+      "label": "14_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "5_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "12_06",
+      "original": "<TKST><FROM QUINT><VOIC 191420 VE>I can't work under these conditions!",
+      "translation": "<TKST><FROM QUINT><VOIC 191420 VE>Não consigo trabalhar nessas condições!"
+    },
+    {
+      "index": 69,
+      "label": "12_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 70,
+      "label": "12_08",
+      "original": "<FROM QUINT><VOIC 191440 VE>Did someone put up a sign saying, \r\n\"Monsters - Party Inside\"?",
+      "translation": "<FROM QUINT><VOIC 191440 VE>Alguém colocou uma placa dizendo:\r\n\"Monstros - Festa Aqui Dentro\"?"
+    },
+    {
+      "index": 71,
+      "label": "12_09",
+      "original": "<FROM QUINT><VOIC 191450 VE>I know there isn't, because \r\nthis isn't a friggin' party!",
+      "translation": "<FROM QUINT><VOIC 191450 VE>Sei que não, porque isso\r\nnão é droga de festa nenhuma!"
+    },
+    {
+      "index": 72,
+      "label": "12_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 73,
+      "label": "12_0b",
+      "original": "<TKED><FROM KEITH><VOIC 191470 VE>He looks pissed...",
+      "translation": "<TKED><FROM KEITH><VOIC 191470 VE>Ele parece irritado..."
+    },
+    {
+      "index": 74,
+      "label": "15_00",
+      "original": "<FROM QUINT><VOIC 191480 VE>Hurry, Grinder! I need that gennie back!",
+      "translation": "<FROM QUINT><VOIC 191480 VE>Depressa, Grinder! Preciso daquele gerador!"
+    },
+    {
+      "index": 75,
+      "label": "16_00",
+      "original": "Is that invisible creature here too?\r\nThat's not how I want to go out.",
+      "translation": "Aquela criatura invisível está aqui também?\r\nNão é assim que quero morrer."
+    },
+    {
+      "index": 76,
+      "label": "0_04",
+      "original": "<FROM QUINT><VOIC 1910b2 VE>There's gotta be generator \r\naround here. I need it!",
+      "translation": "<FROM QUINT><VOIC 1910b2 VE>Deve ter um gerador\r\npor aqui. Eu preciso dele!"
+    },
+    {
+      "index": 77,
+      "label": "17_00",
+      "original": "Wrong one!",
+      "translation": "É o errado!"
+    }
+  ]
+}

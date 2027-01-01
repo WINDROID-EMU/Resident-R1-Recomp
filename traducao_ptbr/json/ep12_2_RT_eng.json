@@ -1,0 +1,59 @@
+{
+  "file": "ep12_2_RT_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "c1_070_0_00",
+      "original": "I have waited for this moment.",
+      "translation": "Eu esperei por este momento."
+    },
+    {
+      "index": 1,
+      "label": "c1_070_0_01",
+      "original": "I am Jack Norman. In the name of \r\nVeltro, I watch over the truth.",
+      "translation": "Eu sou Jack Norman. Em nome da\r\nVeltro, eu guardo a verdade."
+    },
+    {
+      "index": 2,
+      "label": "c1_070_0_02",
+      "original": "...Who are you...? \r\nWhat am I -- ",
+      "translation": "...Quem são vocês...?\r\nO que eu estou -- "
+    },
+    {
+      "index": 3,
+      "label": "c1_070_0_03",
+      "original": "Morgan...! Morgan Lansdale! \r\nHow dare you cross Veltro...!",
+      "translation": "Morgan...! Morgan Lansdale!\r\nComo ousa trair a Veltro...!"
+    },
+    {
+      "index": 4,
+      "label": "c1_070_0_04",
+      "original": "Morgan. This is what \r\nyou seek, is it not?",
+      "translation": "Morgan. É isto o que\r\nvocê procura, não é?"
+    },
+    {
+      "index": 5,
+      "label": "c1_070_0_05",
+      "original": "Indeed. This little machine \r\ncontains the truth, ",
+      "translation": "De fato. Esta pequena máquina\r\ncontém a verdade, "
+    },
+    {
+      "index": 6,
+      "label": "c1_070_0_06",
+      "original": "all the truth needed to bring \r\ndown your entire charade...",
+      "translation": "toda a verdade necessária para\r\nderrubar toda a sua farsa..."
+    },
+    {
+      "index": 7,
+      "label": "c1_070_0_07",
+      "original": "Morgan...Morgan...",
+      "translation": "Morgan... Morgan..."
+    },
+    {
+      "index": 8,
+      "label": "c1_070_0_08",
+      "original": "In the name of Veltro...I...I...",
+      "translation": "Em nome da Veltro... Eu... Eu..."
+    }
+  ]
+}

@@ -1,0 +1,821 @@
+{
+  "file": "ep01_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "12_010_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "12_010_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 2,
+      "label": "12_010_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "12_018_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "12_018_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "12_018_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "12_018_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "12_018_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "12_018_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "12_018_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "12_018_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "12_018_0_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "12_018_0_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "12_020_0_00",
+      "original": "<FROM OBRIEN><VOIC 112000 VE>Look at this mess. \r\nThey're rotted to hell.",
+      "translation": "<FROM OBRIEN><VOIC 112000 VE>Olhem só essa sujeira.\r\nEstão podres até os ossos."
+    },
+    {
+      "index": 14,
+      "label": "12_028_0_00",
+      "original": "<FROM JILL><VOIC 112010 VE>Skin's so pale... \r\nI've never seen anything like it.",
+      "translation": "<FROM JILL><VOIC 112010 VE>A pele é tão pálida...\r\nNunca vi nada parecido."
+    },
+    {
+      "index": 15,
+      "label": "12_028_0_01",
+      "original": "<FROM OBRIEN><VOIC 112020 VE>Use the <COL 00FF00FF>Genesis</COL> to get a reading on it.",
+      "translation": "<FROM OBRIEN><VOIC 112020 VE>Usem o <COL 00FF00FF>Genesis</COL> para fazer uma leitura."
+    },
+    {
+      "index": 16,
+      "label": "12_028_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "12_028_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "12_028_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "12_028_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "12_030_0_00",
+      "original": "<FROM OBRIEN><VOIC 112050 VE>The Genesis requires a decent sample \r\nsize to get an accurate reading.<PAGE>\r\n<FROM OBRIEN><VOIC 112051 VE>Scan the carcasses on the beach \r\nand send me your data.",
+      "translation": "<FROM OBRIEN><VOIC 112050 VE>O Genesis precisa de uma amostra\r\nrazoável para uma leitura precisa.<PAGE>\r\n<FROM OBRIEN><VOIC 112051 VE>Escaneiem as carcaças na praia\r\ne me enviem os dados."
+    },
+    {
+      "index": 21,
+      "label": "dummy_02",
+      "original": "<FROM PARKER><VOIC 1123a0 VE>Have a look at this.",
+      "translation": "<FROM PARKER><VOIC 1123a0 VE>Dê uma olhada nisso."
+    },
+    {
+      "index": 22,
+      "label": "12_068_1_00",
+      "original": "<FROM JILL><VOIC 112060 VE>I'm getting something... from inside it.",
+      "translation": "<FROM JILL><VOIC 112060 VE>Estou captando algo... lá de dentro."
+    },
+    {
+      "index": 23,
+      "label": "12_068_2_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "12_070_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "12_070_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "12_071_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "12_071_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "12_071_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "12_071_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "12_071_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "12_071_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "12_02c_0_00",
+      "original": "<FROM OBRIEN><VOIC 1120a0 VE>Out there. That's where Terragrigia was.<PAGE>\r\n<FROM OBRIEN><VOIC 1120a1 VE>Has it been a year already?",
+      "translation": "<FROM OBRIEN><VOIC 1120a0 VE>Lá fora. Era lá que ficava Terragrigia.<PAGE>\r\n<FROM OBRIEN><VOIC 1120a1 VE>Já faz um ano?"
+    },
+    {
+      "index": 33,
+      "label": "12_02c_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 34,
+      "label": "12_092_0_00",
+      "original": "<TKST><FROM JILL><VOIC 1120b0 VE>It moved!",
+      "translation": "<TKST><FROM JILL><VOIC 1120b0 VE>Se mexeu!"
+    },
+    {
+      "index": 35,
+      "label": "12_092_0_01",
+      "original": "<FROM OBRIEN><VOIC 1120c1 VE>Careful, you two! God only knows what \r\nstrain of virus we're dealing with.",
+      "translation": "<FROM OBRIEN><VOIC 1120c1 VE>Cuidado, vocês dois! Só Deus sabe com\r\nque cepa de vírus estamos lidando."
+    },
+    {
+      "index": 36,
+      "label": "12_092_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 37,
+      "label": "12_092_0_03",
+      "original": "<TKED><FROM PARKER><VOIC 1120d0 VE>I kinda figured that. Don't worry, \r\nwe're on it.",
+      "translation": "<TKED><FROM PARKER><VOIC 1120d0 VE>Já imaginei isso. Não se preocupe,\r\nestamos cuidando."
+    },
+    {
+      "index": 38,
+      "label": "12_092_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "12_092_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "12_092_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "12_092_1_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "12_092_2_00",
+      "original": "<TKST><FROM PARKER><VOIC 112110 VE>After Raccoon City, \r\nthis must be a cakewalk.",
+      "translation": "<TKST><FROM PARKER><VOIC 112110 VE>Depois de Raccoon City,\r\nisso deve ser moleza."
+    },
+    {
+      "index": 43,
+      "label": "12_092_2_01",
+      "original": "<FROM JILL><VOIC 112120 VE>I suppose. So why'd you \r\nquit the FBC for this outfit?",
+      "translation": "<FROM JILL><VOIC 112120 VE>Suponho. Então por que deixou\r\na FBC por esta equipe?"
+    },
+    {
+      "index": 44,
+      "label": "12_092_2_02",
+      "original": "<FROM PARKER><VOIC 112130 VE>I wanted to be more involved. \r\nI wanted to fight.",
+      "translation": "<FROM PARKER><VOIC 112130 VE>Eu queria estar mais envolvido.\r\nQueria lutar."
+    },
+    {
+      "index": 45,
+      "label": "12_092_2_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 46,
+      "label": "12_092_2_04",
+      "original": "<TKED><FROM OBRIEN><VOIC 112140 VE>I see you two are OK. <PAGE>\r\n<FROM OBRIEN><VOIC 112141 VE>Continue with the investigation, \r\nbut proceed with extreme caution.",
+      "translation": "<TKED><FROM OBRIEN><VOIC 112140 VE>Vejo que vocês dois estão bem.<PAGE>\r\n<FROM OBRIEN><VOIC 112141 VE>Continuem com a investigação,\r\nmas avancem com extrema cautela."
+    },
+    {
+      "index": 47,
+      "label": "12_050_1_00",
+      "original": "<TKST><FROM JILL><VOIC 112150 VE>Eww. That smell. \r\nMust've ruptured from gas.",
+      "translation": "<TKST><FROM JILL><VOIC 112150 VE>Argh. Que cheiro.\r\nDeve ter rompido por causa do gás."
+    },
+    {
+      "index": 48,
+      "label": "12_050_1_01",
+      "original": "<TKED><FROM PARKER><VOIC 112160 VE>Christ, what a mess.",
+      "translation": "<TKED><FROM PARKER><VOIC 112160 VE>Cristo, que nojeira."
+    },
+    {
+      "index": 49,
+      "label": "12_050_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "12_050_1_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "12_050_1_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "12_050_2_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "12_050_2_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "12_050_2_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "12_050_2_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "12_050_2_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 57,
+      "label": "12_050_2_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 58,
+      "label": "12_106_0_00",
+      "original": "FBC...\r\nLooks like someone already raided the place.",
+      "translation": "FBC...\r\nParece que alguém já vasculhou o local."
+    },
+    {
+      "index": 59,
+      "label": "12_106_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 60,
+      "label": "12_107_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 61,
+      "label": "12_107_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 62,
+      "label": "12_088_0_00",
+      "original": "<FROM OBRIEN><VOIC 1121c0 VE>Hmm. We need more samples to run \r\nan analysis. Get me a few more.",
+      "translation": "<FROM OBRIEN><VOIC 1121c0 VE>Hmm. Precisamos de mais amostras para\r\na análise. Consigam mais algumas."
+    },
+    {
+      "index": 63,
+      "label": "12_089_0_00",
+      "original": "<FROM OBRIEN><VOIC 1121d0 VE>We don't have enough data to \r\nrun a complete analysis. <PAGE>\r\n<FROM OBRIEN><VOIC 1121d1 VE>Gather some more samples from \r\nthe carcasses on the beach.",
+      "translation": "<FROM OBRIEN><VOIC 1121d0 VE>Não temos dados suficientes para\r\numa análise completa.<PAGE>\r\n<FROM OBRIEN><VOIC 1121d1 VE>Coletem mais algumas amostras das\r\ncarcaças na praia."
+    },
+    {
+      "index": 64,
+      "label": "12_08a_0_00",
+      "original": "<TKST><FROM JILL><VOIC 1121e0 VE>I've collected enough samples.",
+      "translation": "<TKST><FROM JILL><VOIC 1121e0 VE>Já coletei amostras suficientes."
+    },
+    {
+      "index": 65,
+      "label": "12_08a_0_01",
+      "original": "<TKED><FROM OBRIEN><VOIC 1121f0 VE>Good. Get them to me A.S.A.P.",
+      "translation": "<TKED><FROM OBRIEN><VOIC 1121f0 VE>Ótimo. Tragam para mim o quanto antes."
+    },
+    {
+      "index": 66,
+      "label": "12_08a_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "12_08a_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "12_08a_2_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "12_08a_2_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 70,
+      "label": "12_029_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "12_061_0_00",
+      "original": "<FROM OBRIEN><VOIC 112230 VE>Stop fooling around.",
+      "translation": "<FROM OBRIEN><VOIC 112230 VE>Parem de brincadeira."
+    },
+    {
+      "index": 72,
+      "label": "12_062_0_00",
+      "original": "<VOIC 112240 VE>What the hell are you doing?",
+      "translation": "<VOIC 112240 VE>Que diabos vocês estão fazendo?"
+    },
+    {
+      "index": 73,
+      "label": "12_063_0_00",
+      "original": "<FROM OBRIEN><VOIC 112250 VE>I don't pay you play; I pay you to work.",
+      "translation": "<FROM OBRIEN><VOIC 112250 VE>Não pago para brincarem; pago para\r\ntrabalharem."
+    },
+    {
+      "index": 74,
+      "label": "12_064_0_00",
+      "original": "<FROM OBRIEN><VOIC 112260 VE>What's the reading say? \r\nThat I'm one sexy mofo, right?",
+      "translation": "<FROM OBRIEN><VOIC 112260 VE>O que diz a leitura?\r\nQue sou um coroa enxuto, certo?"
+    },
+    {
+      "index": 75,
+      "label": "12_065_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 76,
+      "label": "12_066_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 77,
+      "label": "12_067_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 78,
+      "label": "12_102_0_00",
+      "original": "A newspaper from last year...",
+      "translation": "Um jornal do ano passado..."
+    },
+    {
+      "index": 79,
+      "label": "12_102_0_01",
+      "original": "It's the first article bringing the\r\nexisitence of B.O.W.s to the public.",
+      "translation": "É o primeiro artigo trazendo a\r\nexistência das B.O.W.s ao público."
+    },
+    {
+      "index": 80,
+      "label": "dummy_01_00",
+      "original": "<FROM PARKER><VOIC 1123b0 VE>You trying to get to know the real me?",
+      "translation": "<FROM PARKER><VOIC 1123b0 VE>Tentando conhecer o meu eu interior?"
+    },
+    {
+      "index": 81,
+      "label": "12_102_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "12_090_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1122c0 VE>Shit! Why the hell don't \r\nthese things stay dead!?",
+      "translation": "<TKST><FROM PARKER><VOIC 1122c0 VE>Merda! Por que diabos essas\r\ncoisas não ficam mortas!?"
+    },
+    {
+      "index": 83,
+      "label": "12_090_0_01",
+      "original": "<TKED><FROM OBRIEN><VOIC 1122d0 VE>More of 'em? Hurry up \r\nand neutralize them.",
+      "translation": "<TKED><FROM OBRIEN><VOIC 1122d0 VE>Mais deles? Depressa\r\ne neutralizem-nos."
+    },
+    {
+      "index": 84,
+      "label": "12_090_0_02",
+      "original": "<FROM JILL><VOIC 1122e0 VE>We're on it, sir.",
+      "translation": "<FROM JILL><VOIC 1122e0 VE>Estamos nisso, senhor."
+    },
+    {
+      "index": 85,
+      "label": "12_090_0_03",
+      "original": "<FROM PARKER><VOIC 1122f0 VE>Yes, sir -- making the \r\nbeaches safe for swimming.",
+      "translation": "<FROM PARKER><VOIC 1122f0 VE>Sim, senhor -- deixando as\r\npraias seguras para banho."
+    },
+    {
+      "index": 86,
+      "label": "12_094_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 112300 VE>Finally, some peace and quiet.",
+      "translation": "<TKST><FROM PARKER><VOIC 112300 VE>Finalmente, um pouco de paz e sossego."
+    },
+    {
+      "index": 87,
+      "label": "12_094_0_01",
+      "original": "<FROM OBRIEN><VOIC 112310 VE>All in a day's work for you two, eh?",
+      "translation": "<FROM OBRIEN><VOIC 112310 VE>Tudo num dia de trabalho, hein?"
+    },
+    {
+      "index": 88,
+      "label": "12_094_0_02",
+      "original": "<TKED><FROM OBRIEN><VOIC 112311 VE>Alright, enough chit-chat. \r\nGet that sample data to me.",
+      "translation": "<TKED><FROM OBRIEN><VOIC 112311 VE>Certo, chega de papo.\r\nTragam os dados das amostras."
+    },
+    {
+      "index": 89,
+      "label": "12_094_1_00",
+      "original": "<FROM OBRIEN><VOIC 112320 VE>Is everything OK? \r\nBring the samples to me.",
+      "translation": "<FROM OBRIEN><VOIC 112320 VE>Está tudo bem?\r\nTragam as amostras para mim."
+    },
+    {
+      "index": 90,
+      "label": "12_097_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 91,
+      "label": "12_097_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 92,
+      "label": "12_097_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 93,
+      "label": "12_097_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "12_097_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 95,
+      "label": "12_097_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 96,
+      "label": "12_097_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 97,
+      "label": "12_097_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 98,
+      "label": "12_097_0_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 99,
+      "label": "12_097_0_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 100,
+      "label": "12_097_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 101,
+      "label": "12_097_0_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 102,
+      "label": "12_097_0_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 103,
+      "label": "12_097_0_0d",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "12_097_0_0e",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 105,
+      "label": "12_097_0_0f",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 106,
+      "label": "12_099_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 107,
+      "label": "12_099_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 108,
+      "label": "12_099_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 109,
+      "label": "12_099_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 110,
+      "label": "12_099_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 111,
+      "label": "12_099_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 112,
+      "label": "12_099_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 113,
+      "label": "12_099_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 114,
+      "label": "12_101_0_00",
+      "original": "It won't open.\r\nI think something's jamming it.",
+      "translation": "Não abre.\r\nAcho que tem algo travando."
+    },
+    {
+      "index": 115,
+      "label": "12_101_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 116,
+      "label": "12_100_0_00",
+      "original": "It's a signboard for Terragrigia...",
+      "translation": "É uma placa de Terragrigia..."
+    },
+    {
+      "index": 117,
+      "label": "12_100_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 118,
+      "label": "12_078_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 119,
+      "label": "12_078_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 120,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 121,
+      "label": "dummy_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 122,
+      "label": "12_088_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 123,
+      "label": "12_088_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 124,
+      "label": "12_088_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 125,
+      "label": "12_088_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 126,
+      "label": "12_088_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 127,
+      "label": "12_088_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 128,
+      "label": "12_11a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 129,
+      "label": "12_11b_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 130,
+      "label": "12_102_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 131,
+      "label": "12_106_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 132,
+      "label": "dummy_03",
+      "original": "<TKST><FROM PARKER><VOIC 112370 VE>Damn FBC's been trying to \r\ncover up these monsters!",
+      "translation": "<TKST><FROM PARKER><VOIC 112370 VE>A maldita FBC tem tentado\r\nencobrir esses monstros!"
+    },
+    {
+      "index": 133,
+      "label": "dummy_04",
+      "original": "<TKED><FROM PARKER><VOIC 112380 VE>First the reports of Veltro's \r\nreturn, and now these things.",
+      "translation": "<TKED><FROM PARKER><VOIC 112380 VE>Primeiro os relatos do retorno da\r\nVeltro, e agora essas coisas."
+    },
+    {
+      "index": 134,
+      "label": "dummy_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 135,
+      "label": "dummy_06",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

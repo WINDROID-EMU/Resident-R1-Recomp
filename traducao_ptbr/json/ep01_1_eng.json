@@ -1,0 +1,791 @@
+{
+  "file": "ep01_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "11_018_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "11_018_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 2,
+      "label": "11_018_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "11_018_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "11_018_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "11_018_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "11_018_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "11_018_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "11_020_0_00",
+      "original": "<FROM PARKER><TO JILL><VOIC 111310 VE>Jill, you OK?",
+      "translation": "<FROM PARKER><TO JILL><VOIC 111310 VE>Jill, você está bem?"
+    },
+    {
+      "index": 9,
+      "label": "11_020_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "11_020_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "11_020_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "11_020_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "11_020_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "11_020_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "11_020_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "11_028_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 111030 VE>What a stench.",
+      "translation": "<TKST><FROM PARKER><VOIC 111030 VE>Que fedor."
+    },
+    {
+      "index": 17,
+      "label": "11_028_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "11_028_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "11_028_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "11_028_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "11_028_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "11_028_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "11_028_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "11_040_0_00",
+      "original": "<TKST><FROM JILL><VOIC 111070 VE>Hey!",
+      "translation": "<TKST><FROM JILL><VOIC 111070 VE>Ei!"
+    },
+    {
+      "index": 25,
+      "label": "11_040_0_01",
+      "original": "<FROM PARKER><VOIC 111080 VE>What? What happened?",
+      "translation": "<FROM PARKER><VOIC 111080 VE>O quê? O que aconteceu?"
+    },
+    {
+      "index": 26,
+      "label": "11_040_0_02",
+      "original": "<TKED><FROM JILL><VOIC 111090 VE>I don't think we're alone.",
+      "translation": "<TKED><FROM JILL><VOIC 111090 VE>Acho que não estamos sozinhos."
+    },
+    {
+      "index": 27,
+      "label": "11_040_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "11_040_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "11_040_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "11_040_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "11_040_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "dummy_01_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 33,
+      "label": "dummy_01_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 34,
+      "label": "dummy_01_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 35,
+      "label": "11_058_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 36,
+      "label": "11_058_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 37,
+      "label": "11_058_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "11_058_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "11_058_1_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "11_059_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "11_059_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "11_059_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "11_059_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 44,
+      "label": "11_059_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "dummy_01",
+      "original": "<FROM JILL><VOIC 111340 VE>Ugh, the face is smashed in completely.",
+      "translation": "<FROM JILL><VOIC 111340 VE>Argh, o rosto está todo esmagado."
+    },
+    {
+      "index": 46,
+      "label": "11_080_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 47,
+      "label": "11_080_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "11_080_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "11_080_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "11_080_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "11_080_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "11_080_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "11_080_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "11_081_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "11_081_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "11_081_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 57,
+      "label": "11_081_1_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 58,
+      "label": "11_081_1_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 59,
+      "label": "11_081_1_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 60,
+      "label": "11_081_1_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 61,
+      "label": "11_081_1_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 62,
+      "label": "11_100_0_00",
+      "original": "<FROM JILL><VOIC 111230 VE>I might be able to shoot it off.",
+      "translation": "<FROM JILL><VOIC 111230 VE>Talvez eu consiga atirar e quebrar."
+    },
+    {
+      "index": 63,
+      "label": "11_100_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "11_101_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 65,
+      "label": "11_101_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 66,
+      "label": "11_102_0_00",
+      "original": "<FROM JILL><VOIC 111330 VE>It smells like rotting flesh.",
+      "translation": "<FROM JILL><VOIC 111330 VE>Tem cheiro de carne podre."
+    },
+    {
+      "index": 67,
+      "label": "11_102_0_01",
+      "original": "<FROM PARKER><VOIC 111050 VE>The crew's dead... \r\nWhat did this to them?",
+      "translation": "<FROM PARKER><VOIC 111050 VE>A tripulação está morta...\r\nO que fez isso com eles?"
+    },
+    {
+      "index": 68,
+      "label": "dummy_02_00",
+      "original": "<FROM JILL><VOIC 111370 VE>It shorted out.",
+      "translation": "<FROM JILL><VOIC 111370 VE>Deu curto-circuito."
+    },
+    {
+      "index": 69,
+      "label": "11_103_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 70,
+      "label": "11_104_0_00",
+      "original": "<FROM JILL><VOIC 1112f0 VE>That doesn't look like just water...",
+      "translation": "<FROM JILL><VOIC 1112f0 VE>Isso não parece ser apenas água..."
+    },
+    {
+      "index": 71,
+      "label": "11_104_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 72,
+      "label": "11_105_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 73,
+      "label": "11_105_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 74,
+      "label": "11_106_0_00",
+      "original": "<FROM JILL><VOIC 111150 VE>It's not working.",
+      "translation": "<FROM JILL><VOIC 111150 VE>Não está funcionando."
+    },
+    {
+      "index": 75,
+      "label": "11_106_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 76,
+      "label": "11_107_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 77,
+      "label": "11_107_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 78,
+      "label": "11_108_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "11_108_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 80,
+      "label": "11_109_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 81,
+      "label": "11_109_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "11_10a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 83,
+      "label": "11_10a_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 84,
+      "label": "dummy_00",
+      "original": "<FROM PARKER><VOIC 111350 VE>Jill, take a look at this.",
+      "translation": "<FROM PARKER><VOIC 111350 VE>Jill, dê uma olhada nisso."
+    },
+    {
+      "index": 85,
+      "label": "11_10b_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 86,
+      "label": "11_10c_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 87,
+      "label": "11_10c_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 88,
+      "label": "11_10d_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 89,
+      "label": "11_10d_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 90,
+      "label": "11_10e_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 91,
+      "label": "11_10e_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 92,
+      "label": "11_10f_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 93,
+      "label": "11_10f_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "11_110_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 95,
+      "label": "11_110_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 96,
+      "label": "11_111_0_00",
+      "original": "<FROM JILL><VOIC 111190 VE>No power... \r\nWhich means no elevator for us.",
+      "translation": "<FROM JILL><VOIC 111190 VE>Sem energia...\r\nO que significa nada de elevador."
+    },
+    {
+      "index": 97,
+      "label": "11_111_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 98,
+      "label": "11_107_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 99,
+      "label": "11_107_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 100,
+      "label": "11_113_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 101,
+      "label": "11_113_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 102,
+      "label": "11_114_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 103,
+      "label": "11_114_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "11_06c_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 105,
+      "label": "11_06c_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 106,
+      "label": "11_06c_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 107,
+      "label": "11_06c_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 108,
+      "label": "11_118_0_00",
+      "original": "<FROM JILL><VOIC 1111b0 VE>I' don't like the sound of that...",
+      "translation": "<FROM JILL><VOIC 1111b0 VE>Não gosto nem um pouco desse som..."
+    },
+    {
+      "index": 109,
+      "label": "11_118_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 110,
+      "label": "11_116_0_00",
+      "original": "<FROM JILL><VOIC 1111d0 VE>The power still works here.",
+      "translation": "<FROM JILL><VOIC 1111d0 VE>A energia ainda funciona aqui."
+    },
+    {
+      "index": 111,
+      "label": "11_116_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 112,
+      "label": "11_117_0_00",
+      "original": "<FROM JILL><VOIC 1111f0 VE>I can't make out this picture.",
+      "translation": "<FROM JILL><VOIC 1111f0 VE>Não consigo distinguir esta imagem."
+    },
+    {
+      "index": 113,
+      "label": "11_117_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 114,
+      "label": "11_115_0_00",
+      "original": "<FROM JILL><VOIC 111210 VE>The ship's register. \r\nIt was named for some ancient queen.",
+      "translation": "<FROM JILL><VOIC 111210 VE>O registro do navio.\r\nRecebeu o nome de uma antiga rainha."
+    },
+    {
+      "index": 115,
+      "label": "11_115_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 116,
+      "label": "11_16c_0_00",
+      "original": "<FROM PARKER><VOIC 111100 VE>No signs of life, but I feel \r\nlike something's here.",
+      "translation": "<FROM PARKER><VOIC 111100 VE>Sem sinais de vida, mas sinto\r\nque há algo aqui."
+    },
+    {
+      "index": 117,
+      "label": "11_16c_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 118,
+      "label": "11_16c_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 119,
+      "label": "11_028_1_00",
+      "original": "<TKED><FROM JILL><TO PARKER><VOIC 111040 VE>It's been abandoned for awhile.",
+      "translation": "<TKED><FROM JILL><TO PARKER><VOIC 111040 VE>Está abandonado há um bom tempo."
+    },
+    {
+      "index": 120,
+      "label": "11_040_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 121,
+      "label": "11_040_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 122,
+      "label": "11_040_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 123,
+      "label": "11_081_0_00",
+      "original": "<TKST><FROM JILL><TO PARKER><VOIC 111131 VE>Parker, give me hand here.",
+      "translation": "<TKST><FROM JILL><TO PARKER><VOIC 111131 VE>Parker, me dá uma mão aqui."
+    },
+    {
+      "index": 124,
+      "label": "11_081_0_01",
+      "original": "<TKED><FROM PARKER><TO JILL><VOIC 111360 VE>Sure, no problem.",
+      "translation": "<TKED><FROM PARKER><TO JILL><VOIC 111360 VE>Claro, sem problema."
+    },
+    {
+      "index": 125,
+      "label": "11_107_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 126,
+      "label": "11_107_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 127,
+      "label": "11_11a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 128,
+      "label": "11_11b_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 129,
+      "label": "11_105_0_01",
+      "original": "<FROM JILL><VOIC 111320 VE>There's blood coming from the ducts!",
+      "translation": "<FROM JILL><VOIC 111320 VE>Está saindo sangue pelos dutos!"
+    },
+    {
+      "index": 130,
+      "label": "11_11c_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

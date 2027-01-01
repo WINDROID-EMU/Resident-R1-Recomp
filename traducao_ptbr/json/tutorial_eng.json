@@ -1,0 +1,389 @@
+{
+  "file": "tutorial_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "tuto_run_a",
+      "original": "<ICON PAD_AUP> Run ",
+      "translation": "<ICON PAD_AUP> Correr "
+    },
+    {
+      "index": 1,
+      "label": "tuto_run_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 2,
+      "label": "tuto_run_c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "tuto_fire_a",
+      "original": "<ICON PAD_R> <ICON PLUS> <ICON PAD_Y> Fire",
+      "translation": "<ICON PAD_R> <ICON PLUS> <ICON PAD_Y> Atirar"
+    },
+    {
+      "index": 4,
+      "label": "tuto_fire_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "tuto_fire_c",
+      "original": "<ICON PAD_L> <ICON PLUS> <ICON PAD_R> Fire",
+      "translation": "<ICON PAD_L> <ICON PLUS> <ICON PAD_R> Atirar"
+    },
+    {
+      "index": 6,
+      "label": "tuto_swap_a",
+      "original": "<ICON PAD_CRIGHT> Swap weapon",
+      "translation": "<ICON PAD_CRIGHT> Trocar arma"
+    },
+    {
+      "index": 7,
+      "label": "tuto_swap_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "tuto_swap_c",
+      "original": "[Touch] Swap weapon",
+      "translation": "[Toque] Trocar arma"
+    },
+    {
+      "index": 9,
+      "label": "tuto_herb_a",
+      "original": "<ICON PAD_A> Use herb",
+      "translation": "<ICON PAD_A> Usar erva"
+    },
+    {
+      "index": 10,
+      "label": "tuto_herb_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "tuto_herb_c",
+      "original": "<ICON PAD_CRIGHT> Use herb",
+      "translation": "<ICON PAD_CRIGHT> Usar erva"
+    },
+    {
+      "index": 12,
+      "label": "tuto_knife_a",
+      "original": "<ICON PAD_X> Use knife",
+      "translation": "<ICON PAD_X> Usar faca"
+    },
+    {
+      "index": 13,
+      "label": "tuto_knife_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "tuto_knife_c",
+      "original": "<ICON PAD_CDOWN> Use knife",
+      "translation": "<ICON PAD_CDOWN> Usar faca"
+    },
+    {
+      "index": 15,
+      "label": "tuto_genesis_a",
+      "original": "<ICON PAD_CUP> Equip Genesis",
+      "translation": "<ICON PAD_CUP> Equipar Genesis"
+    },
+    {
+      "index": 16,
+      "label": "tuto_genesis_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "tuto_genesis_c",
+      "original": "[Touch] Equip Genesis",
+      "translation": "[Toque] Equipar Genesis"
+    },
+    {
+      "index": 18,
+      "label": "tuto_scan_a",
+      "original": "Hold <ICON PAD_R> <ICON PLUS> <ICON PAD_Y> Scan",
+      "translation": "Segure <ICON PAD_R> <ICON PLUS> <ICON PAD_Y> Escanear"
+    },
+    {
+      "index": 19,
+      "label": "tuto_scan_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "tuto_scan_c",
+      "original": "<ICON PAD_L> <ICON PLUS> <ICON PAD_R> Scan",
+      "translation": "<ICON PAD_L> <ICON PLUS> <ICON PAD_R> Escanear"
+    },
+    {
+      "index": 21,
+      "label": "tuto_dodge_a",
+      "original": "<ICON PAD_AUP> Dodge",
+      "translation": "<ICON PAD_AUP> Esquivar"
+    },
+    {
+      "index": 22,
+      "label": "tuto_dodge_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "tuto_dodge_c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "tuto_dive_a",
+      "original": "<ICON PAD_Y> Dive",
+      "translation": "<ICON PAD_Y> Mergulhar"
+    },
+    {
+      "index": 25,
+      "label": "tuto_dive_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "tuto_dive_c",
+      "original": "<ICON PAD_R> Dive",
+      "translation": "<ICON PAD_R> Mergulhar"
+    },
+    {
+      "index": 27,
+      "label": "tuto_swim_a",
+      "original": "<ICON PAD_B> Swim",
+      "translation": "<ICON PAD_B> Nadar"
+    },
+    {
+      "index": 28,
+      "label": "tuto_swim_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "tuto_swim_c",
+      "original": "<ICON PAD_AUP> Swim",
+      "translation": "<ICON PAD_AUP> Nadar"
+    },
+    {
+      "index": 30,
+      "label": "tuto_swim_quick_a",
+      "original": "Tap <ICON PAD_B> Swim faster",
+      "translation": "Toque <ICON PAD_B> Nadar mais rápido"
+    },
+    {
+      "index": 31,
+      "label": "tuto_swim_quick_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "tuto_swim_quick_c",
+      "original": "<ICON PAD_AUP> Swim",
+      "translation": "<ICON PAD_AUP> Nadar"
+    },
+    {
+      "index": 33,
+      "label": "tuto_pulse_a",
+      "original": "<ICON PAD_X> Pulse Grenade",
+      "translation": "<ICON PAD_X> Granada de Pulso"
+    },
+    {
+      "index": 34,
+      "label": "tuto_pulse_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 35,
+      "label": "tuto_pulse_c",
+      "original": "<ICON PAD_CDOWN> Pulse Grenade",
+      "translation": "<ICON PAD_CDOWN> Granada de Pulso"
+    },
+    {
+      "index": 36,
+      "label": "tuto_fire_turret_a",
+      "original": "<ICON PAD_Y> Fire",
+      "translation": "<ICON PAD_Y> Atirar"
+    },
+    {
+      "index": 37,
+      "label": "tuto_fire_turret_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "tuto_fire_turret_c",
+      "original": "<ICON PAD_R> Fire",
+      "translation": "<ICON PAD_R> Atirar"
+    },
+    {
+      "index": 39,
+      "label": "tuto_grenade_turret_a",
+      "original": "<ICON PAD_X> Launch grenade",
+      "translation": "<ICON PAD_X> Lançar granada"
+    },
+    {
+      "index": 40,
+      "label": "tuto_grenade_turret_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "tuto_grenade_turret_c",
+      "original": "<ICON PAD_L> Launch grenade",
+      "translation": "<ICON PAD_L> Lançar granada"
+    },
+    {
+      "index": 42,
+      "label": "tuto_cooldown_a",
+      "original": "<ICON PAD_B> Cool down",
+      "translation": "<ICON PAD_B> Resfriar"
+    },
+    {
+      "index": 43,
+      "label": "tuto_cooldown_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 44,
+      "label": "tuto_cooldown_c",
+      "original": "<ICON PAD_CUP> Cool down",
+      "translation": "<ICON PAD_CUP> Resfriar"
+    },
+    {
+      "index": 45,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 46,
+      "label": "tuto_fire_d",
+      "original": "<ICON PAD_ZL> <ICON PLUS> <ICON PAD_ZR> Fire",
+      "translation": "<ICON PAD_ZL> <ICON PLUS> <ICON PAD_ZR> Atirar"
+    },
+    {
+      "index": 47,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "tuto_knife_d",
+      "original": "<ICON PAD_R> Use knife",
+      "translation": "<ICON PAD_R> Usar faca"
+    },
+    {
+      "index": 50,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "tuto_scan_d",
+      "original": "<ICON PAD_ZL> <ICON PLUS> <ICON PAD_ZR> Scan",
+      "translation": "<ICON PAD_ZL> <ICON PLUS> <ICON PAD_ZR> Escanear"
+    },
+    {
+      "index": 52,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "tuto_dive_d",
+      "original": "<ICON PAD_ZR> Dive",
+      "translation": "<ICON PAD_ZR> Mergulhar"
+    },
+    {
+      "index": 54,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "tuto_pulse_d",
+      "original": "<ICON PAD_R> Pulse grenade",
+      "translation": "<ICON PAD_R> Granada de pulso"
+    },
+    {
+      "index": 57,
+      "label": "tuto_fire_turret_d",
+      "original": "<ICON PAD_ZR> Fire",
+      "translation": "<ICON PAD_ZR> Atirar"
+    },
+    {
+      "index": 58,
+      "label": "tuto_grenade_turret_d",
+      "original": "<ICON PAD_R> Launch grenade",
+      "translation": "<ICON PAD_R> Lançar granada"
+    },
+    {
+      "index": 59,
+      "label": "tuto_cooldown_d",
+      "original": "<ICON PAD_ZL> Cool down",
+      "translation": "<ICON PAD_ZL> Resfriar"
+    },
+    {
+      "index": 60,
+      "label": "tuto_genesis_tgs_a",
+      "original": "<ICON PAD_CUP> Equip <COL 00FF00FF>scanner</COL>",
+      "translation": "<ICON PAD_CUP> Equipar <COL 00FF00FF>scanner</COL>"
+    },
+    {
+      "index": 61,
+      "label": "tuto_genesis_tgs_b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 62,
+      "label": "tuto_genesis_tgs_c",
+      "original": "[Touch] Equip <COL 00FF00FF>scanner</COL>",
+      "translation": "[Toque] Equipar <COL 00FF00FF>scanner</COL>"
+    },
+    {
+      "index": 63,
+      "label": "tuto_genesis_tgs_d",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

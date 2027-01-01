@@ -1,0 +1,35 @@
+{
+  "file": "FIX_ep16_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "2_00",
+      "original": "Ooph!",
+      "translation": "Uf!"
+    },
+    {
+      "index": 2,
+      "label": "2_01",
+      "original": "Hrgk!",
+      "translation": "Hrgk!"
+    },
+    {
+      "index": 3,
+      "label": "2_02",
+      "original": "Parker!",
+      "translation": "Parker!"
+    },
+    {
+      "index": 4,
+      "label": "2_03",
+      "original": "Yeah. Time to clear out.",
+      "translation": "É. Hora de cair fora."
+    }
+  ]
+}

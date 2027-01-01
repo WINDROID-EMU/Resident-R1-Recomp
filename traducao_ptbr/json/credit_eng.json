@@ -1,0 +1,3533 @@
+{
+  "file": "credit_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "credit DUMMY",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "credit_job_00",
+      "original": "Producers",
+      "translation": ""
+    },
+    {
+      "index": 2,
+      "label": "credit_job_01",
+      "original": "Art Directors",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "credit_job_02",
+      "original": "Project Managers",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "credit_job_03",
+      "original": "Planners",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "credit_job_04",
+      "original": "Character Designers",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "credit_job_05",
+      "original": "Model Designers",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "credit_job_06",
+      "original": "Background Designers",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "credit_job_07",
+      "original": "Motion Designers",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "credit_job_08",
+      "original": "Event Demo / Promotion Video",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "credit_job_09",
+      "original": "Effect Designers",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "credit_job_10",
+      "original": "UI Designers",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "credit_job_11",
+      "original": "Software Support",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "credit_job_12",
+      "original": "Audio Director",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "credit_job_13",
+      "original": "Composer",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "credit_job_14",
+      "original": "Sound Designer",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "credit_job_15",
+      "original": "Sound Manager",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "credit_job_16",
+      "original": "Mixing Studio",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "credit_job_17",
+      "original": "Mixing Engineers",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "credit_job_18",
+      "original": "Mixing Studio Manager",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "credit_job_19",
+      "original": "Audio Technical Artist",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "credit_job_20",
+      "original": "Software Manual",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "credit_job_21",
+      "original": "Localization Staff",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "credit_job_22",
+      "original": "English Lead and Translator/Editor",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "credit_job_23",
+      "original": "English Translator/Editor",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "credit_job_24",
+      "original": "English Editor",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "credit_job_25",
+      "original": "French Editors",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "credit_job_26",
+      "original": "Italian Editors",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "credit_job_27",
+      "original": "German Editors",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "credit_job_28",
+      "original": "Spanish Editors",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "credit_job_29",
+      "original": "Localization Coordinator",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "credit_job_30",
+      "original": "Localization Director",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "credit_job_31",
+      "original": "TOSE Production manager",
+      "translation": ""
+    },
+    {
+      "index": 33,
+      "label": "credit_job_32",
+      "original": "Planning Director",
+      "translation": ""
+    },
+    {
+      "index": 34,
+      "label": "credit_job_33",
+      "original": "Planners",
+      "translation": ""
+    },
+    {
+      "index": 35,
+      "label": "credit_job_34",
+      "original": "Program Director",
+      "translation": ""
+    },
+    {
+      "index": 36,
+      "label": "credit_job_35",
+      "original": "Programmer",
+      "translation": ""
+    },
+    {
+      "index": 37,
+      "label": "credit_job_36",
+      "original": "Program Support",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "credit_job_37",
+      "original": "Design Director",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "credit_job_38",
+      "original": "Model Designers",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "credit_job_38_b",
+      "original": "Background Designers",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "credit_job_38_c",
+      "original": "Motion Designers",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "credit_job_38_d",
+      "original": "Event Demo",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "credit_job_38_f",
+      "original": "Effect Designers",
+      "translation": ""
+    },
+    {
+      "index": 44,
+      "label": "credit_job_38_e",
+      "original": "UI Designer",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "credit_job_39",
+      "original": "Design Support",
+      "translation": ""
+    },
+    {
+      "index": 46,
+      "label": "credit_job_40",
+      "original": "Sound",
+      "translation": ""
+    },
+    {
+      "index": 47,
+      "label": "credit_job_41",
+      "original": "3D Modeling Collaborators",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "credit_job_42",
+      "original": "Model Designers",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "credit_job_43",
+      "original": "Cinematics Director",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "credit_job_44",
+      "original": "Cinematic Production",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "credit_job_45",
+      "original": "Producer",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "credit_job_46",
+      "original": "Line Producer",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "credit_job_47",
+      "original": "CG Cinematic",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "credit_job_48",
+      "original": "CG Director",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "credit_job_49",
+      "original": "Digital Artist",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "credit_job_50",
+      "original": "Facial Capture Actor",
+      "translation": ""
+    },
+    {
+      "index": 57,
+      "label": "credit_job_51",
+      "original": "Facial Capture Camera Operators",
+      "translation": ""
+    },
+    {
+      "index": 58,
+      "label": "credit_job_52",
+      "original": "Framework Cinematic",
+      "translation": ""
+    },
+    {
+      "index": 59,
+      "label": "credit_job_53",
+      "original": "CG Director",
+      "translation": ""
+    },
+    {
+      "index": 60,
+      "label": "credit_job_54",
+      "original": "Digital Artists",
+      "translation": ""
+    },
+    {
+      "index": 61,
+      "label": "credit_job_55",
+      "original": "Animators",
+      "translation": ""
+    },
+    {
+      "index": 62,
+      "label": "credit_job_56",
+      "original": "Effects Designers",
+      "translation": ""
+    },
+    {
+      "index": 63,
+      "label": "credit_job_57",
+      "original": "Character Rigging Artist",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "credit_job_58",
+      "original": "Digital Artists",
+      "translation": ""
+    },
+    {
+      "index": 65,
+      "label": "credit_job_59",
+      "original": "Motion Capture Actors",
+      "translation": ""
+    },
+    {
+      "index": 66,
+      "label": "credit_job_60",
+      "original": "Previously Movie",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "credit_job_61",
+      "original": "Editing",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "credit_job_62",
+      "original": "TGS Trailer",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "credit_job_63",
+      "original": "Director",
+      "translation": ""
+    },
+    {
+      "index": 70,
+      "label": "credit_job_64",
+      "original": "Digital Artists",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "credit_job_65",
+      "original": "Effects Designer",
+      "translation": ""
+    },
+    {
+      "index": 72,
+      "label": "credit_job_66",
+      "original": "VFX Adviser",
+      "translation": ""
+    },
+    {
+      "index": 73,
+      "label": "credit_job_67",
+      "original": "Lead Animator",
+      "translation": ""
+    },
+    {
+      "index": 74,
+      "label": "credit_job_68",
+      "original": "Animators",
+      "translation": ""
+    },
+    {
+      "index": 75,
+      "label": "credit_job_69",
+      "original": "Publicity CG art",
+      "translation": ""
+    },
+    {
+      "index": 76,
+      "label": "credit_job_70",
+      "original": "CG Director",
+      "translation": ""
+    },
+    {
+      "index": 77,
+      "label": "credit_job_71",
+      "original": "Digital Painters",
+      "translation": ""
+    },
+    {
+      "index": 78,
+      "label": "credit_job_72",
+      "original": "System Engineers",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "credit_job_73",
+      "original": "Special Thanks ",
+      "translation": ""
+    },
+    {
+      "index": 80,
+      "label": "credit_job_74",
+      "original": "Motion Capture Actors Coordination &",
+      "translation": ""
+    },
+    {
+      "index": 81,
+      "label": "credit_job_74_b",
+      "original": "Action Coordination",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "credit_job_75",
+      "original": "Motion Capture Actors ",
+      "translation": ""
+    },
+    {
+      "index": 83,
+      "label": "credit_job_76",
+      "original": "Sound Collaboration",
+      "translation": ""
+    },
+    {
+      "index": 84,
+      "label": "credit_job_77",
+      "original": "Composer",
+      "translation": ""
+    },
+    {
+      "index": 85,
+      "label": "credit_job_78",
+      "original": "Orchestra Performance",
+      "translation": ""
+    },
+    {
+      "index": 86,
+      "label": "credit_job_79",
+      "original": "Orchestrator",
+      "translation": ""
+    },
+    {
+      "index": 87,
+      "label": "credit_job_80",
+      "original": "Conductor",
+      "translation": ""
+    },
+    {
+      "index": 88,
+      "label": "credit_job_81",
+      "original": "Strings",
+      "translation": ""
+    },
+    {
+      "index": 89,
+      "label": "credit_job_82",
+      "original": "Flute・Pan Flute・Low Whistle",
+      "translation": ""
+    },
+    {
+      "index": 90,
+      "label": "credit_job_83",
+      "original": "Oboe",
+      "translation": ""
+    },
+    {
+      "index": 91,
+      "label": "credit_job_84",
+      "original": "Clarinet",
+      "translation": ""
+    },
+    {
+      "index": 92,
+      "label": "credit_job_85",
+      "original": "Fagotto",
+      "translation": ""
+    },
+    {
+      "index": 93,
+      "label": "credit_job_86",
+      "original": "Horn",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "credit_job_87",
+      "original": "Brass",
+      "translation": ""
+    },
+    {
+      "index": 95,
+      "label": "credit_job_88",
+      "original": "Timpani",
+      "translation": ""
+    },
+    {
+      "index": 96,
+      "label": "credit_job_89",
+      "original": "Percussions",
+      "translation": ""
+    },
+    {
+      "index": 97,
+      "label": "credit_job_90",
+      "original": "Piano",
+      "translation": ""
+    },
+    {
+      "index": 98,
+      "label": "credit_job_91",
+      "original": "Harp",
+      "translation": ""
+    },
+    {
+      "index": 99,
+      "label": "credit_job_92",
+      "original": "Guitar",
+      "translation": ""
+    },
+    {
+      "index": 100,
+      "label": "credit_job_93",
+      "original": "Electric Guitar",
+      "translation": ""
+    },
+    {
+      "index": 101,
+      "label": "credit_job_94",
+      "original": "Drums",
+      "translation": ""
+    },
+    {
+      "index": 102,
+      "label": "credit_job_95",
+      "original": "Vocal",
+      "translation": ""
+    },
+    {
+      "index": 103,
+      "label": "credit_job_96",
+      "original": "Soprano Solo",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "credit_job_97",
+      "original": "Chorus",
+      "translation": ""
+    },
+    {
+      "index": 105,
+      "label": "credit_job_98",
+      "original": "Lyrics",
+      "translation": ""
+    },
+    {
+      "index": 106,
+      "label": "credit_job_99",
+      "original": "Recording & Mixing Studio",
+      "translation": ""
+    },
+    {
+      "index": 107,
+      "label": "credit_job_100",
+      "original": "Recording & Mixing Engineers",
+      "translation": ""
+    },
+    {
+      "index": 108,
+      "label": "credit_job_101",
+      "original": "Recording Coordinator",
+      "translation": ""
+    },
+    {
+      "index": 109,
+      "label": "credit_job_102",
+      "original": "Japanese ADR Coordinator",
+      "translation": ""
+    },
+    {
+      "index": 110,
+      "label": "credit_job_103",
+      "original": "Recording Engineers",
+      "translation": ""
+    },
+    {
+      "index": 111,
+      "label": "credit_job_104",
+      "original": "Recording Coordinator",
+      "translation": ""
+    },
+    {
+      "index": 112,
+      "label": "credit_job_105",
+      "original": "Voice Director",
+      "translation": ""
+    },
+    {
+      "index": 113,
+      "label": "credit_job_106",
+      "original": "Voice Actors",
+      "translation": ""
+    },
+    {
+      "index": 114,
+      "label": "credit_job_107",
+      "original": "English ADR Coordination",
+      "translation": ""
+    },
+    {
+      "index": 115,
+      "label": "credit_job_108",
+      "original": "Producer",
+      "translation": ""
+    },
+    {
+      "index": 116,
+      "label": "credit_job_109",
+      "original": "ADR Producers",
+      "translation": ""
+    },
+    {
+      "index": 117,
+      "label": "credit_job_110",
+      "original": "Recording Studio",
+      "translation": ""
+    },
+    {
+      "index": 118,
+      "label": "credit_job_111",
+      "original": "Recording Engineers",
+      "translation": ""
+    },
+    {
+      "index": 119,
+      "label": "credit_job_112",
+      "original": "Voice Director",
+      "translation": ""
+    },
+    {
+      "index": 120,
+      "label": "credit_job_113",
+      "original": "Europe ADR Coordination",
+      "translation": ""
+    },
+    {
+      "index": 121,
+      "label": "credit_job_114",
+      "original": "Publicity",
+      "translation": ""
+    },
+    {
+      "index": 122,
+      "label": "credit_job_115",
+      "original": "Promotion Team",
+      "translation": ""
+    },
+    {
+      "index": 123,
+      "label": "credit_job_116",
+      "original": "Online Strategy Team",
+      "translation": ""
+    },
+    {
+      "index": 124,
+      "label": "credit_job_117",
+      "original": "Web Content Support Team",
+      "translation": ""
+    },
+    {
+      "index": 125,
+      "label": "credit_job_118",
+      "original": "Retail Promotion Team",
+      "translation": ""
+    },
+    {
+      "index": 126,
+      "label": "credit_job_119",
+      "original": "R&D Promotion",
+      "translation": ""
+    },
+    {
+      "index": 127,
+      "label": "credit_job_120",
+      "original": "CE Europe Ltd.",
+      "translation": ""
+    },
+    {
+      "index": 128,
+      "label": "credit_job_121",
+      "original": "Senior Vice President of Marketing,",
+      "translation": ""
+    },
+    {
+      "index": 129,
+      "label": "credit_job_121_b",
+      "original": "NA & Europe",
+      "translation": ""
+    },
+    {
+      "index": 130,
+      "label": "credit_job_122",
+      "original": "Strategic Marketing Director,",
+      "translation": ""
+    },
+    {
+      "index": 131,
+      "label": "credit_job_122_b",
+      "original": "Marketing Strategy",
+      "translation": ""
+    },
+    {
+      "index": 132,
+      "label": "credit_job_123",
+      "original": "Director, Public Relations Strategy,",
+      "translation": ""
+    },
+    {
+      "index": 133,
+      "label": "credit_job_123_b",
+      "original": "NA & Europe",
+      "translation": ""
+    },
+    {
+      "index": 134,
+      "label": "credit_job_124",
+      "original": "Senior Manager,",
+      "translation": ""
+    },
+    {
+      "index": 135,
+      "label": "credit_job_124_b",
+      "original": "Global Marketing Relations ",
+      "translation": ""
+    },
+    {
+      "index": 136,
+      "label": "credit_job_125",
+      "original": "Head of Marketing UK & Europe",
+      "translation": ""
+    },
+    {
+      "index": 137,
+      "label": "credit_job_126",
+      "original": "Manager, Marketing Strategy, Europe",
+      "translation": ""
+    },
+    {
+      "index": 138,
+      "label": "credit_job_127",
+      "original": "Product Manager, Marketing Strategy,",
+      "translation": ""
+    },
+    {
+      "index": 139,
+      "label": "credit_job_127_b",
+      "original": "Europe",
+      "translation": ""
+    },
+    {
+      "index": 140,
+      "label": "credit_job_128",
+      "original": "Associate Manager, PR Strategy,",
+      "translation": ""
+    },
+    {
+      "index": 141,
+      "label": "credit_job_128_b",
+      "original": "Europe",
+      "translation": ""
+    },
+    {
+      "index": 142,
+      "label": "credit_job_129",
+      "original": "Associate Manager,",
+      "translation": ""
+    },
+    {
+      "index": 143,
+      "label": "credit_job_129_b",
+      "original": "Global Marketing Relations ",
+      "translation": ""
+    },
+    {
+      "index": 144,
+      "label": "credit_job_130",
+      "original": "Junior Global Marketing Relations",
+      "translation": ""
+    },
+    {
+      "index": 145,
+      "label": "credit_job_130_b",
+      "original": "Assistant",
+      "translation": ""
+    },
+    {
+      "index": 146,
+      "label": "credit_job_131",
+      "original": "Capcom Entertainment Inc.",
+      "translation": ""
+    },
+    {
+      "index": 147,
+      "label": "credit_job_132",
+      "original": "Product Marketing Manager",
+      "translation": ""
+    },
+    {
+      "index": 148,
+      "label": "credit_job_133",
+      "original": "Associate Director of",
+      "translation": ""
+    },
+    {
+      "index": 149,
+      "label": "credit_job_133_b",
+      "original": "Public Relations",
+      "translation": ""
+    },
+    {
+      "index": 150,
+      "label": "credit_job_134",
+      "original": "Public Relations Manager",
+      "translation": ""
+    },
+    {
+      "index": 151,
+      "label": "credit_job_135",
+      "original": "Associate Community Manager",
+      "translation": ""
+    },
+    {
+      "index": 152,
+      "label": "credit_job_136",
+      "original": "MT FRAMEWORK Development Team",
+      "translation": ""
+    },
+    {
+      "index": 153,
+      "label": "credit_job_137",
+      "original": "Quality Assurance",
+      "translation": ""
+    },
+    {
+      "index": 154,
+      "label": "credit_job_138",
+      "original": "QA Manager",
+      "translation": ""
+    },
+    {
+      "index": 155,
+      "label": "credit_job_139",
+      "original": "Lead Tester",
+      "translation": ""
+    },
+    {
+      "index": 156,
+      "label": "credit_job_140",
+      "original": "Assistant Lead Testers",
+      "translation": ""
+    },
+    {
+      "index": 157,
+      "label": "credit_job_141",
+      "original": "Senior Tester",
+      "translation": ""
+    },
+    {
+      "index": 158,
+      "label": "credit_job_142",
+      "original": "Network Tester",
+      "translation": ""
+    },
+    {
+      "index": 159,
+      "label": "credit_job_143",
+      "original": "Testers",
+      "translation": ""
+    },
+    {
+      "index": 160,
+      "label": "credit_job_144",
+      "original": "QA Fine-tuning",
+      "translation": ""
+    },
+    {
+      "index": 161,
+      "label": "credit_job_145",
+      "original": "QA Bug Checking",
+      "translation": ""
+    },
+    {
+      "index": 162,
+      "label": "credit_job_146",
+      "original": "Special Thanks",
+      "translation": ""
+    },
+    {
+      "index": 163,
+      "label": "credit_job_147",
+      "original": "Director",
+      "translation": ""
+    },
+    {
+      "index": 164,
+      "label": "credit_job_148",
+      "original": "Event Demo",
+      "translation": ""
+    },
+    {
+      "index": 165,
+      "label": "credit_job_149",
+      "original": "UI Designer",
+      "translation": ""
+    },
+    {
+      "index": 166,
+      "label": "credit_job_150",
+      "original": "Script",
+      "translation": ""
+    },
+    {
+      "index": 167,
+      "label": "credit_job_151",
+      "original": "Chief Script Writer",
+      "translation": ""
+    },
+    {
+      "index": 168,
+      "label": "credit_job_152",
+      "original": "Script Writers",
+      "translation": ""
+    },
+    {
+      "index": 169,
+      "label": "credit_job_153",
+      "original": "English Script",
+      "translation": ""
+    },
+    {
+      "index": 170,
+      "label": "credit_job_154",
+      "original": "Story Adviser",
+      "translation": ""
+    },
+    {
+      "index": 171,
+      "label": "credit_job_155",
+      "original": "Management",
+      "translation": ""
+    },
+    {
+      "index": 172,
+      "label": "credit_name_00",
+      "original": "Masachika Kawata",
+      "translation": ""
+    },
+    {
+      "index": 173,
+      "label": "credit_name_01",
+      "original": "Tsukasa Takenaka",
+      "translation": ""
+    },
+    {
+      "index": 174,
+      "label": "credit_name_02",
+      "original": "Yoshizumi Hori",
+      "translation": ""
+    },
+    {
+      "index": 175,
+      "label": "credit_name_03",
+      "original": "Satoshi Takamatsu",
+      "translation": ""
+    },
+    {
+      "index": 176,
+      "label": "credit_name_04",
+      "original": "Toru Arikawa",
+      "translation": ""
+    },
+    {
+      "index": 177,
+      "label": "credit_name_05",
+      "original": "Masanori Murakami",
+      "translation": ""
+    },
+    {
+      "index": 178,
+      "label": "credit_name_06",
+      "original": "Yasuhiro Ampo",
+      "translation": ""
+    },
+    {
+      "index": 179,
+      "label": "credit_name_07",
+      "original": "Shungo Nishimura",
+      "translation": ""
+    },
+    {
+      "index": 180,
+      "label": "credit_name_08",
+      "original": "Hidehiro Goda",
+      "translation": ""
+    },
+    {
+      "index": 181,
+      "label": "credit_name_09",
+      "original": "Keisuke Yamakawa",
+      "translation": ""
+    },
+    {
+      "index": 182,
+      "label": "credit_name_10",
+      "original": "Seitaro Mizuno",
+      "translation": ""
+    },
+    {
+      "index": 183,
+      "label": "credit_name_11",
+      "original": "Hajime Horiuchi",
+      "translation": ""
+    },
+    {
+      "index": 184,
+      "label": "credit_name_12",
+      "original": "Tomohiro Shingu",
+      "translation": ""
+    },
+    {
+      "index": 185,
+      "label": "credit_name_13",
+      "original": "Takashi Yoshikawa",
+      "translation": ""
+    },
+    {
+      "index": 186,
+      "label": "credit_name_14",
+      "original": "Koki Kinoshita",
+      "translation": ""
+    },
+    {
+      "index": 187,
+      "label": "credit_name_15",
+      "original": "Norihide Fujii",
+      "translation": ""
+    },
+    {
+      "index": 188,
+      "label": "credit_name_16",
+      "original": "Satoshi Takamatsu",
+      "translation": ""
+    },
+    {
+      "index": 189,
+      "label": "credit_name_17",
+      "original": "Fuminori Sato",
+      "translation": ""
+    },
+    {
+      "index": 190,
+      "label": "credit_name_18",
+      "original": "Kazuhisa Inuzuka",
+      "translation": ""
+    },
+    {
+      "index": 191,
+      "label": "credit_name_19",
+      "original": "Yoshizumi Hori",
+      "translation": ""
+    },
+    {
+      "index": 192,
+      "label": "credit_name_20",
+      "original": "Shinji Mikami",
+      "translation": ""
+    },
+    {
+      "index": 193,
+      "label": "credit_name_21",
+      "original": "Takanori Arai",
+      "translation": ""
+    },
+    {
+      "index": 194,
+      "label": "credit_name_22",
+      "original": "Tomoko Takahashi",
+      "translation": ""
+    },
+    {
+      "index": 195,
+      "label": "credit_name_23",
+      "original": "Ken Yamazaki",
+      "translation": ""
+    },
+    {
+      "index": 196,
+      "label": "credit_name_24",
+      "original": "Eom Joosook",
+      "translation": ""
+    },
+    {
+      "index": 197,
+      "label": "credit_name_25",
+      "original": "Mizuki Takamura",
+      "translation": ""
+    },
+    {
+      "index": 198,
+      "label": "credit_name_26",
+      "original": "Chisako Arai",
+      "translation": ""
+    },
+    {
+      "index": 199,
+      "label": "credit_name_27",
+      "original": "Kazuhisa Inoue",
+      "translation": ""
+    },
+    {
+      "index": 200,
+      "label": "credit_name_28",
+      "original": "Junya Yamamoto",
+      "translation": ""
+    },
+    {
+      "index": 201,
+      "label": "credit_name_29",
+      "original": "Yoshiki Adachi",
+      "translation": ""
+    },
+    {
+      "index": 202,
+      "label": "credit_name_30",
+      "original": "Koji Sugimine",
+      "translation": ""
+    },
+    {
+      "index": 203,
+      "label": "credit_name_31",
+      "original": "Akiko Hashimoto",
+      "translation": ""
+    },
+    {
+      "index": 204,
+      "label": "credit_name_32",
+      "original": "Nao Miyai",
+      "translation": ""
+    },
+    {
+      "index": 205,
+      "label": "credit_name_33",
+      "original": "Go Ozawa",
+      "translation": ""
+    },
+    {
+      "index": 206,
+      "label": "credit_name_34",
+      "original": "Yuji Ohzono",
+      "translation": ""
+    },
+    {
+      "index": 207,
+      "label": "credit_name_35",
+      "original": "Yoshito Kato",
+      "translation": ""
+    },
+    {
+      "index": 208,
+      "label": "credit_name_36",
+      "original": "Kota Suzuki",
+      "translation": ""
+    },
+    {
+      "index": 209,
+      "label": "credit_name_37",
+      "original": "Sayaka Yaegashi",
+      "translation": ""
+    },
+    {
+      "index": 210,
+      "label": "credit_name_38",
+      "original": "Hiroshi Ohno",
+      "translation": ""
+    },
+    {
+      "index": 211,
+      "label": "credit_name_39",
+      "original": "bit MASTER studio",
+      "translation": ""
+    },
+    {
+      "index": 212,
+      "label": "credit_name_40",
+      "original": "Takashi Moriguchi",
+      "translation": ""
+    },
+    {
+      "index": 213,
+      "label": "credit_name_41",
+      "original": "Kazuya Takimoto",
+      "translation": ""
+    },
+    {
+      "index": 214,
+      "label": "credit_name_42",
+      "original": "Setsuo Yamamoto",
+      "translation": ""
+    },
+    {
+      "index": 215,
+      "label": "credit_name_43",
+      "original": "Hiroaki Igarashi",
+      "translation": ""
+    },
+    {
+      "index": 216,
+      "label": "credit_name_44",
+      "original": "Nanase Kikuchi",
+      "translation": ""
+    },
+    {
+      "index": 217,
+      "label": "credit_name_45",
+      "original": "Minoru Nagaoka",
+      "translation": ""
+    },
+    {
+      "index": 218,
+      "label": "credit_name_46",
+      "original": "Masako Homma",
+      "translation": ""
+    },
+    {
+      "index": 219,
+      "label": "credit_name_47",
+      "original": "Miguel E. Corti",
+      "translation": ""
+    },
+    {
+      "index": 220,
+      "label": "credit_name_48",
+      "original": "Mark Reichwein",
+      "translation": ""
+    },
+    {
+      "index": 221,
+      "label": "credit_name_49",
+      "original": "Marco Bombasi",
+      "translation": ""
+    },
+    {
+      "index": 222,
+      "label": "credit_name_50",
+      "original": "Francis Ishii",
+      "translation": ""
+    },
+    {
+      "index": 223,
+      "label": "credit_name_51",
+      "original": "Ludovic Charroux",
+      "translation": ""
+    },
+    {
+      "index": 224,
+      "label": "credit_name_52",
+      "original": "Giuliana Poletti",
+      "translation": ""
+    },
+    {
+      "index": 225,
+      "label": "credit_name_53",
+      "original": "Gianluigi Riccio Shimizu",
+      "translation": ""
+    },
+    {
+      "index": 226,
+      "label": "credit_name_54",
+      "original": "Florian Seidel",
+      "translation": ""
+    },
+    {
+      "index": 227,
+      "label": "credit_name_55",
+      "original": "Simon Weisgerber",
+      "translation": ""
+    },
+    {
+      "index": 228,
+      "label": "credit_name_56",
+      "original": "Federico Sauret Encabo",
+      "translation": ""
+    },
+    {
+      "index": 229,
+      "label": "credit_name_57",
+      "original": "Patricia Trujillo Comino",
+      "translation": ""
+    },
+    {
+      "index": 230,
+      "label": "credit_name_58",
+      "original": "Kaori Funakoshi",
+      "translation": ""
+    },
+    {
+      "index": 231,
+      "label": "credit_name_59",
+      "original": "Peter J. Fabiano",
+      "translation": ""
+    },
+    {
+      "index": 232,
+      "label": "credit_name_60",
+      "original": "Takeshi Taniguchi",
+      "translation": ""
+    },
+    {
+      "index": 233,
+      "label": "credit_name_61",
+      "original": "Takahiro Ushiroda",
+      "translation": ""
+    },
+    {
+      "index": 234,
+      "label": "credit_name_62",
+      "original": "Kazuya Watanabe",
+      "translation": ""
+    },
+    {
+      "index": 235,
+      "label": "credit_name_63",
+      "original": "Takayoshi Miyake",
+      "translation": ""
+    },
+    {
+      "index": 236,
+      "label": "credit_name_64",
+      "original": "Tomohiro Maeda",
+      "translation": ""
+    },
+    {
+      "index": 237,
+      "label": "credit_name_65",
+      "original": "Atsushi Yasu",
+      "translation": ""
+    },
+    {
+      "index": 238,
+      "label": "credit_name_66",
+      "original": "Yoshihito Takagi",
+      "translation": ""
+    },
+    {
+      "index": 239,
+      "label": "credit_name_67",
+      "original": "Makoto Ohbayashi",
+      "translation": ""
+    },
+    {
+      "index": 240,
+      "label": "credit_name_68",
+      "original": "Yoshinori Takadate",
+      "translation": ""
+    },
+    {
+      "index": 241,
+      "label": "credit_name_69",
+      "original": "Ayu Enoki",
+      "translation": ""
+    },
+    {
+      "index": 242,
+      "label": "credit_name_70",
+      "original": "Tatsuya Sako",
+      "translation": ""
+    },
+    {
+      "index": 243,
+      "label": "credit_name_71",
+      "original": "Naoto Atarashi",
+      "translation": ""
+    },
+    {
+      "index": 244,
+      "label": "credit_name_72",
+      "original": "Takaomi Ochi",
+      "translation": ""
+    },
+    {
+      "index": 245,
+      "label": "credit_name_73",
+      "original": "Takeshi Kawano",
+      "translation": ""
+    },
+    {
+      "index": 246,
+      "label": "credit_name_74",
+      "original": "Yuki Momota",
+      "translation": ""
+    },
+    {
+      "index": 247,
+      "label": "credit_name_75",
+      "original": "Masaya Imachi",
+      "translation": ""
+    },
+    {
+      "index": 248,
+      "label": "credit_name_76",
+      "original": "Masakazu Kougou",
+      "translation": ""
+    },
+    {
+      "index": 249,
+      "label": "credit_name_77",
+      "original": "Yusuke Shimomiya",
+      "translation": ""
+    },
+    {
+      "index": 250,
+      "label": "credit_name_78",
+      "original": "Shinichi Shimoi",
+      "translation": ""
+    },
+    {
+      "index": 251,
+      "label": "credit_name_79",
+      "original": "Hiroyuki Kanou",
+      "translation": ""
+    },
+    {
+      "index": 252,
+      "label": "credit_name_80",
+      "original": "Rie Tsuboi",
+      "translation": ""
+    },
+    {
+      "index": 253,
+      "label": "credit_name_81",
+      "original": "Ryo Takagi",
+      "translation": ""
+    },
+    {
+      "index": 254,
+      "label": "credit_name_82",
+      "original": "Motoki Nishikura",
+      "translation": ""
+    },
+    {
+      "index": 255,
+      "label": "credit_name_83",
+      "original": "Hidenori Takaya",
+      "translation": ""
+    },
+    {
+      "index": 256,
+      "label": "credit_name_84",
+      "original": "Futa Hirayama",
+      "translation": ""
+    },
+    {
+      "index": 257,
+      "label": "credit_name_85",
+      "original": "Hiroki Fujita",
+      "translation": ""
+    },
+    {
+      "index": 258,
+      "label": "credit_name_86",
+      "original": "Hirokazu Ohashi",
+      "translation": ""
+    },
+    {
+      "index": 259,
+      "label": "credit_name_87",
+      "original": "Kunihiro Takagaki",
+      "translation": ""
+    },
+    {
+      "index": 260,
+      "label": "credit_name_88",
+      "original": "Hideo Matsumoto",
+      "translation": ""
+    },
+    {
+      "index": 261,
+      "label": "credit_name_89",
+      "original": "Yuya Kadono",
+      "translation": ""
+    },
+    {
+      "index": 262,
+      "label": "credit_name_90",
+      "original": "Yuuki Takemori",
+      "translation": ""
+    },
+    {
+      "index": 263,
+      "label": "credit_name_91",
+      "original": "Yuuto Nagamine",
+      "translation": ""
+    },
+    {
+      "index": 264,
+      "label": "credit_name_92",
+      "original": "Takuya Kumagai",
+      "translation": ""
+    },
+    {
+      "index": 265,
+      "label": "credit_name_93",
+      "original": "Mitsutaka Emori",
+      "translation": ""
+    },
+    {
+      "index": 266,
+      "label": "credit_name_94",
+      "original": "Tomohiro Ochiai",
+      "translation": ""
+    },
+    {
+      "index": 267,
+      "label": "credit_name_95",
+      "original": "Takaaki Suzuki",
+      "translation": ""
+    },
+    {
+      "index": 268,
+      "label": "credit_name_96",
+      "original": "Souichi Nakao",
+      "translation": ""
+    },
+    {
+      "index": 269,
+      "label": "credit_name_97",
+      "original": "Kakeru Nakamura",
+      "translation": ""
+    },
+    {
+      "index": 270,
+      "label": "credit_name_98",
+      "original": "Yoshinori Sasaki",
+      "translation": ""
+    },
+    {
+      "index": 271,
+      "label": "credit_name_99",
+      "original": "Yu Shibuya",
+      "translation": ""
+    },
+    {
+      "index": 272,
+      "label": "credit_name_100",
+      "original": "Takafumi Gotoh ",
+      "translation": ""
+    },
+    {
+      "index": 273,
+      "label": "credit_name_101",
+      "original": "Norie Shoji",
+      "translation": ""
+    },
+    {
+      "index": 274,
+      "label": "credit_name_102",
+      "original": "Shigehiro Okita",
+      "translation": ""
+    },
+    {
+      "index": 275,
+      "label": "credit_name_103",
+      "original": "Masanori Kitao",
+      "translation": ""
+    },
+    {
+      "index": 276,
+      "label": "credit_name_104",
+      "original": "Keiko Okada",
+      "translation": ""
+    },
+    {
+      "index": 277,
+      "label": "credit_name_105",
+      "original": "Yuuki Harada",
+      "translation": ""
+    },
+    {
+      "index": 278,
+      "label": "credit_name_106",
+      "original": "Hajime Iwamoto",
+      "translation": ""
+    },
+    {
+      "index": 279,
+      "label": "credit_name_107",
+      "original": "Asuka Sonoda",
+      "translation": ""
+    },
+    {
+      "index": 280,
+      "label": "credit_name_108",
+      "original": "Yoshimi Tanaka",
+      "translation": ""
+    },
+    {
+      "index": 281,
+      "label": "credit_name_109",
+      "original": "Daisuke Kusagaya",
+      "translation": ""
+    },
+    {
+      "index": 282,
+      "label": "credit_name_110",
+      "original": "Miyoko Ohnishi",
+      "translation": ""
+    },
+    {
+      "index": 283,
+      "label": "credit_name_111",
+      "original": "Kei Ishijima",
+      "translation": ""
+    },
+    {
+      "index": 284,
+      "label": "credit_name_112",
+      "original": "Youko Uenishi",
+      "translation": ""
+    },
+    {
+      "index": 285,
+      "label": "credit_name_113",
+      "original": "Masako Yokota",
+      "translation": ""
+    },
+    {
+      "index": 286,
+      "label": "credit_name_114",
+      "original": "Atsushi Kaneko",
+      "translation": ""
+    },
+    {
+      "index": 287,
+      "label": "credit_name_115",
+      "original": "Eiji Ito",
+      "translation": ""
+    },
+    {
+      "index": 288,
+      "label": "credit_name_116",
+      "original": "Takuto Hamabe",
+      "translation": ""
+    },
+    {
+      "index": 289,
+      "label": "credit_name_117",
+      "original": "Chieko Kusumoto",
+      "translation": ""
+    },
+    {
+      "index": 290,
+      "label": "credit_name_118",
+      "original": "Miki Ishimaru",
+      "translation": ""
+    },
+    {
+      "index": 291,
+      "label": "credit_name_119",
+      "original": "Takeshi Asano",
+      "translation": ""
+    },
+    {
+      "index": 292,
+      "label": "credit_name_120",
+      "original": "Yuuki Isozaki",
+      "translation": ""
+    },
+    {
+      "index": 293,
+      "label": "credit_name_121",
+      "original": "Ryuji Tamura",
+      "translation": ""
+    },
+    {
+      "index": 294,
+      "label": "credit_name_122",
+      "original": "Motohisa Tominaga",
+      "translation": ""
+    },
+    {
+      "index": 295,
+      "label": "credit_name_123",
+      "original": "Makiko Nihari",
+      "translation": ""
+    },
+    {
+      "index": 296,
+      "label": "credit_name_124",
+      "original": "Ayano Matsushita",
+      "translation": ""
+    },
+    {
+      "index": 297,
+      "label": "credit_name_125",
+      "original": "Takeshi Kijima",
+      "translation": ""
+    },
+    {
+      "index": 298,
+      "label": "credit_name_126",
+      "original": "Yohei Tamano",
+      "translation": ""
+    },
+    {
+      "index": 299,
+      "label": "credit_name_127",
+      "original": "Masataka Miura   ",
+      "translation": ""
+    },
+    {
+      "index": 300,
+      "label": "credit_name_128",
+      "original": "Osamu Kubo",
+      "translation": ""
+    },
+    {
+      "index": 301,
+      "label": "credit_name_129",
+      "original": "Satoru Furutani",
+      "translation": ""
+    },
+    {
+      "index": 302,
+      "label": "credit_name_130",
+      "original": "Eri Inoue",
+      "translation": ""
+    },
+    {
+      "index": 303,
+      "label": "credit_name_131",
+      "original": "Saki Hashizume",
+      "translation": ""
+    },
+    {
+      "index": 304,
+      "label": "credit_name_132",
+      "original": "Hiroko Nishi",
+      "translation": ""
+    },
+    {
+      "index": 305,
+      "label": "credit_name_133",
+      "original": "Rumiko Koretake",
+      "translation": ""
+    },
+    {
+      "index": 306,
+      "label": "credit_name_134",
+      "original": "Satomi Karamatu",
+      "translation": ""
+    },
+    {
+      "index": 307,
+      "label": "credit_name_135",
+      "original": "Asako Wada",
+      "translation": ""
+    },
+    {
+      "index": 308,
+      "label": "credit_name_136",
+      "original": "Hiroshi Kasajima",
+      "translation": ""
+    },
+    {
+      "index": 309,
+      "label": "credit_name_137",
+      "original": "Shingo Kataoka",
+      "translation": ""
+    },
+    {
+      "index": 310,
+      "label": "credit_name_138",
+      "original": "Hiroshi Nakajima",
+      "translation": ""
+    },
+    {
+      "index": 311,
+      "label": "credit_name_139",
+      "original": "Ichiro Kohmoto",
+      "translation": ""
+    },
+    {
+      "index": 312,
+      "label": "credit_name_140",
+      "original": "Takashi Honda",
+      "translation": ""
+    },
+    {
+      "index": 313,
+      "label": "credit_name_141",
+      "original": "Riyo Kinugasa",
+      "translation": ""
+    },
+    {
+      "index": 314,
+      "label": "credit_name_142",
+      "original": "Shinya Samejima",
+      "translation": ""
+    },
+    {
+      "index": 315,
+      "label": "credit_name_143",
+      "original": "Kengo Hagiwara",
+      "translation": ""
+    },
+    {
+      "index": 316,
+      "label": "credit_name_144",
+      "original": "Hiroshi Kusuhara",
+      "translation": ""
+    },
+    {
+      "index": 317,
+      "label": "credit_name_145",
+      "original": "Kenji Ichio",
+      "translation": ""
+    },
+    {
+      "index": 318,
+      "label": "credit_name_146",
+      "original": "Hidenori Miyanaga",
+      "translation": ""
+    },
+    {
+      "index": 319,
+      "label": "credit_name_147",
+      "original": "PROGE",
+      "translation": ""
+    },
+    {
+      "index": 320,
+      "label": "credit_name_148",
+      "original": "Erina Mori",
+      "translation": ""
+    },
+    {
+      "index": 321,
+      "label": "credit_name_149",
+      "original": "Ayaha Mochizuki",
+      "translation": ""
+    },
+    {
+      "index": 322,
+      "label": "credit_name_150",
+      "original": "Hiroko Tamada",
+      "translation": ""
+    },
+    {
+      "index": 323,
+      "label": "credit_name_151",
+      "original": "Kanako Migaki",
+      "translation": ""
+    },
+    {
+      "index": 324,
+      "label": "credit_name_152",
+      "original": "HIDÉ GONDOH",
+      "translation": ""
+    },
+    {
+      "index": 325,
+      "label": "credit_name_153",
+      "original": "SHIROGUMI INC.",
+      "translation": ""
+    },
+    {
+      "index": 326,
+      "label": "credit_name_154",
+      "original": "Hiromasa Inoue ",
+      "translation": ""
+    },
+    {
+      "index": 327,
+      "label": "credit_name_155",
+      "original": "Masayo Ohno",
+      "translation": ""
+    },
+    {
+      "index": 328,
+      "label": "credit_name_156",
+      "original": "Satoru Sasaki",
+      "translation": ""
+    },
+    {
+      "index": 329,
+      "label": "credit_name_157",
+      "original": "Go Torii",
+      "translation": ""
+    },
+    {
+      "index": 330,
+      "label": "credit_name_158",
+      "original": "Saori Shimamura",
+      "translation": ""
+    },
+    {
+      "index": 331,
+      "label": "credit_name_159",
+      "original": "Naomi Ohno",
+      "translation": ""
+    },
+    {
+      "index": 332,
+      "label": "credit_name_160",
+      "original": "Tatsumi Yoshizawa",
+      "translation": ""
+    },
+    {
+      "index": 333,
+      "label": "credit_name_161",
+      "original": "Aya Shimogaito",
+      "translation": ""
+    },
+    {
+      "index": 334,
+      "label": "credit_name_162",
+      "original": "Shugo Suzuki",
+      "translation": ""
+    },
+    {
+      "index": 335,
+      "label": "credit_name_163",
+      "original": "Ryo Ikeda",
+      "translation": ""
+    },
+    {
+      "index": 336,
+      "label": "credit_name_164",
+      "original": "Masahiro Yasuda",
+      "translation": ""
+    },
+    {
+      "index": 337,
+      "label": "credit_name_165",
+      "original": "Kazutaka Horikawa",
+      "translation": ""
+    },
+    {
+      "index": 338,
+      "label": "credit_name_166",
+      "original": "Kensaku Takaishi",
+      "translation": ""
+    },
+    {
+      "index": 339,
+      "label": "credit_name_167",
+      "original": "Hiroyuki Sasaki",
+      "translation": ""
+    },
+    {
+      "index": 340,
+      "label": "credit_name_168",
+      "original": "Satoshi Mori",
+      "translation": ""
+    },
+    {
+      "index": 341,
+      "label": "credit_name_169",
+      "original": "Yousuke Suzuki",
+      "translation": ""
+    },
+    {
+      "index": 342,
+      "label": "credit_name_170",
+      "original": "Misa Gotoh",
+      "translation": ""
+    },
+    {
+      "index": 343,
+      "label": "credit_name_171",
+      "original": "Kentaro Ii",
+      "translation": ""
+    },
+    {
+      "index": 344,
+      "label": "credit_name_172",
+      "original": "Nobuhiro Kunishima",
+      "translation": ""
+    },
+    {
+      "index": 345,
+      "label": "credit_name_173",
+      "original": "Yoshinori Maru",
+      "translation": ""
+    },
+    {
+      "index": 346,
+      "label": "credit_name_174",
+      "original": "Mitsuaki Endo",
+      "translation": ""
+    },
+    {
+      "index": 347,
+      "label": "credit_name_175",
+      "original": "Hiroshi Tarukawa",
+      "translation": ""
+    },
+    {
+      "index": 348,
+      "label": "credit_name_176",
+      "original": "Kensuke Yamamoto",
+      "translation": ""
+    },
+    {
+      "index": 349,
+      "label": "credit_name_177",
+      "original": "Keiichi Abe",
+      "translation": ""
+    },
+    {
+      "index": 350,
+      "label": "credit_name_178",
+      "original": "Shun Carlos Fukushima",
+      "translation": ""
+    },
+    {
+      "index": 351,
+      "label": "credit_name_179",
+      "original": "Yoko Hazama",
+      "translation": ""
+    },
+    {
+      "index": 352,
+      "label": "credit_name_180",
+      "original": "Yuichiro Kamimura",
+      "translation": ""
+    },
+    {
+      "index": 353,
+      "label": "credit_name_181",
+      "original": "Mutsuo Tomizawa",
+      "translation": ""
+    },
+    {
+      "index": 354,
+      "label": "credit_name_182",
+      "original": "Hirotaka Yoshida",
+      "translation": ""
+    },
+    {
+      "index": 355,
+      "label": "credit_name_183",
+      "original": "Fumi Takeuchi",
+      "translation": ""
+    },
+    {
+      "index": 356,
+      "label": "credit_name_184",
+      "original": "Satoru Gotoh",
+      "translation": ""
+    },
+    {
+      "index": 357,
+      "label": "credit_name_185",
+      "original": "Taizo Hiramoto",
+      "translation": ""
+    },
+    {
+      "index": 358,
+      "label": "credit_name_186",
+      "original": "Steve Willy",
+      "translation": ""
+    },
+    {
+      "index": 359,
+      "label": "credit_name_187",
+      "original": "Jun Suganami",
+      "translation": ""
+    },
+    {
+      "index": 360,
+      "label": "credit_name_188",
+      "original": "Masayuki Hosoyama",
+      "translation": ""
+    },
+    {
+      "index": 361,
+      "label": "credit_name_189",
+      "original": "Toshiaki Kimura",
+      "translation": ""
+    },
+    {
+      "index": 362,
+      "label": "credit_name_190",
+      "original": "Masahito Honda",
+      "translation": ""
+    },
+    {
+      "index": 363,
+      "label": "credit_name_191",
+      "original": "Shuhei Yamagata",
+      "translation": ""
+    },
+    {
+      "index": 364,
+      "label": "credit_name_192",
+      "original": "Tomoyoshi Yasuno",
+      "translation": ""
+    },
+    {
+      "index": 365,
+      "label": "credit_name_193",
+      "original": "Hiromi Koide",
+      "translation": ""
+    },
+    {
+      "index": 366,
+      "label": "credit_name_194",
+      "original": "Kazuki Watanabe",
+      "translation": ""
+    },
+    {
+      "index": 367,
+      "label": "credit_name_195",
+      "original": "Koji Saito",
+      "translation": ""
+    },
+    {
+      "index": 368,
+      "label": "credit_name_196",
+      "original": "Takamitsu Hirakawa",
+      "translation": ""
+    },
+    {
+      "index": 369,
+      "label": "credit_name_197",
+      "original": "Norihito Fukuda",
+      "translation": ""
+    },
+    {
+      "index": 370,
+      "label": "credit_name_198",
+      "original": "Issei Tokuda",
+      "translation": ""
+    },
+    {
+      "index": 371,
+      "label": "credit_name_199",
+      "original": "Shinji Kato",
+      "translation": ""
+    },
+    {
+      "index": 372,
+      "label": "credit_name_200",
+      "original": "Shimajiri Yasushi",
+      "translation": ""
+    },
+    {
+      "index": 373,
+      "label": "credit_name_201",
+      "original": "Tsubasa Ishida",
+      "translation": ""
+    },
+    {
+      "index": 374,
+      "label": "credit_name_202",
+      "original": "Chihiro Kondo",
+      "translation": ""
+    },
+    {
+      "index": 375,
+      "label": "credit_name_203",
+      "original": "Kiyomi Saito",
+      "translation": ""
+    },
+    {
+      "index": 376,
+      "label": "credit_name_204",
+      "original": "Rina Okamura",
+      "translation": ""
+    },
+    {
+      "index": 377,
+      "label": "credit_name_205",
+      "original": "Ai Yamamoto",
+      "translation": ""
+    },
+    {
+      "index": 378,
+      "label": "credit_name_206",
+      "original": "Saw Takeyama",
+      "translation": ""
+    },
+    {
+      "index": 379,
+      "label": "credit_name_207",
+      "original": "Kei Matsumoto",
+      "translation": ""
+    },
+    {
+      "index": 380,
+      "label": "credit_name_208",
+      "original": "Yukou Hirano",
+      "translation": ""
+    },
+    {
+      "index": 381,
+      "label": "credit_name_209",
+      "original": "Taishi Sato",
+      "translation": ""
+    },
+    {
+      "index": 382,
+      "label": "credit_name_210",
+      "original": "Akiko Kato",
+      "translation": ""
+    },
+    {
+      "index": 383,
+      "label": "credit_name_211",
+      "original": "Atsushi Kamegawa",
+      "translation": ""
+    },
+    {
+      "index": 384,
+      "label": "credit_name_212",
+      "original": "Rie Hashimoto",
+      "translation": ""
+    },
+    {
+      "index": 385,
+      "label": "credit_name_213",
+      "original": "Takafumi Hayashi",
+      "translation": ""
+    },
+    {
+      "index": 386,
+      "label": "credit_name_214",
+      "original": "Masayuki Nishimura",
+      "translation": ""
+    },
+    {
+      "index": 387,
+      "label": "credit_name_215",
+      "original": "Kumie Tsuda",
+      "translation": ""
+    },
+    {
+      "index": 388,
+      "label": "credit_name_216",
+      "original": "Hidenori Takei",
+      "translation": ""
+    },
+    {
+      "index": 389,
+      "label": "credit_name_217",
+      "original": "Katsuyuki Yamazaki",
+      "translation": ""
+    },
+    {
+      "index": 390,
+      "label": "credit_name_218",
+      "original": "Akemi Hirota",
+      "translation": ""
+    },
+    {
+      "index": 391,
+      "label": "credit_name_219",
+      "original": "Santa Yamagishi",
+      "translation": ""
+    },
+    {
+      "index": 392,
+      "label": "credit_name_220",
+      "original": "Junya Morita",
+      "translation": ""
+    },
+    {
+      "index": 393,
+      "label": "credit_name_221",
+      "original": "Naomi Ohno",
+      "translation": ""
+    },
+    {
+      "index": 394,
+      "label": "credit_name_222",
+      "original": "Hiromi Koide",
+      "translation": ""
+    },
+    {
+      "index": 395,
+      "label": "credit_name_223",
+      "original": "Koji Saito",
+      "translation": ""
+    },
+    {
+      "index": 396,
+      "label": "credit_name_224",
+      "original": "Chihiro Kondo",
+      "translation": ""
+    },
+    {
+      "index": 397,
+      "label": "credit_name_225",
+      "original": "Yoshiki Adachi",
+      "translation": ""
+    },
+    {
+      "index": 398,
+      "label": "credit_name_226",
+      "original": "Kazumi Tashiro",
+      "translation": ""
+    },
+    {
+      "index": 399,
+      "label": "credit_name_227",
+      "original": "Araki Hitoshi",
+      "translation": ""
+    },
+    {
+      "index": 400,
+      "label": "credit_name_228",
+      "original": "Gaku Ohtsu ",
+      "translation": ""
+    },
+    {
+      "index": 401,
+      "label": "credit_name_229",
+      "original": "Sakuma Ayako",
+      "translation": ""
+    },
+    {
+      "index": 402,
+      "label": "credit_name_230",
+      "original": "Koyama Yoshiko",
+      "translation": ""
+    },
+    {
+      "index": 403,
+      "label": "credit_name_231",
+      "original": "Naoto Takahashi",
+      "translation": ""
+    },
+    {
+      "index": 404,
+      "label": "credit_name_232",
+      "original": "Junichi Umezawa",
+      "translation": ""
+    },
+    {
+      "index": 405,
+      "label": "credit_name_233",
+      "original": "Ryuji Hida",
+      "translation": ""
+    },
+    {
+      "index": 406,
+      "label": "credit_name_234",
+      "original": "Masaru Suzuki",
+      "translation": ""
+    },
+    {
+      "index": 407,
+      "label": "credit_name_235",
+      "original": "Tomoyuki Arimori",
+      "translation": ""
+    },
+    {
+      "index": 408,
+      "label": "credit_name_236",
+      "original": "Takayuki Koshikawa",
+      "translation": ""
+    },
+    {
+      "index": 409,
+      "label": "credit_name_237",
+      "original": "Sawako Itoi",
+      "translation": ""
+    },
+    {
+      "index": 410,
+      "label": "credit_name_238",
+      "original": "KATSUGEKIZA inc.",
+      "translation": ""
+    },
+    {
+      "index": 411,
+      "label": "credit_name_239",
+      "original": "Wataru Koga",
+      "translation": ""
+    },
+    {
+      "index": 412,
+      "label": "credit_name_240",
+      "original": "Keiichi Wada",
+      "translation": ""
+    },
+    {
+      "index": 413,
+      "label": "credit_name_241",
+      "original": "Jyunya Iwamoto",
+      "translation": ""
+    },
+    {
+      "index": 414,
+      "label": "credit_name_242",
+      "original": "Hiroko Yashiki",
+      "translation": ""
+    },
+    {
+      "index": 415,
+      "label": "credit_name_243",
+      "original": "Masaki Onishi",
+      "translation": ""
+    },
+    {
+      "index": 416,
+      "label": "credit_name_244",
+      "original": "Tony Hosokawa",
+      "translation": ""
+    },
+    {
+      "index": 417,
+      "label": "credit_name_245",
+      "original": "SOUNDGRAFFITI STUDIO INC.",
+      "translation": ""
+    },
+    {
+      "index": 418,
+      "label": "credit_name_246",
+      "original": "Takeshi Miura",
+      "translation": ""
+    },
+    {
+      "index": 419,
+      "label": "credit_name_247",
+      "original": "Revelations Special Orchestra and Chorus",
+      "translation": ""
+    },
+    {
+      "index": 420,
+      "label": "credit_name_248",
+      "original": "Kazuki kuriyama",
+      "translation": ""
+    },
+    {
+      "index": 421,
+      "label": "credit_name_249",
+      "original": "VICTOR STUDIO 301",
+      "translation": ""
+    },
+    {
+      "index": 422,
+      "label": "credit_name_250",
+      "original": "AVACO CREATIVE STUDIO",
+      "translation": ""
+    },
+    {
+      "index": 423,
+      "label": "credit_name_251",
+      "original": "SONY MUSIC STUDIOS TOKYO",
+      "translation": ""
+    },
+    {
+      "index": 424,
+      "label": "credit_name_252",
+      "original": "Mikio Obata",
+      "translation": ""
+    },
+    {
+      "index": 425,
+      "label": "credit_name_253",
+      "original": "Teruaki Kitagawa",
+      "translation": ""
+    },
+    {
+      "index": 426,
+      "label": "credit_name_254",
+      "original": "Global Music Co.,Ltd.",
+      "translation": ""
+    },
+    {
+      "index": 427,
+      "label": "credit_name_255",
+      "original": "Fumio Takano",
+      "translation": ""
+    },
+    {
+      "index": 428,
+      "label": "credit_name_256",
+      "original": "Shizuka Iwasawa",
+      "translation": ""
+    },
+    {
+      "index": 429,
+      "label": "credit_name_257",
+      "original": "STUDIO MAUSU",
+      "translation": ""
+    },
+    {
+      "index": 430,
+      "label": "credit_name_258",
+      "original": "Yuriko Kiyomoto",
+      "translation": ""
+    },
+    {
+      "index": 431,
+      "label": "credit_name_259",
+      "original": "Ryota Miyabayashi",
+      "translation": ""
+    },
+    {
+      "index": 432,
+      "label": "credit_name_260",
+      "original": "Emika Ueda",
+      "translation": ""
+    },
+    {
+      "index": 433,
+      "label": "credit_name_261",
+      "original": "Hajime Takakuwa",
+      "translation": ""
+    },
+    {
+      "index": 434,
+      "label": "credit_name_262",
+      "original": "Atsuko Yuya",
+      "translation": ""
+    },
+    {
+      "index": 435,
+      "label": "credit_name_263",
+      "original": "Hiroki Touchi",
+      "translation": ""
+    },
+    {
+      "index": 436,
+      "label": "credit_name_264",
+      "original": "Mitsuru Miyamoto",
+      "translation": ""
+    },
+    {
+      "index": 437,
+      "label": "credit_name_265",
+      "original": "Nana Mizuki",
+      "translation": ""
+    },
+    {
+      "index": 438,
+      "label": "credit_name_266",
+      "original": "Daisuke Ono",
+      "translation": ""
+    },
+    {
+      "index": 439,
+      "label": "credit_name_267",
+      "original": "Naoki Bando",
+      "translation": ""
+    },
+    {
+      "index": 440,
+      "label": "credit_name_268",
+      "original": "Unsho Ishizuka",
+      "translation": ""
+    },
+    {
+      "index": 441,
+      "label": "credit_name_269",
+      "original": "Yasunori Matsumoto",
+      "translation": ""
+    },
+    {
+      "index": 442,
+      "label": "credit_name_270",
+      "original": "Banjo Ginga",
+      "translation": ""
+    },
+    {
+      "index": 443,
+      "label": "credit_name_271",
+      "original": "Syuichi Ikeda",
+      "translation": ""
+    },
+    {
+      "index": 444,
+      "label": "credit_name_272",
+      "original": "Saori Seto",
+      "translation": ""
+    },
+    {
+      "index": 445,
+      "label": "credit_name_273",
+      "original": "Masaki Terasoma",
+      "translation": ""
+    },
+    {
+      "index": 446,
+      "label": "credit_name_274",
+      "original": "Eimi Okada",
+      "translation": ""
+    },
+    {
+      "index": 447,
+      "label": "credit_name_275",
+      "original": "Daisuke Egawa",
+      "translation": ""
+    },
+    {
+      "index": 448,
+      "label": "credit_name_276",
+      "original": "Daisuke Endo",
+      "translation": ""
+    },
+    {
+      "index": 449,
+      "label": "credit_name_277",
+      "original": "Atsushi Imaruoka",
+      "translation": ""
+    },
+    {
+      "index": 450,
+      "label": "credit_name_278",
+      "original": "Manabu Sakamaki",
+      "translation": ""
+    },
+    {
+      "index": 451,
+      "label": "credit_name_279",
+      "original": "Seiko Yoshida",
+      "translation": ""
+    },
+    {
+      "index": 452,
+      "label": "credit_name_280",
+      "original": "Chie Matsuura",
+      "translation": ""
+    },
+    {
+      "index": 453,
+      "label": "credit_name_281",
+      "original": "Just Cause Productions, Inc",
+      "translation": ""
+    },
+    {
+      "index": 454,
+      "label": "credit_name_282",
+      "original": "Takuya Shibata",
+      "translation": ""
+    },
+    {
+      "index": 455,
+      "label": "credit_name_283",
+      "original": "Kumiko Ogawa",
+      "translation": ""
+    },
+    {
+      "index": 456,
+      "label": "credit_name_284",
+      "original": "Mike McNamara",
+      "translation": ""
+    },
+    {
+      "index": 457,
+      "label": "credit_name_285",
+      "original": "Just Cause Productions, Inc",
+      "translation": ""
+    },
+    {
+      "index": 458,
+      "label": "credit_name_286",
+      "original": "Jamieson Boaz",
+      "translation": ""
+    },
+    {
+      "index": 459,
+      "label": "credit_name_287",
+      "original": "Julian Beeston",
+      "translation": ""
+    },
+    {
+      "index": 460,
+      "label": "credit_name_288",
+      "original": "Stephanie Sheh",
+      "translation": ""
+    },
+    {
+      "index": 461,
+      "label": "credit_name_289",
+      "original": "Binari Sonori",
+      "translation": ""
+    },
+    {
+      "index": 462,
+      "label": "credit_name_290",
+      "original": "Ryosuke Hagiwara",
+      "translation": ""
+    },
+    {
+      "index": 463,
+      "label": "credit_name_291",
+      "original": "Toshiaki Matsuda",
+      "translation": ""
+    },
+    {
+      "index": 464,
+      "label": "credit_name_292",
+      "original": "Tsutomu Masuda",
+      "translation": ""
+    },
+    {
+      "index": 465,
+      "label": "credit_name_293",
+      "original": "Manabu Okamoto",
+      "translation": ""
+    },
+    {
+      "index": 466,
+      "label": "credit_name_294",
+      "original": "Eiko Takino",
+      "translation": ""
+    },
+    {
+      "index": 467,
+      "label": "credit_name_295",
+      "original": "Hitoshi Ohse",
+      "translation": ""
+    },
+    {
+      "index": 468,
+      "label": "credit_name_296",
+      "original": "Mizuki Kimura",
+      "translation": ""
+    },
+    {
+      "index": 469,
+      "label": "credit_name_297",
+      "original": "Koji Kanemori",
+      "translation": ""
+    },
+    {
+      "index": 470,
+      "label": "credit_name_298",
+      "original": "Miyoko Hayashi",
+      "translation": ""
+    },
+    {
+      "index": 471,
+      "label": "credit_name_299",
+      "original": "Hideki Ohnuki",
+      "translation": ""
+    },
+    {
+      "index": 472,
+      "label": "credit_name_300",
+      "original": "Tomohisa Suzuoki",
+      "translation": ""
+    },
+    {
+      "index": 473,
+      "label": "credit_name_301",
+      "original": "Nobuhiko Kobayashi",
+      "translation": ""
+    },
+    {
+      "index": 474,
+      "label": "credit_name_302",
+      "original": "Suguru Maesawa",
+      "translation": ""
+    },
+    {
+      "index": 475,
+      "label": "credit_name_303",
+      "original": "Kunio Funahara",
+      "translation": ""
+    },
+    {
+      "index": 476,
+      "label": "credit_name_304",
+      "original": "Ayumi Kanbara",
+      "translation": ""
+    },
+    {
+      "index": 477,
+      "label": "credit_name_305",
+      "original": "Moto Shinobe",
+      "translation": ""
+    },
+    {
+      "index": 478,
+      "label": "credit_name_306",
+      "original": "Hiroyuki Nakano",
+      "translation": ""
+    },
+    {
+      "index": 479,
+      "label": "credit_name_307",
+      "original": "Yuki Akiyama",
+      "translation": ""
+    },
+    {
+      "index": 480,
+      "label": "credit_name_308",
+      "original": "Michael Pattison",
+      "translation": ""
+    },
+    {
+      "index": 481,
+      "label": "credit_name_309",
+      "original": "Mickey Torode",
+      "translation": ""
+    },
+    {
+      "index": 482,
+      "label": "credit_name_310",
+      "original": "Ben LeRougetel",
+      "translation": ""
+    },
+    {
+      "index": 483,
+      "label": "credit_name_311",
+      "original": "Shigemi Tanaka-Lee",
+      "translation": ""
+    },
+    {
+      "index": 484,
+      "label": "credit_name_312",
+      "original": "Stuart Turner",
+      "translation": ""
+    },
+    {
+      "index": 485,
+      "label": "credit_name_313",
+      "original": "Ben Wyer-Roberts ",
+      "translation": ""
+    },
+    {
+      "index": 486,
+      "label": "credit_name_314",
+      "original": "Rich Earl ",
+      "translation": ""
+    },
+    {
+      "index": 487,
+      "label": "credit_name_315",
+      "original": "Laura Skelly",
+      "translation": ""
+    },
+    {
+      "index": 488,
+      "label": "credit_name_316",
+      "original": "Mao Sugiyama",
+      "translation": ""
+    },
+    {
+      "index": 489,
+      "label": "credit_name_317",
+      "original": "Rieko Nakai",
+      "translation": ""
+    },
+    {
+      "index": 490,
+      "label": "credit_name_318",
+      "original": "Ryan McDougall",
+      "translation": ""
+    },
+    {
+      "index": 491,
+      "label": "credit_name_319",
+      "original": "Alicia Kim",
+      "translation": ""
+    },
+    {
+      "index": 492,
+      "label": "credit_name_320",
+      "original": "Brian Keltner",
+      "translation": ""
+    },
+    {
+      "index": 493,
+      "label": "credit_name_321",
+      "original": "Shawn Baxter",
+      "translation": ""
+    },
+    {
+      "index": 494,
+      "label": "credit_name_322",
+      "original": "Masaru Ijuin",
+      "translation": ""
+    },
+    {
+      "index": 495,
+      "label": "credit_name_323",
+      "original": "Takayuki Umezu",
+      "translation": ""
+    },
+    {
+      "index": 496,
+      "label": "credit_name_324",
+      "original": "Unamuji Hasunuma",
+      "translation": ""
+    },
+    {
+      "index": 497,
+      "label": "credit_name_325",
+      "original": "Hiroshi Yasugi",
+      "translation": ""
+    },
+    {
+      "index": 498,
+      "label": "credit_name_326",
+      "original": "Yuya Sasaki",
+      "translation": ""
+    },
+    {
+      "index": 499,
+      "label": "credit_name_327",
+      "original": "Shigeki Niino",
+      "translation": ""
+    },
+    {
+      "index": 500,
+      "label": "credit_name_328",
+      "original": "Tomohiro Ueda",
+      "translation": ""
+    },
+    {
+      "index": 501,
+      "label": "credit_name_329",
+      "original": "Daisuke Sanekane",
+      "translation": ""
+    },
+    {
+      "index": 502,
+      "label": "credit_name_330",
+      "original": "Tomofumi Ishida",
+      "translation": ""
+    },
+    {
+      "index": 503,
+      "label": "credit_name_331",
+      "original": "Masashi Okubo",
+      "translation": ""
+    },
+    {
+      "index": 504,
+      "label": "credit_name_332",
+      "original": "Hiroshi Tada",
+      "translation": ""
+    },
+    {
+      "index": 505,
+      "label": "credit_name_333",
+      "original": "Masaaki Korematsu",
+      "translation": ""
+    },
+    {
+      "index": 506,
+      "label": "credit_name_334",
+      "original": "Kensaku Fujita",
+      "translation": ""
+    },
+    {
+      "index": 507,
+      "label": "credit_name_335",
+      "original": "NUS",
+      "translation": ""
+    },
+    {
+      "index": 508,
+      "label": "credit_name_336",
+      "original": "Hitoshi Mishima",
+      "translation": ""
+    },
+    {
+      "index": 509,
+      "label": "credit_name_337",
+      "original": "Kenta Yamaki",
+      "translation": ""
+    },
+    {
+      "index": 510,
+      "label": "credit_name_338",
+      "original": "Yuki Noto",
+      "translation": ""
+    },
+    {
+      "index": 511,
+      "label": "credit_name_339",
+      "original": "Kiyohito Nunogami",
+      "translation": ""
+    },
+    {
+      "index": 512,
+      "label": "credit_name_340",
+      "original": "Tomoaki Adachi",
+      "translation": ""
+    },
+    {
+      "index": 513,
+      "label": "credit_name_341",
+      "original": "Hitoshi Yokota",
+      "translation": ""
+    },
+    {
+      "index": 514,
+      "label": "credit_name_342",
+      "original": "Yoji Mikami",
+      "translation": ""
+    },
+    {
+      "index": 515,
+      "label": "credit_name_343",
+      "original": "miss",
+      "translation": ""
+    },
+    {
+      "index": 516,
+      "label": "credit_name_344",
+      "original": "Shingo Ito",
+      "translation": ""
+    },
+    {
+      "index": 517,
+      "label": "credit_name_345",
+      "original": "Daigo Matsuura",
+      "translation": ""
+    },
+    {
+      "index": 518,
+      "label": "credit_name_346",
+      "original": "Masatoshi Nakamura",
+      "translation": ""
+    },
+    {
+      "index": 519,
+      "label": "credit_name_347",
+      "original": "Shingo Terahata",
+      "translation": ""
+    },
+    {
+      "index": 520,
+      "label": "credit_name_348",
+      "original": "Shigenobu Komori",
+      "translation": ""
+    },
+    {
+      "index": 521,
+      "label": "credit_name_349",
+      "original": "Kenji Kojima",
+      "translation": ""
+    },
+    {
+      "index": 522,
+      "label": "credit_name_350",
+      "original": "Hiroaki Iwai",
+      "translation": ""
+    },
+    {
+      "index": 523,
+      "label": "credit_name_351",
+      "original": "Masaki Kataoka",
+      "translation": ""
+    },
+    {
+      "index": 524,
+      "label": "credit_name_352",
+      "original": "Takami Taki",
+      "translation": ""
+    },
+    {
+      "index": 525,
+      "label": "credit_name_353",
+      "original": "Tomohiro Ago",
+      "translation": ""
+    },
+    {
+      "index": 526,
+      "label": "credit_name_354",
+      "original": "Yasuhide Sawada",
+      "translation": ""
+    },
+    {
+      "index": 527,
+      "label": "credit_name_355",
+      "original": "Katsunori Oida",
+      "translation": ""
+    },
+    {
+      "index": 528,
+      "label": "credit_name_356",
+      "original": "Yuuki Ooi",
+      "translation": ""
+    },
+    {
+      "index": 529,
+      "label": "credit_name_357",
+      "original": "Junichiro Takashi",
+      "translation": ""
+    },
+    {
+      "index": 530,
+      "label": "credit_name_358",
+      "original": "Hiroki Ito",
+      "translation": ""
+    },
+    {
+      "index": 531,
+      "label": "credit_name_359",
+      "original": "Yukie Yokotani",
+      "translation": ""
+    },
+    {
+      "index": 532,
+      "label": "credit_name_360",
+      "original": "Kana Tsubouchi",
+      "translation": ""
+    },
+    {
+      "index": 533,
+      "label": "credit_name_361",
+      "original": "Seitaro Sakamoto",
+      "translation": ""
+    },
+    {
+      "index": 534,
+      "label": "credit_name_362",
+      "original": "Chiharu Sasamoto",
+      "translation": ""
+    },
+    {
+      "index": 535,
+      "label": "credit_name_363",
+      "original": "Isamu Sadaoka",
+      "translation": ""
+    },
+    {
+      "index": 536,
+      "label": "credit_name_364",
+      "original": "Koki Kojima",
+      "translation": ""
+    },
+    {
+      "index": 537,
+      "label": "credit_name_365",
+      "original": "Akimine Koizumi",
+      "translation": ""
+    },
+    {
+      "index": 538,
+      "label": "credit_name_366",
+      "original": "Miyuki Hirano",
+      "translation": ""
+    },
+    {
+      "index": 539,
+      "label": "credit_name_367",
+      "original": "Yui Nakamura",
+      "translation": ""
+    },
+    {
+      "index": 540,
+      "label": "credit_name_368",
+      "original": "Yuki Shiomitsu ",
+      "translation": ""
+    },
+    {
+      "index": 541,
+      "label": "credit_name_369",
+      "original": "Masahiro Ikegawa",
+      "translation": ""
+    },
+    {
+      "index": 542,
+      "label": "credit_name_370",
+      "original": "Yukihiro Miyauji",
+      "translation": ""
+    },
+    {
+      "index": 543,
+      "label": "credit_name_371",
+      "original": "Akihiro Matsumura",
+      "translation": ""
+    },
+    {
+      "index": 544,
+      "label": "credit_name_372",
+      "original": "Jun Sakaue",
+      "translation": ""
+    },
+    {
+      "index": 545,
+      "label": "credit_name_373",
+      "original": "Chika Sugahara",
+      "translation": ""
+    },
+    {
+      "index": 546,
+      "label": "credit_name_374",
+      "original": "Kazutoshi Imoto",
+      "translation": ""
+    },
+    {
+      "index": 547,
+      "label": "credit_name_375",
+      "original": "Yurie Kawakami",
+      "translation": ""
+    },
+    {
+      "index": 548,
+      "label": "credit_name_376",
+      "original": "Sayaka Kibino",
+      "translation": ""
+    },
+    {
+      "index": 549,
+      "label": "credit_name_377",
+      "original": "Toshihiro Komoto",
+      "translation": ""
+    },
+    {
+      "index": 550,
+      "label": "credit_name_378",
+      "original": "Tomohiro Simomura",
+      "translation": ""
+    },
+    {
+      "index": 551,
+      "label": "credit_name_379",
+      "original": "Yuta Okajima",
+      "translation": ""
+    },
+    {
+      "index": 552,
+      "label": "credit_name_380",
+      "original": "Satoru Sahara",
+      "translation": ""
+    },
+    {
+      "index": 553,
+      "label": "credit_name_381",
+      "original": "Hirokuni Nakata",
+      "translation": ""
+    },
+    {
+      "index": 554,
+      "label": "credit_name_382",
+      "original": "Hiroya Okuda",
+      "translation": ""
+    },
+    {
+      "index": 555,
+      "label": "credit_name_383",
+      "original": "Fumikazu Ohara",
+      "translation": ""
+    },
+    {
+      "index": 556,
+      "label": "credit_name_384",
+      "original": "Yuki Tanaka",
+      "translation": ""
+    },
+    {
+      "index": 557,
+      "label": "credit_name_385",
+      "original": "Haruka Fujie",
+      "translation": ""
+    },
+    {
+      "index": 558,
+      "label": "credit_name_386",
+      "original": "Ami Matsumoto",
+      "translation": ""
+    },
+    {
+      "index": 559,
+      "label": "credit_name_387",
+      "original": "Takahiro Tokuda",
+      "translation": ""
+    },
+    {
+      "index": 560,
+      "label": "credit_name_388",
+      "original": "Teppei Shimode",
+      "translation": ""
+    },
+    {
+      "index": 561,
+      "label": "credit_name_389",
+      "original": "DIGITALHearts Co.,Ltd.",
+      "translation": ""
+    },
+    {
+      "index": 562,
+      "label": "credit_name_390",
+      "original": "Takayuki Hama",
+      "translation": ""
+    },
+    {
+      "index": 563,
+      "label": "credit_name_391",
+      "original": "Takayasu Yanagihara",
+      "translation": ""
+    },
+    {
+      "index": 564,
+      "label": "credit_name_392",
+      "original": "Mariko Ozaki",
+      "translation": ""
+    },
+    {
+      "index": 565,
+      "label": "credit_name_393",
+      "original": "Mikako Kobayashi",
+      "translation": ""
+    },
+    {
+      "index": 566,
+      "label": "credit_name_394",
+      "original": "Marie Nakagawa",
+      "translation": ""
+    },
+    {
+      "index": 567,
+      "label": "credit_name_395",
+      "original": "Hayato Kaji",
+      "translation": ""
+    },
+    {
+      "index": 568,
+      "label": "credit_name_396",
+      "original": "Hideki Shiojiri",
+      "translation": ""
+    },
+    {
+      "index": 569,
+      "label": "credit_name_397",
+      "original": "Yuichiro Hiraki",
+      "translation": ""
+    },
+    {
+      "index": 570,
+      "label": "credit_name_398",
+      "original": "Takumi Okadaue",
+      "translation": ""
+    },
+    {
+      "index": 571,
+      "label": "credit_name_399",
+      "original": "Tadashi Noyama",
+      "translation": ""
+    },
+    {
+      "index": 572,
+      "label": "credit_name_400",
+      "original": "Tsunenori Shirahama",
+      "translation": ""
+    },
+    {
+      "index": 573,
+      "label": "credit_name_401",
+      "original": "Yoshitsugu Tanaka",
+      "translation": ""
+    },
+    {
+      "index": 574,
+      "label": "credit_name_402",
+      "original": "Isshin Sakurai",
+      "translation": ""
+    },
+    {
+      "index": 575,
+      "label": "credit_name_403",
+      "original": "Ryota Kanematsu",
+      "translation": ""
+    },
+    {
+      "index": 576,
+      "label": "credit_name_404",
+      "original": "Shigenori Kiwata",
+      "translation": ""
+    },
+    {
+      "index": 577,
+      "label": "credit_name_405",
+      "original": "Yoshihiro Tamura",
+      "translation": ""
+    },
+    {
+      "index": 578,
+      "label": "credit_name_406",
+      "original": "CAPCOM ALL STAFF",
+      "translation": ""
+    },
+    {
+      "index": 579,
+      "label": "credit_name_407",
+      "original": "Koshi Nakanishi",
+      "translation": ""
+    },
+    {
+      "index": 580,
+      "label": "credit_name_408",
+      "original": "Hitomi Ueda",
+      "translation": ""
+    },
+    {
+      "index": 581,
+      "label": "credit_name_409",
+      "original": "storyriders co ., ltd.",
+      "translation": ""
+    },
+    {
+      "index": 582,
+      "label": "credit_name_410",
+      "original": "Dai Sato",
+      "translation": ""
+    },
+    {
+      "index": 583,
+      "label": "credit_name_411",
+      "original": "Naruki Nagakawa",
+      "translation": ""
+    },
+    {
+      "index": 584,
+      "label": "credit_name_412",
+      "original": "Muga Takeda",
+      "translation": ""
+    },
+    {
+      "index": 585,
+      "label": "credit_name_413",
+      "original": "Ryan Morris",
+      "translation": ""
+    },
+    {
+      "index": 586,
+      "label": "credit_name_414",
+      "original": "Seiichi Shirato",
+      "translation": ""
+    },
+    {
+      "index": 587,
+      "label": "credit_name_415",
+      "original": "Daichi kagawa",
+      "translation": ""
+    }
+  ]
+}

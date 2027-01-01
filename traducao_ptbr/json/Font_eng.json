@@ -1,0 +1,71 @@
+{
+  "file": "Font_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "abcdefghijklmnopqrstuvwxyz\r\nABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "",
+      "original": " 0123456789,./\\;:]@[-^\\<>?_+*}`{!\"#$%&'()=~|",
+      "translation": ""
+    },
+    {
+      "index": 2,
+      "label": "",
+      "original": "!\"#$%& '()*+,-./0123456789:;<=>?@\r\nABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`\r\nabcdefghijklmnopqrstuvwxyz{|}~ ¡£¥ª«°·º»¿\r\nÀÁÄÆÇÈÉÊËÌÍÎÏÑÒÓÔÖÙÚÛÜßàáäæçèéêëìíîïñòóôö\r\nùúûüŒœ–—‘ ‚“”„‹›",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "",
+      "original": "åÅçÇþÞÐƒµðæœÆŒº¡¿",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 5,
+      "label": "",
+      "original": " 0123456789,./\\;:]@[-^\\<>?_+*}`{!\"#$%&'()=~|«»‹›¿¡",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "",
+      "original": "ÁÉÍÓÚÝÀÈÌÒÙÂÊÎÔÛÄËÏÖÜŸÅÑÃ\r\náéíóúýàèìòùâêîôûäëïöüÿåñã",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "",
+      "original": "ÇÃÕÑÆŒØÞß\r\nçãõñæœøþ",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "",
+      "original": "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ\\^_`abcdefghijklmnopqrstuvwxyz|~¡£¥¨ª°´º¿ÀÁÂÄÈÉÊËÌÍÎÏÑÒÓÔÖ×ÙÚÛÜÝßàáâäèéêëìíîïñòóôö÷ùúûüýÿŸ€",
+      "translation": ""
+    }
+  ]
+}

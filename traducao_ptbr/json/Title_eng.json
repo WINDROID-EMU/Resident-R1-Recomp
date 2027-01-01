@@ -1,0 +1,263 @@
+{
+  "file": "Title_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "PRESS_START",
+      "original": "PRESS START",
+      "translation": "PRESSIONE START"
+    },
+    {
+      "index": 1,
+      "label": "kenri_txt",
+      "original": "©CAPCOM CO., LTD. ALL RIGHTS RESERVED.",
+      "translation": "©CAPCOM CO., LTD. TODOS OS DIREITOS RESERVADOS."
+    },
+    {
+      "index": 2,
+      "label": "detaselect_01",
+      "original": "Choose a data slot.",
+      "translation": "Escolha um espaço de dados."
+    },
+    {
+      "index": 3,
+      "label": "detaselect_copy_02",
+      "original": "Choose data to copy.",
+      "translation": "Escolha os dados para copiar."
+    },
+    {
+      "index": 4,
+      "label": "detaselect_copy_03",
+      "original": "Choose where you want to copy to.",
+      "translation": "Escolha para onde deseja copiar."
+    },
+    {
+      "index": 5,
+      "label": "detaselect_copy_04",
+      "original": "Are you sure you want to copy?",
+      "translation": "Tem certeza de que deseja copiar?"
+    },
+    {
+      "index": 6,
+      "label": "detaselect_delete_02",
+      "original": "Choose the data you want to delete.",
+      "translation": "Escolha os dados que deseja apagar."
+    },
+    {
+      "index": 7,
+      "label": "detaselect_delete_03",
+      "original": "Are you sure you want to delete\r\nthis?",
+      "translation": "Tem certeza de que deseja\r\napagar isto?"
+    },
+    {
+      "index": 8,
+      "label": "detaslot_nodata",
+      "original": "NO DATA",
+      "translation": "SEM DADOS"
+    },
+    {
+      "index": 9,
+      "label": "menu_campaign",
+      "original": "CAMPAIGN",
+      "translation": "CAMPANHA"
+    },
+    {
+      "index": 10,
+      "label": "menu_coopmode",
+      "original": "RAID MODE",
+      "translation": "MODO RAID"
+    },
+    {
+      "index": 11,
+      "label": "menu_mission",
+      "original": "MISSIONS",
+      "translation": "MISSÕES"
+    },
+    {
+      "index": 12,
+      "label": "menu_option",
+      "original": "OPTIONS",
+      "translation": "OPÇÕES"
+    },
+    {
+      "index": 13,
+      "label": "menu_gamestart",
+      "original": "GAME START",
+      "translation": "INICIAR JOGO"
+    },
+    {
+      "index": 14,
+      "label": "memo_campaign",
+      "original": "Play the story mode.",
+      "translation": "Jogue o modo história."
+    },
+    {
+      "index": 15,
+      "label": "memo_coopmode",
+      "original": "Cooperative mode where you fight\r\nenemies of varying difficulty.",
+      "translation": "Modo cooperativo onde você enfrenta\r\ninimigos de dificuldade variada."
+    },
+    {
+      "index": 16,
+      "label": "memo_mission",
+      "original": "Receive missions (for StreetPass).",
+      "translation": "Receba missões (via StreetPass)."
+    },
+    {
+      "index": 17,
+      "label": "memo_option",
+      "original": "Change game settings.",
+      "translation": "Altere as configurações do jogo."
+    },
+    {
+      "index": 18,
+      "label": "memo_gamestart",
+      "original": "Start the game.",
+      "translation": "Inicia o jogo."
+    },
+    {
+      "index": 19,
+      "label": "menu_newgame",
+      "original": "NEW GAME",
+      "translation": "NOVO JOGO"
+    },
+    {
+      "index": 20,
+      "label": "menu_newgame_plus",
+      "original": "NEW GAME+",
+      "translation": "NOVO JOGO+"
+    },
+    {
+      "index": 21,
+      "label": "menu_continue",
+      "original": "CONTINUE",
+      "translation": "CONTINUAR"
+    },
+    {
+      "index": 22,
+      "label": "menu_restart",
+      "original": "RESTART SECTION",
+      "translation": "REINICIAR SEÇÃO"
+    },
+    {
+      "index": 23,
+      "label": "memo_newgame",
+      "original": "Start a new game.",
+      "translation": "Inicia um novo jogo."
+    },
+    {
+      "index": 24,
+      "label": "memo_newgame_plus",
+      "original": "Start a new game with all your old\r\nweapons and equipment.",
+      "translation": "Inicia um novo jogo com todas as suas\r\narmas e equipamentos anteriores."
+    },
+    {
+      "index": 25,
+      "label": "memo_continue",
+      "original": "Continue a saved game.",
+      "translation": "Continua um jogo salvo."
+    },
+    {
+      "index": 26,
+      "label": "memo_restart",
+      "original": "Restart a scene from the most\r\nrecent part.",
+      "translation": "Reinicia uma cena a partir da\r\nparte mais recente."
+    },
+    {
+      "index": 27,
+      "label": "confirm_newgame",
+      "original": "All unsaved progress will be lost.\r\nContinue?",
+      "translation": "Todo o progresso não salvo será perdido.\r\nContinuar?"
+    },
+    {
+      "index": 28,
+      "label": "confirm_newgame_plus",
+      "original": "All unsaved progress except for weapons\r\nand items will be lost. Continue?",
+      "translation": "Todo o progresso não salvo, exceto armas\r\ne itens, será perdido. Continuar?"
+    },
+    {
+      "index": 29,
+      "label": "confirm_restart",
+      "original": "All unsaved progress, including weapons\r\nand items, will revert to what you had at\r\nthe beginning of the section. Continue?",
+      "translation": "Todo o progresso não salvo, incluindo armas\r\ne itens, voltará ao que você tinha no\r\ninício da seção. Continuar?"
+    },
+    {
+      "index": 30,
+      "label": "canpeign_00",
+      "original": "CAMPAIGN",
+      "translation": "CAMPANHA"
+    },
+    {
+      "index": 31,
+      "label": "canpeign_01",
+      "original": "DIFFICULTY",
+      "translation": "DIFICULDADE"
+    },
+    {
+      "index": 32,
+      "label": "diff_name_1",
+      "original": "CASUAL",
+      "translation": "CASUAL"
+    },
+    {
+      "index": 33,
+      "label": "diff_name_2",
+      "original": "NORMAL",
+      "translation": "NORMAL"
+    },
+    {
+      "index": 34,
+      "label": "diff_name_3",
+      "original": "HELL",
+      "translation": "INFERNO"
+    },
+    {
+      "index": 35,
+      "label": "diff_memo_1",
+      "original": "Provides a slight challenge.",
+      "translation": "Oferece um desafio leve."
+    },
+    {
+      "index": 36,
+      "label": "diff_memo_2",
+      "original": "Provides a hearty challenge.",
+      "translation": "Oferece um bom desafio."
+    },
+    {
+      "index": 37,
+      "label": "diff_memo_3",
+      "original": "Tests the limits of your sanity.",
+      "translation": "Testa os limites da sua sanidade."
+    },
+    {
+      "index": 38,
+      "label": "total_time",
+      "original": "<SIZE 9>TIME</SIZE>",
+      "translation": "<SIZE 9>TEMPO</SIZE>"
+    },
+    {
+      "index": 39,
+      "label": "kaihatutyu_txt",
+      "original": "This software is still in development, and there is \r\na chance problems and malfunctions may occur.\r\nPlease be aware that this version may differ from\r\nthe retail product.",
+      "translation": "Este software ainda está em desenvolvimento e há\r\nchance de ocorrerem problemas e falhas.\r\nEsteja ciente de que esta versão pode diferir\r\ndo produto final."
+    },
+    {
+      "index": 40,
+      "label": "headphone_txt_01",
+      "original": "Please ensure that your surrounding environment\r\nis comfortable for maximum enjoyment.",
+      "translation": "Certifique-se de que o ambiente ao seu redor\r\nseja confortável para aproveitar ao máximo."
+    },
+    {
+      "index": 41,
+      "label": "headphone_txt_02",
+      "original": "Please use headphones while playing this \r\ngame for maximum enjoyment.",
+      "translation": "Use fones de ouvido ao jogar este\r\njogo para aproveitar ao máximo."
+    },
+    {
+      "index": 42,
+      "label": "autosave_txt_01",
+      "original": "This game features an auto-save function.\r\nPlease do not turn off your Nintendo 3DS system\r\nor remove the Game Card while saving.",
+      "translation": "Este jogo possui função de salvamento automático.\r\nNão desligue seu sistema Nintendo 3DS\r\nnem remova o Cartão de Jogo durante o salvamento."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "file": "FIX_ep06_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "61_020_0_00",
+      "original": "Where could they be?",
+      "translation": "Onde será que eles estão?"
+    },
+    {
+      "index": 2,
+      "label": "61_020_0_01",
+      "original": "Anywhere. Let's get started.",
+      "translation": "Em qualquer lugar. Vamos começar."
+    },
+    {
+      "index": 3,
+      "label": "61_070_0_00",
+      "original": "Damn. Somebody, anybody!",
+      "translation": "Droga. Alguém, qualquer um!"
+    },
+    {
+      "index": 4,
+      "label": "61_070_0_01",
+      "original": "I will be at your service! Forever!",
+      "translation": "Estarei a seu serviço! Para sempre!"
+    },
+    {
+      "index": 5,
+      "label": "61_070_0_02",
+      "original": "Don't give up, Parker.",
+      "translation": "Não desista, Parker."
+    },
+    {
+      "index": 6,
+      "label": "61_070_0_03",
+      "original": "There has to be a way.",
+      "translation": "Tem que haver um jeito."
+    },
+    {
+      "index": 7,
+      "label": "61_090_0_00",
+      "original": "Nobody home.",
+      "translation": "Ninguém em casa."
+    },
+    {
+      "index": 8,
+      "label": "61_090_0_01",
+      "original": "Where'd you go... Jill... ",
+      "translation": "Para onde você foi... Jill..."
+    }
+  ]
+}

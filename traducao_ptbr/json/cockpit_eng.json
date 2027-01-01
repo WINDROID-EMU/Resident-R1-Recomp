@@ -1,0 +1,701 @@
+{
+  "file": "cockpit_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "scan_catching",
+      "original": "TARGETING",
+      "translation": "MIRANDO"
+    },
+    {
+      "index": 1,
+      "label": "scan_lock",
+      "original": "LOCK ON",
+      "translation": "TRAVADO"
+    },
+    {
+      "index": 2,
+      "label": "scan_scanning",
+      "original": "SCANNING",
+      "translation": "ESCANEANDO"
+    },
+    {
+      "index": 3,
+      "label": "scan_completed",
+      "original": "SCAN COMPLETE",
+      "translation": "ANÁLISE CONCLUÍDA"
+    },
+    {
+      "index": 4,
+      "label": "scan_error",
+      "original": "TARGET NOT FOUND",
+      "translation": "ALVO NÃO ENCONTRADO"
+    },
+    {
+      "index": 5,
+      "label": "scan_error_2",
+      "original": "TOO FAR TO SCAN",
+      "translation": "MUITO LONGE PARA ESCANEAR"
+    },
+    {
+      "index": 6,
+      "label": "scan_metal",
+      "original": "METAL DETECTED",
+      "translation": "METAL DETECTADO"
+    },
+    {
+      "index": 7,
+      "label": "menu",
+      "original": "MENU",
+      "translation": "MENU"
+    },
+    {
+      "index": 8,
+      "label": "return_to_game",
+      "original": "RESUME",
+      "translation": "RETOMAR"
+    },
+    {
+      "index": 9,
+      "label": "restart",
+      "original": "RESTART",
+      "translation": "REINICIAR"
+    },
+    {
+      "index": 10,
+      "label": "options",
+      "original": "OPTIONS",
+      "translation": "OPÇÕES"
+    },
+    {
+      "index": 11,
+      "label": "quit",
+      "original": "QUIT",
+      "translation": "SAIR"
+    },
+    {
+      "index": 12,
+      "label": "return_to_game_txt",
+      "original": "Resume game.",
+      "translation": "Retoma o jogo."
+    },
+    {
+      "index": 13,
+      "label": "restart_txt",
+      "original": "Restart game from last checkpoint.",
+      "translation": "Reinicia o jogo do último checkpoint."
+    },
+    {
+      "index": 14,
+      "label": "options_txt",
+      "original": "Change various game settings.",
+      "translation": "Altera várias configurações do jogo."
+    },
+    {
+      "index": 15,
+      "label": "quit_txt_01",
+      "original": "End game session.",
+      "translation": "Encerra a sessão de jogo."
+    },
+    {
+      "index": 16,
+      "label": "quit_txt_02",
+      "original": "Restart?\r\n(Any unsaved data will be lost.)",
+      "translation": "Reiniciar?\r\n(Todos os dados não salvos serão perdidos.)"
+    },
+    {
+      "index": 17,
+      "label": "paused",
+      "original": "PAUSED",
+      "translation": "PAUSADO"
+    },
+    {
+      "index": 18,
+      "label": "continue",
+      "original": "Continue?",
+      "translation": "Continuar?"
+    },
+    {
+      "index": 19,
+      "label": "restart_txt_02",
+      "original": "Quit game?\r\n(Any unsaved data will be lost.)",
+      "translation": "Sair do jogo?\r\n(Todos os dados não salvos serão perdidos.)"
+    },
+    {
+      "index": 20,
+      "label": "elevator_00",
+      "original": "Choose a floor.",
+      "translation": "Escolha um andar."
+    },
+    {
+      "index": 21,
+      "label": "elevator_01",
+      "original": "<ICON NO_ICON>Bridge",
+      "translation": "<ICON NO_ICON>Ponte de Comando"
+    },
+    {
+      "index": 22,
+      "label": "elevator_02",
+      "original": "<ICON OK_ARROW>Bridge",
+      "translation": "<ICON OK_ARROW>Ponte de Comando"
+    },
+    {
+      "index": 23,
+      "label": "elevator_03",
+      "original": "<ICON NO_ICON>Upper Cabins",
+      "translation": "<ICON NO_ICON>Cabines Superiores"
+    },
+    {
+      "index": 24,
+      "label": "elevator_04",
+      "original": "<ICON OK_ARROW>Upper Cabins",
+      "translation": "<ICON OK_ARROW>Cabines Superiores"
+    },
+    {
+      "index": 25,
+      "label": "elevator_05",
+      "original": "<ICON NO_ICON>Lower Cabins",
+      "translation": "<ICON NO_ICON>Cabines Inferiores"
+    },
+    {
+      "index": 26,
+      "label": "elevator_06",
+      "original": "<ICON OK_ARROW>Lower Cabins",
+      "translation": "<ICON OK_ARROW>Cabines Inferiores"
+    },
+    {
+      "index": 27,
+      "label": "checkpoint_00",
+      "original": "Check Point",
+      "translation": "Checkpoint"
+    },
+    {
+      "index": 28,
+      "label": "getplus_00",
+      "original": "+",
+      "translation": "+"
+    },
+    {
+      "index": 29,
+      "label": "item_memo_01",
+      "original": "<ICON PAD_A> Read",
+      "translation": "<ICON PAD_A> Ler"
+    },
+    {
+      "index": 30,
+      "label": "item_memo_02",
+      "original": "<ICON PAD_B> Close",
+      "translation": "<ICON PAD_B> Fechar"
+    },
+    {
+      "index": 31,
+      "label": "under_menu_01",
+      "original": "MENU",
+      "translation": "MENU"
+    },
+    {
+      "index": 32,
+      "label": "under_menu_02",
+      "original": "CLOSE",
+      "translation": "FECHAR"
+    },
+    {
+      "index": 33,
+      "label": "scan_find",
+      "original": "ITEM FOUND",
+      "translation": "ITEM ENCONTRADO"
+    },
+    {
+      "index": 34,
+      "label": "kick",
+      "original": "END CO-OP PLAY",
+      "translation": "ENCERRAR CO-OP"
+    },
+    {
+      "index": 35,
+      "label": "decoration",
+      "original": "MISSIONS",
+      "translation": "MISSÕES"
+    },
+    {
+      "index": 36,
+      "label": "kick_txt",
+      "original": "End the current co-op session.",
+      "translation": "Encerra a sessão cooperativa atual."
+    },
+    {
+      "index": 37,
+      "label": "decoration_txt",
+      "original": "Check missions.",
+      "translation": "Verifica as missões."
+    },
+    {
+      "index": 38,
+      "label": "kick_txt_02",
+      "original": "Host has ended the session.",
+      "translation": "O anfitrião encerrou a sessão."
+    },
+    {
+      "index": 39,
+      "label": "Key_ItemGet01",
+      "original": "Picked up <COL 00FF00FF><SWAP></COL>.",
+      "translation": "Pegou <COL 00FF00FF><SWAP></COL>."
+    },
+    {
+      "index": 40,
+      "label": "elevator_07",
+      "original": "<ICON NO_ICON>Deck",
+      "translation": "<ICON NO_ICON>Convés"
+    },
+    {
+      "index": 41,
+      "label": "elevator_08",
+      "original": "<ICON OK_ARROW>Deck",
+      "translation": "<ICON OK_ARROW>Convés"
+    },
+    {
+      "index": 42,
+      "label": "elevator_09",
+      "original": "<ICON NO_ICON>Promenade Deck",
+      "translation": "<ICON NO_ICON>Convés de Passeio"
+    },
+    {
+      "index": 43,
+      "label": "elevator_10",
+      "original": "<ICON OK_ARROW>Promenade Deck",
+      "translation": "<ICON OK_ARROW>Convés de Passeio"
+    },
+    {
+      "index": 44,
+      "label": "casino_button",
+      "original": "BET",
+      "translation": "APOSTA"
+    },
+    {
+      "index": 45,
+      "label": "scan_metal_detector",
+      "original": "METAL DETECTOR MODE",
+      "translation": "MODO DETECTOR DE METAIS"
+    },
+    {
+      "index": 46,
+      "label": "turret_overheat",
+      "original": "OVERHEAT",
+      "translation": "SUPERAQUECIMENTO"
+    },
+    {
+      "index": 47,
+      "label": "turret_cooldown",
+      "original": "COOLDOWN",
+      "translation": "RESFRIAMENTO"
+    },
+    {
+      "index": 48,
+      "label": "Key_ItemGet02",
+      "original": "Retrieved stolen equipment.",
+      "translation": "Equipamento roubado recuperado."
+    },
+    {
+      "index": 49,
+      "label": "map_no",
+      "original": "NO DATA",
+      "translation": "SEM DADOS"
+    },
+    {
+      "index": 50,
+      "label": "map_error",
+      "original": "ERROR",
+      "translation": "ERRO"
+    },
+    {
+      "index": 51,
+      "label": "finger_success",
+      "original": "SUCCESS",
+      "translation": "SUCESSO"
+    },
+    {
+      "index": 52,
+      "label": "finger_unlock",
+      "original": "UNLOCKED",
+      "translation": "DESTRANCADO"
+    },
+    {
+      "index": 53,
+      "label": "finger_error",
+      "original": "ERROR",
+      "translation": "ERRO"
+    },
+    {
+      "index": 54,
+      "label": "touch_info",
+      "original": "Use the Touch Screen.\r\n<ICON ALLOW_L><ICON ARROW_R>",
+      "translation": "Use a Tela Tátil.\r\n<ICON ALLOW_L><ICON ARROW_R>"
+    },
+    {
+      "index": 55,
+      "label": "stinger_lock",
+      "original": "LOCK ON",
+      "translation": "TRAVADO"
+    },
+    {
+      "index": 56,
+      "label": "scan_herb_full",
+      "original": "FULL",
+      "translation": "CHEIO"
+    },
+    {
+      "index": 57,
+      "label": "scan_tegata_get",
+      "original": "HANDPRINT FOUND",
+      "translation": "IMPRESSÃO DIGITAL ENCONTRADA"
+    },
+    {
+      "index": 58,
+      "label": "scan_error_4",
+      "original": "INVENTORY FULL",
+      "translation": "INVENTÁRIO CHEIO"
+    },
+    {
+      "index": 59,
+      "label": "map_wpbox",
+      "original": "Weapon Box:",
+      "translation": "Caixa de Armas:"
+    },
+    {
+      "index": 60,
+      "label": "map_locked",
+      "original": "Locked:",
+      "translation": "Trancado:"
+    },
+    {
+      "index": 61,
+      "label": "map_unlockable",
+      "original": "Unlockable:",
+      "translation": "Destrancável:"
+    },
+    {
+      "index": 62,
+      "label": "map_wpbox_itis",
+      "original": "Yes",
+      "translation": "Sim"
+    },
+    {
+      "index": 63,
+      "label": "map_wpbox_none",
+      "original": "No",
+      "translation": "Não"
+    },
+    {
+      "index": 64,
+      "label": "map_name_01",
+      "original": "Quarter Deck",
+      "translation": "Tombadilho"
+    },
+    {
+      "index": 65,
+      "label": "map_name_02",
+      "original": "Crew Quarters",
+      "translation": "Alojamento da Tripulação"
+    },
+    {
+      "index": 66,
+      "label": "map_name_03",
+      "original": "Casino",
+      "translation": "Cassino"
+    },
+    {
+      "index": 67,
+      "label": "map_name_04",
+      "original": "Freight Lift",
+      "translation": "Elevador de Carga"
+    },
+    {
+      "index": 68,
+      "label": "map_name_05",
+      "original": "Hold",
+      "translation": "Porão de Carga"
+    },
+    {
+      "index": 69,
+      "label": "map_name_06",
+      "original": "Bilge Block",
+      "translation": "Bloco do Porão"
+    },
+    {
+      "index": 70,
+      "label": "map_name_07",
+      "original": "Hall",
+      "translation": "Salão Principal"
+    },
+    {
+      "index": 71,
+      "label": "map_name_08",
+      "original": "Lower Cabins",
+      "translation": "Cabines Inferiores"
+    },
+    {
+      "index": 72,
+      "label": "map_name_09",
+      "original": "Upper Cabins",
+      "translation": "Cabines Superiores"
+    },
+    {
+      "index": 73,
+      "label": "map_name_10",
+      "original": "Cafeteria",
+      "translation": "Refeitório"
+    },
+    {
+      "index": 74,
+      "label": "map_name_11",
+      "original": "Bridge",
+      "translation": "Ponte de Comando"
+    },
+    {
+      "index": 75,
+      "label": "map_name_12",
+      "original": "Promenade Deck",
+      "translation": "Convés de Passeio"
+    },
+    {
+      "index": 76,
+      "label": "map_name_13",
+      "original": "Foredeck",
+      "translation": "Convés de Proa"
+    },
+    {
+      "index": 77,
+      "label": "map_name_14",
+      "original": "Emergency Communication Room",
+      "translation": "Sala de Comunicação de Emergência"
+    },
+    {
+      "index": 78,
+      "label": "map_name_15",
+      "original": "Solarium",
+      "translation": "Solário"
+    },
+    {
+      "index": 79,
+      "label": "map_name_16",
+      "original": "Observation Deck",
+      "translation": "Convés de Observação"
+    },
+    {
+      "index": 80,
+      "label": "map_name_17",
+      "original": "Epidemic Prevention Block",
+      "translation": "Bloco de Prevenção Epidêmica"
+    },
+    {
+      "index": 81,
+      "label": "map_name_18",
+      "original": "Laboratory",
+      "translation": "Laboratório"
+    },
+    {
+      "index": 82,
+      "label": "map_name_19",
+      "original": "Emergency Passageway",
+      "translation": "Passagem de Emergência"
+    },
+    {
+      "index": 83,
+      "label": "map_name_20",
+      "original": "Side Deck",
+      "translation": "Convés Lateral"
+    },
+    {
+      "index": 84,
+      "label": "map_exp_01",
+      "original": "Deck at the stern of the ship.",
+      "translation": "Convés na popa do navio."
+    },
+    {
+      "index": 85,
+      "label": "map_exp_02",
+      "original": "Area where the crew lives.",
+      "translation": "Área onde a tripulação vive."
+    },
+    {
+      "index": 86,
+      "label": "map_exp_03",
+      "original": "Entertainment space where casino\r\ngames can be played.",
+      "translation": "Espaço de entretenimento onde é\r\npossível jogar jogos de cassino."
+    },
+    {
+      "index": 87,
+      "label": "map_exp_04",
+      "original": "An elevator for goods.\r\nConnects to the lower levels.",
+      "translation": "Um elevador de cargas.\r\nConecta aos níveis inferiores."
+    },
+    {
+      "index": 88,
+      "label": "map_exp_05",
+      "original": "Area for loading goods.",
+      "translation": "Área para carregamento de cargas."
+    },
+    {
+      "index": 89,
+      "label": "map_exp_06",
+      "original": "Area of the ship that contains\r\nthe engine.",
+      "translation": "Área do navio que contém\r\no motor."
+    },
+    {
+      "index": 90,
+      "label": "map_exp_07",
+      "original": "A gorgeous main hall.\r\nThe crown jewel of the ship.",
+      "translation": "Um salão principal suntuoso.\r\nA joia da coroa do navio."
+    },
+    {
+      "index": 91,
+      "label": "map_exp_08",
+      "original": "Area of ship containing the\r\npassenger rooms.",
+      "translation": "Área do navio que contém os\r\naposentos dos passageiros."
+    },
+    {
+      "index": 92,
+      "label": "map_exp_09",
+      "original": "Area of ship containing the\r\npassenger rooms.",
+      "translation": "Área do navio que contém os\r\naposentos dos passageiros."
+    },
+    {
+      "index": 93,
+      "label": "map_exp_10",
+      "original": "A large cafeteria well suited\r\nfor parties.",
+      "translation": "Um grande refeitório ideal\r\npara festas."
+    },
+    {
+      "index": 94,
+      "label": "map_exp_11",
+      "original": "Area of the ship where steering\r\nand communications are handled.",
+      "translation": "Área do navio onde o leme e as\r\ncomunicações são operados."
+    },
+    {
+      "index": 95,
+      "label": "map_exp_12",
+      "original": "A shopping area made to look like\r\na French town.",
+      "translation": "Uma área de compras feita para\r\nlembrar uma cidade francesa."
+    },
+    {
+      "index": 96,
+      "label": "map_exp_13",
+      "original": "The deck at the bow of the ship.\r\nHas a heliport.",
+      "translation": "O convés na proa do navio.\r\nPossui um heliporto."
+    },
+    {
+      "index": 97,
+      "label": "map_exp_14",
+      "original": "A communications room used for\r\nemergencies.",
+      "translation": "Uma sala de comunicações usada\r\nem emergências."
+    },
+    {
+      "index": 98,
+      "label": "map_exp_15",
+      "original": "A large pool area with a\r\nglass ceiling.",
+      "translation": "Uma grande área de piscina com\r\nteto de vidro."
+    },
+    {
+      "index": 99,
+      "label": "map_exp_16",
+      "original": "A sky lounge where you can view\r\nthe surrounding area.",
+      "translation": "Um mirante onde é possível ver\r\na área ao redor."
+    },
+    {
+      "index": 100,
+      "label": "map_exp_17",
+      "original": "Facility for virus decontamination.",
+      "translation": "Instalação para descontaminação viral."
+    },
+    {
+      "index": 101,
+      "label": "map_exp_18",
+      "original": "Facility for biological research\r\nand experiments.",
+      "translation": "Instalação para pesquisas e\r\nexperimentos biológicos."
+    },
+    {
+      "index": 102,
+      "label": "map_exp_19",
+      "original": "A passageway for research staff.\r\nUsed in emergencies.",
+      "translation": "Uma passagem para a equipe de pesquisa.\r\nUsada em emergências."
+    },
+    {
+      "index": 103,
+      "label": "map_exp_20",
+      "original": "An above deck passage that runs\r\nalong the side of the boat.",
+      "translation": "Uma passagem no convés superior que\r\npercorre a lateral do navio."
+    },
+    {
+      "index": 104,
+      "label": "checkpoint_01",
+      "original": "Saving...",
+      "translation": "Salvando..."
+    },
+    {
+      "index": 105,
+      "label": "swich_weapon",
+      "original": "Change weapon?",
+      "translation": "Trocar arma?"
+    },
+    {
+      "index": 106,
+      "label": "sel_yes",
+      "original": "<ICON NO_ICON>Yes",
+      "translation": "<ICON NO_ICON>Sim"
+    },
+    {
+      "index": 107,
+      "label": "sel_yes_i",
+      "original": "<ICON OK_ARROW>Yes",
+      "translation": "<ICON OK_ARROW>Sim"
+    },
+    {
+      "index": 108,
+      "label": "item_memo_03",
+      "original": "<ICON PAD_A> Play",
+      "translation": "<ICON PAD_A> Jogar"
+    },
+    {
+      "index": 109,
+      "label": "sel_no",
+      "original": "<ICON NO_ICON>No",
+      "translation": "<ICON NO_ICON>Não"
+    },
+    {
+      "index": 110,
+      "label": "sel_no_i",
+      "original": "<ICON OK_ARROW>No",
+      "translation": "<ICON OK_ARROW>Não"
+    },
+    {
+      "index": 111,
+      "label": "map_name_21",
+      "original": "Storeroom",
+      "translation": "Depósito"
+    },
+    {
+      "index": 112,
+      "label": "map_exp_21",
+      "original": "Supplies for the casino are stored here.",
+      "translation": "Os suprimentos do cassino ficam guardados aqui."
+    },
+    {
+      "index": 113,
+      "label": "restart_txt_TGS",
+      "original": "Quit game?",
+      "translation": "Sair do jogo?"
+    },
+    {
+      "index": 114,
+      "label": "map_manual_i",
+      "original": "<ICON PAD_CROSS> Change area\r\n<ICON PAD_X> Zoom in  <ICON PAD_A> Zoom out\r\n<ICON PLAYER> Current location\r\n<ICON GOAL> Destination\r\n<ICON BOX> Weapon Box\r\n<COL FF821EFF><ICON KEY_GP><ICON KEY_WHEEL><ICON KEY_TUBE><ICON KEY_ANCHOR><ICON KEY_TRIDENT><ICON KEY_CARD></COL> Doors that can't be opened yet\r\n<COL ACACACFF><ICON KEY_GP><ICON KEY_WHEEL><ICON KEY_TUBE><ICON KEY_ANCHOR><ICON KEY_TRIDENT><ICON KEY_CARD></COL> Doors that can be opened",
+      "translation": "<ICON PAD_CROSS> Mudar área\r\n<ICON PAD_X> Mais zoom  <ICON PAD_A> Menos zoom\r\n<ICON PLAYER> Posição atual\r\n<ICON GOAL> Destino\r\n<ICON BOX> Caixa de Armas\r\n<COL FF821EFF><ICON KEY_GP><ICON KEY_WHEEL><ICON KEY_TUBE><ICON KEY_ANCHOR><ICON KEY_TRIDENT><ICON KEY_CARD></COL> Portas ainda trancadas\r\n<COL ACACACFF><ICON KEY_GP><ICON KEY_WHEEL><ICON KEY_TUBE><ICON KEY_ANCHOR><ICON KEY_TRIDENT><ICON KEY_CARD></COL> Portas que podem ser abertas"
+    },
+    {
+      "index": 115,
+      "label": "restart_txt_03",
+      "original": "Restart from the beginning.",
+      "translation": "Reinicia desde o começo."
+    }
+  ]
+}

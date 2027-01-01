@@ -1,0 +1,497 @@
+{
+  "file": "ep08_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "81_030_0_00",
+      "original": "<FROM JILL><VOIC 181020 VE>...We have to move fast...\r\nwe don't have long... ",
+      "translation": "<FROM JILL><VOIC 181020 VE>...Temos que agir rápido...\r\nnão temos muito tempo..."
+    },
+    {
+      "index": 1,
+      "label": "81_030_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 2,
+      "label": "81_030_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 3,
+      "label": "81_030_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 4,
+      "label": "81_030_1_00",
+      "original": "<FROM PARKER><VOIC 181030 VE>...All soaked up with nowhere \r\nto go... This ship won't last.",
+      "translation": "<FROM PARKER><VOIC 181030 VE>...Encharcados e sem ter pra onde\r\nir... Este navio não vai durar."
+    },
+    {
+      "index": 5,
+      "label": "81_030_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 6,
+      "label": "81_030_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "81_030_1_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "81_030_2_00",
+      "original": "<FROM PARKER><VOIC 181040 VE>...Jill! Are you OK!?",
+      "translation": "<FROM PARKER><VOIC 181040 VE>...Jill! Você está bem?!"
+    },
+    {
+      "index": 9,
+      "label": "81_030_2_01",
+      "original": "<FROM JILL><VOIC 181050 VE>I think so... Let's keep moving.",
+      "translation": "<FROM JILL><VOIC 181050 VE>Acho que sim... Vamos continuar."
+    },
+    {
+      "index": 10,
+      "label": "81_030_2_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "81_030_2_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "81_030_2_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "81_101_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "81_101_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "81_101_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "81_101_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "81_038_0_00",
+      "original": "<FROM PARKER><VOIC 181060 VE>The water is rising. We have no choice; \r\nwe have to get out of here.",
+      "translation": "<FROM PARKER><VOIC 181060 VE>A água está subindo. Não temos escolha;\r\nprecisamos sair daqui."
+    },
+    {
+      "index": 18,
+      "label": "81_038_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "81_038_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "81_038_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "81_038_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "81_038_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "81_040_0_00",
+      "original": "<FROM PARKER><VOIC 181090 VE>We need to find another exit.",
+      "translation": "<FROM PARKER><VOIC 181090 VE>Precisamos achar outra saída."
+    },
+    {
+      "index": 24,
+      "label": "81_040_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "81_040_1_00",
+      "original": "<FROM PARKER><VOIC 1810a0 VE>We're blocked in. Let's swim through \r\nthe bilge and look for an exit.",
+      "translation": "<FROM PARKER><VOIC 1810a0 VE>Estamos bloqueados. Vamos nadar\r\npelo porão e procurar uma saída."
+    },
+    {
+      "index": 26,
+      "label": "81_040_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "81_102_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "81_102_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "81_102_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "81_102_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "81_046_0_00",
+      "original": "<TKST><TRST><FROM CHRIS TRANSCEIVER><VOIC 1810b0 VE>This is Chris. Vermillion! \r\nParker, Jill! Listen carefully!",
+      "translation": "<TKST><TRST><FROM CHRIS TRANSCEIVER><VOIC 1810b0 VE>Aqui é o Chris. Vermillion!\r\nParker, Jill! Escutem com atenção!"
+    },
+    {
+      "index": 32,
+      "label": "81_046_0_01",
+      "original": "<FROM CHRIS TRANSCEIVER><VOIC 1810b1 VE>The ship is done for, ",
+      "translation": "<FROM CHRIS TRANSCEIVER><VOIC 1810b1 VE>O navio já era,"
+    },
+    {
+      "index": 33,
+      "label": "81_046_0_02",
+      "original": "<FROM CHRIS TRANSCEIVER><VOIC 1810b2 VE>but we can't allow the virus \r\nto contaminate the oceans.",
+      "translation": "<FROM CHRIS TRANSCEIVER><VOIC 1810b2 VE>mas não podemos deixar o vírus\r\ncontaminar os oceanos."
+    },
+    {
+      "index": 34,
+      "label": "81_046_0_03",
+      "original": "<FROM CHRIS TRANSCEIVER><VOIC 1810b3 VE>Jessica and I are heading for \r\nthe Queen Zenobia. Just hang on.",
+      "translation": "<FROM CHRIS TRANSCEIVER><VOIC 1810b3 VE>Jessica e eu estamos indo para o\r\nQueen Zenobia. Aguentem firme."
+    },
+    {
+      "index": 35,
+      "label": "81_046_0_04",
+      "original": "<TKED><TRED><FROM CHRIS TRANSCEIVER><VOIC 1810b4 VE>We'll contact you soon. \r\nDon't die in there. Chris out.",
+      "translation": "<TKED><TRED><FROM CHRIS TRANSCEIVER><VOIC 1810b4 VE>Entraremos em contato logo.\r\nNão morram aí dentro. Chris desligando."
+    },
+    {
+      "index": 36,
+      "label": "81_046_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 37,
+      "label": "81_046_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "81_046_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "81_046_0_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "81_046_0_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "81_046_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "81_046_0_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "81_046_0_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 44,
+      "label": "81_046_0_0d",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "81_046_0_0e",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 46,
+      "label": "81_046_0_0f",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 47,
+      "label": "81_060_0_00",
+      "original": "<TKST><FROM CHRIS TRANSCEIVER><VOIC 1810c0 VE>This is Chris. Are you two all right?",
+      "translation": "<TKST><FROM CHRIS TRANSCEIVER><VOIC 1810c0 VE>Aqui é o Chris. Vocês dois estão bem?"
+    },
+    {
+      "index": 48,
+      "label": "81_060_0_01",
+      "original": "<FROM JILL><VOIC 1810d0 VE>Chris! Yes, we're fine. \r\nBut the ship is sinking fast.",
+      "translation": "<FROM JILL><VOIC 1810d0 VE>Chris! Sim, estamos bem.\r\nMas o navio está afundando rápido."
+    },
+    {
+      "index": 49,
+      "label": "81_060_0_02",
+      "original": "<TRST><FROM CHRIS TRANSCEIVER><VOIC 1810e0 VE>We're approaching the Queen Zenobia now.<PAGE>\r\n<TRED><FROM CHRIS TRANSCEIVER><VOIC 1810e1 VE>Rendezvous at the ship's hall.",
+      "translation": "<TRST><FROM CHRIS TRANSCEIVER><VOIC 1810e0 VE>Estamos nos aproximando do Queen Zenobia.<PAGE>\r\n<TRED><FROM CHRIS TRANSCEIVER><VOIC 1810e1 VE>Encontro no saguão do navio."
+    },
+    {
+      "index": 50,
+      "label": "81_060_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "81_060_0_04",
+      "original": "<FROM JILL><VOIC 1810f0 VE>Roger. We'll be waiting.",
+      "translation": "<FROM JILL><VOIC 1810f0 VE>Entendido. Estaremos esperando."
+    },
+    {
+      "index": 52,
+      "label": "81_060_0_05",
+      "original": "<TKED><FROM CHRIS TRANSCEIVER><VOIC 181100 VE>OK, see you soon. Chris out.",
+      "translation": "<TKED><FROM CHRIS TRANSCEIVER><VOIC 181100 VE>Certo, até logo. Chris desligando."
+    },
+    {
+      "index": 53,
+      "label": "81_060_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "81_060_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "81_060_0_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "81_060_0_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 57,
+      "label": "81_060_0_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 58,
+      "label": "81_060_0_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 59,
+      "label": "81_060_0_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 60,
+      "label": "81_060_0_0d",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 61,
+      "label": "81_060_0_0e",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 62,
+      "label": "81_060_0_0f",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 63,
+      "label": "81_060_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 64,
+      "label": "81_060_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 65,
+      "label": "81_060_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 66,
+      "label": "81_060_1_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 67,
+      "label": "81_060_1_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 68,
+      "label": "81_060_1_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 69,
+      "label": "81_060_1_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 70,
+      "label": "81_060_1_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 71,
+      "label": "81_060_1_08",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 72,
+      "label": "81_060_1_09",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 73,
+      "label": "81_060_1_0a",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 74,
+      "label": "81_060_1_0b",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 75,
+      "label": "81_060_1_0c",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 76,
+      "label": "dummy_01_00",
+      "original": "<FROM PARKER><VOIC 1811160 VE>What are you looking for? We're supposed\r\nto meet in the hall. Remember?",
+      "translation": "<FROM PARKER><VOIC 1811160 VE>O que você está procurando? Devemos\r\nnos encontrar no saguão. Lembra?"
+    },
+    {
+      "index": 77,
+      "label": "81_028_0_00",
+      "original": "<FROM JILL><VOIC 181000 VE>",
+      "translation": ""
+    },
+    {
+      "index": 78,
+      "label": "81_028_0_01",
+      "original": "<FROM PARKER><VOIC 181010 VE>",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "tutorial_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 80,
+      "label": "tutorial_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 81,
+      "label": "tutorial_02",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

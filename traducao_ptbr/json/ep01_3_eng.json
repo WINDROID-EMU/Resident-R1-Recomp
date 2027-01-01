@@ -1,0 +1,713 @@
+{
+  "file": "ep01_3_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "13_020_0_00",
+      "original": "<FROM JILL><VOIC 113000 VE>Chris! Chris!",
+      "translation": "<FROM JILL><VOIC 113000 VE>Chris! Chris!"
+    },
+    {
+      "index": 1,
+      "label": "13_020_0_01",
+      "original": "<FROM JILL><VOIC 113010 VE>C'mon, say something!",
+      "translation": "<FROM JILL><VOIC 113010 VE>Vamos, diga alguma coisa!"
+    },
+    {
+      "index": 2,
+      "label": "13_012_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 1131f0 VE>You hear that? Was that the lock?",
+      "translation": "<TKST><FROM PARKER><VOIC 1131f0 VE>Ouviu isso? Foi a fechadura?"
+    },
+    {
+      "index": 3,
+      "label": "13_012_0_01",
+      "original": "<FROM JILL><VOIC 113200 VE>I'll check it out.",
+      "translation": "<FROM JILL><VOIC 113200 VE>Vou dar uma olhada."
+    },
+    {
+      "index": 4,
+      "label": "13_012_0_02",
+      "original": "<FROM PARKER><VOIC 113210 VE>OK. I'll see what I can find here.",
+      "translation": "<FROM PARKER><VOIC 113210 VE>Certo. Vou ver o que encontro aqui."
+    },
+    {
+      "index": 5,
+      "label": "13_012_0_03",
+      "original": "<TKED><FROM JILL><VOIC 113330 VE>Copy that. I'll radio \r\nyou if I pick up Chris' trail.",
+      "translation": "<TKED><FROM JILL><VOIC 113330 VE>Entendido. Te chamo no rádio\r\nse achar o rastro do Chris."
+    },
+    {
+      "index": 6,
+      "label": "dummy_03_00",
+      "original": "<FROM PARKER><VOIC 113340 VE>Christ, this thing's... \r\nNo, it can't be...",
+      "translation": "<FROM PARKER><VOIC 113340 VE>Cristo, essa coisa é...\r\nNão, não pode ser..."
+    },
+    {
+      "index": 7,
+      "label": "dummy_04_00",
+      "original": "<FROM JILL><VOIC 113370 VE>This thing has a lot of similarities \r\nto the corpses on the beach.",
+      "translation": "<FROM JILL><VOIC 113370 VE>Essa coisa tem muitas semelhanças\r\ncom os cadáveres da praia."
+    },
+    {
+      "index": 8,
+      "label": "13_020_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "13_020_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "13_020_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "13_024_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "13_024_0_00",
+      "original": "<TKST><FROM JILL><VOIC 113230 VE>I found Chris, \r\nbut he's trapped in there.",
+      "translation": "<TKST><FROM JILL><VOIC 113230 VE>Encontrei o Chris,\r\nmas ele está preso lá dentro."
+    },
+    {
+      "index": 13,
+      "label": "13_024_0_01",
+      "original": "<FROM PARKER TRANSCEIVER><VOIC 113240 VE>Can you get him out?",
+      "translation": "<FROM PARKER TRANSCEIVER><VOIC 113240 VE>Consegue tirá-lo de lá?"
+    },
+    {
+      "index": 14,
+      "label": "13_024_0_02",
+      "original": "<FROM JILL><VOIC 113250 VE>No, it's a tough lock. I need the key.",
+      "translation": "<FROM JILL><VOIC 113250 VE>Não, a tranca é forte. Preciso da chave."
+    },
+    {
+      "index": 15,
+      "label": "13_024_0_03",
+      "original": "<TKED><FROM PARKER TRANSCEIVER><VOIC 113260 VE>OK, then let's find it.",
+      "translation": "<TKED><FROM PARKER TRANSCEIVER><VOIC 113260 VE>Certo, então vamos encontrá-la."
+    },
+    {
+      "index": 16,
+      "label": "dummy_01_00",
+      "original": "<TKST><FROM PARKER TRANSCEIVER><VOIC 113350 VE>Jill, don't forget to use your Genesis.",
+      "translation": "<TKST><FROM PARKER TRANSCEIVER><VOIC 113350 VE>Jill, não se esqueça de usar o Genesis."
+    },
+    {
+      "index": 17,
+      "label": "dummy_01_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "dummy_01_02",
+      "original": "<TKED><FROM PARKER TRANSCEIVER><VOIC 113360 VE>It can pick up things in the \r\ndark you can't see. It's a nice toy.",
+      "translation": "<TKED><FROM PARKER TRANSCEIVER><VOIC 113360 VE>Ele detecta coisas no escuro que você\r\nnão vê. É um ótimo brinquedo."
+    },
+    {
+      "index": 19,
+      "label": "dummy_02_00",
+      "original": "<FROM PARKER><VOIC 113380 VE>See if you can find the key \r\nin your area, and be careful.",
+      "translation": "<FROM PARKER><VOIC 113380 VE>Veja se acha a chave na sua\r\nárea, e tome cuidado."
+    },
+    {
+      "index": 20,
+      "label": "13_024_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 21,
+      "label": "13_024_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 22,
+      "label": "13_024_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 23,
+      "label": "13_024_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 24,
+      "label": "13_024_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 25,
+      "label": "13_024_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 26,
+      "label": "13_024_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 27,
+      "label": "13_024_1_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 28,
+      "label": "13_024_1_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 29,
+      "label": "13_024_1_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 30,
+      "label": "13_024_1_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 31,
+      "label": "13_024_1_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 32,
+      "label": "13_037_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 33,
+      "label": "13_037_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 34,
+      "label": "13_037_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 35,
+      "label": "13_037_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 36,
+      "label": "13_037_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 37,
+      "label": "13_037_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 38,
+      "label": "13_037_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 39,
+      "label": "13_037_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 40,
+      "label": "13_038_0_00",
+      "original": "<VOIC 1130b0 VE>",
+      "translation": ""
+    },
+    {
+      "index": 41,
+      "label": "13_038_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 42,
+      "label": "13_038_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 43,
+      "label": "13_038_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 44,
+      "label": "13_038_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 45,
+      "label": "13_038_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 46,
+      "label": "13_038_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 47,
+      "label": "13_038_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 48,
+      "label": "13_048_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 49,
+      "label": "13_048_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 50,
+      "label": "13_048_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 51,
+      "label": "13_048_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 52,
+      "label": "13_048_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 53,
+      "label": "13_048_0_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 54,
+      "label": "13_048_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 55,
+      "label": "13_04b_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 56,
+      "label": "13_04b_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 57,
+      "label": "13_04b_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 58,
+      "label": "13_049_0_00",
+      "original": "<TKST><FROM PARKER TRANSCEIVER><VOIC 113270 VE>Jill, what's going on?",
+      "translation": "<TKST><FROM PARKER TRANSCEIVER><VOIC 113270 VE>Jill, o que está havendo?"
+    },
+    {
+      "index": 59,
+      "label": "13_049_0_01",
+      "original": "<FROM JILL><VOIC 113280 VE>I found a survivor. \r\nThe B.O.W.s got her though.",
+      "translation": "<FROM JILL><VOIC 113280 VE>Achei uma sobrevivente.\r\nMas as B.O.W.s a pegaram."
+    },
+    {
+      "index": 60,
+      "label": "13_049_0_02",
+      "original": "<FROM PARKER TRANSCEIVER><VOIC 113290 VE>Who was she?",
+      "translation": "<FROM PARKER TRANSCEIVER><VOIC 113290 VE>Quem era ela?"
+    },
+    {
+      "index": 61,
+      "label": "13_049_0_03",
+      "original": "<TKED><FROM JILL><VOIC 1132a0 VE>I'm still trying to piece that together.",
+      "translation": "<TKED><FROM JILL><VOIC 1132a0 VE>Ainda estou tentando descobrir."
+    },
+    {
+      "index": 62,
+      "label": "13_04a_0_00",
+      "original": "<TKST><FROM JILL><VOIC 1130e0 VE>Parker, I couldn't find anything out\r\non the woman, but I did find a key.",
+      "translation": "<TKST><FROM JILL><VOIC 1130e0 VE>Parker, não descobri nada sobre\r\na mulher, mas achei uma chave."
+    },
+    {
+      "index": 63,
+      "label": "13_04a_0_01",
+      "original": "<TKED><FROM PARKER TRANSCEIVER><VOIC 1130f0 VE>Let's try it out. I'll meet you under \r\nChris' room. See you there.",
+      "translation": "<TKED><FROM PARKER TRANSCEIVER><VOIC 1130f0 VE>Vamos testá-la. Te encontro abaixo\r\nda sala do Chris. Até lá."
+    },
+    {
+      "index": 64,
+      "label": "13_04a_0_02",
+      "original": "<TKST><FROM JILL><VOIC 113110 VE>Parker, I couldn't find out anything \r\non the woman, but I did find a key.",
+      "translation": "<TKST><FROM JILL><VOIC 113110 VE>Parker, não descobri nada sobre\r\na mulher, mas achei uma chave."
+    },
+    {
+      "index": 65,
+      "label": "13_04a_0_03",
+      "original": "<TKED><FROM PARKER TRANSCEIVER><VOIC 113120 VE>Copy that. Hold onto it. \r\nWe just might need it.",
+      "translation": "<TKED><FROM PARKER TRANSCEIVER><VOIC 113120 VE>Entendido. Guarde-a.\r\nPodemos precisar dela."
+    },
+    {
+      "index": 66,
+      "label": "13_04a_0_04",
+      "original": "<TKST><FROM JILL><VOIC 1132c0 VE>Parker, I found a key. You think it's--",
+      "translation": "<TKST><FROM JILL><VOIC 1132c0 VE>Parker, achei uma chave. Acha que--"
+    },
+    {
+      "index": 67,
+      "label": "13_04a_0_05",
+      "original": "<TKED><TRST><FROM PARKER TRANSCEIVER><VOIC 1132d0 VE>Only thing to do is try it, eh? <PAGE>\r\n<TRED><FROM PARKER TRANSCEIVER><VOIC 1132d1 VE>I'll meet you under Chris' room. \r\nSee you there.",
+      "translation": "<TKED><TRST><FROM PARKER TRANSCEIVER><VOIC 1132d0 VE>Só há um jeito de saber, não é?<PAGE>\r\n<TRED><FROM PARKER TRANSCEIVER><VOIC 1132d1 VE>Te encontro abaixo da sala do Chris.\r\nNos vemos lá."
+    },
+    {
+      "index": 68,
+      "label": "13_04a_0_06",
+      "original": "<TKST><FROM JILL><VOIC 1132e0 VE>Parker, I found a key. Think we need it?",
+      "translation": "<TKST><FROM JILL><VOIC 1132e0 VE>Parker, achei uma chave. Precisamos dela?"
+    },
+    {
+      "index": 69,
+      "label": "13_04a_0_07",
+      "original": "<TKED><FROM PARKER TRANSCEIVER><VOIC 1132f0 VE>Yeah, hold onto it. You never know.",
+      "translation": "<TKED><FROM PARKER TRANSCEIVER><VOIC 1132f0 VE>Sim, guarde-a. Nunca se sabe."
+    },
+    {
+      "index": 70,
+      "label": "8_00",
+      "original": "<FROM PARKER TRANSCEIVER><VOIC 113390 VE>I found Chris. \r\nMake your way to my location.",
+      "translation": "<FROM PARKER TRANSCEIVER><VOIC 113390 VE>Encontrei o Chris.\r\nVenha para a minha posição."
+    },
+    {
+      "index": 71,
+      "label": "8_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 72,
+      "label": "8_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 73,
+      "label": "8_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 74,
+      "label": "13_050_0_00",
+      "original": "<TKST><FROM PARKER><VOIC 113300 VE>Jill!",
+      "translation": "<TKST><FROM PARKER><VOIC 113300 VE>Jill!"
+    },
+    {
+      "index": 75,
+      "label": "13_050_0_01",
+      "original": "<TKED><FROM JILL><VOIC 113310 VE>C'mon! We gotta help Chris.",
+      "translation": "<TKED><FROM JILL><VOIC 113310 VE>Vamos! Temos que ajudar o Chris."
+    },
+    {
+      "index": 76,
+      "label": "a_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 77,
+      "label": "a_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 78,
+      "label": "13_04c_1_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 79,
+      "label": "13_04c_1_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 80,
+      "label": "13_10a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 81,
+      "label": "13_10a_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 82,
+      "label": "13_10a_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 83,
+      "label": "13_10a_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 84,
+      "label": "13_10a_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 85,
+      "label": "13_10a_1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 86,
+      "label": "13_10a_1_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 87,
+      "label": "13_10a_1_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 88,
+      "label": "13_10b_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 89,
+      "label": "13_10b_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 90,
+      "label": "13_10b_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 91,
+      "label": "13_10b_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 92,
+      "label": "13_110_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 93,
+      "label": "13_110_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 94,
+      "label": "13_110_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 95,
+      "label": "13_110_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 96,
+      "label": "13_111_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 97,
+      "label": "13_111_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 98,
+      "label": "13_111_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 99,
+      "label": "13_111_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 100,
+      "label": "13_04a_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 101,
+      "label": "13_04a_0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 102,
+      "label": "13_04a_0_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 103,
+      "label": "13_04a_0_03",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 104,
+      "label": "b_00",
+      "original": "There's nothing that could identify her.\r\nLet's see what the Genesis can tell me.",
+      "translation": "Não há nada que a identifique.\r\nVamos ver o que o Genesis me diz."
+    },
+    {
+      "index": 105,
+      "label": "c_00",
+      "original": "She doesn't look like one of the crew.\r\nShe could be from another organization.",
+      "translation": "Ela não parece ser da tripulação.\r\nPode ser de outra organização."
+    },
+    {
+      "index": 106,
+      "label": "13_04a_0_06",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 107,
+      "label": "13_04a_0_07",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 108,
+      "label": "13_104_0_00",
+      "original": "He's out cold...\r\nI need to find the <COL 00FF00FF>key</COL>.",
+      "translation": "Ele está desacordado...\r\nPreciso encontrar a <COL 00FF00FF>chave</COL>."
+    },
+    {
+      "index": 109,
+      "label": "13_106_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 110,
+      "label": "13_112_0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 111,
+      "label": "13_112_1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 112,
+      "label": "13_112_0_01",
+      "original": "I've never seen a creature like this.\r\nI'll use the Genesis to examine it.",
+      "translation": "Nunca vi uma criatura assim.\r\nVou usar o Genesis para examiná-la."
+    },
+    {
+      "index": 113,
+      "label": "0_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 114,
+      "label": "0_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 115,
+      "label": "1_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 116,
+      "label": "1_01",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 117,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

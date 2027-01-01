@@ -1,0 +1,131 @@
+{
+  "file": "file_05_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_05",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_05_txt",
+      "original": "\r\n\r\n\r\n<CNTR>On Handling the New Prototype",
+      "translation": "\r\n\r\n\r\n<CNTR>Sobre o Manuseio do Novo Protótipo"
+    },
+    {
+      "index": 2,
+      "label": "file_05_1_txt",
+      "original": "There will be a new prototype introduced\r\non this mission. All mission\r\nparticipants are urged to use extreme\r\ncaution!",
+      "translation": "Um novo protótipo será introduzido\r\nnesta missão. Pede-se a todos os\r\nparticipantes da missão que ajam\r\ncom extrema cautela!"
+    },
+    {
+      "index": 3,
+      "label": "file_05_2_txt",
+      "original": "1. When handling the special prototype,\r\nall instructions by the handler must be\r\nfollowed to the letter.\r\n\r\n2. In the event of an emergency, follow\r\nthe contingency guidelines in the\r\nHazards and Emergencies Manual.",
+      "translation": "1. Ao manusear o protótipo especial,\r\ntodas as instruções do responsável\r\ndevem ser seguidas à risca.\r\n\r\n2. Em caso de emergência, siga as\r\ndiretrizes de contingência no Manual\r\nde Riscos e Emergências."
+    },
+    {
+      "index": 4,
+      "label": "file_05_3_txt",
+      "original": "3. Once the prototype's abilities have\r\nactivated, it will be impossible to\r\ncontrol them. The proscribed sedative\r\nmust be administered every hour during \r\ntransport.",
+      "translation": "3. Assim que as habilidades do\r\nprotótipo forem ativadas, será\r\nimpossível controlá-las. O sedativo\r\nprescrito deve ser administrado a\r\ncada hora durante o transporte."
+    },
+    {
+      "index": 5,
+      "label": "file_05_4_txt",
+      "original": "4. While it is possible to control the\r\nspecial prototype, its behavior in the\r\nfield cannot be accurately predicted.\r\n\r\nWhen control is no longer viable, please\r\ncontact HQ on the dedicated line.",
+      "translation": "4. Embora seja possível controlar o\r\nprotótipo especial, seu comportamento\r\nem campo não pode ser previsto com\r\nprecisão.\r\n\r\nQuando o controle não for mais viável,\r\ncontate o QG pela linha dedicada."
+    },
+    {
+      "index": 6,
+      "label": "file_05_5_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 7,
+      "label": "file_05_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_05_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_05_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_05_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_05_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_05_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_05_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_05_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_05_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_05_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_05_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_05_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_05_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_05_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

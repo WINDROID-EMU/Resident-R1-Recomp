@@ -1,0 +1,59 @@
+{
+  "file": "FIX_ep05_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "51_020_0_00",
+      "original": "What's that sound?",
+      "translation": "Que barulho é esse?"
+    },
+    {
+      "index": 2,
+      "label": "51_020_0_02",
+      "original": "Water?",
+      "translation": "Água?"
+    },
+    {
+      "index": 3,
+      "label": "51_020_0_01",
+      "original": "Yes. It's coming from there.",
+      "translation": "Sim. Está vindo dali."
+    },
+    {
+      "index": 4,
+      "label": "51_074_0_00",
+      "original": "There. Good as new.",
+      "translation": "Pronto. Como novo."
+    },
+    {
+      "index": 5,
+      "label": "51_074_0_01",
+      "original": "What the--!",
+      "translation": "Mas o que--!"
+    },
+    {
+      "index": 6,
+      "label": "51_074_0_02",
+      "original": "What happened?",
+      "translation": "O que aconteceu?"
+    },
+    {
+      "index": 7,
+      "label": "51_080_0_00",
+      "original": "We're running out of time!",
+      "translation": "Estamos ficando sem tempo!"
+    },
+    {
+      "index": 8,
+      "label": "51_080_0_01",
+      "original": "Damn it! Jill! It's not stopping!",
+      "translation": "Droga! Jill! Não está parando!"
+    }
+  ]
+}

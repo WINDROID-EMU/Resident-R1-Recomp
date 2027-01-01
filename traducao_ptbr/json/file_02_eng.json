@@ -1,0 +1,131 @@
+{
+  "file": "file_02_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_02",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_02_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Genesis Manual\r\n<CNTR>Version. 1.0.9",
+      "translation": "\r\n\r\n\r\n<CNTR>Manual do Genesis\r\n<CNTR>Versão 1.0.9"
+    },
+    {
+      "index": 2,
+      "label": "file_02_1_txt",
+      "original": "\"Genesis\"\r\nThe nickname of a high-level bioscanner\r\ncurrently being tested and developed by\r\nthe Global Pharmaceutical Consortium.\r\n\r\nIt bounces special synchrotron\r\nradiation off of a target in order to\r\nanalyze it.",
+      "translation": "\"Genesis\"\r\nApelido de um bioescâner de alta\r\nprecisão atualmente em testes e\r\ndesenvolvimento pelo Consórcio\r\nFarmacêutico Global.\r\n\r\nEle emite uma radiação síncrotron\r\nespecial contra o alvo para\r\nanalisá-lo."
+    },
+    {
+      "index": 3,
+      "label": "file_02_2_txt",
+      "original": "\"Viral Analysis\"\r\nIt is possible to detect and analyze\r\neven the smallest amount of viruses.",
+      "translation": "\"Análise Viral\"\r\nÉ possível detectar e analisar até\r\nmesmo a menor quantidade de vírus."
+    },
+    {
+      "index": 4,
+      "label": "file_02_3_txt",
+      "original": "\"Vaccine Manufacturing\"\r\nSince ver. 1.0.4, it has been\r\npossible to produce simple vaccines\r\nfrom the viral analysis data.",
+      "translation": "\"Fabricação de Vacinas\"\r\nDesde a ver. 1.0.4, tornou-se possível\r\nproduzir vacinas simples a partir dos\r\ndados de análise viral."
+    },
+    {
+      "index": 5,
+      "label": "file_02_4_txt",
+      "original": "\"Detection\"\r\nUsing synchrotron radiation, it is\r\npossible to detect specific objects.\r\nThe data for bullets, medicinal herbs,\r\netc., are registered within the\r\ninternal memory for testing. ",
+      "translation": "\"Detecção\"\r\nUsando radiação síncrotron, é possível\r\ndetectar objetos específicos.\r\nDados de munição, ervas medicinais,\r\netc., estão registrados na memória\r\ninterna para testes. "
+    },
+    {
+      "index": 6,
+      "label": "file_02_5_txt",
+      "original": "If a detectable object is nearby, the\r\nindicator in the lower-right area of\r\nthe monitor will light up.",
+      "translation": "Se houver um objeto detectável por\r\nperto, o indicador no canto inferior\r\ndireito do monitor se acenderá."
+    },
+    {
+      "index": 7,
+      "label": "file_02_6_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 8,
+      "label": "file_02_7_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "file_02_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_02_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_02_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_02_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_02_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_02_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_02_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_02_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_02_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_02_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_02_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_02_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

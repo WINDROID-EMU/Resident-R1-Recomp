@@ -1,0 +1,77 @@
+{
+  "file": "FIX_ep07_2_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "dummy_00",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "72_020_0_00",
+      "original": "We need this as launched as far \r\npossible.",
+      "translation": "Precisamos lançar isso o mais longe\r\npossível."
+    },
+    {
+      "index": 2,
+      "label": "72_020_0_01",
+      "original": "All set to go. ",
+      "translation": "Tudo pronto para ir."
+    },
+    {
+      "index": 3,
+      "label": "72_020_0_02",
+      "original": "Better late than never.",
+      "translation": "Antes tarde do que nunca."
+    },
+    {
+      "index": 4,
+      "label": "72_046_0_00",
+      "original": "You're wondering why I've deployed \r\nRegia Solis?",
+      "translation": "Está se perguntando por que ativei o\r\nRegia Solis?"
+    },
+    {
+      "index": 5,
+      "label": "72_046_0_01",
+      "original": "Yes, what's got you spooked?",
+      "translation": "Sim, o que te deixou tão assustado?"
+    },
+    {
+      "index": 6,
+      "label": "72_046_0_02",
+      "original": "Isn't it a little premature to call \r\ndown the wrath of god?",
+      "translation": "Não é um pouco prematuro invocar\r\na ira de Deus?"
+    },
+    {
+      "index": 7,
+      "label": "72_046_0_03",
+      "original": "Satellite targeting system. Enter \r\nauthorization. ",
+      "translation": "Sistema de mira do satélite. Insira\r\na autorização."
+    },
+    {
+      "index": 8,
+      "label": "72_046_0_04",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 9,
+      "label": "72_046_0_05",
+      "original": "The time has come. O'Brian.",
+      "translation": "Chegou a hora, O'Brian."
+    },
+    {
+      "index": 10,
+      "label": "72_046_0_07",
+      "original": "\"Abandon hope all ye who enter here.\"",
+      "translation": "\"Abandonai toda a esperança, vós que\r\nentrais.\""
+    },
+    {
+      "index": 11,
+      "label": "72_046_0_06",
+      "original": "Authorization approved. Firing laser.",
+      "translation": "Autorização aprovada. Disparando\r\nlaser."
+    }
+  ]
+}

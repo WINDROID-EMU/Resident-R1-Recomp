@@ -1,0 +1,131 @@
+{
+  "file": "file_60_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "file_56",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "file_56_txt",
+      "original": "\r\n\r\n\r\n<CNTR>Game Manual - Basic Controls",
+      "translation": "\r\n\r\n\r\n<CNTR>Manual do Jogo - Controles Básicos"
+    },
+    {
+      "index": 2,
+      "label": "file_56_1_txt",
+      "original": "\"Movement\"\r\nRun by pushing <ICON PAD_AUP>,\r\nand walk by pushing it part way.\r\nUse <ICON PAD_ALR> for strafing.\r\nUse <ICON PAD_ANALOG_R> to control the camera.\r\nPress <ICON PAD_ADOWN> <ICON PLUS> <ICON PAD_B> to do a quick turn.",
+      "translation": "\"Movimento\"\r\nCorra empurrando <ICON PAD_AUP> e ande\r\nempurrando parcialmente.\r\nUse <ICON PAD_ALR> para andar de lado.\r\nUse <ICON PAD_ANALOG_R> para controlar a câmera.\r\nPressione <ICON PAD_ADOWN> <ICON PLUS> <ICON PAD_B> para giro rápido."
+    },
+    {
+      "index": 3,
+      "label": "file_56_2_txt",
+      "original": "\"Weapon Controls\"\r\nShoot with <ICON PAD_ZL> <ICON PLUS> <ICON PAD_ZR>.\r\nReload with <ICON PAD_Y>.\r\nSwitch weapons with <ICON PAD_CRIGHT>.\r\n(Only when carrying 2 or more.)",
+      "translation": "\"Controles de Arma\"\r\nAtire com <ICON PAD_ZL> <ICON PLUS> <ICON PAD_ZR>.\r\nRecarregue com <ICON PAD_Y>.\r\nTroque de arma com <ICON PAD_CRIGHT>.\r\n(Apenas ao carregar 2 ou mais.)"
+    },
+    {
+      "index": 4,
+      "label": "file_56_3_txt",
+      "original": "\"Subweapon Controls\"\r\nUse weapon with <ICON PAD_R>.\r\nUse weapon while aiming with <ICON PAD_ZL> <ICON PLUS> <ICON PAD_R>.\r\nSwitch weapons with <ICON PAD_CLEFT>.\r\n(Only when carrying 2 or more.)",
+      "translation": "\"Controles de Arma Secundária\"\r\nUse a arma com <ICON PAD_R>.\r\nUse enquanto mira com <ICON PAD_ZL> <ICON PLUS> <ICON PAD_R>.\r\nTroque de arma com <ICON PAD_CLEFT>.\r\n(Apenas ao carregar 2 ou mais.)"
+    },
+    {
+      "index": 5,
+      "label": "file_56_4_txt",
+      "original": "\"Health Recovery\"\r\nPress <ICON PAD_A> to use a Green Herb and restore\r\nyour health.",
+      "translation": "\"Recuperação de Saúde\"\r\nPressione <ICON PAD_A> para usar uma Erva Verde\r\ne restaurar sua saúde."
+    },
+    {
+      "index": 6,
+      "label": "file_56_5_txt",
+      "original": "\"Evade\"\r\nPressing <ICON PAD_AUP> or <ICON PAD_ADOWN> <ICON PLUS> <ICON PAD_B> with the right timing\r\nright before an enemy attacks will let\r\nyou evade the attack.",
+      "translation": "\"Esquiva\"\r\nPressionar <ICON PAD_AUP> ou <ICON PAD_ADOWN> <ICON PLUS> <ICON PAD_B> no momento\r\ncerto antes de um inimigo atacar\r\npermite esquivar do ataque."
+    },
+    {
+      "index": 7,
+      "label": "file_56_6_txt",
+      "original": "\"Physical Attacks\"\r\nYou can use a physical attack when you\r\nare near a flinching enemy and when <ICON PAD_ZR>\r\nis displayed on screen.\r\nHold <ICON PAD_ZR> to charge up power\r\nfor an extra hard hit.\r\nGood for saving on ammo.",
+      "translation": "\"Ataques Físicos\"\r\nVocê pode usar um ataque físico perto\r\nde um inimigo atordoado quando <ICON PAD_ZR>\r\naparecer na tela.\r\nSegure <ICON PAD_ZR> para carregar força e dar\r\num golpe mais forte. Bom para poupar\r\nmunição."
+    },
+    {
+      "index": 8,
+      "label": "file_56_7_txt",
+      "original": "\"Gyro Controls\"\r\nTo use the gyro sensor,\r\nchange Controls to Gyro Sensor.\r\nYou can move the system\r\naround to control the camera\r\nwhen aiming.\r\nYou can also strafe while aiming.",
+      "translation": "\"Controles de Giroscópio\"\r\nPara usar o giroscópio, mude os\r\nControles para Sensor de Movimento.\r\nVocê pode mover o console para\r\ncontrolar a câmera ao mirar.\r\nTambém pode andar de lado ao mirar."
+    },
+    {
+      "index": 9,
+      "label": "file_56_8_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 10,
+      "label": "file_56_9_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 11,
+      "label": "file_56_10_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 12,
+      "label": "file_56_11_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 13,
+      "label": "file_56_12_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 14,
+      "label": "file_56_13_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 15,
+      "label": "file_56_14_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 16,
+      "label": "file_56_15_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 17,
+      "label": "file_56_16_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 18,
+      "label": "file_56_17_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 19,
+      "label": "file_56_18_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 20,
+      "label": "file_56_19_txt",
+      "original": "Invalid Message",
+      "translation": ""
+    }
+  ]
+}

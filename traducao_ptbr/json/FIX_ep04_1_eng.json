@@ -1,0 +1,65 @@
+{
+  "file": "FIX_ep04_1_eng.gmd",
+  "strings": [
+    {
+      "index": 0,
+      "label": "",
+      "original": "Invalid Message",
+      "translation": ""
+    },
+    {
+      "index": 1,
+      "label": "41_020_0_01",
+      "original": "We are Veltro, vengeful messengers \r\nfrom the depths of the inferno.",
+      "translation": "Somos a Veltro, mensageiros vingativos\r\ndas profundezas do inferno."
+    },
+    {
+      "index": 2,
+      "label": "41_020_0_00",
+      "original": "Damn terrorists!",
+      "translation": "Malditos terroristas!"
+    },
+    {
+      "index": 3,
+      "label": "41_020_0_02",
+      "original": "We killed these bastards already.",
+      "translation": "Nós já matamos esses desgraçados."
+    },
+    {
+      "index": 4,
+      "label": "41_020_0_03",
+      "original": "It looks like you missed a few. \r\nAnd they're on this ship.",
+      "translation": "Parece que deixaram passar alguns.\r\nE eles estão neste navio."
+    },
+    {
+      "index": 5,
+      "label": "41_020_0_04",
+      "original": "And now they want to use the virus",
+      "translation": "E agora querem usar o vírus"
+    },
+    {
+      "index": 6,
+      "label": "41_020_0_05",
+      "original": "to stage another attack?",
+      "translation": "para lançar outro ataque?"
+    },
+    {
+      "index": 7,
+      "label": "41_020_0_06",
+      "original": "They seek the truth about Terragrigia...\r\nand vengeance.",
+      "translation": "Eles buscam a verdade sobre Terragrigia...\r\ne vingança."
+    },
+    {
+      "index": 8,
+      "label": "41_060_0_00",
+      "original": "I hear something.",
+      "translation": "Estou ouvindo algo."
+    },
+    {
+      "index": 9,
+      "label": "41_060_0_01",
+      "original": "Straight into the depths of hell.",
+      "translation": "Direto para as profundezas do inferno."
+    }
+  ]
+}
