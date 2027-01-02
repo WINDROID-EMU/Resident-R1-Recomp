@@ -2084,7 +2084,7 @@ JNIEXPORT jstring JNICALL Java_org_recomp3ds_rev_RevActivity_nativeGetSettingsJs
         if (i) ss << ",";
         ss << "{\"value\":\"" << i << "\",\"label\":\"" << gpu::texture_filter_name(i) << "\"}";
     }
-    ss << "],\"video\":{\"resolution\":\"" << g_settings.scale << "\",\"textureFilter\":\"" << g_settings.tex_filter
+    ss << "],\"video\":{\"renderer\":\"" << g_settings.gpu_backend << "\",\"resolution\":\"" << g_settings.scale << "\",\"textureFilter\":\"" << g_settings.tex_filter
        << "\",\"msaa\":\"" << g_settings.msaa << "\",\"aniso\":\"" << g_settings.aniso
        << "\",\"fov\":" << g_settings.fov
        << ",\"gfx_fog\":" << (g_settings.gfx_fog ? "true" : "false")
@@ -2117,10 +2117,11 @@ JNIEXPORT jstring JNICALL Java_org_recomp3ds_rev_RevActivity_nativeGetSettingsJs
 }
 
 JNIEXPORT void JNICALL Java_org_recomp3ds_rev_RevActivity_nativeApplySettings(
-    JNIEnv *, jobject, jint scale, jint tex_filter, jboolean show_fps, jint pip, jint pip_size, jint hud,
+    JNIEnv *, jobject, jint renderer, jint scale, jint tex_filter, jboolean show_fps, jint pip, jint pip_size, jint hud,
     jint volume, int speed, int aim_speed, jboolean free_camera, jboolean camera_invert_y, jboolean auto_backup,
     jint map_size, jint map_opacity, jint msaa, jint aniso, jint fov,
     jboolean gfx_fog, jint gfx_mip_bias, jint gfx_brightness, jboolean gfx_vsync) {
+    g_settings.gpu_backend = std::clamp((int)renderer, 0, 3);
     g_settings.scale = std::clamp((int)scale, 0, 4);
     g_settings.tex_filter = std::clamp((int)tex_filter, 0, std::max(0, gpu::texture_filter_count() - 1));
     {

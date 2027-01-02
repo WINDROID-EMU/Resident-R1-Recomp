@@ -5,10 +5,11 @@
 set(CORE_RUNTIME "${CMAKE_CURRENT_LIST_DIR}/runtime")
 set(CORE_THIRD_PARTY "${CMAKE_CURRENT_LIST_DIR}/third_party")
 
-file(GLOB CORE_SRC
+file(GLOB CORE_SRC CONFIGURE_DEPENDS
   "${CORE_RUNTIME}/*.cpp"
   "${CORE_RUNTIME}/services/*.cpp"
   "${CORE_RUNTIME}/gpu/*.cpp"
+  "${CORE_RUNTIME}/vk_native/*.cpp"
   "${CORE_RUNTIME}/audio/*.cpp")
 
 # Apple-only sources and desktop-only backends (libcurl, fontconfig, FFmpeg) are excluded on Android.

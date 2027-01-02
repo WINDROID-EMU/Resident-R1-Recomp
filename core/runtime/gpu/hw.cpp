@@ -5,6 +5,7 @@
 #include <cstring>
 
 #include "gpu/pica.h"
+#include "pica_state/pica_state.h"
 
 namespace gpu {
 
@@ -12,6 +13,12 @@ const HwBackend *g_hw = nullptr;
 
 __attribute__((weak)) const HwBackend *metal_backend() { return nullptr; }
 __attribute__((weak)) const HwBackend *vulkan_backend() { return nullptr; }
+__attribute__((weak)) const HwBackend *vk_native_backend() { return nullptr; }
+__attribute__((weak)) bool vk_native_probe(const char *caps_json_path, const char *boot_marker_path) {
+    (void)caps_json_path;
+    (void)boot_marker_path;
+    return false;
+}
 
 namespace {
 // settings given before a backend started, applied when one does
@@ -31,7 +38,12 @@ bool hw_init() {
     tried = true;
     const char *be = getenv("GPU_BACKEND");
     if (be && strcmp(be, "sw") == 0) return false;
-    for (const HwBackend *b : {metal_backend(), vulkan_backend()}) {
+#ifdef __ANDROID__
+    if (!be || !*be || strcmp(be, "vk_native") == 0) {
+        vk_native_probe(nullptr, nullptr);
+    }
+#endif
+    for (const HwBackend *b : {metal_backend(), vk_native_backend(), vulkan_backend()}) {
         if (!wanted(b) || !b->init()) continue;
         g_hw = b;
         if (pending_filter >= 0) b->set_texture_filter(pending_filter);

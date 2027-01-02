@@ -1105,6 +1105,22 @@
             </div>
           </div>
 
+          <!-- Renderizador (GPU) -->
+          <div class="option-row">
+            <div class="option-meta">
+              <span class="option-name">Renderizador (GPU)</span>
+              <span class="option-desc">Escolha o backend gráfico usado pelo jogo (reinicie para aplicar).</span>
+            </div>
+            <div class="option-control">
+              <select id="select-renderer" class="pc-select">
+                <option value="0">Automático (Padrão)</option>
+                <option value="1">Vulkan Nativo 1.3 (vk_native)</option>
+                <option value="2">Vulkan Legado (vulkan)</option>
+                <option value="3">Software (CPU - Referência)</option>
+              </select>
+            </div>
+          </div>
+
           <!-- Filtro de Texturas -->
           <div class="option-row">
             <div class="option-meta">
@@ -1426,6 +1442,7 @@
 
     const DEFAULT_STATE = {
       video: {
+        renderer: "0",
         resolution: "0",
         textureFilter: "0",
         msaa: "1",
@@ -1555,6 +1572,8 @@
         selFilter.value = appState.video.textureFilter || AVAILABLE_TEXTURE_FILTERS[0].value;
       }
 
+      const selRenderer = document.getElementById("select-renderer");
+      if (selRenderer) selRenderer.value = String(appState.video.renderer ?? "0");
       const selMsaa = document.getElementById("select-msaa");
       if (selMsaa) selMsaa.value = String(appState.video.msaa || "1");
       const selAniso = document.getElementById("select-aniso");
@@ -1629,6 +1648,9 @@
         });
       }
 
+      document.getElementById("select-renderer")?.addEventListener("change", (e) => {
+        appState.video.renderer = e.target.value;
+      });
       document.getElementById("select-msaa")?.addEventListener("change", (e) => {
         appState.video.msaa = e.target.value;
       });

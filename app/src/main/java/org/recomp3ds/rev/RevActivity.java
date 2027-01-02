@@ -61,7 +61,7 @@ public class RevActivity extends SDLActivity {
     private static native void nativeSetHudEdit(boolean on);
     private static native String nativeGetSettingsJson();
     private static native void nativeApplySettings(
-            int scale, int texFilter, boolean showFps, int pip, int pipSize, int hud,
+            int renderer, int scale, int texFilter, boolean showFps, int pip, int pipSize, int hud,
             int volume, int speed, int aimSpeed, boolean freeCamera, boolean cameraInvertY, boolean autoBackup,
             int mapSize, int mapOpacity, int msaa, int aniso, int fov,
             boolean gfxFog, int gfxMipBias, int gfxBrightness, boolean gfxVsync);
@@ -453,6 +453,7 @@ public class RevActivity extends SDLActivity {
                 JSONObject hud = root.optJSONObject("hud");
                 JSONObject controls = root.optJSONObject("controls");
 
+                int renderer = video != null ? Integer.parseInt(video.optString("renderer", "0")) : 0;
                 int scale = video != null ? Integer.parseInt(video.optString("resolution", "0")) : 0;
                 int texFilter = video != null ? Integer.parseInt(video.optString("textureFilter", "0")) : 0;
                 int msaa = video != null ? Integer.parseInt(video.optString("msaa", "1")) : 1;
@@ -488,7 +489,7 @@ public class RevActivity extends SDLActivity {
                 boolean invY = hud != null && hud.optBoolean("camera_invert_y", false);
                 boolean autoBackup = hud == null || hud.optBoolean("auto_backup", true);
 
-                nativeApplySettings(scale, texFilter, showFps, pip, pipSize, hudMode,
+                nativeApplySettings(renderer, scale, texFilter, showFps, pip, pipSize, hudMode,
                         volume, speed, aimSpeed, freeCam, invY, autoBackup, mapSize, mapOpacity, msaa, aniso, fov,
                         gfxFog, gfxMipBias, gfxBrightness, gfxVsync);
 
@@ -521,7 +522,7 @@ public class RevActivity extends SDLActivity {
         public void restoreDefaults() {
             getSharedPreferences(PREFS_NAME, MODE_PRIVATE).edit().clear().apply();
             nativeApplyTouchConfig(false, 1.0f, 0.78f, null, null);
-            nativeApplySettings(0, 0, false, 0, 38, 1, 100, 100, 100, true, false, true, 100, 100, 1, 4, 0,
+            nativeApplySettings(0, 0, 0, false, 0, 38, 1, 100, 100, 100, true, false, true, 100, 100, 1, 4, 0,
                     true, 0, 100, true);
             nativeApplyCheats(false, false, false, false, false, false, false, false, false, false, false, false);
         }

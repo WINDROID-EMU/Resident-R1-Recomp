@@ -12,6 +12,7 @@ work/
 # Android build artifacts
 local.properties
 build/
+build_linux/
 .gradle/
 app/.cxx/
 app/build/

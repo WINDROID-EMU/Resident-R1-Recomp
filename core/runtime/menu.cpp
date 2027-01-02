@@ -78,7 +78,7 @@ std::function<void()> confirm_yes;
 SaveBackup picked;
 std::string toast;
 Uint64 toast_until;
-int msaa_at_launch, aniso_at_launch;  // the values the GPU backend started with
+int renderer_at_launch, msaa_at_launch, aniso_at_launch;  // the values the GPU backend started with
 
 void say(const std::string &s) {
     toast = s;
@@ -163,7 +163,10 @@ void cloud_rows(std::vector<Row> &r) {
                      confirm("Stop syncing on this device and forget the key? The saves in the bucket stay.", [] { cloud_disconnect(); });
                  }});
 }
-bool restart_pending() { return g_settings.msaa != msaa_at_launch || g_settings.aniso != aniso_at_launch; }
+bool restart_pending() {
+    return g_settings.gpu_backend != renderer_at_launch || g_settings.msaa != msaa_at_launch ||
+           g_settings.aniso != aniso_at_launch;
+}
 
 std::string clock_text(const char *fmt) {
     time_t t = time(nullptr) + (time_t)g_settings.clock_offset;
@@ -286,6 +289,13 @@ std::vector<Row> rows(Page p) {
     case GRAPHICS: {
         const int cur = frontend_current_scale();
         if (!cur) r.push_back({"The software renderer ignores these settings", "", "", nullptr, nullptr, true});
+        {
+            static const std::vector<std::string> renderer_names = {
+                "Auto", "Vulkan Nativo (vk_native)", "Vulkan Legado", "Software (CPU)"};
+            r.push_back({"Renderer", renderer_names[std::clamp(s.gpu_backend, 0, 3)],
+                         s.gpu_backend != renderer_at_launch ? "Applies after a restart." : "",
+                         [&s](int d) { cycle(s.gpu_backend, {0, 1, 2, 3}, d); }});
+        }
         r.push_back({"Internal resolution", s.scale ? std::to_string(s.scale) + "×" : "Auto (" + std::to_string(cur) + "×)",
                      "Auto renders at the window's size.", [&s](int d) {
                          cycle(s.scale, {0, 1, 2, 3, 4}, d);
@@ -723,6 +733,7 @@ void kb_draw() {
 void init(SDL_Window *w, SDL_Renderer *r) {
     win = w;
     ren = r;
+    renderer_at_launch = g_settings.gpu_backend;
     msaa_at_launch = g_settings.msaa;
     aniso_at_launch = g_settings.aniso;
 }

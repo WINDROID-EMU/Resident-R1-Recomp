@@ -4,6 +4,9 @@
 #include <deque>
 #include <sys/stat.h>
 
+#include <vector>
+
+#include "../gpu/png_util.h"
 #include "../gpu_iface.h"
 #include "../service.h"
 #include "services.h"
@@ -143,12 +146,28 @@ void gsp_frame_boundary() {
         dump_frame = d ? strtoull(d, nullptr, 10) : ~1ull;
     }
     if (dump_state == 2 && --dump_frames_left == 0) {
-        for (int s = 0; s < 2; s++) {
-            FramebufferInfo f = gsp_framebuffer(s);
-            fprintf(dump_ops, "present %x %d %d %x %x\n", mem::vaddr_to_paddr(f.addr_left), 240, s ? 320 : 400, f.stride,
-                    f.format);
+        if (dump_ops) {
+            for (int s = 0; s < 2; s++) {
+                FramebufferInfo f = gsp_framebuffer(s);
+                const int w = s ? 320 : 400;
+                const u32 paddr = f.addr_left ? mem::vaddr_to_paddr(f.addr_left) : 0;
+                fprintf(dump_ops, "present %x %d %d %x %x\n", paddr, 240, w, f.stride, f.format);
+
+                const char *ref_name = s ? "/reference_bottom.png" : "/reference_top.png";
+                const u32 *img = nullptr;
+                int iw = 0, ih = 0;
+                if (f.valid && paddr && gpu::get_display_image_for(paddr, f.stride, (u32)w, &img, &iw, &ih) && img) {
+                    gpu::write_png_rgba((dump_dir + ref_name).c_str(), img, iw, ih);
+                } else {
+                    std::vector<u32> rgba((size_t)w * 240);
+                    const u8 *src = (f.valid && f.addr_left) ? gptr(f.addr_left) : nullptr;
+                    gpu::fb_to_rgba(src, w, f.stride, f.format, rgba.data());
+                    gpu::write_png_rgba((dump_dir + ref_name).c_str(), rgba.data(), w, 240);
+                }
+            }
+            fclose(dump_ops);
+            dump_ops = nullptr;
         }
-        fclose(dump_ops);
         dump_state = 0;
         LOG("[gsp] dump done\n");
     }
@@ -174,7 +193,7 @@ void gsp_process_gx() {
         } finished;
         std::vector<Irq> irqs;
         if (dump_state == 1) dump_begin();
-        if (dump_state == 2) {
+        if (dump_state == 2 && dump_ops) {
             switch (c[0] & 0xFF) {
             case 1: fprintf(dump_ops, "cmdlist %x %x\n", va2pa(c[1]), c[2]); break;
             case 2:

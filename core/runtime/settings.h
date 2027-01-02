@@ -9,6 +9,7 @@
 #include "rt.h"
 
 struct Settings {
+    int gpu_backend = 0;    // 0 auto, 1 vk_native (Vulkan 1.3), 2 vulkan (legacy), 3 sw (applies at launch)
     int scale = 0;          // internal resolution: 0 auto (from the window), 1-4
 #if defined(__ANDROID__)
     int msaa = 1;           // Adreno TBDR (GMEM): MSAA off by default so higher internal scale runs smoothly

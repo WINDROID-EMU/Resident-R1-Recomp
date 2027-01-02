@@ -32,6 +32,7 @@ void settings_load() {
         if (it != kv.end()) v = (std::remove_reference_t<decltype(v)>)strtoll(it->second.c_str(), nullptr, 10);
     };
     Settings &s = g_settings;
+    num("gpu_backend", s.gpu_backend);
     num("scale", s.scale);
     num("msaa", s.msaa);
     num("aniso", s.aniso);
@@ -84,6 +85,7 @@ void settings_load() {
     num("cheat_inf_scanner", s.cheat_inf_scanner);
     num("cheat_inf_oxygen", s.cheat_inf_oxygen);
     num("cheat_one_hit_kill", s.cheat_one_hit_kill);
+    s.gpu_backend = std::clamp(s.gpu_backend, 0, 3);
     s.scale = std::clamp(s.scale, 0, 4);
     s.layout = std::max(s.layout, 0);  // (the frontend clamps it to its layouts)
     s.speed = std::clamp(s.speed, 25, 400);
@@ -99,6 +101,9 @@ void settings_load() {
     s.gfx_mip_bias = std::clamp(s.gfx_mip_bias, -2, 2);
     s.gfx_brightness = std::clamp(s.gfx_brightness, 50, 150);
     // the GPU backend reads these once at startup; an environment variable given at launch wins
+    if (s.gpu_backend == 1) setenv("GPU_BACKEND", "vk_native", 0);
+    else if (s.gpu_backend == 2) setenv("GPU_BACKEND", "vulkan", 0);
+    else if (s.gpu_backend == 3) setenv("GPU_BACKEND", "sw", 0);
     setenv("GPU_MSAA", std::to_string(s.msaa).c_str(), 0);
     setenv("GPU_ANISO", std::to_string(s.aniso).c_str(), 0);
 }
@@ -107,7 +112,7 @@ void settings_save() {
     const Settings &s = g_settings;
     std::ofstream f(settings_path());
     f << "# written by the in-game menu (Esc)\n"
-      << "scale=" << s.scale << "\nmsaa=" << s.msaa << "\naniso=" << s.aniso << "\nlayout=" << s.layout
+      << "gpu_backend=" << s.gpu_backend << "\nscale=" << s.scale << "\nmsaa=" << s.msaa << "\naniso=" << s.aniso << "\nlayout=" << s.layout
       << "\nfullscreen=" << s.fullscreen << "\nsplit=" << s.split << "\nfullscreen2=" << s.fullscreen2
       << "\nwindow=" << s.geom[0] << ',' << s.geom[1] << ',' << s.geom[2] << ',' << s.geom[3]
       << "\nwindow2=" << s.geom2[0] << ',' << s.geom2[1] << ',' << s.geom2[2] << ',' << s.geom2[3] << "\nspeed=" << s.speed << "\nvolume=" << s.volume
